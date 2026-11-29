@@ -47,21 +47,29 @@
     return states.find((state) => normPlace(state.name) === q || state.code.toLowerCase() === q || state.slug === q) || null;
   }
 
-  function currentType(form) {
-    const select = form && form.querySelector('select[name="type"]');
-    if (select && select.value && isVehicle(select.value)) return select.value;
-    const checked = form && form.querySelector('input[name="type"]:checked');
-    if (checked && checked.value) return checked.value;
-    const hidden = form && form.querySelector('input[type="hidden"][name="type"]');
-    if (hidden && hidden.value && isVehicle(hidden.value)) return hidden.value;
-    const fromUrl = new URLSearchParams(window.location.search).get('type') || '';
-    return isVehicle(fromUrl) ? fromUrl : '';
+  function selectedTypes(form) {
+    const picked = [];
+    if (form) {
+      form.querySelectorAll('input[name="type"]:checked').forEach((box) => {
+        if (isVehicle(box.value) && !picked.includes(box.value)) picked.push(box.value);
+      });
+      if (picked.length) return picked;
+      const select = form.querySelector('select[name="type"]');
+      if (select && isVehicle(select.value)) return [select.value];
+      const hidden = form.querySelector('input[type="hidden"][name="type"]');
+      if (hidden && isVehicle(hidden.value)) return [hidden.value];
+    }
+    const fromUrl = new URLSearchParams(window.location.search)
+      .getAll('type')
+      .flatMap((value) => value.split(','))
+      .filter((value) => isVehicle(value));
+    return [...new Set(fromUrl)];
   }
 
-  function withType(url, type) {
-    if (!type) return url;
+  function withTypes(url, types) {
     const next = new URL(url, window.location.origin);
-    next.searchParams.set('type', type);
+    next.searchParams.delete('type');
+    types.forEach((type) => next.searchParams.append('type', type));
     return `${next.pathname}${next.search}${next.hash}`;
   }
 
@@ -135,7 +143,7 @@
       found.forEach((city, index) => {
         const item = document.createElement('li');
         const link = document.createElement('a');
-        link.href = withType(href(city), currentType(input.form));
+        link.href = withTypes(href(city), selectedTypes(input.form));
         link.id = `${input.id}-opt-${index}`;
         link.setAttribute('role', 'option');
         link.textContent = `${city.city}, ${city.code}`;
@@ -170,10 +178,10 @@
         const hidden = form.querySelector('input[type="hidden"][name="type"]');
         if (hidden && !hidden.value) hidden.disabled = true;
         const active = list.querySelector('a.is-active');
-        const type = currentType(form);
+        const types = selectedTypes(form);
         if (active) {
           event.preventDefault();
-          window.location.href = withType(active.href, type);
+          window.location.href = withTypes(active.href, types);
           return;
         }
         const stateHit = bestState(input.value);
@@ -185,7 +193,7 @@
         const city = bestCity(input.value);
         if (city) {
           event.preventDefault();
-          window.location.href = withType(href(city), type);
+          window.location.href = withTypes(href(city), types);
         }
       });
       form.querySelectorAll('.type-pills input').forEach((choice) => {
@@ -208,29 +216,39 @@
   document.addEventListener('click', (event) => {
     const link = event.target instanceof Element ? event.target.closest('[data-popular-city]') : null;
     if (!link) return;
-    const type = currentType(link.closest('form'));
-    if (!type) return;
+    const types = selectedTypes(link.closest('form'));
+    if (!types.length) return;
     event.preventDefault();
-    window.location.href = withType(link.href, type);
+    window.location.href = withTypes(link.href, types);
   });
 
-  const urlType = new URLSearchParams(window.location.search).get('type') || '';
-  if (isVehicle(urlType)) {
+  const urlTypes = selectedTypes(null);
+  const urlType = urlTypes[0] || '';
+  if (urlTypes.length) {
     document.querySelectorAll('input[type="hidden"][name="type"]').forEach((input) => {
       if (!input.value) input.value = urlType;
     });
-    const copy = {
-      rv: 'Showing facilities that list RV storage.',
-      boat: 'Showing facilities that list boat storage.',
-      trailer: 'Showing facilities whose pages mention a trailer.',
-      car: 'Showing facilities whose pages mention a car or vehicle storage.',
+    const labels = {
+      rv: 'RV storage',
+      boat: 'boat storage',
+      trailer: 'trailer storage',
+      car: 'car or vehicle storage',
+      covered: 'covered storage',
+      enclosed: 'enclosed storage',
+      indoor: 'indoor storage',
+      open: 'open storage',
     };
     document.querySelectorAll('[data-type-note]').forEach((note) => {
       note.hidden = false;
       const text = note.querySelector('[data-type-copy]');
-      if (text) text.textContent = copy[urlType];
+      const names = urlTypes.map((type) => labels[type] || type);
+      if (text) {
+        text.textContent = names.length === 1
+          ? `Showing facilities that list ${names[0]}.`
+          : `Showing facilities that match ${names.join(' and ')}.`;
+      }
       const hub = note.querySelector('[data-boat-hub]');
-      if (hub) hub.hidden = urlType !== 'boat';
+      if (hub) hub.hidden = !urlTypes.includes('boat');
     });
   }
 
@@ -322,14 +340,13 @@
     const list = root.querySelector('[data-listing-list]');
     const total = cards.length;
     const params = new URLSearchParams(window.location.search);
-    let urlType = isVehicle(params.get('type') || '') ? params.get('type') : '';
-    if (urlType) {
-      const button = bar.querySelector(`[data-filter="${urlType}"]`);
-      if (button) {
-        bar.querySelectorAll('[data-filter]').forEach((item) => {
-          item.setAttribute('aria-pressed', item === button ? 'true' : 'false');
-        });
-      }
+    let activeTypes = [...new Set(params.getAll('type').flatMap((value) => value.split(',')).map(filterKey))]
+      .filter((value) => ['rv', 'boat', 'trailer', 'car', 'covered', 'enclosed', 'open'].includes(value));
+    if (activeTypes.length) {
+      bar.querySelectorAll('[data-filter]').forEach((item) => {
+        const key = item.getAttribute('data-filter');
+        item.setAttribute('aria-pressed', activeTypes.includes(key) ? 'true' : 'false');
+      });
     }
 
     function sortValue() {
@@ -340,8 +357,9 @@
       const keys = [...bar.querySelectorAll('[data-filter]')]
         .filter((button) => button.getAttribute('data-filter') !== 'all' && button.getAttribute('aria-pressed') === 'true')
         .map((button) => button.getAttribute('data-filter'));
-      const typed = urlType ? filterKey(urlType) : '';
-      if (typed && !keys.includes(typed)) keys.push(typed);
+      activeTypes.forEach((typed) => {
+        if (typed && !keys.includes(typed)) keys.push(typed);
+      });
       const minLength = Number(lengthInput && lengthInput.value);
       const useLength = Number.isFinite(minLength) && minLength > 0;
       const mode = sortValue();
@@ -443,14 +461,14 @@
       event.preventDefault();
       const filter = button.getAttribute('data-filter');
       if (filter === 'all') {
-        urlType = '';
+        activeTypes = [];
         bar.querySelectorAll('[data-filter]').forEach((item) => {
           item.setAttribute('aria-pressed', item === button ? 'true' : 'false');
         });
       } else {
         const next = button.getAttribute('aria-pressed') !== 'true';
         button.setAttribute('aria-pressed', next ? 'true' : 'false');
-        if (filter === urlType && !next) urlType = '';
+        if (!next) activeTypes = activeTypes.filter((type) => type !== filter);
         const any = [...bar.querySelectorAll('[data-filter]')].some(
           (item) => item.getAttribute('data-filter') !== 'all' && item.getAttribute('aria-pressed') === 'true',
         );
@@ -532,16 +550,24 @@
     const panel = menu.querySelector('[data-menu-panel]');
     if (!button || !panel) return;
     const wide = () => window.matchMedia('(min-width: 861px)').matches;
-    menu.addEventListener('mouseenter', () => {
-      if (!wide()) return;
+    let closeTimer = 0;
+    const openMenu = () => {
+      window.clearTimeout(closeTimer);
       closeMenus(menu);
       button.setAttribute('aria-expanded', 'true');
       panel.hidden = false;
+    };
+    menu.addEventListener('mouseenter', () => {
+      if (!wide()) return;
+      openMenu();
     });
     menu.addEventListener('mouseleave', () => {
       if (!wide() || button.dataset.pinned === 'true') return;
-      button.setAttribute('aria-expanded', 'false');
-      panel.hidden = true;
+      window.clearTimeout(closeTimer);
+      closeTimer = window.setTimeout(() => {
+        button.setAttribute('aria-expanded', 'false');
+        panel.hidden = true;
+      }, 280);
     });
     button.addEventListener('click', () => {
       const pinned = button.dataset.pinned === 'true';

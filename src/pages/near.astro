@@ -61,7 +61,12 @@ const dataJson = JSON.stringify(searchData).replaceAll('<', '\\u003c');
 
     const params = new URLSearchParams(window.location.search);
     const query = (params.get('q') ?? '').trim();
-    const vehicle = ['rv', 'boat', 'trailer', 'car'].includes(params.get('type') || '') ? params.get('type') || '' : '';
+    const allowedTypes = ['rv', 'boat', 'trailer', 'car', 'covered', 'enclosed', 'indoor', 'open'];
+    const rawTypes = params
+      .getAll('type')
+      .flatMap((value) => value.split(','))
+      .filter((value) => allowedTypes.includes(value));
+    const typeKeys = rawTypes.map((value) => (value === 'indoor' ? 'enclosed' : value));
     const title = document.getElementById('near-title');
     const lead = document.getElementById('near-lead');
     const results = document.getElementById('near-results');
@@ -310,7 +315,7 @@ const dataJson = JSON.stringify(searchData).replaceAll('<', '\\u003c');
       const found = runSearch(query, data, parseZcta(csv));
       if (found.kind === 'city' && found.redirect) {
         const next = new URL(pageHref(found.redirect.path || `cities/${found.redirect.id}/`), window.location.origin);
-        if (vehicle) next.searchParams.set('type', vehicle);
+        rawTypes.forEach((type) => next.searchParams.append('type', type));
         window.location.replace(`${next.pathname}${next.search}`);
         return;
       }
@@ -326,9 +331,9 @@ const dataJson = JSON.stringify(searchData).replaceAll('<', '\\u003c');
         if (found.how === 'prefix') {
           lead.textContent += ` ${found.zip} has no area of its own, so the start point is a nearby ZIP.`;
         }
-        const matched = found.facilities.filter((row) => !vehicle || row.item[vehicle]);
-        if (vehicle && !matched.length) {
-          lead.textContent += ' None of these facilities match that vehicle.';
+        const matched = found.facilities.filter((row) => typeKeys.every((key) => row.item[key]));
+        if (typeKeys.length && !matched.length) {
+          lead.textContent += ' None of these facilities match every selected type.';
         }
         section(
           'Facilities',
@@ -352,7 +357,7 @@ const dataJson = JSON.stringify(searchData).replaceAll('<', '\\u003c');
       section(
         'Facilities',
         found.facilities
-          .filter((facility) => !vehicle || facility[vehicle])
+          .filter((facility) => typeKeys.every((key) => facility[key]))
           .map((facility) => facilityCard(facility, null)),
       );
     }
