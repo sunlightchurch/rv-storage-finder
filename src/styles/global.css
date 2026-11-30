@@ -211,6 +211,7 @@ a:hover {
 }
 
 main {
+  width: 100%;
   max-width: 100%;
   overflow-x: clip;
   padding-block: 1.5rem 3rem;
@@ -837,7 +838,9 @@ th .fine {
 }
 
 .compare table {
-  min-width: 36rem;
+  width: 100%;
+  min-width: min(36rem, 100%);
+  max-width: 100%;
 }
 
 @media (max-width: 700px) {
@@ -898,6 +901,8 @@ th .fine {
   max-width: 100%;
   min-width: 0;
   overflow-x: auto;
+  overscroll-behavior-x: contain;
+  contain: inline-size;
   margin: 1rem 0;
 }
 
@@ -1561,9 +1566,14 @@ td {
   position: static;
   display: flex;
   gap: 0.4rem;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   margin: 0 0 1.25rem;
   padding: 0.35rem 0 0.15rem;
   overflow-x: auto;
+  overscroll-behavior-x: contain;
+  contain: inline-size;
   background: var(--bg);
 }
 
@@ -1894,8 +1904,16 @@ td {
 
 html,
 body {
+  width: 100%;
   max-width: 100%;
   overflow-x: clip;
+  overscroll-behavior-x: none;
+}
+
+body {
+  position: relative;
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
 }
 
 html {
@@ -2126,10 +2144,12 @@ html {
 
 .check-note,
 .feature-browse {
+  width: 100%;
   max-width: 100%;
   min-width: 0;
   margin: 0.4rem 0 1.1rem;
   overflow: hidden;
+  contain: inline-size;
 }
 
 .check-note summary,
@@ -3562,6 +3582,13 @@ body.sheet-open {
   }
 }
 
+@media (max-width: 932px) {
+  .listing {
+    content-visibility: visible;
+    contain-intrinsic-block-size: none;
+  }
+}
+
 @media (max-width: 799px) {
   .listing {
     content-visibility: visible;
@@ -3776,7 +3803,7 @@ body.sheet-open {
 
 .wrap:has(.result-layout) {
   width: min(100% - 1.5rem, 96rem);
-  max-width: none;
+  max-width: 100%;
 }
 
 .wrap.prose:has(.result-layout) h1 {
