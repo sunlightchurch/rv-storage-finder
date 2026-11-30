@@ -1,0 +1,149 @@
+# Verified against public facility pages on 2026-11-30. See PUBLISHING.md.
+# Old Dixie Warehouse, Champion Storage, and CubeSmart Vero Beach are already
+# on the Indian River County page and are not repeated here.
+id: vero-beach-fl
+city: Vero Beach
+state: Florida
+state_code: FL
+metro: Vero Beach
+summary: >-
+  These facilities publish RV or boat storage in Vero Beach and are not
+  already listed on the Indian River County page. A price is shown only when
+  that facility printed one.
+sparefoot_slug: Vero-Beach-FL
+neighbor_path: florida/vero-beach
+sparefoot_note: null
+photo: vero-beach
+listings:
+  - slug: sunshine-rv-boat-car-storage
+    name: Sunshine RV, Boat & Car Storage
+    street: 3455 Airport W Dr
+    city: Vero Beach
+    state_code: FL
+    postal_code: "32960"
+    lat: null
+    lng: null
+    phone: "(772) 279-5756"
+    website: https://sunshinestorageflorida.com/
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Office 8:30 AM-5:00 PM, seven days. Gate access 24/7."
+    price_notes: Paved outdoor spaces start at $135 per month.
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      Outdoor RV, boat, car, and trailer storage beside the Vero Beach
+      airport. The page says each tenant gets a gate code, access is 24/7,
+      and the lot has 24-hour video surveillance and a high-security fence.
+    sources:
+      - url: https://sunshinestorageflorida.com/
+        title: Official website
+    last_verified: "2026-11-30"
+
+  - slug: dixie-dez-vero-beach
+    name: Dixie Dez Properties
+    street: 1120 Old Dixie Highway SW
+    city: Vero Beach
+    state_code: FL
+    postal_code: "32962"
+    lat: null
+    lng: null
+    phone: "(772) 559-3220"
+    website: https://dixiedez.com/
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: 70
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: Parking spots start at $50 per month.
+    waitlist: null
+    notes: >-
+      Parking for boats, RVs, campers, and trailers. Spots are 14 feet wide
+      and from 25 to 70 feet long. The page says access is 24 hours. It does
+      not say whether the spots are covered, and it excludes semi trucks and
+      trailers.
+    sources:
+      - url: https://dixiedez.com/
+        title: Official website
+    last_verified: "2026-11-30"
+
+  - slug: condev-rv-boat-storage-vero
+    name: Condev RV & Boat Storage
+    street: 5300 85th St
+    city: Vero Beach
+    state_code: FL
+    postal_code: "32967"
+    lat: null
+    lng: null
+    phone: "(772) 774-7976"
+    website: https://www.condevselfstorage.com/5300-85th-st-vero-beach-fl-32967
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: true
+    wash_station: true
+    gated: true
+    cameras: true
+    access_24h: null
+    access_hours: "5:00 AM - 11:00 PM daily. Office Tue-Sat 10:00 AM-5:00 PM. Office closed Sunday and Monday."
+    price_notes: null
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      Uncovered and covered parking for RVs, boats, and vehicles. The page
+      lists video surveillance, a fence and gate, a wash station with air and
+      vacuum, and an RV waste-water station. Standard access is 5:00 AM to
+      11:00 PM. 24-hour access is a separate agreement, not the posted gate
+      hours. The inventory prices load in a widget and are not printed on the
+      page.
+    sources:
+      - url: https://www.condevselfstorage.com/5300-85th-st-vero-beach-fl-32967
+        title: Condev Vero Beach location page
+    last_verified: "2026-11-30"
+
+  - slug: mr-marine-boatworks-vero
+    name: MR Marine Boatworks
+    street: 510 Old Dixie Hwy SW
+    city: Vero Beach
+    state_code: FL
+    postal_code: "32962"
+    lat: null
+    lng: null
+    phone: "(772) 999-5811"
+    website: https://www.mrmarinevero.com/storage/
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Mon-Fri 8:00 AM-5:00 PM. Saturday by appointment. Sunday closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      On-site boat, RV, and trailer storage on about three acres. The page
+      says cameras monitor the property 24 hours and the gate is locked
+      outside business hours. It says to call for pricing.
+    sources:
+      - url: https://www.mrmarinevero.com/storage/
+        title: MR Marine storage page
+    last_verified: "2026-11-30"
