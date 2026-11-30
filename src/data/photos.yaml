@@ -3456,6 +3456,62 @@
   license: CC BY-SA 3.0
   license_url: https://creativecommons.org/licenses/by-sa/3.0/
   credit_required: true
+- id: alabama
+  role: state
+  alt: "Alabama State Capitol in Montgomery"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/alabama-640.webp
+    "960": photos/alabama-960.webp
+    "1280": photos/alabama-1280.webp
+  author: Lahti213
+  source_url: https://commons.wikimedia.org/wiki/File:Alabama_State_Capitol_building.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: gulf-shores
+  role: city
+  alt: "Orange Beach, Alabama, on the Gulf next to Gulf Shores"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/gulf-shores-640.webp
+    "960": photos/gulf-shores-960.webp
+    "1280": photos/gulf-shores-1280.webp
+  author: WeaponizingArchitecture
+  source_url: https://commons.wikimedia.org/wiki/File:Orange_Beach,_Alabama.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: mobile
+  role: city
+  alt: "Downtown Mobile, Alabama skyline"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/mobile-640.webp
+    "960": photos/mobile-960.webp
+    "1280": photos/mobile-1280.webp
+  author: Quintin Soloviev
+  source_url: https://commons.wikimedia.org/wiki/File:Mobile,_Alabama_skyline.jpg
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  credit_required: true
+- id: vero-beach
+  role: city
+  alt: "Indian River County Courthouse in Vero Beach, Florida"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/vero-beach-640.webp
+    "960": photos/vero-beach-960.webp
+    "1280": photos/vero-beach-1280.webp
+  author: Mackenziecerjan
+  source_url: https://commons.wikimedia.org/wiki/File:Indian_River_County_Courthouse.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
 - id: life-rv-coast
   role: generic
   alt: A motorhome parked above the coast at sunset, not a storage facility

@@ -1,0 +1,77 @@
+# Verified against public facility pages on 2026-11-30. See PUBLISHING.md.
+id: gulf-shores-al
+city: Gulf Shores
+state: Alabama
+state_code: AL
+metro: Gulf Shores
+summary: >-
+  These facilities publish RV or boat storage in Gulf Shores. Cotton Creek
+  prints two different ZIP codes, so that ZIP is left blank. Prices stay blank
+  when the page does not print one.
+sparefoot_slug: Gulf-Shores-AL
+neighbor_path: alabama/gulf-shores
+sparefoot_note: null
+photo: gulf-shores
+listings:
+  - slug: cotton-creek-rv-boat-storage
+    name: Cotton Creek RV & Boat Storage
+    street: 5167 Roscoe Rd
+    city: Gulf Shores
+    state_code: AL
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(251) 424-2506"
+    website: https://cottoncreekstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Open storage with 24-hour personal gate access, near the Intracoastal
+      Waterway boat launch. The about line prints Gulf Shores, AL 36542, and
+      the address block prints 36547, so the ZIP is left blank.
+    sources:
+      - url: https://cottoncreekstorage.com/
+        title: Official website
+    last_verified: "2026-11-30"
+
+  - slug: legendary-marina-gulf-shores
+    name: Legendary Marina & Yacht Club
+    street: 335 Waterway W Blvd
+    city: Gulf Shores
+    state_code: AL
+    postal_code: "36542"
+    lat: null
+    lng: null
+    phone: "(251) 468-2377"
+    website: https://www.legendarymarinagulfshores.com/
+    vehicles: [boat]
+    storage_types: [enclosed]
+    max_length_ft: 65
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Dry indoor boat storage up to 50 feet and wet slips up to 65 feet, on
+      the Intracoastal Waterway. The page says the dry-storage building is
+      rated for Category 5 winds and that security is monitored 24 hours. It
+      does not print a storage price.
+    sources:
+      - url: https://www.legendarymarinagulfshores.com/
+        title: Official website
+    last_verified: "2026-11-30"

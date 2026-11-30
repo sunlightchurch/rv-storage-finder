@@ -1,0 +1,148 @@
+# Verified against public facility pages on 2026-11-30. See PUBLISHING.md.
+id: mobile-al
+city: Mobile
+state: Alabama
+state_code: AL
+metro: Mobile
+summary: >-
+  These facilities publish boat or RV storage in Mobile. A monthly figure is
+  copied only when that facility's page prints one. Covered RV parking that a
+  page marks as not yet open is not listed as available.
+sparefoot_slug: Mobile-AL
+neighbor_path: alabama/mobile
+sparefoot_note: null
+photo: mobile
+listings:
+  - slug: clark-road-boat-rv-storage
+    name: Clark Road Boat & RV Storage
+    street: 8633 Clarke Road
+    city: Mobile
+    state_code: AL
+    postal_code: "36695"
+    lat: null
+    lng: null
+    phone: "(251) 206-4305"
+    website: https://www.clarkboatrvstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Gate access 24/7. Phone hours Mon-Fri 9:00 AM-5:00 PM, Sat-Sun 12:00 PM-4:00 PM."
+    price_notes: >-
+      Covered parking is listed at $140 per month. A new-customer special is
+      the first 3 months of covered parking at $75 per month.
+    waitlist: null
+    billing_term: null
+    notes: >-
+      The page lists RV storage, boat storage, trailers, and campers, with
+      fully enclosed spaces with electricity, covered spaces with electricity,
+      and open air with no shelter or electricity. Gate access is 24/7, with
+      keypad entry and video monitoring.
+    sources:
+      - url: https://www.clarkboatrvstorage.com/
+        title: Official website
+    last_verified: "2026-11-30"
+
+  - slug: bayside-storage-mobile
+    name: Bayside Storage
+    street: 4575 Higgins Road
+    city: Mobile
+    state_code: AL
+    postal_code: "36619"
+    lat: null
+    lng: null
+    phone: "(251) 721-6540"
+    website: https://baysidestoragemobile.com/
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor storage for boats, boat trailers, and RVs. The page says the
+      facility is gated and is now accepting large RVs. It does not print a
+      monthly rate.
+    sources:
+      - url: https://baysidestoragemobile.com/
+        title: Official website
+    last_verified: "2026-11-30"
+
+  - slug: rig-and-raft-rv-boat-storage
+    name: Rig and Raft RV and Boat Storage
+    street: 9401 Jeff Hamilton Road
+    city: Mobile
+    state_code: AL
+    postal_code: "36695"
+    lat: null
+    lng: null
+    phone: "(251) 599-2882"
+    website: https://www.rigandraftstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: >-
+      Published monthly rates are a 10 by 30 boat space at $75, a 12 by 30
+      boat space at $75, a 12 by 40 boat space at $85, and 15 by 50 RV parking
+      at $95. Covered 15 by 50 RV parking is marked coming soon and has no
+      current rate.
+    waitlist: null
+    notes: >-
+      Boat and RV parking in Mobile. The page lists those space sizes and
+      monthly prices. It does not describe a gate, cameras, or power.
+    sources:
+      - url: https://www.rigandraftstorage.com/
+        title: Official website
+    last_verified: "2026-11-30"
+
+  - slug: my-mini-storage-mobile
+    name: My Mini Storage
+    street: 7725A Three Notch Rd
+    city: Mobile
+    state_code: AL
+    postal_code: "36619"
+    lat: null
+    lng: null
+    phone: "(251) 661-9566"
+    website: https://myministorageal.com/
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    fees:
+      admin: "$25 admin fee at move-in for boat and RV parking. Monthly rent must be on autopay."
+    waitlist: null
+    notes: >-
+      Boat and RV parking is listed in 14 by 20, 14 by 30, and 14 by 40
+      spaces. The page says video monitoring and 24-hour access. It does not
+      print a monthly parking rate or say whether the parking is covered.
+    sources:
+      - url: https://myministorageal.com/
+        title: Official website
+    last_verified: "2026-11-30"
