@@ -551,14 +551,14 @@ listings:
 
   - slug: uhaul-024758
     name: Storagemax Self Storage
-    street: 3019 N Interstate Hwy 35
+    street: 3019 Interstate 35 Frontage Rd
     city: Round Rock
     state_code: TX
-    postal_code: 78664
+    postal_code: "78664"
     lat: null
     lng: null
-    phone: (512) 782-8973
-    website: "https://www.uhaul.com/Locations/Self-Storage-near-Round-Rock-TX-78664/024758"
+    phone: "(512) 310-1995"
+    website: https://storagemaxtx.com/
     vehicles: [rv, boat]
     storage_types: [covered, open]
     max_length_ft: null
@@ -567,17 +567,19 @@ listings:
     dump_station: null
     wash_station: null
     gated: null
-    cameras: null
+    cameras: true
     access_24h: false
     access_hours: "Mon-Sun: 6 am - 9 pm"
-    price_notes: "Spaces tagged RV, boat, and vehicle parking: $99.00 per month (Outside Level, No Climate, No Electricity); $199.95 per month (Covered Level, No Climate, No Electricity); $215.00 per month (Covered Level, No Climate, No Electricity); $259.00 per month (Covered Level, No Climate, No Electricity)."
+    price_notes: "The U-Haul location page Storagemax links prints RV, boat, and vehicle parking at $99.00 per month (10 by 20, outside, no climate, no electricity), $199.95 per month (12 by 33, covered, no climate, no electricity), $215.00 per month (12 by 35, covered, no climate, no electricity), and $259.00 per month (12 by 45, covered, no climate, no electricity)."
     billing_term: null
     waitlist: null
-    notes: "The location page lists a space tagged RV, boat, and vehicle parking. Published storage access is Mon-Sun: 6 am - 9 pm."
+    notes: "Storagemax's site lists this lot at 3019 Interstate 35 Frontage Rd with phone (512) 310-1995 and says the company is an authorized U-Haul dealer. That site links the U-Haul page for location 024758, which titles the place Storagemax Self Storage at 3019 N Interstate Hwy 35 (Frontage Rd) and shows (512) 782-8973. Storage access on the U-Haul page is Mon-Sun 6 am to 9 pm. The page lists video surveillance and says the lot is fully fenced. The RV spaces say no electricity."
     sources:
+      - url: https://storagemaxtx.com/
+        title: Storagemax Round Rock
       - url: "https://www.uhaul.com/Locations/Self-Storage-near-Round-Rock-TX-78664/024758"
-        title: Storagemax Self Storage location page
-    last_verified: "2026-11-20"
+        title: U-Haul page linked by Storagemax
+    last_verified: "2026-11-30"
 
   - slug: uhaul-756073
     name: U-Haul Storage of Chisholm Valley
