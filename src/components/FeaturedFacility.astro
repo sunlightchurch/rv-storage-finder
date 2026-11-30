@@ -10,6 +10,7 @@ interface Props {
 }
 
 const { listings, stateName } = Astro.props;
+const rotationLabel = (count: number) => (count === 1 ? '1 facility' : `${count} facilities`);
 const cards = listings
   .filter((listing) => facilityPhoto(listing.slug))
   .slice()
@@ -34,7 +35,7 @@ const cards = listings
     <section class="state-feature" data-feature-rotator>
       <p class="feature-kicker">Featured in {stateName}</p>
       <p class="fine" data-feature-note>
-        Rotates every 14 days among {cards.length} {cards.length === 1 ? 'facility' : 'facilities'} with a street-level photo of that lot.
+        Rotates every 14 days among {rotationLabel(cards.length)} with a street-level photo of that lot.
       </p>
       {
         cards.map((card, index) => (

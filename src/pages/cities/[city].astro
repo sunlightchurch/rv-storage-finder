@@ -212,6 +212,7 @@ const snowbirdGuide =
       </p>
       <p class="fine" data-sort-status></p>
     </details>
+    <div class="compare-block" id="compare">
     <form class="budget" data-fit-form>
       <h2>Will my rig fit?</h2>
       <label>
@@ -228,7 +229,7 @@ const snowbirdGuide =
         A blank limit is not a yes.
       </p>
     </form>
-    <section class="compare" id="compare" data-compare>
+    <section class="compare" data-compare>
       <h2>Compare side by side</h2>
       <p class="fine" data-compare-summary>
         Check Compare on two or three facilities. A blank stays “Not listed.” A row is marked when the
@@ -238,6 +239,7 @@ const snowbirdGuide =
       <div class="table-wrap" data-compare-mount></div>
       <script id="compare-listings" type="application/json" set:html={compareJson} />
     </section>
+    </div>
     </div>
     {
       reportedFull.length > 0 && (

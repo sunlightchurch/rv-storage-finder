@@ -58,7 +58,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: calc(var(--header-sticky, 4.5rem) + 0.75rem);
+  scroll-padding-top: var(--header-sticky, 4.5rem);
 }
 
 body {
@@ -817,12 +817,19 @@ th .fine {
   font-weight: 650;
 }
 
+.compare-block {
+  scroll-margin-top: 0;
+  padding-top: 0.85rem;
+  max-width: 100%;
+  min-width: 0;
+}
+
 .compare {
   margin: 1.25rem 0 1.5rem;
   padding: 1rem;
   background: var(--paper);
   border: 1px solid var(--rule);
-  scroll-margin-top: calc(var(--header-sticky, 4.5rem) + 0.75rem);
+  scroll-margin-top: 0;
 }
 
 .compare .table-wrap {
