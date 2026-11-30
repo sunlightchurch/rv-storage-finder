@@ -3694,6 +3694,104 @@
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0
   credit_required: true
+- id: colorado
+  role: state
+  alt: "Colorado State Capitol in Denver"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/colorado-640.webp
+    "960": photos/colorado-960.webp
+    "1280": photos/colorado-1280.webp
+  author: xiquinhosilva
+  source_url: "https://commons.wikimedia.org/wiki/File:Colorado_State_Capitol_-_54046380855.jpg"
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  credit_required: true
+- id: colorado-springs
+  role: city
+  alt: "Colorado Springs seen from Pikes Peak"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/colorado-springs-640.webp
+    "960": photos/colorado-springs-960.webp
+    "1280": photos/colorado-springs-1280.webp
+  author: "John Doe(s not like green beans)"
+  source_url: "https://commons.wikimedia.org/wiki/File:Colorado_Springs_from_Pikes_Peak.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: denver
+  role: city
+  alt: "Denver skyline from Speer Boulevard"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/denver-640.webp
+    "960": photos/denver-960.webp
+    "1280": photos/denver-1280.webp
+  author: Xnatedawgx
+  source_url: "https://commons.wikimedia.org/wiki/File:Denver_skyline_from_Speer_Blvd_near_I-25,_April_2019.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: columbia-sc
+  role: city
+  alt: "Columbia, South Carolina skyline"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/columbia-sc-640.webp
+    "960": photos/columbia-sc-960.webp
+    "1280": photos/columbia-sc-1280.webp
+  author: Runner1928
+  source_url: "https://commons.wikimedia.org/wiki/File:Columbia,_South_Carolina,_skyline.jpg"
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+  credit_required: false
+- id: knoxville
+  role: city
+  alt: "Knoxville skyline from the Tennessee River"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/knoxville-640.webp
+    "960": photos/knoxville-960.webp
+    "1280": photos/knoxville-1280.webp
+  author: AppalachianCentrist
+  source_url: "https://commons.wikimedia.org/wiki/File:Knoxville_skyline_from_Tennessee_River.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: lafayette
+  role: city
+  alt: "Downtown Lafayette, Louisiana"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/lafayette-640.webp
+    "960": photos/lafayette-960.webp
+    "1280": photos/lafayette-1280.webp
+  author: TheLionHasSeen
+  source_url: "https://commons.wikimedia.org/wiki/File:Downtown_Lafayette_LA_Panorama_(2021).jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: sacramento
+  role: city
+  alt: "Sacramento skyline"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/sacramento-640.webp
+    "960": photos/sacramento-960.webp
+    "1280": photos/sacramento-1280.webp
+  author: J.smith
+  source_url: "https://commons.wikimedia.org/wiki/File:Sacramento_Skyline_(cropped).jpg"
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
 - id: life-rv-coast
   role: generic
   alt: A motorhome parked above the coast at sunset, not a storage facility

@@ -1,0 +1,146 @@
+# Verified against public facility pages on 2026-11-30. See PUBLISHING.md.
+# One Acadiana Coastal location is in Scott. The card keeps that city.
+id: lafayette-la
+city: Lafayette
+state: Louisiana
+state_code: LA
+metro: Lafayette
+summary: >-
+  These facilities publish RV or boat storage in Lafayette or Scott. None of
+  the pages printed a regular monthly vehicle rate in a way that names a
+  single space price.
+sparefoot_slug: Lafayette-LA
+neighbor_path: louisiana/lafayette
+sparefoot_note: null
+photo: lafayette
+listings:
+  - slug: acadiana-coastal-magnate
+    name: Acadiana Coastal RV & Boat Storage
+    street: 100 Magnate Dr
+    city: Lafayette
+    state_code: LA
+    postal_code: "70508"
+    lat: null
+    lng: null
+    phone: "(337) 362-2640"
+    website: https://www.acadianacoastalrvandboatstorage.com/pages/contact
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    access_hours: "Office 9:00 AM-5:00 PM daily."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The contact page lists this Lafayette address for Acadiana Coastal RV
+      and Boat Storage. It does not describe cover, a gate, or a rate. No
+      reusable photo of this lot was found.
+    sources:
+      - url: https://www.acadianacoastalrvandboatstorage.com/pages/contact
+        title: Acadiana Coastal contact
+    last_verified: "2026-11-30"
+
+  - slug: acadiana-coastal-scott
+    name: Acadiana Coastal RV & Boat Storage
+    street: 6213 Cameron Street
+    city: Scott
+    state_code: LA
+    postal_code: "70583"
+    lat: null
+    lng: null
+    phone: "(337) 362-2640"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The same contact page lists a second lot at 6213 Cameron Street in Scott
+      with the same phone. It does not describe cover or a rate for this
+      address. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.acadianacoastalrvandboatstorage.com/pages/contact
+        title: Acadiana Coastal contact
+    last_verified: "2026-11-30"
+
+  - slug: cajun-rv-boat-storage
+    name: Cajun RV & Boat Storage
+    street: 1426 Renaud Drive
+    city: Lafayette
+    state_code: LA
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(337) 234-1195"
+    website: https://www.cajunrvandboatstorage.com/
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: 50
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Stalls are 14 feet tall, with sizes 14 by 30, 14 by 40, 14 by 45, and 15
+      by 50. The page says the gate code works 24/7, cameras run 24/7, every
+      stall has electricity, and Lafayette city water is available. A mailing
+      ZIP of 70596 is printed for a post office box, not for the street, so
+      the street ZIP is left blank. No rate is printed. No reusable photo of
+      this lot was found.
+    sources:
+      - url: https://www.cajunrvandboatstorage.com/
+        title: Official website
+    last_verified: "2026-11-30"
+
+  - slug: gardwell-self-storage-lafayette
+    name: Gardwell Self Storage
+    street: 6220 Johnston St
+    city: Lafayette
+    state_code: LA
+    postal_code: "70503"
+    lat: null
+    lng: null
+    phone: "(337) 981-4615"
+    website: https://www.gardwellselfstorage.com/pages/boat-rv
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Lafayette page says boat and RV parking has a coded gate, a fence,
+      and 24-hour video surveillance. Covered parking is described for the
+      Acadia Parish location, which is a different phone number and is not
+      listed here. Monthly contracts are available. No rate is printed. No
+      reusable photo of this lot was found.
+    sources:
+      - url: https://www.gardwellselfstorage.com/pages/boat-rv
+        title: Gardwell boat and RV parking
+    last_verified: "2026-11-30"
