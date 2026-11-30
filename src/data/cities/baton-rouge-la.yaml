@@ -1,0 +1,150 @@
+# Verified against public facility pages on 2026-11-30. See PUBLISHING.md.
+id: baton-rouge-la
+city: Baton Rouge
+state: Louisiana
+state_code: LA
+metro: Baton Rouge
+summary: >-
+  These facilities publish RV or boat storage in Baton Rouge. Store Safe and
+  College Drive do not print a vehicle rate. ProLocker and Cloverland do.
+sparefoot_slug: Baton-Rouge-LA
+neighbor_path: louisiana/baton-rouge
+sparefoot_note: null
+photo: baton-rouge
+listings:
+  - slug: prolocker-baton-rouge
+    name: ProLocker Boat & RV Storage
+    street: 7321 Alberta Drive
+    city: Baton Rouge
+    state_code: LA
+    postal_code: "70808"
+    lat: null
+    lng: null
+    phone: "(225) 283-3005"
+    website: https://www.prolockerstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 50
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: >-
+      Fully enclosed spaces are $449 per month for 40 by 14 by 14, $475 per
+      month for 50 by 14 by 14, and $585 per month for a 50 by 14 by 14 space
+      with 30-amp power.
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      Enclosed boat and RV storage near Perkins Road and Essen Lane. The page
+      says gate access is 24/7, the facility records video, leases are
+      month to month, and 30-amp power is included on the $585 space.
+    sources:
+      - url: https://www.prolockerstorage.com/
+        title: Official website
+    last_verified: "2026-11-30"
+
+  - slug: cloverland-storage-baton-rouge
+    name: Cloverland Storage
+    street: 11139 Cloverland Drive
+    city: Baton Rouge
+    state_code: LA
+    postal_code: "70809"
+    lat: null
+    lng: null
+    phone: "(225) 572-4567"
+    website: https://www.cloverlandstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 45
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: true
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: >-
+      Enclosed spaces start at $375 per month for 14 by 45, $350 per month for
+      14 by 42, and $225 per month for 14 by 28.
+    waitlist: null
+    notes: >-
+      RV and boat storage in buildings with 14-foot-tall by 12-foot-wide
+      doors. The page says 50-amp, 30-amp, and 20-amp power are available, and
+      there is an RV sewer drop. The driveway between the buildings is 60 feet
+      wide. The page says texting is not available on the phone number.
+    sources:
+      - url: https://www.cloverlandstorage.com/
+        title: Official website
+    last_verified: "2026-11-30"
+
+  - slug: college-drive-mini-storage
+    name: College Drive Mini Storage
+    street: 4724 Concord Ave
+    city: Baton Rouge
+    state_code: LA
+    postal_code: "70808"
+    lat: null
+    lng: null
+    phone: "(225) 927-6111"
+    website: https://www.collegedriveministorage.com/
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Boats and RVs 24/7. Household units daily 7:00 AM-7:00 PM. Office Monday-Thursday 8:30 AM-5:00 PM, Friday 8:30 AM-4:00 PM, Saturday on call, Sunday closed."
+    price_notes: null
+    fees:
+      lock_or_insurance: A lock and key are provided at move-in.
+    waitlist: null
+    notes: >-
+      Boat, RV, and vehicle parking plus climate-controlled household units.
+      The page says the property has a perimeter fence, a coded gate, and
+      surveillance cameras. It does not say whether the vehicle spaces are
+      covered, and it does not print a vehicle rate.
+    sources:
+      - url: https://www.collegedriveministorage.com/
+        title: Official website
+    last_verified: "2026-11-30"
+
+  - slug: store-safe-baton-rouge
+    name: Store Safe
+    street: 9242 Baringer Foreman Rd
+    city: Baton Rouge
+    state_code: LA
+    postal_code: "70817"
+    lat: null
+    lng: null
+    phone: "(225) 753-1176"
+    website: https://www.yourstoresafe.com/9242-baringer-foreman-rd-baton-rouge-la-70817
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    access_hours: "Access open 24 hours. Office Monday-Saturday 8:00 AM-5:00 PM. Sunday closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Baringer Foreman Road page says the facility offers RV storage and
+      boat storage, with 24-hour access and round-the-clock video
+      surveillance. Unit prices load in a widget and are not printed on the
+      page. Cover type for the vehicle spaces is not stated.
+    sources:
+      - url: https://www.yourstoresafe.com/9242-baringer-foreman-rd-baton-rouge-la-70817
+        title: Store Safe Baton Rouge
+    last_verified: "2026-11-30"

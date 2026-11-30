@@ -1,0 +1,155 @@
+# Verified against public facility pages on 2026-11-30. See PUBLISHING.md.
+id: huntsville-al
+city: Huntsville
+state: Alabama
+state_code: AL
+metro: Huntsville
+summary: >-
+  These facilities publish RV or boat storage in Huntsville, Owens Cross
+  Roads, and Laceys Spring. Each card keeps the city printed on that page.
+  Ditto Landing's dry-storage rates are separate from its campground rates.
+sparefoot_slug: Huntsville-AL
+neighbor_path: alabama/huntsville
+sparefoot_note: null
+photo: huntsville
+listings:
+  - slug: hampton-cove-rv-boat-storage
+    name: Hampton Cove RV & Boat Storage
+    street: 177 Roundbar Dr
+    city: Owens Cross Roads
+    state_code: AL
+    postal_code: "35763"
+    lat: null
+    lng: null
+    phone: "(256) 808-7035"
+    website: https://www.hcrvbs.com/
+    vehicles: [rv, boat]
+    storage_types: [covered, enclosed]
+    max_length_ft: 67
+    clearance_ft: null
+    power_hookups: true
+    dump_station: true
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Gate access 24 hours. Office 9:00 AM-5:00 PM daily."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered, covered pull-through, and fully enclosed spaces in Owens Cross
+      Roads, from 12 by 27 up to 30 by 50, with covered pull-through spaces up
+      to 12 by 67. The page says every space has an electrical outlet and
+      access to potable water and a dump station. It also says access is 24
+      hours, the gate is controlled, a camera system monitors the lot, and a
+      perimeter fence surrounds it. No rate is printed.
+    sources:
+      - url: https://www.hcrvbs.com/
+        title: Official website
+    last_verified: "2026-11-30"
+
+  - slug: gas-231-boat-rv-storage
+    name: GAS 231 Boat & RV Storage
+    street: 665 Hwy 231
+    city: Laceys Spring
+    state_code: AL
+    postal_code: "35754"
+    lat: null
+    lng: null
+    phone: "(256) 990-5379"
+    website: https://gas231.com/boat-storage-huntsville-al/
+    vehicles: [rv, boat]
+    storage_types: [covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat and RV storage in Laceys Spring, with outdoor covered spaces and
+      indoor units. The page says the lot is gated and has 24/7 surveillance.
+      It prints a second phone, (256) 298-0576. A banner says rates are
+      guaranteed until January 2030, but no dollar amount is printed.
+    sources:
+      - url: https://gas231.com/boat-storage-huntsville-al/
+        title: GAS 231 boat and RV storage
+    last_verified: "2026-11-30"
+
+  - slug: a-plus-storage-huntsville
+    name: A+ Storage Research Park
+    street: 3610 AL 53 HWY NW
+    city: Huntsville
+    state_code: AL
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(256) 716-9927"
+    website: https://www.aplustorage.us/locations/huntsville-al-35806
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 60
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: >-
+      Outdoor vehicle spaces are listed at $50 for 8 by 18, $60 for 12 by 25,
+      $65 for 12 by 30, $75 for 12 by 40, $85 for 12 by 45, $95 for 12 by 50,
+      and $100 for 12 by 60. The page does not say the billing period. A
+      banner offers the first month free.
+    waitlist: null
+    notes: >-
+      Outdoor boat and RV parking at 3610 AL 53 HWY NW, with spaces up to 60
+      feet. The page says the lot has perimeter fencing, digital monitoring,
+      and lighting, and that access is 365 days. It does not print a ZIP code
+      or say the gate is open 24 hours.
+    sources:
+      - url: https://www.aplustorage.us/locations/huntsville-al-35806
+        title: A+ Storage Research Park Huntsville
+    last_verified: "2026-11-30"
+
+  - slug: ditto-landing-boat-storage
+    name: Ditto Landing Marina
+    street: 293 Ditto Landing Rd SE
+    city: Huntsville
+    state_code: AL
+    postal_code: "35803"
+    lat: null
+    lng: null
+    phone: "(256) 882-1057"
+    website: https://www.dittolanding.org/rates
+    vehicles: [boat]
+    storage_types: [covered, enclosed]
+    max_length_ft: 20
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: >-
+      Dry-rack storage is $160 per month for bottom racks, $150 for second
+      racks, $140 for other 20-foot racks, then $130, $125, $120, and $115 for
+      19, 18, 17, and 16 feet. A jet ski is $75 per month. A trailer stored
+      with a boat is an extra $25 per month. Covered trailered boat storage in
+      the fenced East Harbor area starts at $95 per month. The page says these
+      rates are based on an automatically renewing annual contract. Campground
+      nightly rates on the same page are not storage prices.
+    waitlist: null
+    notes: >-
+      Marina dry storage and covered storage for boats on trailers at 293
+      Ditto Landing Rd SE. The longest dry-rack length printed is 20 feet.
+      Wet-slip rates are dockage, not included here.
+    sources:
+      - url: https://www.dittolanding.org/rates
+        title: Ditto Landing rental rates
+    last_verified: "2026-11-30"

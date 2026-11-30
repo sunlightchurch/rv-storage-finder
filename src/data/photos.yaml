@@ -3596,6 +3596,62 @@
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0
   credit_required: true
+- id: louisiana
+  role: state
+  alt: "Louisiana State Capitol in Baton Rouge"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/louisiana-640.webp
+    "960": photos/louisiana-960.webp
+    "1280": photos/louisiana-1280.webp
+  author: Chrismiceli
+  source_url: "https://commons.wikimedia.org/wiki/File:Louisiana_State_Capitol_Building.jpg"
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+  credit_required: false
+- id: new-orleans
+  role: city
+  alt: "Bourbon Street in the French Quarter, New Orleans"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/new-orleans-640.webp
+    "960": photos/new-orleans-960.webp
+    "1280": photos/new-orleans-1280.webp
+  author: Diego Delso
+  source_url: "https://commons.wikimedia.org/wiki/File:Bourbon_St,_French_Quarter,_New_Orleans,_USA2.jpg"
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+- id: baton-rouge
+  role: city
+  alt: "Baton Rouge, Louisiana skyline"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/baton-rouge-640.webp
+    "960": photos/baton-rouge-960.webp
+    "1280": photos/baton-rouge-1280.webp
+  author: getmahesh
+  source_url: "https://commons.wikimedia.org/wiki/File:Baton_Rouge_skyline_2013.jpg"
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  credit_required: true
+- id: huntsville
+  role: city
+  alt: "Huntsville, Alabama skyline"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/huntsville-640.webp
+    "960": photos/huntsville-960.webp
+    "1280": photos/huntsville-1280.webp
+  author: WeaponizingArchitecture
+  source_url: "https://commons.wikimedia.org/wiki/File:Huntsville,_Alabama_(2023).jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
 - id: life-rv-coast
   role: generic
   alt: A motorhome parked above the coast at sunset, not a storage facility

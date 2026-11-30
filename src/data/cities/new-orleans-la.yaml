@@ -1,0 +1,122 @@
+# Verified against public facility pages on 2026-11-30. See PUBLISHING.md.
+id: new-orleans-la
+city: New Orleans
+state: Louisiana
+state_code: LA
+metro: New Orleans
+summary: >-
+  These facilities publish outdoor RV or boat storage, indoor RV parking, or
+  indoor dry-stack boat storage in New Orleans. General DeGaulle prints a
+  dated move-in banner and no regular rate, so that card says price not posted.
+sparefoot_slug: New-Orleans-LA
+neighbor_path: louisiana/new-orleans
+sparefoot_note: null
+photo: new-orleans
+listings:
+  - slug: new-orleans-rv-resort-storage
+    name: New Orleans RV Resort & Marina
+    street: 6001 France Rd
+    city: New Orleans
+    state_code: LA
+    postal_code: "70126"
+    lat: null
+    lng: null
+    phone: "(504) 286-8157"
+    website: https://www.neworleansrvresort.com/outdoor-boat-rv-storage/
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 80
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: >-
+      Monthly outdoor storage is $129 for 10 by 25, $179 for 10 by 40, $199
+      for 12 by 40 with electric, and $199 for 12 by 60. Semi-truck spaces are
+      $249 for 14 by 30, $349 for 14 by 40 with electric, and $325 for 14 by
+      80. Daily and weekly rates exist but are not printed.
+    billing_term: month-to-month
+    fees:
+      admin: First-month administrative fee of $24.95.
+      deposit: A monthly reservation deposit is one month of the space price.
+    waitlist: null
+    notes: >-
+      The storage page lists outdoor spaces for boats, jet skis, trailers,
+      vehicles, and RVs, separate from campsite rates. Sales tax of 10 percent
+      applies. A credit card adds 2.95 percent on stays of a month or longer.
+      Move-out needs 30 days notice, and the page says stays are not refunded
+      for an early departure. A second phone, 877-376-7850, is also printed.
+    sources:
+      - url: https://www.neworleansrvresort.com/outdoor-boat-rv-storage/
+        title: Outdoor RV and boat storage rates
+    last_verified: "2026-11-30"
+
+  - slug: general-degaulle-storage
+    name: General DeGaulle Storage
+    street: 6001 Woodland Hwy
+    city: New Orleans
+    state_code: LA
+    postal_code: "70131"
+    lat: null
+    lng: null
+    phone: "(504) 393-7221"
+    website: https://generaldegaullestorage.com/rv-boat-storage-in-new-orleans-la/
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: Gate access 6:00 AM-10:00 PM daily.
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The RV and boat page says the West Bank lot stores RVs and boats and
+      offers indoor RV parking. Gate access is 6:00 AM to 10:00 PM daily. A
+      banner offers the next two full months of rent for $2 per month for
+      move-ins by December 31, 2026. No regular RV or boat rate is printed, so
+      the $2 banner is not shown as the price. The page says storage insurance
+      applies and can be waived with proof of other coverage.
+    sources:
+      - url: https://generaldegaullestorage.com/rv-boat-storage-in-new-orleans-la/
+        title: General DeGaulle RV and boat storage
+    last_verified: "2026-11-30"
+
+  - slug: seabrook-harbor-marine
+    name: SeaBrook Harbor & Marine
+    street: 5801 France Rd
+    city: New Orleans
+    state_code: LA
+    postal_code: "70126"
+    lat: null
+    lng: null
+    phone: "(504) 283-9801"
+    website: http://seabrookharbormarine.com/
+    vehicles: [boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor dry-stack boat storage. The page says boats are rinsed before
+      they go back into the storm-protected building. The harbor phone is
+      (504) 283-9801. A second number, (504) 283-6001, is printed for SeaBrook
+      Marine repair. No dry-stack rate or length is printed on the home page.
+    sources:
+      - url: http://seabrookharbormarine.com/
+        title: SeaBrook Harbor and Marine
+    last_verified: "2026-11-30"
