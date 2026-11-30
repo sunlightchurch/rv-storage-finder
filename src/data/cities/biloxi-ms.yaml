@@ -1,0 +1,114 @@
+# Verified against public facility pages on 2026-11-30. See PUBLISHING.md.
+id: biloxi-ms
+city: Biloxi
+state: Mississippi
+state_code: MS
+metro: Biloxi
+summary: >-
+  These facilities publish RV or boat storage in Biloxi. None of the three
+  pages printed a monthly rate.
+sparefoot_slug: Biloxi-MS
+neighbor_path: mississippi/biloxi
+sparefoot_note: null
+photo: biloxi
+listings:
+  - slug: secure-rv-boat-storage-biloxi
+    name: Secure RV & Boat Storage
+    street: 15820 Lemoyne Blvd
+    city: Biloxi
+    state_code: MS
+    postal_code: "39532"
+    lat: null
+    lng: null
+    phone: "(228) 338-1001"
+    website: https://biloxisecurervandboatstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: true
+    wash_station: true
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      A 36-unit facility on Lemoyne Blvd with covered drive-through units and
+      interior units. The page says the property is gated and fenced, with
+      cameras, a keypad entrance, a wash-down area, dump stations, and
+      electrical outlets in some units. It does not print a rate or gate hours.
+    sources:
+      - url: https://biloxisecurervandboatstorage.com/
+        title: Official website
+    last_verified: "2026-11-30"
+
+  - slug: biloxi-beach-rv-boat-storage
+    name: Biloxi Beach RV & Boat Storage
+    street: 276 Iberville Dr
+    city: Biloxi
+    state_code: MS
+    postal_code: "39531"
+    lat: null
+    lng: null
+    phone: "(504) 382-5620"
+    website: https://biloxibeachrvandboatstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [covered]
+    max_length_ft: 40
+    clearance_ft: 16
+    power_hookups: true
+    dump_station: null
+    wash_station: true
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      A 24-unit lot north of the railroad tracks. Every unit is covered, 12 by
+      40 feet, with a 16-foot opening. The page says keypad access is 24/7,
+      the property is gated and fenced, cameras are on site, and each unit has
+      electrical outlets and lights. A wash-down area and air are on site. No
+      rate is printed.
+    sources:
+      - url: https://biloxibeachrvandboatstorage.com/
+        title: Official website
+    last_verified: "2026-11-30"
+
+  - slug: premier-rv-boat-storage-biloxi
+    name: Premier RV, Boat & Storage
+    street: 13041 Lorraine Rd
+    city: Biloxi
+    state_code: MS
+    postal_code: "39532"
+    lat: null
+    lng: null
+    phone: "(228) 933-1333"
+    website: https://premierrvboatandstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    access_hours: "Mon-Fri 8:30 AM-4:30 PM. Sat-Sun 9:00 AM-2:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor RV and boat storage. The contact page lists 13041 Lorraine Rd,
+      Biloxi, MS 39532, and phone 228-933-1333, with those hours. The home page
+      says the lot has security cameras and a coded entry. A template line on
+      the page shows a different phone and a Bahamas address; those are not
+      used here. No rate is printed.
+    sources:
+      - url: https://premierrvboatandstorage.com/
+        title: Official website
+      - url: https://premierrvboatandstorage.com/contact/
+        title: Premier contact page
+    last_verified: "2026-11-30"

@@ -1,0 +1,124 @@
+# Verified against public facility pages on 2026-11-30. See PUBLISHING.md.
+id: birmingham-al
+city: Birmingham
+state: Alabama
+state_code: AL
+metro: Birmingham
+summary: >-
+  These facilities publish RV or boat storage in Birmingham. Westgate prints
+  dollar amounts without a billing period. Vulcan's only printed dollar amount
+  is an optional access fee, not a space rate.
+sparefoot_slug: Birmingham-AL
+neighbor_path: alabama/birmingham
+sparefoot_note: null
+photo: birmingham
+listings:
+  - slug: vulcan-rv-storage-birmingham
+    name: Vulcan RV Storage
+    street: 1523 Midfield Industrial Blvd
+    city: Birmingham
+    state_code: AL
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(205) 259-8986"
+    website: https://www.vulcanrv.com/
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: true
+    dump_station: true
+    wash_station: true
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: null
+    fees:
+      access_24h: 24-hour access is available for $10 per month.
+    waitlist: null
+    notes: >-
+      Covered and uncovered paved parking for boats and RVs at 1523 Midfield
+      Industrial Blvd, near Midfield. The site says spaces fit vehicles up to
+      50 feet, powered parking is available, and the facility has security
+      cameras, two wash stations, and a dump station. The units page does not
+      print a space price. The contact page says 24-hour access is an optional
+      $10 per month add-on. No ZIP is printed.
+    sources:
+      - url: https://www.vulcanrv.com/
+        title: Official website
+      - url: https://www.vulcanrv.com/units
+        title: Vulcan RV Storage units
+      - url: https://www.vulcanrv.com/contact
+        title: Vulcan RV Storage contact
+    last_verified: "2026-11-30"
+
+  - slug: instore-rv-storage-birmingham
+    name: Instore RV Storage
+    street: 100 12th Street SW
+    city: Birmingham
+    state_code: AL
+    postal_code: "35211"
+    lat: null
+    lng: null
+    phone: "(205) 326-2887"
+    website: https://www.instorervstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Mon-Tue 7:30 AM-4:30 PM, Wed 7:30 AM-11:30 AM, Thu-Fri 7:30 AM-4:30 PM, Sat 8:00 AM-noon. Sunday by appointment."
+    price_notes: null
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      Indoor valet storage for RVs, boats, autos, and trailers. The page says
+      the warehouse has electrical hookups and an on-site manager seven days a
+      week. It prints office hours and does not print a rate.
+    sources:
+      - url: https://www.instorervstorage.com/
+        title: Official website
+    last_verified: "2026-11-30"
+
+  - slug: westgate-storage-birmingham
+    name: Westgate Storage
+    street: 100 West Oxmoor Road
+    city: Birmingham
+    state_code: AL
+    postal_code: "35209"
+    lat: null
+    lng: null
+    phone: "(205) 941-9991"
+    website: https://www.westgatestorage-al.com/boat-rv-vehicle-indoor-outdoor-rental-space/
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "8:00 AM-6:00 PM Monday-Saturday. 1:00 PM-4:00 PM Sunday. Code keypad."
+    price_notes: >-
+      The page lists 8 by 20 outdoor parking at $50, 10 by 25 climate-control
+      parking at $125, and 15 by 50 climate-control parking at $120. It does
+      not say the billing period.
+    waitlist: null
+    notes: >-
+      Indoor and outdoor boat, RV, and vehicle spaces. The address line says
+      100 West Oxmoor Road, Birmingham, AL 35209, and the page also says the
+      lot is on West Oxmoor Drive in Homewood. Access is by code keypad during
+      the posted hours, with no 24-hour option printed. The Tuscaloosa lot is
+      a different location and is not listed here.
+    sources:
+      - url: https://www.westgatestorage-al.com/boat-rv-vehicle-indoor-outdoor-rental-space/
+        title: Westgate boat and RV storage
+    last_verified: "2026-11-30"

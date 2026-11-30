@@ -1,0 +1,150 @@
+# Verified against public facility pages on 2026-11-30. See PUBLISHING.md.
+id: foley-al
+city: Foley
+state: Alabama
+state_code: AL
+metro: Foley
+summary: >-
+  These facilities publish RV or boat storage in Foley. A dollar figure is
+  copied only when the page prints one. The billing period is left off when
+  the page does not state it.
+sparefoot_slug: Foley-AL
+neighbor_path: alabama/foley
+sparefoot_note: null
+photo: foley
+listings:
+  - slug: db-rv-boat-storage-foley
+    name: D&B's RV and Boat Storage
+    street: 17850 Charolais Rd
+    city: Foley
+    state_code: AL
+    postal_code: "36535"
+    lat: null
+    lng: null
+    phone: "(251) 622-6462"
+    website: https://www.mydbstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: true
+    gated: null
+    cameras: true
+    access_24h: true
+    access_hours: "Facility hours 7:00 AM-10:00 PM daily. The page also says 24-hour access."
+    price_notes: >-
+      Uncovered storage starts at $70. Covered storage starts at $185. The
+      page does not say the billing period.
+    waitlist: null
+    notes: >-
+      The contact block lists 17850 Charolais Rd, Foley, AL 36535. A repeated
+      header also says Daphne, AL 36526, so this card uses the contact
+      address. The page lists uncovered and covered storage, a wash-down
+      station, video surveillance, and 24-hour access.
+    sources:
+      - url: https://www.mydbstorage.com/
+        title: Official website
+    last_verified: "2026-11-30"
+
+  - slug: hickory-street-storage-foley
+    name: Hickory Street Storage & Parking
+    street: 2130 Hickory Street South
+    city: Foley
+    state_code: AL
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(251) 215-7789"
+    website: https://www.hickorystorage.net/
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: true
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: >-
+      One line says pricing starts at $57. The page also says prices start at
+      $75. A move-in special is pay for 3 months and get 1 month free. The
+      page does not label the $57 or $75 figures with a billing period.
+    waitlist: null
+    notes: >-
+      Outdoor RV, boat, and vehicle parking at 2130 Hickory Street South. The
+      page says the lot is fenced, lighted, and gated, with cameras, 24/7
+      access, a rinse station, and electric at every space for an extra fee.
+      Pull-through spaces are 50 feet. Covered parking is described as coming
+      later, so it is not listed as available. The page does not print a ZIP.
+    sources:
+      - url: https://www.hickorystorage.net/
+        title: Official website
+    last_verified: "2026-11-30"
+
+  - slug: a-1-storage-foley
+    name: A-1 Storage
+    street: 11405 Co Rd 65
+    city: Foley
+    state_code: AL
+    postal_code: "36535"
+    lat: null
+    lng: null
+    phone: "(251) 943-2682"
+    website: https://a-1storage.com/storage-types/boat-and-rv-storage/
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access Mon-Sat 6:00 AM-9:00 PM. Phone Mon-Fri 8:00 AM-6:00 PM. Office Mon-Fri 9:00 AM-3:30 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor parking for RVs and boats. The boat and RV page says the
+      facility has gated access, perimeter fencing, and surveillance cameras.
+      It prints access hours and does not offer a 24-hour option. It does not
+      print a rate.
+    sources:
+      - url: https://a-1storage.com/storage-types/boat-and-rv-storage/
+        title: A-1 Storage boat and RV page
+    last_verified: "2026-11-30"
+
+  - slug: ttt-storage-foley
+    name: TTT Storage
+    street: 890 S A Bay Street
+    city: Foley
+    state_code: AL
+    postal_code: "36561"
+    lat: null
+    lng: null
+    phone: "(251) 200-4445"
+    website: https://tttstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: true
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered RV storage and open boat storage in Foley, with a washdown area.
+      The page header prints 890 Bay Street and the address line prints 890 S
+      A Bay Street, Foley, AL 36561. It does not print a rate, gate hours, or
+      cameras.
+    sources:
+      - url: https://tttstorage.com/
+        title: Official website
+    last_verified: "2026-11-30"

@@ -1,0 +1,112 @@
+# Verified against public facility pages on 2026-11-30. See PUBLISHING.md.
+id: orange-beach-al
+city: Orange Beach
+state: Alabama
+state_code: AL
+metro: Orange Beach
+summary: >-
+  These facilities publish boat or RV storage in Orange Beach. U-Own-It says
+  to call for a price. Advanced Marine prints a monthly membership fee.
+sparefoot_slug: Orange-Beach-AL
+neighbor_path: alabama/orange-beach
+sparefoot_note: null
+photo: orange-beach
+listings:
+  - slug: u-own-it-orange-beach
+    name: U-Own-It Boat & RV Storage
+    street: 4387 William Silvers Pkwy
+    city: Orange Beach
+    state_code: AL
+    postal_code: "36561"
+    lat: null
+    lng: null
+    phone: "(251) 981-7867"
+    website: https://uownitstorageal.com/
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: 48
+    clearance_ft: null
+    power_hookups: true
+    dump_station: true
+    wash_station: true
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Units are 14 feet wide and 36 to 48 feet long. Covered and enclosed
+      units have 20 amp electric service, and open storage is offered for
+      trailers. The page says access is 24 hours, with electronic-keyed entry,
+      24-hour cameras, wash-down stations, and a pump-out. It says to call for
+      pricing.
+    sources:
+      - url: https://uownitstorageal.com/
+        title: Official website
+      - url: https://uownitstorageal.com/faqs/
+        title: U-Own-It FAQs
+    last_verified: "2026-11-30"
+
+  - slug: wharf-storage-orange-beach
+    name: The Wharf Storage
+    street: 5703 Wharf Parkway East
+    city: Orange Beach
+    state_code: AL
+    postal_code: "36561"
+    lat: null
+    lng: null
+    phone: "(251) 351-9658"
+    website: https://www.alwharfstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered and uncovered parking for RVs, trailers, boats, and other
+      vehicles, plus climate-controlled household units. The page does not
+      print a parking rate or say whether the vehicle lot is gated.
+    sources:
+      - url: https://www.alwharfstorage.com/
+        title: Official website
+    last_verified: "2026-11-30"
+
+  - slug: advanced-marine-orange-beach
+    name: Advanced Marine & Power Systems
+    street: 25286 Canal Rd
+    city: Orange Beach
+    state_code: AL
+    postal_code: "36561"
+    lat: null
+    lng: null
+    phone: "(251) 981-6431"
+    website: https://www.advancedmarineandpower.com/storage.cfm
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: true
+    gated: true
+    cameras: null
+    access_24h: true
+    price_notes: Open-air storage membership is $75 per month, cancelable with 30 days notice.
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      Open-air storage for boats, trailers, and RVs at the Canal Road
+      dealership. The storage page says gate access is 24/7 with a video
+      intercom and a phone app, and that a washdown area with pressure
+      washing, engine-flush hoses, and a tire inflator is open 24 hours.
+    sources:
+      - url: https://www.advancedmarineandpower.com/storage.cfm
+        title: Advanced Marine storage page
+    last_verified: "2026-11-30"
