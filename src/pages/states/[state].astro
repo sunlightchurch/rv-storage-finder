@@ -1,11 +1,15 @@
 ---
+import FaqList from '../../components/FaqList.astro';
 import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import CardPhoto from '../../components/CardPhoto.astro';
 import FindMore from '../../components/FindMore.astro';
+import FeaturedFacility from '../../components/FeaturedFacility.astro';
 import Photo from '../../components/Photo.astro';
 import ResultMap from '../../components/ResultMap.astro';
 import { absolute, countiesInState, countyPath, getState, getStates, href, type Listing } from '../../lib/data';
+import { facilityPhoto } from '../../lib/facility-photos';
+import { pickRotatingListing } from '../../lib/featured';
 import { placeDescription } from '../../lib/seo';
 import { getPhoto, statePhoto } from '../../lib/photos';
 import { parsePriceNote } from '../../lib/prices';
@@ -57,6 +61,8 @@ const stateListings = [
   ...state.cities.flatMap((city) => city.listings),
   ...hubs.flatMap((county) => county.listings),
 ];
+const photoPool = stateListings.filter((listing) => facilityPhoto(listing.slug));
+const featuredListing = pickRotatingListing(stateListings);
 const stateHasBoat = stateListings.some((listing) => listing.vehicles.includes('boat'));
 const title = stateHasBoat ? `RV & Boat Storage in ${state.name}` : `RV Storage in ${state.name}`;
 const description = placeDescription(state.name, stateListings);
@@ -163,8 +169,17 @@ const schema = pageGraph([
 <Base title={title} description={description} path={path} schema={schema}>
   <div class="wrap">
     <Breadcrumbs items={crumbs} />
-    <Photo photo={statePhoto(state.slug)} sizes="(min-width: 900px) 1100px, 100vw" eager />
     <h1>RV and boat storage in {state.name}</h1>
+    {
+      featuredListing && (
+        <FeaturedFacility
+          listing={featuredListing}
+          stateName={state.name}
+          poolCount={photoPool.length || stateListings.length}
+          usesPhotoPool={photoPool.length > 0}
+        />
+      )
+    }
     <p class="summary">
       {total + hubTotal} facilities
       {state.cities.length > 0
@@ -205,6 +220,7 @@ const schema = pageGraph([
       </ul>
       <script slot="points" id="map-points" type="application/json" set:html={stateMapJson} />
     </ResultMap>
+    <Photo photo={statePhoto(state.slug)} sizes="(min-width: 900px) 720px, 100vw" class="state-place-photo" />
     {
       hubs.length > 0 && (
         <section>
@@ -249,14 +265,7 @@ const schema = pageGraph([
     }
     <section class="faq">
       <h2>Questions</h2>
-      {
-        faqs.map((faq) => (
-          <>
-            <h3>{faq.q}</h3>
-            <p>{faq.a}</p>
-          </>
-        ))
-      }
+      <FaqList items={faqs} />
     </section>
   </div>
 </Base>

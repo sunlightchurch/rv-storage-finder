@@ -1,4 +1,5 @@
 ---
+import FaqList from '../../components/FaqList.astro';
 import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { href } from '../../lib/data';
@@ -85,12 +86,7 @@ const examples = feeExamples();
     </p>
     <section class="faq">
       <h2>Questions</h2>
-      {faqs.map((faq) => (
-        <>
-          <h3>{faq.q}</h3>
-          <p>{faq.a}</p>
-        </>
-      ))}
+      <FaqList items={faqs} />
     </section>
   </article>
 </Base>

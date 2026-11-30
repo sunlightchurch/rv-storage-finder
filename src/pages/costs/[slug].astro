@@ -1,4 +1,5 @@
 ---
+import FaqList from '../../components/FaqList.astro';
 import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import PriceTable from '../../components/PriceTable.astro';
@@ -172,14 +173,7 @@ const schema = pageGraph([
     />
     <section class="faq">
       <h2>Questions</h2>
-      {
-        faqs.map((faq) => (
-          <>
-            <h3>{faq.q}</h3>
-            <p>{faq.a}</p>
-          </>
-        ))
-      }
+      <FaqList items={faqs} />
     </section>
     <p class="cross">
       {city && <a href={href(`/cities/${city.id}/`)}>All {city.city}, {city.state_code} listings</a>}

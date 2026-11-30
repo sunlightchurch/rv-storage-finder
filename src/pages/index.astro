@@ -1,8 +1,8 @@
 ---
+import FaqList from '../components/FaqList.astro';
 import Base from '../layouts/Base.astro';
 import CardPhoto from '../components/CardPhoto.astro';
 import FindMore from '../components/FindMore.astro';
-import UsStateMap from '../components/UsStateMap.astro';
 import { absolute, cityStats, countiesInState, directoryStats, getStates, href, site } from '../lib/data';
 import { locationCount } from '../lib/format';
 import { medianOf } from '../lib/guides';
@@ -303,6 +303,42 @@ const schema = pageGraph([
         </li>
       </ol>
     </section>
+    <section class="life-band" aria-label="RV and boat life, not facility photos">
+      <div>
+        <h2>On the road, not at the lot</h2>
+        <p>
+          These pictures show people, RVs, and boats. They are not a storage facility. A photo of a lot is
+          labeled with that facility’s name and a Mapillary credit.
+        </p>
+      </div>
+      <ul>
+        {
+          (['life-rv-camp', 'life-rv-coast', 'life-boat-people'] as const).map((id) => {
+            const photo = getPhoto(id);
+            return (
+              <li>
+                <figure>
+                  <img
+                    src={href(`/${photo.files['960']}`)}
+                    alt={photo.alt}
+                    width={photo.width}
+                    height={photo.height}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <figcaption>
+                    <a href={photo.source_url} rel="noopener noreferrer" target="_blank">{photo.author}</a>
+                    {', '}
+                    <a href={photo.license_url}>{photo.license}</a>
+                    . Not a storage facility.
+                  </figcaption>
+                </figure>
+              </li>
+            );
+          })
+        }
+      </ul>
+    </section>
     <section class="featured-cities">
       <svg class="section-pin" width="42" height="42" viewBox="0 0 42 42" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
         <path d="M21 37s11-9.2 11-17a11 11 0 1 0-22 0c0 7.8 11 17 11 17z"></path>
@@ -400,7 +436,6 @@ const schema = pageGraph([
         ))
       }
     </nav>
-    <UsStateMap />
     <script>
       const markState = () => {
         const raw = location.hash.replace('#', '');
@@ -446,14 +481,7 @@ const schema = pageGraph([
     <p><a href={href('/guide/')}>How to choose storage and what it costs</a></p>
     <section class="faq prose">
       <h2>Questions</h2>
-      {
-        faqs.map((faq) => (
-          <>
-            <h3>{faq.q}</h3>
-            <p>{faq.a}</p>
-          </>
-        ))
-      }
+      <FaqList items={faqs} />
     </section>
     <FindMore />
   </div>

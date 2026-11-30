@@ -3456,3 +3456,45 @@
   license: CC BY-SA 3.0
   license_url: https://creativecommons.org/licenses/by-sa/3.0/
   credit_required: true
+- id: life-rv-coast
+  role: generic
+  alt: A motorhome parked above the coast at sunset, not a storage facility
+  width: 1280
+  height: 853
+  files:
+    "640": photos/life-rv-coast-640.webp
+    "960": photos/life-rv-coast-960.webp
+    "1280": photos/life-rv-coast-1280.webp
+  author: Jules Verne Times Two
+  source_url: https://commons.wikimedia.org/wiki/File:RV_at_Ponta_da_Carrapateira,_Fishermen%27s_Trail,_Carrapateira,_Portugal_julesvernex2-2.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: life-boat-people
+  role: generic
+  alt: People sitting on a boat in a marina, not a storage facility
+  width: 1280
+  height: 853
+  files:
+    "640": photos/life-boat-people-640.webp
+    "960": photos/life-boat-people-960.webp
+    "1280": photos/life-boat-people-1280.webp
+  author: Isles Yacht Club
+  source_url: https://commons.wikimedia.org/wiki/File:Admirals_Women_on_Water_2016_(2)_(26311639085).jpg
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  credit_required: true
+- id: life-rv-camp
+  role: generic
+  alt: Two people sitting beside a motorhome on grass, not a storage facility
+  width: 1280
+  height: 853
+  files:
+    "640": photos/life-rv-camp-640.webp
+    "960": photos/life-rv-camp-960.webp
+    "1280": photos/life-rv-camp-1280.webp
+  author: Karl-Heinz Böhm
+  source_url: https://commons.wikimedia.org/wiki/File:Campingplatz_Les_Grebes_du_Lac_in_F_21330_Marcenay_-_panoramio.jpg
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true

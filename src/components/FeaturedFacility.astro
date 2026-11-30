@@ -1,0 +1,57 @@
+---
+import Mark from './Mark.astro';
+import { href, type Listing } from '../lib/data';
+import { facilityPhoto } from '../lib/facility-photos';
+import { priceHeadline, priceLines } from '../lib/prices';
+import { rotationWindow } from '../lib/featured';
+
+interface Props {
+  listing: Listing;
+  stateName: string;
+  poolCount: number;
+  usesPhotoPool: boolean;
+}
+
+const { listing, stateName, poolCount, usesPhotoPool } = Astro.props;
+const shot = facilityPhoto(listing.slug);
+const headline = priceHeadline(priceLines(listing));
+const window = rotationWindow();
+const address = `${listing.street}, ${listing.city}, ${listing.state_code}${listing.postal_code ? ` ${listing.postal_code}` : ''}`;
+---
+
+<section class="state-feature">
+  <p class="feature-kicker">Featured in {stateName}</p>
+  <p class="fine">
+    A real listing, rotating every 14 days ({window.start}–{window.end}). {poolCount} {usesPhotoPool ? 'facilities with a street-level photo' : 'facilities'} are in this rotation.
+  </p>
+  <a class="state-feature-card" href={href(`/facilities/${listing.slug}/`)}>
+    {
+      shot ? (
+        <img
+          src={href(`/${shot.files['640']}`)}
+          width={shot.width}
+          height={shot.height}
+          alt={`Street-level photo of ${listing.name}`}
+          decoding="async"
+        />
+      ) : (
+        <span class="state-feature-empty">
+          <Mark size={40} />
+          No photo
+        </span>
+      )
+    }
+    <span>
+      <strong>{listing.name}</strong>
+      <span>{address}</span>
+      <span>{headline ? headline.replace(/^From /, 'Lowest published ') : 'Price not posted'}</span>
+    </span>
+  </a>
+  {
+    shot && (
+      <p class="fine">
+        <a href={shot.source_url} rel="noopener noreferrer" target="_blank">Photo: {shot.creator} / Mapillary, CC BY-SA 4.0</a>
+      </p>
+    )
+  }
+</section>
