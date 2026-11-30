@@ -3472,15 +3472,15 @@
   credit_required: true
 - id: gulf-shores
   role: city
-  alt: "Orange Beach, Alabama, on the Gulf next to Gulf Shores"
+  alt: "The beach at Gulf Shores, Alabama"
   width: 1280
   height: 853
   files:
     "640": photos/gulf-shores-640.webp
     "960": photos/gulf-shores-960.webp
     "1280": photos/gulf-shores-1280.webp
-  author: WeaponizingArchitecture
-  source_url: https://commons.wikimedia.org/wiki/File:Orange_Beach,_Alabama.jpg
+  author: DiscoverWithDima
+  source_url: "https://commons.wikimedia.org/wiki/File:Gulf_Shores,_Alabama_(beach).jpg"
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0
   credit_required: true
@@ -3649,6 +3649,48 @@
     "1280": photos/huntsville-1280.webp
   author: WeaponizingArchitecture
   source_url: "https://commons.wikimedia.org/wiki/File:Huntsville,_Alabama_(2023).jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: oklahoma
+  role: state
+  alt: "Oklahoma State Capitol in Oklahoma City"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/oklahoma-640.webp
+    "960": photos/oklahoma-960.webp
+    "1280": photos/oklahoma-1280.webp
+  author: Oklahoma Legislative Services Bureau
+  source_url: "https://commons.wikimedia.org/wiki/File:Oklahoma_State_Capitol_2024.jpg"
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+  credit_required: false
+- id: oklahoma-city
+  role: city
+  alt: "Oklahoma City skyline"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/oklahoma-city-640.webp
+    "960": photos/oklahoma-city-960.webp
+    "1280": photos/oklahoma-city-1280.webp
+  author: Quintin Soloviev
+  source_url: "https://commons.wikimedia.org/wiki/File:Oklahoma_City_skyline_from_drone.jpg"
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  credit_required: true
+- id: tulsa
+  role: city
+  alt: "Tulsa, Oklahoma skyline from the air"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/tulsa-640.webp
+    "960": photos/tulsa-960.webp
+    "1280": photos/tulsa-1280.webp
+  author: Nils Huenerfuerst
+  source_url: "https://commons.wikimedia.org/wiki/File:Tulsa_skyline_aerial,_April_2023.jpg"
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0
   credit_required: true
