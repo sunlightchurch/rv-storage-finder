@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import ListingCard from '../../components/ListingCard.astro';
 import Mark from '../../components/Mark.astro';
+import RatingLine from '../../components/RatingLine.astro';
 import ResultMap from '../../components/ResultMap.astro';
 import { facilityPath, getFacilities, href, type FacilityRecord } from '../../lib/data';
 import { facilityPhoto } from '../../lib/facility-photos';
@@ -16,7 +17,8 @@ import {
   mapUrl,
   telHref,
 } from '../../lib/format';
-import { coverLabel, priceLines, priceLineText, parsePriceNote, type CoverKind } from '../../lib/prices';
+import { coverLabel, priceAmount, priceLines, parsePriceNote, type CoverKind, type PriceLine } from '../../lib/prices';
+import { ratingFields } from '../../lib/ratings';
 import { breadcrumbNode, listingNode, pageGraph, webPageNode } from '../../lib/schema';
 import { feeFields, termLabel } from '../../lib/terms';
 import { normalizeZip, zipCentroids } from '../../lib/zips';
@@ -72,12 +74,6 @@ const crumbs = [
   { label: listing.name, path },
 ];
 const lines = priceLines(listing);
-const groups = (['open', 'covered', 'enclosed', null] as const)
-  .map((cover) => ({
-    cover,
-    lines: lines.filter((line) => line.cover === cover),
-  }))
-  .filter((group) => group.lines.length);
 const facts = [
   { label: 'Vehicles', value: formatVehicles(listing.vehicles), kind: 'text' },
   { label: 'Storage', value: formatTypes(listing.storage_types), kind: listing.storage_types.length ? 'text' : 'unknown' },
@@ -113,10 +109,52 @@ const mapPoints = lat != null && lng != null
       lng,
       price: monthly.length ? Math.min(...monthly) : null,
       approx: approx === 'zip' ? 'zip' : 'exact',
+      ...ratingFields(listing.slug),
     }]
   : [];
 const mapJson = JSON.stringify(mapPoints).replaceAll('<', '\\u003c');
 const claimHref = `${href('/claim/')}?facility=${encodeURIComponent(listing.name)}`;
+function unitTitle(line: PriceLine): string {
+  if (line.length) return line.length;
+  if (line.cover) return `${coverLabel[line.cover]} parking`;
+  return 'Published rate';
+}
+function unitMeta(line: PriceLine): string {
+  const parts: string[] = [];
+  if (line.length && line.cover) parts.push(coverLabel[line.cover]);
+  parts.push(...line.traits);
+  return parts.join(' · ');
+}
+const featureChecks: { label: string; yes: boolean }[] = [
+  ...listing.vehicles.map((vehicle) => ({
+    label: vehicle === 'rv' ? 'RV storage' : 'Boat storage',
+    yes: true,
+  })),
+  ...listing.storage_types.map((type) => ({
+    label: `${coverLabel[type as CoverKind]} parking`,
+    yes: true,
+  })),
+  ...([
+    ['Power hookups', listing.power_hookups],
+    ['Dump station', listing.dump_station],
+    ['Wash station', listing.wash_station],
+    ['Gated', listing.gated],
+    ['Cameras', listing.cameras],
+    ['24-hour access', listing.access_24h],
+  ] as const).flatMap(([label, value]) => (value == null ? [] : [{ label, yes: value === true }])),
+];
+const billingLines = [
+  listing.billing_term ? termLabel(listing.billing_term) : null,
+  listing.billing_detail,
+  ...feeFields
+    .filter(([key]) => key !== 'admin')
+    .map(([key, label]) => (listing.fees[key] ? `${label}: ${listing.fees[key]}` : null)),
+].filter((item): item is string => Boolean(item));
+const vehicleLines = [
+  formatVehicles(listing.vehicles),
+  listing.max_length_ft != null ? `Longest length listed: ${formatFeet(listing.max_length_ft)}` : null,
+  listing.clearance_ft != null ? `Tallest clearance listed: ${formatFeet(listing.clearance_ft)}` : null,
+].filter((item): item is string => Boolean(item));
 const schema = pageGraph([
   webPageNode({ title, description, path, dateModified: listing.last_verified }),
   breadcrumbNode(crumbs),
@@ -127,88 +165,179 @@ const schema = pageGraph([
 <Base title={title} description={description} path={path} schema={schema}>
   <div class="wrap facility-page">
     <Breadcrumbs items={crumbs} />
-    <div class="facility-top">
-      <div class="facility-hero">
+    <header class="facility-head" id={listing.slug}>
+      <h1>{listing.name}</h1>
+      <p class="card-address">{addressLine}</p>
+      <div class="facility-contact">
         {
-          shot ? (
-            <figure class="facility-hero-photo">
-              <img
-                src={href(`/${shot.files['1024']}`)}
-                srcset={`${href(`/${shot.files['640']}`)} 640w, ${href(`/${shot.files['1024']}`)} 1024w`}
-                sizes="(min-width: 900px) 640px, 100vw"
-                width={shot.width}
-                height={shot.height}
-                alt={`Street-level photo of ${listing.name}`}
-                decoding="async"
-              />
-              <figcaption>
-                <a href={shot.source_url} rel="noopener noreferrer" target="_blank">
-                  Photo: {shot.creator} / Mapillary, CC BY-SA 4.0
-                </a>
-              </figcaption>
-            </figure>
-          ) : (
-            <div class="facility-hero-empty">
-              <Mark size={72} />
-              <span>No photo</span>
-            </div>
+          listing.phone && (
+            <a href={telHref(listing.phone)}>Call {listing.phone}</a>
           )
         }
+        <RatingLine slug={listing.slug} />
       </div>
-      <section class="summary-box" id={listing.slug}>
-        <h1>{listing.name}</h1>
-        <p class="card-address">{addressLine}</p>
-        {
-          groups.length ? (
-            <ul class="price-rows">
-              {groups.flatMap((group) =>
-                group.lines.map((line) => (
-                  <li>
-                    <span>{group.cover ? `${coverLabel[group.cover as CoverKind]} parking` : 'Published rate'}</span>
-                    <strong>{priceLineText(line, false)}</strong>
-                  </li>
-                )),
-              )}
-            </ul>
-          ) : (
-            <p class="price-missing">Price not posted</p>
-          )
-        }
-        <ul class="icon-row" aria-label="Published features">
-          {listing.vehicles.includes('rv') && <li>RV</li>}
-          {listing.vehicles.includes('boat') && <li>Boat</li>}
-          {listing.storage_types.includes('covered') && <li>Covered</li>}
-          {listing.storage_types.includes('enclosed') && <li>Enclosed</li>}
-          {listing.storage_types.includes('open') && <li>Open</li>}
-          {listing.power_hookups === true && <li>Power</li>}
-          {listing.gated === true && <li>Gated</li>}
-        </ul>
-        <div class="summary-actions">
+    </header>
+    <div class="facility-layout">
+      <div class="facility-main">
+        <div class="facility-hero">
           {
-            listing.phone && (
-              <a class="action-primary" href={telHref(listing.phone)}>Call {listing.phone}</a>
+            shot ? (
+              <figure class="facility-hero-photo">
+                <img
+                  src={href(`/${shot.files['1024']}`)}
+                  srcset={`${href(`/${shot.files['640']}`)} 640w, ${href(`/${shot.files['1024']}`)} 1024w`}
+                  sizes="(min-width: 900px) 760px, 100vw"
+                  width={shot.width}
+                  height={shot.height}
+                  alt={`Street-level photo of ${listing.name}`}
+                  decoding="async"
+                />
+                <figcaption>
+                  <a href={shot.source_url} rel="noopener noreferrer" target="_blank">
+                    Photo: {shot.creator} / Mapillary, CC BY-SA 4.0
+                  </a>
+                </figcaption>
+              </figure>
+            ) : (
+              <div class="facility-hero-empty">
+                <Mark size={72} />
+                <span>No photo</span>
+              </div>
+            )
+          }
+        </div>
+        <section class="unit-board">
+          <h2>Storage units</h2>
+          <p class="fine">Sizes and prices are copied from the source. Nothing here is estimated.</p>
+          {
+            lines.length ? (
+              <ul class="unit-list">
+                {lines.map((line) => (
+                  <li>
+                    <div>
+                      <strong>{unitTitle(line)}</strong>
+                      {unitMeta(line) && <span>{unitMeta(line)}</span>}
+                    </div>
+                    <p>
+                      <span>Published</span>
+                      <strong>{priceAmount(line)}</strong>
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <p class="price-missing">Price not posted</p>
             )
           }
           {
             listing.website && (
               <a class="action-secondary" href={listing.website} rel="noopener noreferrer" target="_blank">
-                Website<span class="sr-only"> for {listing.name} (opens in a new tab)</span>
+                Facility website<span class="sr-only"> for {listing.name} (opens in a new tab)</span>
               </a>
             )
           }
-          <a class="action-secondary" href={mapUrl(listing)} rel="noopener noreferrer" target="_blank">
+        </section>
+        {
+          mapPoints.length > 0 && (
+            <ResultMap compact>
+              <script slot="points" id="map-points" type="application/json" set:html={mapJson} />
+            </ResultMap>
+          )
+        }
+      </div>
+      <aside class="facility-rail">
+        <section>
+          <h2>Location</h2>
+          <p>{addressLine}</p>
+          <a href={mapUrl(listing)} rel="noopener noreferrer" target="_blank">
             Directions<span class="sr-only"> for {listing.name} (opens in a new tab)</span>
           </a>
-        </div>
-      </section>
+        </section>
+        {
+          listing.access_hours && (
+            <section>
+              <h2>Access hours</h2>
+              <p>{listing.access_hours}</p>
+            </section>
+          )
+        }
+        <section>
+          <h2>Features &amp; amenities</h2>
+          {
+            featureChecks.length ? (
+              <ul class="check-list">
+                {featureChecks.map((item) => (
+                  <li class={item.yes ? 'is-yes' : 'is-no'}>
+                    <span aria-hidden="true">{item.yes ? '✓' : '–'}</span>
+                    {item.label}
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <p class="is-unknown">Not listed</p>
+            )
+          }
+        </section>
+        <section>
+          <h2>Billing</h2>
+          {
+            billingLines.length ? (
+              <ul class="check-list">
+                {billingLines.map((line) => (
+                  <li class="is-text"><span aria-hidden="true">✓</span>{line}</li>
+                ))}
+              </ul>
+            ) : (
+              <p class="is-unknown">Not listed</p>
+            )
+          }
+        </section>
+        <section>
+          <h2>Access</h2>
+          <ul class="check-list">
+            {
+              featureChecks
+                .filter((item) => ['Gated', 'Cameras', '24-hour access'].includes(item.label))
+                .map((item) => (
+                  <li class={item.yes ? 'is-yes' : 'is-no'}>
+                    <span aria-hidden="true">{item.yes ? '✓' : '–'}</span>
+                    {item.label}
+                  </li>
+                ))
+            }
+            {listing.access_hours && (
+              <li class="is-text"><span aria-hidden="true">✓</span>{listing.access_hours}</li>
+            )}
+            {
+              !listing.access_hours &&
+                !featureChecks.some((item) => ['Gated', 'Cameras', '24-hour access'].includes(item.label)) && (
+                  <li class="is-unknown">Not listed</li>
+                )
+            }
+          </ul>
+        </section>
+        <section>
+          <h2>Administration</h2>
+          {
+            listing.fees.admin ? (
+              <ul class="check-list">
+                <li class="is-text"><span aria-hidden="true">✓</span>{listing.fees.admin}</li>
+              </ul>
+            ) : (
+              <p class="is-unknown">Not listed</p>
+            )
+          }
+        </section>
+        <section>
+          <h2>Vehicle storage</h2>
+          <ul class="check-list">
+            {vehicleLines.map((line) => (
+              <li class="is-text"><span aria-hidden="true">✓</span>{line}</li>
+            ))}
+          </ul>
+        </section>
+      </aside>
     </div>
-    {
-      mapPoints.length > 0 && (
-        <ResultMap compact>
-          <script slot="points" id="map-points" type="application/json" set:html={mapJson} />
-        </ResultMap>
-      )
-    }
     <section class="facility-facts">
       <h2>What the facility published</h2>
       <dl class="facts">

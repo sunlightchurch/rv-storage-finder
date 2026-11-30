@@ -12,6 +12,14 @@ function loadFacilityPhotos() {
 
 const facilityPhotos = loadFacilityPhotos();
 
+function loadRatings() {
+  const file = path.join(process.cwd(), 'src/data/google-ratings.json');
+  if (!fs.existsSync(file)) return {};
+  return JSON.parse(fs.readFileSync(file, 'utf8'));
+}
+
+const facilityRatings = loadRatings();
+
 function normalizeZip(value) {
   if (value == null) return null;
   const digits = String(value).replace(/\D/g, '');
@@ -68,8 +76,17 @@ function addPlace(cities, facilities, place, zcta) {
       storage_types: listing.storage_types || [],
       vehicles: listing.vehicles || [],
       price_notes: listing.price_notes || null,
+      phone: listing.phone || null,
+      street: listing.street || null,
+      postal: listing.postal_code ? String(listing.postal_code) : null,
       ...vehicleFlags(listing),
       ...(facilityPhotos[listing.slug] ? { photo: facilityPhotos[listing.slug] } : {}),
+      ...(facilityRatings[listing.slug]
+        ? {
+            rating: facilityRatings[listing.slug].rating,
+            reviewCount: facilityRatings[listing.slug].review_count,
+          }
+        : {}),
     });
   }
 }

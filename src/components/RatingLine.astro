@@ -1,0 +1,24 @@
+---
+import { facilityRating } from '../lib/ratings';
+
+interface Props {
+  slug: string;
+}
+
+const rating = facilityRating(Astro.props.slug);
+const value = rating ? rating.rating.toFixed(1) : '';
+const count = rating ? rating.reviewCount.toLocaleString('en-US') : '';
+---
+
+{
+  rating && (
+    <p class="rating-line">
+      <span class="rating-star" aria-hidden="true">★</span>
+      <span class="rating-value">{value}</span>
+      <a href={rating.sourceUrl} rel="noopener noreferrer" target="_blank">
+        {count} Google reviews
+        <span class="sr-only"> (opens in a new tab)</span>
+      </a>
+    </p>
+  )
+}

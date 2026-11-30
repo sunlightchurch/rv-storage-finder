@@ -14,6 +14,7 @@ import { formatBool, formatDate, formatFeet, formatTypes, formatVehicles } from 
 import { formatPriceBlock } from '../../lib/prices';
 import { fitPagesForCity } from '../../lib/fit';
 import { termLabel } from '../../lib/terms';
+import { ratingFields } from '../../lib/ratings';
 import { normalizeZip, zipCentroids } from '../../lib/zips';
 import { getPhoto } from '../../lib/photos';
 import { breadcrumbNode, faqNode, itemListNode, pageGraph, webPageNode } from '../../lib/schema';
@@ -84,6 +85,7 @@ const mapPoints = city.listings.flatMap((listing) => {
     lng,
     price: monthly.length ? Math.min(...monthly) : null,
     approx,
+    ...ratingFields(listing.slug),
   }];
 });
 const mapJson = JSON.stringify(mapPoints).replaceAll('<', '\\u003c');
@@ -138,23 +140,28 @@ const snowbirdGuide =
 <Base title={title} description={description} path={path} schema={schema} noindex={thin}>
   <div class="wrap" data-filter-root>
     <Breadcrumbs items={crumbs} />
-    <link
-      slot="head"
-      rel="preload"
-      as="image"
-      href={href(`/${getPhoto(city.photo).files['960']}`)}
-      imagesrcset={`${href(`/${getPhoto(city.photo).files['640']}`)} 640w, ${href(`/${getPhoto(city.photo).files['960']}`)} 960w, ${href(`/${getPhoto(city.photo).files['1280']}`)} 1280w`}
-      imagesizes="(min-width: 900px) 1100px, 100vw"
-      fetchpriority="high"
-    />
-    <Photo photo={getPhoto(city.photo)} sizes="(min-width: 900px) 1100px, 100vw" eager />
-    <p class="eyebrow">{city.metro}</p>
-    <CityStats listings={city.listings} />
-    <p class="type-note" data-type-note hidden>
-      <span data-type-copy></span>
-      <a href={href('/boat-storage/')} data-boat-hub hidden>Boat storage by state</a>
-    </p>
-    <p class="summary">{city.summary}</p>
+    <div class="results-head">
+      <div class="results-title-row">
+        <h1>RV &amp; boat storage in {city.city}, {city.state_code}</h1>
+        <form class="results-search home-search" role="search" action={href('/near/')} method="get">
+          <label class="sr-only" for={`${city.id}-q`}>City, ZIP or state</label>
+          <input
+            id={`${city.id}-q`}
+            name="q"
+            data-city-search
+            type="search"
+            role="combobox"
+            placeholder="City, ZIP or state"
+            autocomplete="off"
+            aria-autocomplete="list"
+            aria-controls={`${city.id}-q-results`}
+            aria-expanded="false"
+          />
+          <ul id={`${city.id}-q-results`} class="search-results" role="listbox" hidden></ul>
+        </form>
+      </div>
+      <FilterChips city={city} />
+    </div>
     <form class="distance-panel" data-distance-form data-distance-panel hidden>
       <button type="button" class="loc-primary" data-near-me>Use my location</button>
       <div class="loc-zip">
@@ -168,6 +175,22 @@ const snowbirdGuide =
       <p class="fine" data-distance-summary aria-live="polite">Miles from you, or from a ZIP.</p>
       <script id="zip-centroids" type="application/json" set:html={JSON.stringify(pageCentroids)} />
     </form>
+    <p class="legend" data-filter-empty hidden>No facilities on this page match that filter.</p>
+    <ResultMap>
+      <div data-listing-list>
+        {orderedListings.map((listing) => <ListingCard listing={listing} />)}
+      </div>
+      <script slot="points" id="map-points" type="application/json" set:html={mapJson} />
+    </ResultMap>
+    <div class="city-lead">
+    <p class="eyebrow">{city.metro}</p>
+    <CityStats listings={city.listings} />
+    <Photo photo={getPhoto(city.photo)} sizes="(min-width: 900px) 720px, 100vw" />
+    <p class="type-note" data-type-note hidden>
+      <span data-type-copy></span>
+      <a href={href('/boat-storage/')} data-boat-hub hidden>Boat storage by state</a>
+    </p>
+    <p class="summary">{city.summary}</p>
     <details class="check-note">
       <summary>How we check listings</summary>
       <p>
@@ -178,7 +201,6 @@ const snowbirdGuide =
       </p>
       <p class="fine" data-sort-status></p>
     </details>
-    <p class="legend" data-filter-empty hidden>No facilities on this page match that filter.</p>
     <form class="budget" data-fit-form>
       <h2>Will my rig fit?</h2>
       <label>
@@ -205,34 +227,7 @@ const snowbirdGuide =
       <div class="table-wrap" data-compare-mount></div>
       <script id="compare-listings" type="application/json" set:html={compareJson} />
     </section>
-    <div class="results-head">
-      <div class="results-title-row">
-        <h1>RV &amp; boat storage in {city.city}, {city.state_code}</h1>
-        <form class="results-search home-search" role="search" action={href('/near/')} method="get">
-          <label class="sr-only" for={`${city.id}-q`}>City, ZIP or state</label>
-          <input
-            id={`${city.id}-q`}
-            name="q"
-            data-city-search
-            type="search"
-            role="combobox"
-            placeholder="City, ZIP or state"
-            autocomplete="off"
-            aria-autocomplete="list"
-            aria-controls={`${city.id}-q-results`}
-            aria-expanded="false"
-          />
-          <ul id={`${city.id}-q-results`} class="search-results" role="listbox" hidden></ul>
-        </form>
-      </div>
-      <FilterChips city={city} />
     </div>
-    <ResultMap>
-      <div data-listing-list>
-        {orderedListings.map((listing) => <ListingCard listing={listing} />)}
-      </div>
-      <script slot="points" id="map-points" type="application/json" set:html={mapJson} />
-    </ResultMap>
     {
       reportedFull.length > 0 && (
         <section class="try-these">

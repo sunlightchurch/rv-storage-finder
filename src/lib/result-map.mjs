@@ -26,6 +26,12 @@ function money(amount) {
   return Number.isInteger(rounded) ? `$${rounded}` : `$${rounded.toFixed(2)}`;
 }
 
+function ratingText(value) {
+  const rating = Number(value);
+  if (!Number.isFinite(rating) || rating < 1 || rating > 5) return null;
+  return rating.toFixed(1);
+}
+
 function groupPoints(points) {
   const groups = new Map();
   for (const point of points) {
@@ -53,17 +59,24 @@ export async function mountResultMap(frame, points, onSelect) {
     const first = group[0];
     const prices = group.map((point) => point.price).filter((price) => price != null);
     const label = prices.length ? money(Math.min(...prices)) : null;
+    const rating = group.length === 1 ? ratingText(group[0].rating) : null;
+    const priceHtml = label
+      ? `<span class="pin-price">${escapeHtml(label)}</span>`
+      : '<span class="pin-dot"></span>';
+    const rateHtml = rating ? `<span class="pin-rate">★ ${escapeHtml(rating)}</span>` : '';
     const icon = L.divIcon({
       className: label ? 'price-pin' : 'dot-pin',
-      html: `<span>${label ? escapeHtml(label) : ''}</span>`,
-      iconSize: label ? [64, 28] : [16, 16],
-      iconAnchor: label ? [32, 14] : [8, 8],
+      html: `<span class="pin-stack">${priceHtml}${rateHtml}</span>`,
+      iconSize: label ? [96, rating ? 52 : 36] : [18, 18],
+      iconAnchor: label ? [48, rating ? 26 : 18] : [9, 9],
     });
     const marker = L.marker([first.lat, first.lng], { icon, keyboard: true, title: first.name });
     const rows = group.map((point) => {
       const price = point.price != null ? `${money(point.price)}/mo` : 'Price not posted';
+      const stars = ratingText(point.rating);
+      const rated = stars ? ` · ★ ${stars}${point.reviewCount ? ` (${point.reviewCount})` : ''}` : '';
       const where = point.approx === 'zip' ? ' ZIP center.' : '';
-      return `<button type="button" class="pin-jump" data-pin-jump="${escapeHtml(point.id)}">${escapeHtml(point.name)} — ${escapeHtml(price)}${escapeHtml(where)}</button>`;
+      return `<button type="button" class="pin-jump" data-pin-jump="${escapeHtml(point.id)}">${escapeHtml(point.name)} — ${escapeHtml(price)}${escapeHtml(rated)}${escapeHtml(where)}</button>`;
     });
     marker.bindPopup(`<div class="pin-popup">${rows.join('')}</div>`);
     if (group.length === 1) marker.on('click', () => onSelect(first.id));
@@ -74,7 +87,7 @@ export async function mountResultMap(frame, points, onSelect) {
     bounds.push([first.lat, first.lng]);
   }
 
-  if (bounds.length === 1) map.setView(bounds[0], 12);
-  else if (bounds.length) map.fitBounds(bounds, { padding: [28, 28], maxZoom: 12 });
+  if (bounds.length === 1) map.setView(bounds[0], 13);
+  else if (bounds.length) map.fitBounds(bounds, { padding: [36, 36], maxZoom: 14 });
   return map;
 }

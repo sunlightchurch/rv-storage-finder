@@ -1,5 +1,6 @@
 import { absolute, site, type Listing } from './data';
 import { formatTypes, formatVehicles } from './format';
+import { facilityRating } from './ratings';
 
 export function jsonLdScript(data: unknown): string {
   return JSON.stringify(data).replace(/</g, '\\u003c');
@@ -73,6 +74,16 @@ export function listingNode(listing: Listing): Record<string, unknown> {
   };
   if (listing.phone) node.telephone = listing.phone;
   if (listing.website) node.url = listing.website;
+  const rating = facilityRating(listing.slug);
+  if (rating) {
+    node.aggregateRating = {
+      '@type': 'AggregateRating',
+      ratingValue: rating.rating,
+      reviewCount: rating.reviewCount,
+      bestRating: 5,
+      worstRating: 1,
+    };
+  }
   if (listing.lat != null && listing.lng != null) {
     node.geo = {
       '@type': 'GeoCoordinates',

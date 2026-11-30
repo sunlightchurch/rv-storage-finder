@@ -165,6 +165,7 @@ export interface PriceLine {
   unit: PriceUnit;
   cover: CoverKind | null;
   length: string | null;
+  traits: string[];
 }
 
 const monthWords = /\b(?:per|a)\s+month\b|\/\s*(?:month|mo)\b|\bmonthly\b/i;
@@ -176,6 +177,8 @@ function coversNamed(text: string, allowed: readonly CoverKind[]): CoverKind[] {
 }
 
 function lengthLabel(text: string): string | null {
+  const sized = text.match(/\b(\d+(?:\.\d+)?)\s*(?:by|x|×)\s*(\d+(?:\.\d+)?)\s*(?:ft|feet)?\b/i);
+  if (sized) return `${trimLength(sized[1])} × ${trimLength(sized[2])} ft`;
   const upTo = text.match(/\bup to\s+(\d+(?:\.\d+)?)\s*(?:ft|feet)\b/i);
   if (upTo) return `up to ${trimLength(upTo[1])} ft`;
   const plus = text.match(/\b(\d+)\+\s*(?:ft|feet)\b/i);
@@ -207,6 +210,17 @@ function trimLength(raw: string): string {
   const value = Number(raw);
   if (!Number.isFinite(value)) return raw;
   return Number.isInteger(value) ? String(value) : String(value);
+}
+
+function traitsFor(text: string): string[] {
+  const traits: string[] = [];
+  if (/\bclimate(?:\s|-)?controlled\b/i.test(text)) traits.push('Climate controlled');
+  else if (/\bno climate\b/i.test(text)) traits.push('No climate control');
+  if (/\bindoor\b/i.test(text)) traits.push('Indoor');
+  if (/\b(?:1st|first)\s+floor\b/i.test(text)) traits.push('1st floor');
+  if (/\b(?:drive[\s-]?through|pull[\s-]?through)\b/i.test(text)) traits.push('Drive-through');
+  if (/\belectricity\b|\bpower hookup\b/i.test(text)) traits.push('Electricity');
+  return traits;
 }
 
 function unitFor(item: TaggedAmount): PriceUnit {
@@ -258,6 +272,7 @@ export function priceLines(listing: {
       unit: unitFor(item),
       cover,
       length: lengthForClause(clause),
+      traits: traitsFor(clause),
     });
   }
   return lines;
