@@ -91,5 +91,14 @@ const topIn = (state: (typeof orderedStates)[number]) =>
     };
     syncHeader();
     window.addEventListener('resize', syncHeader);
+    const pinX = () => {
+      const root = document.scrollingElement;
+      if (root && root.scrollLeft) root.scrollLeft = 0;
+      if (window.scrollX) window.scrollTo(0, window.scrollY);
+    };
+    pinX();
+    window.addEventListener('pageshow', pinX);
+    window.visualViewport?.addEventListener('resize', pinX);
+    window.visualViewport?.addEventListener('scroll', pinX);
   </script>
 </header>
