@@ -64,20 +64,17 @@ for (const city of cities) {
 }
 const openSpan = monthlySpan(coverBuckets.open);
 const coveredSpan = monthlySpan(coverBuckets.covered);
-const focusSlugs = ['florida', 'arizona', 'texas', 'georgia', 'nevada', 'north-carolina'];
-const featured = focusSlugs.flatMap((slug) => {
-  const state = states.find((item) => item.slug === slug);
-  if (!state) return [];
+const featured = orderedStates.map((state) => {
   const hubs = countiesInState(state.code);
   const listings = [...state.cities.flatMap((city) => city.listings), ...hubs.flatMap((county) => county.listings)];
   const amounts = lowestMonthly(listings);
-  return [{
+  return {
     state,
     listings: listings.length,
     boats: listings.filter((listing) => listing.vehicles.includes('boat')).length,
     median: amounts.length ? medianOf(amounts) : null,
     photo: statePhoto(state.slug),
-  }];
+  };
 });
 const boatTotal = featured.reduce((sum, row) => sum + row.boats, 0);
 const featuredCityIds = [
@@ -110,12 +107,12 @@ const description =
   'Search sourced RV and boat storage by city or ZIP. Cover type, power, and monthly prices appear only when a facility publishes them.';
 const path = '/';
 const cityNames = states
-  .map((state) => `${state.name} (${state.cities.map((city) => city.city).join(', ')})`)
-  .join('; ');
+  .map((state) => `${state.name}: ${state.cities.map((city) => city.city).join(', ')}.`)
+  .join('\n');
 const faqs = [
   {
     q: 'Which cities are in this directory?',
-    a: `Pages currently cover ${cityNames}. County pages list smaller towns that are not on a city page. A facility keeps the city printed on its own page, which may be a suburb.`,
+    a: `${cityNames}\nCounty pages list smaller towns that are not on a city page. A facility keeps the city printed on its own page, which may be a suburb.`,
   },
   {
     q: 'Why does a listing say not listed?',
@@ -345,7 +342,7 @@ const schema = pageGraph([
         <circle cx="21" cy="20" r="3.2"></circle>
       </svg>
       <h2>Featured cities</h2>
-      <p class="lede">RV and boat storage in six states, only where a facility lists that vehicle.</p>
+      <p class="lede">RV and boat storage in {states.length} states, only where a facility lists that vehicle.</p>
       <ul class="city-links">
         {
           featuredCities.map(({ city }) => (
@@ -383,7 +380,7 @@ const schema = pageGraph([
       <p class="eyebrow">Boat storage</p>
       <h2>A boat is listed only where the facility says so</h2>
       <p>
-        {boatTotal} locations in these six states list boat storage. The page for each state links the
+        {boatTotal} locations in these {states.length} states list boat storage. The page for each state links the
         cities that do.
       </p>
       <p><a href={href('/boat-storage/')}>Boat storage by state</a></p>

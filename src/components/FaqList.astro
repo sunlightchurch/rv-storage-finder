@@ -16,7 +16,7 @@ const { items } = Astro.props;
     items.map((item) => (
       <details class="faq-item">
         <summary>{item.q}</summary>
-        <p>{item.a}</p>
+        {item.a.split('\n').filter((line) => line.trim().length > 0).map((line) => <p>{line}</p>)}
       </details>
     ))
   }
