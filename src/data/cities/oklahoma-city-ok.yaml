@@ -1,0 +1,155 @@
+# Verified against public facility pages on 2026-11-30. See PUBLISHING.md.
+# None of these lots had a reusable photo of the facility itself.
+id: oklahoma-city-ok
+city: Oklahoma City
+state: Oklahoma
+state_code: OK
+metro: Oklahoma City
+summary: >-
+  These facilities publish RV or boat storage in Oklahoma City. No regular
+  monthly rate was printed on the pages opened for this batch. OKC Pro Storage
+  did not load, so it is not listed.
+sparefoot_slug: Oklahoma-City-OK
+neighbor_path: oklahoma/oklahoma-city
+sparefoot_note: null
+photo: oklahoma-city
+listings:
+  - slug: a-plus-boat-rv-storage-okc
+    name: A+ Boat & RV Storage
+    street: 5400 S Anderson Rd
+    city: Oklahoma City
+    state_code: OK
+    postal_code: "73150"
+    lat: null
+    lng: null
+    phone: "(405) 881-0627"
+    website: https://www.okcboatrvstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Gate 24/7. Office Monday 10:00 AM-2:00 PM, Tuesday-Friday 9:00 AM-6:00 PM, Saturday 10:00 AM-2:00 PM, Sunday closed."
+    price_notes: null
+    photo: null
+    waitlist: null
+    notes: >-
+      Enclosed boat and RV storage at 5400 S Anderson Rd. The page says the
+      lot is fenced and gated, with monitored alarms and 22 security cameras,
+      and that every enclosed unit has power and lighting, with 30-amp service
+      in select spaces. Driveways are described as 60 and 65 feet wide. The
+      office address printed separately is 3801 E I-240 Service Rd. No rate is
+      printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.okcboatrvstorage.com/
+        title: Official website
+    last_verified: "2026-11-30"
+
+  - slug: okc-rv-and-boat-storage
+    name: OKC RV and Boat Storage
+    street: 300 N MacArthur Blvd
+    city: Oklahoma City
+    state_code: OK
+    postal_code: "73127"
+    lat: null
+    lng: null
+    phone: "(888) 224-0246"
+    website: https://okcrvandboatstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    photo: null
+    waitlist: null
+    notes: >-
+      Outdoor storage for RVs, boats, campers, and trailers on a fenced lot
+      with barbed wire, lighting, HD video surveillance, and a pin-code gate.
+      The page says there are more than 170 spaces, from 12 feet to 40 feet,
+      some 40 by 12. The contact block prints phone 888-224-0246 next to this
+      address. The page header also prints 888-224-0846. A banner offers the
+      first 3 months free with an annual plan. No regular rate is printed. No
+      reusable photo of this lot was found.
+    sources:
+      - url: https://okcrvandboatstorage.com/
+        title: Official website
+    last_verified: "2026-11-30"
+
+  - slug: td-storage-okc
+    name: TD Storage
+    street: 11200 S. Meridian Avenue
+    city: Oklahoma City
+    state_code: OK
+    postal_code: "73173"
+    lat: null
+    lng: null
+    phone: "(405) 514-0000"
+    website: https://tdstorageokc.com/
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 80
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    photo: null
+    waitlist: null
+    notes: >-
+      Outdoor parking for watercraft, RVs, trailers, and other vehicles.
+      Spaces are 12 feet wide and 30 to 80 feet long. The page says access is
+      24/7. It also prints both a 3-acre lot and a 20-acre lot, so the acreage
+      is not recorded. No rate is printed. No reusable photo of this lot was
+      found.
+    sources:
+      - url: https://tdstorageokc.com/
+        title: Official website
+    last_verified: "2026-11-30"
+
+  - slug: affordable-boat-rv-storage-okc
+    name: Affordable Boat & RV Storage
+    street: 3701 S Eastern Ave
+    city: Oklahoma City
+    state_code: OK
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(405) 500-7872"
+    website: https://www.okcstorage.net/
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    photo: null
+    waitlist: null
+    notes: >-
+      The page says this Oklahoma City facility stores boats, RVs, commercial
+      vehicles, and industrial equipment at 3701 S Eastern Ave. It also says
+      "find units starting at $66" and does not say the billing period or that
+      the figure is for a boat or RV space, so no price is shown. It does not
+      print a ZIP. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.okcstorage.net/
+        title: Official website
+    last_verified: "2026-11-30"
