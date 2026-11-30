@@ -3512,6 +3512,90 @@
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0
   credit_required: true
+- id: mississippi
+  role: state
+  alt: "Mississippi State Capitol in Jackson"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/mississippi-640.webp
+    "960": photos/mississippi-960.webp
+    "1280": photos/mississippi-1280.webp
+  author: Michael Barera
+  source_url: "https://commons.wikimedia.org/wiki/File:Jackson_December_2018_02_(Mississippi_State_Capitol)_(cropped).jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: foley
+  role: city
+  alt: "Downtown Foley, Alabama"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/foley-640.webp
+    "960": photos/foley-960.webp
+    "1280": photos/foley-1280.webp
+  author: Dofftoubab
+  source_url: "https://commons.wikimedia.org/wiki/File:Downtown_Foley,_Alabama.jpg"
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+  credit_required: false
+- id: orange-beach
+  role: city
+  alt: "Beachfront buildings in Orange Beach, Alabama"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/orange-beach-640.webp
+    "960": photos/orange-beach-960.webp
+    "1280": photos/orange-beach-1280.webp
+  author: Chris Watson
+  source_url: "https://commons.wikimedia.org/wiki/File:Condos_in_Orange_Beach_Alabama.jpg"
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  credit_required: true
+- id: birmingham
+  role: city
+  alt: "Birmingham, Alabama skyline"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/birmingham-640.webp
+    "960": photos/birmingham-960.webp
+    "1280": photos/birmingham-1280.webp
+  author: James Pressley
+  source_url: "https://commons.wikimedia.org/wiki/File:Birmingham_skyline.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: biloxi
+  role: city
+  alt: "Biloxi lighthouse and beach on the Mississippi Gulf Coast"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/biloxi-640.webp
+    "960": photos/biloxi-960.webp
+    "1280": photos/biloxi-1280.webp
+  author: Renji Shino
+  source_url: "https://commons.wikimedia.org/wiki/File:Biloxi_beach_gulf_of_mexico_post_katrina.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: gulfport
+  role: city
+  alt: "Downtown Gulfport, Mississippi at 23rd Avenue"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/gulfport-640.webp
+    "960": photos/gulfport-960.webp
+    "1280": photos/gulfport-1280.webp
+  author: Andrew Tutor
+  source_url: "https://commons.wikimedia.org/wiki/File:Downtown_Gulfport.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
 - id: life-rv-coast
   role: generic
   alt: A motorhome parked above the coast at sunset, not a storage facility
