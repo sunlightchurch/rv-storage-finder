@@ -1,57 +1,104 @@
 ---
-import Mark from './Mark.astro';
 import { href, type Listing } from '../lib/data';
 import { facilityPhoto } from '../lib/facility-photos';
+import { formatTypes, formatVehicles, telHref } from '../lib/format';
 import { priceHeadline, priceLines } from '../lib/prices';
-import { rotationWindow } from '../lib/featured';
 
 interface Props {
-  listing: Listing;
+  listings: Listing[];
   stateName: string;
-  poolCount: number;
-  usesPhotoPool: boolean;
 }
 
-const { listing, stateName, poolCount, usesPhotoPool } = Astro.props;
-const shot = facilityPhoto(listing.slug);
-const headline = priceHeadline(priceLines(listing));
-const window = rotationWindow();
-const address = `${listing.street}, ${listing.city}, ${listing.state_code}${listing.postal_code ? ` ${listing.postal_code}` : ''}`;
+const { listings, stateName } = Astro.props;
+const cards = listings
+  .filter((listing) => facilityPhoto(listing.slug))
+  .slice()
+  .sort((a, b) => a.slug.localeCompare(b.slug))
+  .map((listing) => {
+    const shot = facilityPhoto(listing.slug)!;
+    const headline = priceHeadline(priceLines(listing));
+    return {
+      listing,
+      shot,
+      headline,
+      address: `${listing.city}, ${listing.state_code}`,
+      street: `${listing.street}${listing.postal_code ? `, ${listing.postal_code}` : ''}`,
+      stores: formatVehicles(listing.vehicles),
+      cover: formatTypes(listing.storage_types),
+    };
+  });
 ---
 
-<section class="state-feature">
-  <p class="feature-kicker">Featured in {stateName}</p>
-  <p class="fine">
-    A real listing, rotating every 14 days ({window.start}–{window.end}). {poolCount} {usesPhotoPool ? 'facilities with a street-level photo' : 'facilities'} are in this rotation.
-  </p>
-  <a class="state-feature-card" href={href(`/facilities/${listing.slug}/`)}>
-    {
-      shot ? (
-        <img
-          src={href(`/${shot.files['640']}`)}
-          width={shot.width}
-          height={shot.height}
-          alt={`Street-level photo of ${listing.name}`}
-          decoding="async"
-        />
-      ) : (
-        <span class="state-feature-empty">
-          <Mark size={40} />
-          No photo
-        </span>
-      )
-    }
-    <span>
-      <strong>{listing.name}</strong>
-      <span>{address}</span>
-      <span>{headline ? headline.replace(/^From /, 'Lowest published ') : 'Price not posted'}</span>
-    </span>
-  </a>
-  {
-    shot && (
-      <p class="fine">
-        <a href={shot.source_url} rel="noopener noreferrer" target="_blank">Photo: {shot.creator} / Mapillary, CC BY-SA 4.0</a>
+{
+  cards.length > 0 && (
+    <section class="state-feature" data-feature-rotator>
+      <p class="feature-kicker">Featured in {stateName}</p>
+      <p class="fine" data-feature-note>
+        Rotates every 14 days among {cards.length} {cards.length === 1 ? 'facility' : 'facilities'} with a street-level photo of that lot.
       </p>
-    )
-  }
-</section>
+      {
+        cards.map((card, index) => (
+          <article class="state-feature-card" data-feature-card hidden={index !== 0}>
+            <img
+              src={href(`/${card.shot.files['1024']}`)}
+              width={card.shot.width}
+              height={card.shot.height}
+              alt={`Street-level photo of ${card.listing.name}`}
+              decoding="async"
+            />
+            <div>
+              <h2>
+                <a href={href(`/facilities/${card.listing.slug}/`)}>{card.listing.name}</a>
+              </h2>
+              <p class="card-address">
+                {card.address}
+                <br />
+                {card.street}
+              </p>
+              <p>
+                {card.stores}
+                {card.cover !== 'Not listed' ? ` · ${card.cover}` : ''}
+              </p>
+              <p class="state-feature-price">{card.headline ? card.headline.replace(/^From /, 'Lowest published ') : 'Price not posted'}</p>
+              {
+                card.listing.phone && (
+                  <p>
+                    <a href={telHref(card.listing.phone)}>Call {card.listing.phone}</a>
+                  </p>
+                )
+              }
+              <a class="view-details" href={href(`/facilities/${card.listing.slug}/`)}>View facility</a>
+              <p class="fine">
+                <a href={card.shot.source_url} rel="noopener noreferrer" target="_blank">
+                  Photo: {card.shot.creator} / Mapillary, CC BY-SA 4.0
+                </a>
+              </p>
+            </div>
+          </article>
+        ))
+      }
+      <script>
+        const epoch = Date.UTC(2026, 0, 5);
+        const windowMs = 14 * 24 * 60 * 60 * 1000;
+        document.querySelectorAll<HTMLElement>('[data-feature-rotator]').forEach((root) => {
+          const cards = [...root.querySelectorAll<HTMLElement>('[data-feature-card]')];
+          if (!cards.length) return;
+          const index = Math.floor((Date.now() - epoch) / windowMs);
+          const slot = ((index % cards.length) + cards.length) % cards.length;
+          cards.forEach((card, item) => {
+            card.hidden = item !== slot;
+          });
+          const start = new Date(epoch + index * windowMs);
+          const end = new Date(start.getTime() + windowMs - 24 * 60 * 60 * 1000);
+          const label = (date: Date) =>
+            date.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+          const note = root.querySelector('[data-feature-note]');
+          if (note) {
+            const count = cards.length === 1 ? '1 facility' : `${cards.length} facilities`;
+            note.textContent = `Rotates every 14 days on its own (${label(start)}–${label(end)}). ${count} with a street-level photo of that lot are in this rotation.`;
+          }
+        });
+      </script>
+    </section>
+  )
+}

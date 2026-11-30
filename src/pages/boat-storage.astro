@@ -8,9 +8,7 @@ import { medianOf } from '../lib/guides';
 import { formatMoney, lowestMonthlyAmounts } from '../lib/prices';
 import { breadcrumbNode, faqNode, pageGraph, webPageNode } from '../lib/schema';
 
-const focus = ['Florida', 'Arizona', 'Texas', 'Georgia', 'Nevada', 'North Carolina'];
 const groups = getStates()
-  .filter((state) => focus.includes(state.name))
   .map((state) => {
     const hubs = countiesInState(state.code);
     const listings = [
@@ -25,10 +23,11 @@ const groups = getStates()
       .filter((row) => row.boats > 0);
     const monthly = lowestMonthlyAmounts(listings.map((listing) => listing.price_notes));
     return { state, listings, cities, median: monthly.length ? medianOf(monthly) : null };
-  });
+  })
+  .filter((group) => group.listings.length > 0);
 const allBoats = groups.flatMap((group) => group.listings);
-const title = 'Boat Storage in Six States';
-const description = `${locationCount(allBoats.length)} in Florida, Arizona, Texas, Georgia, Nevada, and North Carolina list boat storage on their own page. A monthly price is shown only when that page printed one.`;
+const title = 'Boat storage by state | RV Storage Prices';
+const description = `${locationCount(allBoats.length)} list boat storage on their own page, across ${groups.length} states. A monthly price is shown only when that page printed one.`;
 const path = '/boat-storage/';
 const crumbs = [
   { label: 'Home', path: '/' },
@@ -67,7 +66,7 @@ const schema = pageGraph([
     <Breadcrumbs items={crumbs} />
     <h1>Boat storage</h1>
     <p class="summary">
-      {locationCount(allBoats.length)} in six states say they store a boat. Open a state for every
+      {locationCount(allBoats.length)} in {groups.length} states say they store a boat. Open a state for every
       listing, or a city for the lots there.
       <a href={href('/guides/boat-storage-costs/')}>How dry stack, a covered lot, and a wet slip differ</a>.
     </p>

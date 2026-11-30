@@ -9,7 +9,6 @@ import Photo from '../../components/Photo.astro';
 import ResultMap from '../../components/ResultMap.astro';
 import { absolute, countiesInState, countyPath, getState, getStates, href, type Listing } from '../../lib/data';
 import { facilityPhoto } from '../../lib/facility-photos';
-import { pickRotatingListing } from '../../lib/featured';
 import { placeDescription } from '../../lib/seo';
 import { getPhoto, statePhoto } from '../../lib/photos';
 import { parsePriceNote } from '../../lib/prices';
@@ -62,7 +61,6 @@ const stateListings = [
   ...hubs.flatMap((county) => county.listings),
 ];
 const photoPool = stateListings.filter((listing) => facilityPhoto(listing.slug));
-const featuredListing = pickRotatingListing(stateListings);
 const stateHasBoat = stateListings.some((listing) => listing.vehicles.includes('boat'));
 const title = stateHasBoat ? `RV & Boat Storage in ${state.name}` : `RV Storage in ${state.name}`;
 const description = placeDescription(state.name, stateListings);
@@ -170,16 +168,7 @@ const schema = pageGraph([
   <div class="wrap">
     <Breadcrumbs items={crumbs} />
     <h1>RV and boat storage in {state.name}</h1>
-    {
-      featuredListing && (
-        <FeaturedFacility
-          listing={featuredListing}
-          stateName={state.name}
-          poolCount={photoPool.length || stateListings.length}
-          usesPhotoPool={photoPool.length > 0}
-        />
-      )
-    }
+    <FeaturedFacility listings={photoPool} stateName={state.name} />
     <p class="summary">
       {total + hubTotal} facilities
       {state.cities.length > 0
