@@ -1,0 +1,174 @@
+# Verified against public facility pages on 2026-11-30. See PUBLISHING.md.
+id: sacramento-ca
+city: Sacramento
+state: California
+state_code: CA
+metro: Sacramento
+summary: >-
+  These facilities publish RV or boat storage in Sacramento. None of the
+  pages printed a monthly vehicle rate.
+sparefoot_slug: Sacramento-CA
+neighbor_path: california/sacramento
+sparefoot_note: null
+photo: sacramento
+listings:
+  - slug: river-city-rv-storage
+    name: River City Indoor RV & Boat Storage
+    street: 8301 Belvedere Ave
+    city: Sacramento
+    state_code: CA
+    postal_code: "95826"
+    lat: null
+    lng: null
+    phone: "(916) 388-9729"
+    website: https://www.rivercityrvstorage.com/contact-us
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    access_hours: "Gate access 24/7. Office 9:30 AM-4:00 PM seven days in summer, and closed Saturdays in winter."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor RV and boat storage at 8301 Belvedere Ave, Suite 100. The page
+      says the gate is secured and open 24/7. No rate is printed. No reusable
+      photo of this lot was found.
+    sources:
+      - url: https://www.rivercityrvstorage.com/contact-us
+        title: River City contact
+    last_verified: "2026-11-30"
+
+  - slug: valet-storage-sacramento
+    name: Valet Storage
+    street: 1100 Richards Boulevard
+    city: Sacramento
+    state_code: CA
+    postal_code: "95811"
+    lat: null
+    lng: null
+    phone: "(916) 498-9787"
+    website: https://valetstorage.net/
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: false
+    access_hours: "8:00 AM-4:30 PM every day."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor storage for boats, RVs, and trailers. The page says boat spaces
+      have electrical access and security is monitored 24/7. Posted hours are
+      8:00 AM to 4:30 PM every day. No rate is printed. No reusable photo of
+      this lot was found.
+    sources:
+      - url: https://valetstorage.net/
+        title: Official website
+    last_verified: "2026-11-30"
+
+  - slug: discovery-indoor-storage-sacramento
+    name: Discovery Indoor Boat and RV Storage
+    street: 141 Commerce Circle
+    city: Sacramento
+    state_code: CA
+    postal_code: "95815"
+    lat: null
+    lng: null
+    phone: "(916) 246-9100"
+    website: https://www.discoveryindoorstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: false
+    access_hours: "Open Monday, Tuesday, Thursday, Friday, and Sunday. Closed Wednesday and Saturday."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor storage for boats, trailers, fifth wheels, and RVs. The page says
+      the building has closed-circuit cameras, a burglar alarm, and fire
+      sprinklers. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.discoveryindoorstorage.com/
+        title: Official website
+    last_verified: "2026-11-30"
+
+  - slug: twenty-fourth-street-storage-sacramento
+    name: 24th Street Storage
+    street: 5031 24th Street
+    city: Sacramento
+    state_code: CA
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(916) 395-0784"
+    website: https://24thstreetstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    access_hours: "Office Monday, Tuesday, Thursday, and Friday 10:00 AM-3:00 PM. Closed Wednesday, Saturday, and Sunday."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor and outdoor storage for motorhomes, RVs, and boats at 5031 24th
+      Street. The page says surveillance runs 24 hours and security staff live
+      on the premises. It does not print a ZIP or a rate. No reusable photo of
+      this lot was found.
+    sources:
+      - url: https://24thstreetstorage.com/
+        title: Official website
+    last_verified: "2026-11-30"
+
+  - slug: aaa-secure-rv-boat-storage
+    name: AAA Secure RV & Boat Storage
+    street: 6145 Stockton Boulevard
+    city: Sacramento
+    state_code: CA
+    postal_code: "95824"
+    lat: null
+    lng: null
+    phone: "(916) 306-7335"
+    website: https://www.aaasecurervstorage.com/locations/sacramento-ca-95824/view-unit/10/20
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The location page lists boat parking and RV parking among the facility
+      amenities. It does not print a rate or say whether the parking is
+      covered. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.aaasecurervstorage.com/locations/sacramento-ca-95824/view-unit/10/20
+        title: AAA Secure RV and Boat Storage
+    last_verified: "2026-11-30"

@@ -358,7 +358,7 @@ function checkGoogleRatings() {
       if (entry.isDirectory()) walk(full);
       else if (entry.name.endsWith('.yaml')) {
         const text = fs.readFileSync(full, 'utf8');
-        for (const match of text.matchAll(/^  - slug: ([a-z0-9-]+)$/gm)) listingSlugs.add(match[1]);
+        for (const match of text.matchAll(/^[ ]*- slug: ([a-z0-9-]+)$/gm)) listingSlugs.add(match[1]);
       }
     }
   };

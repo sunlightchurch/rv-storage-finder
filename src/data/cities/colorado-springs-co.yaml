@@ -1,0 +1,174 @@
+# Verified against public facility pages on 2026-11-30. See PUBLISHING.md.
+id: colorado-springs-co
+city: Colorado Springs
+state: Colorado
+state_code: CO
+metro: Colorado Springs
+summary: >-
+  These facilities publish RV or boat storage in Colorado Springs. None of
+  the pages printed a regular monthly rate.
+sparefoot_slug: Colorado-Springs-CO
+neighbor_path: colorado/colorado-springs
+sparefoot_note: null
+photo: colorado-springs
+listings:
+  - slug: red-rocks-boat-rv-colorado-springs
+    name: Red Rocks Boat & RV Storage
+    street: 2757 Robinson St
+    city: Colorado Springs
+    state_code: CO
+    postal_code: "80904"
+    lat: null
+    lng: null
+    phone: "(719) 789-1000"
+    website: https://redrocksboatandrv.com/colorado-springs-rv-boat-storage/
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Gated outdoor storage for boats, RVs, and trailers, with a personal pin
+      code, 24-hour video surveillance, and open and covered options. Listed
+      space sizes run from 12 by 15 to 13 by 50. No rate is printed. No
+      reusable photo of this lot was found.
+    sources:
+      - url: https://redrocksboatandrv.com/colorado-springs-rv-boat-storage/
+        title: Colorado Springs location page
+    last_verified: "2026-11-30"
+
+  - slug: dalby-drive-boat-rv-storage
+    name: Dalby Drive Boat & RV Storage
+    street: 6850 Dalby Drive
+    city: Colorado Springs
+    state_code: CO
+    postal_code: "80923"
+    lat: null
+    lng: null
+    phone: "(719) 357-6850"
+    website: https://dalbydrive.com/
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    access_hours: "Office closed Sunday and Monday. Tuesday-Friday 9:00 AM-2:00 PM. Saturday 9:00 AM-4:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The page welcomes customers to Dalby Drive Boat and RV Storage at 6850
+      Dalby Drive and says the business has been there since 1973. It does not
+      describe cover, a gate, or a rate. No reusable photo of this lot was found.
+    sources:
+      - url: https://dalbydrive.com/
+        title: Official website
+    last_verified: "2026-11-30"
+
+  - slug: colorado-springs-storage-resort-point
+    name: Colorado Springs Storage
+    street: 53 Resort Point
+    city: Colorado Springs
+    state_code: CO
+    postal_code: "80905"
+    lat: null
+    lng: null
+    phone: "(719) 291-2562"
+    website: https://www.coloradospringsstoragellc.com/
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor RV and boat storage. The page says access is 24 hours and the
+      lot has digital video surveillance. Office hours are Monday-Friday 9:00
+      AM-5:00 PM, Saturday 10:00 AM-5:00 PM, and Sunday closed. No rate is
+      printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.coloradospringsstoragellc.com/
+        title: Official website
+    last_verified: "2026-11-30"
+
+  - slug: fillmore-covered-rv-storage
+    name: Fillmore Covered RV Storage
+    street: 625 Nichols Blvd
+    city: Colorado Springs
+    state_code: CO
+    postal_code: "80907"
+    lat: null
+    lng: null
+    phone: "(719) 330-2245"
+    website: https://www.fillmorecoveredrvstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: true
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered spaces for RVs and boats. Each covered space has an electrical
+      outlet, access is 24/7, and the page says there is a free RV dump. The
+      street is printed in the page's map link as 625 Nichols Blvd, Colorado
+      Springs, CO 80907. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.fillmorecoveredrvstorage.com/
+        title: Official website
+    last_verified: "2026-11-30"
+
+  - slug: pikes-peak-storage-colorado-springs
+    name: Pikes Peak Storage
+    street: 301 South 18th St
+    city: Colorado Springs
+    state_code: CO
+    postal_code: "80904"
+    lat: null
+    lng: null
+    phone: "(719) 632-1007"
+    website: https://pikespeakstorage.com/
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Office Monday-Friday 9:00 AM-3:00 PM. Gate access is described as 24 hours."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Storage for RVs, trailers, and boats at 301 South 18th St. The page says
+      the lot has video monitoring and 24-hour gated access, and that the
+      business has operated since 1950. No rate is printed. No reusable photo
+      of this lot was found.
+    sources:
+      - url: https://pikespeakstorage.com/
+        title: Official website
+    last_verified: "2026-11-30"

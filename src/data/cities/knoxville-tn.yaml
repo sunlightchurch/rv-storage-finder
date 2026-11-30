@@ -1,0 +1,109 @@
+# Verified against public facility pages on 2026-11-30. See PUBLISHING.md.
+# Knoxville Boat & RV Storage is in Heiskell. The card keeps that city.
+id: knoxville-tn
+city: Knoxville
+state: Tennessee
+state_code: TN
+metro: Knoxville
+summary: >-
+  These facilities publish RV or boat storage in Knoxville or Heiskell. None
+  of the pages printed a monthly rate.
+sparefoot_slug: Knoxville-TN
+neighbor_path: tennessee/knoxville
+sparefoot_note: null
+photo: knoxville
+listings:
+  - slug: knoxville-boat-rv-storage-heiskell
+    name: Knoxville Boat & RV Storage
+    street: 1715 E. Raccoon Valley Drive
+    city: Heiskell
+    state_code: TN
+    postal_code: "37754"
+    lat: null
+    lng: null
+    phone: "(865) 867-2127"
+    website: https://www.knoxvilleboatandrvstorage.com/contact
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor boat and RV storage in Heiskell, at I-75 exit 117. The contact
+      page says access is 24/7. No rate is printed. No reusable photo of this
+      lot was found.
+    sources:
+      - url: https://www.knoxvilleboatandrvstorage.com/contact
+        title: Knoxville Boat and RV Storage contact
+    last_verified: "2026-11-30"
+
+  - slug: ace-storage-dresser-rd
+    name: Ace Storage
+    street: 2876 Dresser Rd
+    city: Knoxville
+    state_code: TN
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(865) 577-1301"
+    website: https://www.acestorageknox.com/
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Dresser Road location says boat and RV slips are available, each
+      tenant gets a gate code, and the facilities have 24-hour cameras. The
+      page does not print a ZIP or a rate. A second Ace address on John Sevier
+      Highway is described as self-storage and is not listed here. No reusable
+      photo of this lot was found.
+    sources:
+      - url: https://www.acestorageknox.com/
+        title: Ace Storage Knoxville
+    last_verified: "2026-11-30"
+
+  - slug: mancave-storage-knoxville
+    name: Man Cave Storage
+    street: 3908 Fountain Valley Dr
+    city: Knoxville
+    state_code: TN
+    postal_code: "37918"
+    lat: null
+    lng: null
+    phone: "(865) 766-5367"
+    website: https://mancavestorage.com/
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor, covered, and outdoor spaces for RVs and boats. The page says
+      pickup and drop-off are 24/7 and that household items are not stored. No
+      rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://mancavestorage.com/
+        title: Official website
+    last_verified: "2026-11-30"

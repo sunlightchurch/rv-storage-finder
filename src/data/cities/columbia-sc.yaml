@@ -1,0 +1,113 @@
+# Verified against public facility pages on 2026-11-30. See PUBLISHING.md.
+# Sabal Storage is in West Columbia. The card keeps that city.
+id: columbia-sc
+city: Columbia
+state: South Carolina
+state_code: SC
+metro: Columbia
+summary: >-
+  These facilities publish RV or boat storage in Columbia or West Columbia.
+  Boat Biz prints a per-foot rate. The other pages do not print a vehicle rate.
+sparefoot_slug: Columbia-SC
+neighbor_path: south-carolina/columbia
+sparefoot_note: null
+photo: columbia-sc
+listings:
+  - slug: devon-self-storage-two-notch
+    name: Devon Self Storage
+    street: 2648 Two Notch Road
+    city: Columbia
+    state_code: SC
+    postal_code: "29204"
+    lat: null
+    lng: null
+    phone: "(803) 252-0449"
+    website: https://www.devonselfstorage.com/storage-locations/sc/columbia/2648-two-notch-road
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Gate Mon-Sun 6:00 AM-10:00 PM. Office Mon-Fri 9:30 AM-6:00 PM, Sat 9:00 AM-5:00 PM, Sunday closed."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Two Notch Road page lists RV storage, boat storage, trailer storage,
+      and outdoor vehicle parking. It says the property is fenced and the gate
+      is electronic. No vehicle rate is printed. No reusable photo of this lot
+      was found.
+    sources:
+      - url: https://www.devonselfstorage.com/storage-locations/sc/columbia/2648-two-notch-road
+        title: Devon Self Storage Columbia
+    last_verified: "2026-11-30"
+
+  - slug: boat-biz-lake-murray
+    name: Boat Biz of Lake Murray
+    street: 1652 Lake Murray Blvd
+    city: Columbia
+    state_code: SC
+    postal_code: "29212"
+    lat: null
+    lng: null
+    phone: "(803) 201-9339"
+    website: https://www.theboatbiz.com/
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: false
+    access_hours: "Monday-Friday 9:00 AM-5:00 PM. Saturday and Sunday closed."
+    price_notes: The page says the base storage rate is $3.00 per foot per month.
+    waitlist: null
+    notes: >-
+      Boat and RV storage near Lake Murray Dam. The page says the yard is
+      fenced and eight cameras run 24/7. Boats can be stored on a trailer or
+      on stands. A second phone, (803) 732-7424, is also printed. No reusable
+      photo of this lot was found.
+    sources:
+      - url: https://www.theboatbiz.com/
+        title: Boat Biz of Lake Murray
+    last_verified: "2026-11-30"
+
+  - slug: sabal-storage-west-columbia
+    name: Sabal Storage
+    street: 2598 Fish Hatchery Road
+    city: West Columbia
+    state_code: SC
+    postal_code: "29172"
+    lat: null
+    lng: null
+    phone: "(803) 755-0599"
+    website: https://www.sabalstorage.com/2598-fish-hatchery-rd-west-columbia-sc-29172
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor RV and boat storage in West Columbia. The page says gate access
+      is 24 hours, the gate uses a code, and the lot has security cameras. Unit
+      prices load in a widget and are not printed. No reusable photo of this
+      lot was found.
+    sources:
+      - url: https://www.sabalstorage.com/2598-fish-hatchery-rd-west-columbia-sc-29172
+        title: Sabal Storage West Columbia
+    last_verified: "2026-11-30"
