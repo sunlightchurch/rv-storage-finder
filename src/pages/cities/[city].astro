@@ -1,4 +1,5 @@
 ---
+import FaqList from '../../components/FaqList.astro';
 import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import CityStats from '../../components/CityStats.astro';
@@ -16,6 +17,7 @@ import { fitPagesForCity } from '../../lib/fit';
 import { termLabel } from '../../lib/terms';
 import { ratingFields } from '../../lib/ratings';
 import { normalizeZip, zipCentroids } from '../../lib/zips';
+import { facilityPhoto } from '../../lib/facility-photos';
 import { getPhoto } from '../../lib/photos';
 import { breadcrumbNode, faqNode, itemListNode, pageGraph, webPageNode } from '../../lib/schema';
 
@@ -116,6 +118,15 @@ const compareListings = city.listings.map((listing) => ({
   phone: listing.phone,
   website: listing.website,
   checked: formatDate(listing.last_verified),
+  photo: (() => {
+    const shot = facilityPhoto(listing.slug);
+    if (!shot) return null;
+    return {
+      src: href(`/${shot.files['640']}`),
+      credit: `${shot.creator} / Mapillary, CC BY-SA 4.0`,
+      source: shot.source_url,
+    };
+  })(),
 }));
 const compareJson = JSON.stringify(compareListings).replaceAll('<', '\\u003c');
 const orderedListings = [...city.listings].sort((a, b) => Number(b.featured) - Number(a.featured));
@@ -261,14 +272,7 @@ const snowbirdGuide =
     }
     <section class="faq">
       <h2>Questions about {city.city}, {city.state_code}</h2>
-      {
-        faqs.map((faq) => (
-          <>
-            <h3>{faq.q}</h3>
-            <p>{faq.a}</p>
-          </>
-        ))
-      }
+      <FaqList items={faqs} />
     </section>
     <FindMore city={city} />
     <h2>Guides for this city</h2>
@@ -529,6 +533,7 @@ const snowbirdGuide =
       phone: string | null;
       website: string | null;
       checked: string;
+      photo: { src: string; credit: string; source: string } | null;
     };
 
     const compareRows: { label: string; key: keyof CompareListing }[] = [
@@ -624,10 +629,28 @@ const snowbirdGuide =
         for (const listing of items) {
           const th = document.createElement('th');
           th.scope = 'col';
+          if (listing.photo) {
+            const img = document.createElement('img');
+            img.className = 'compare-photo';
+            img.src = listing.photo.src;
+            img.alt = `Street-level photo of ${listing.name}`;
+            img.width = 160;
+            img.height = 107;
+            th.append(img);
+          }
           const link = document.createElement('a');
           link.href = `#${listing.slug}`;
           link.textContent = listing.name;
           th.append(link);
+          if (listing.photo) {
+            const credit = document.createElement('a');
+            credit.className = 'compare-credit';
+            credit.href = listing.photo.source;
+            credit.target = '_blank';
+            credit.rel = 'noopener noreferrer';
+            credit.textContent = listing.photo.credit;
+            th.append(credit);
+          }
           headRow.append(th);
         }
         head.append(headRow);
