@@ -3,6 +3,7 @@ import ListingCard from './ListingCard.astro';
 import ResultMap from './ResultMap.astro';
 import type { Listing } from '../lib/data';
 import { parsePriceNote } from '../lib/prices';
+import { ratingFields } from '../lib/ratings';
 import { normalizeZip, zipCentroids } from '../lib/zips';
 
 interface Props {
@@ -31,6 +32,7 @@ const mapPoints = listings.flatMap((listing) => {
     lng,
     price: monthly.length ? Math.min(...monthly) : null,
     approx,
+    ...ratingFields(listing.slug),
   }];
 });
 const mapJson = JSON.stringify(mapPoints).replaceAll('<', '\\u003c');

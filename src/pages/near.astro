@@ -115,6 +115,11 @@ const dataJson = JSON.stringify(searchData).replaceAll('<', '\\u003c');
       rv?: boolean;
       trailer?: boolean;
       car?: boolean;
+      phone?: string | null;
+      street?: string | null;
+      postal?: string | null;
+      rating?: number | null;
+      reviewCount?: number | null;
       photo?: {
         creator: string;
         source_url: string;
@@ -124,7 +129,7 @@ const dataJson = JSON.stringify(searchData).replaceAll('<', '\\u003c');
       } | null;
     }, miles: number | null) {
       const li = document.createElement('li');
-      li.className = 'near-card';
+      li.className = 'listing';
       li.id = item.slug;
       li.dataset.mapPoint = '';
       li.dataset.name = item.name;
@@ -133,6 +138,8 @@ const dataJson = JSON.stringify(searchData).replaceAll('<', '\\u003c');
       if (item.lng != null) li.dataset.lng = String(item.lng);
       if (item.approx) li.dataset.approx = item.approx;
       if (item.monthly != null) li.dataset.monthly = String(item.monthly);
+      if (item.rating != null) li.dataset.rating = String(item.rating);
+      if (item.reviewCount != null) li.dataset.reviews = String(item.reviewCount);
       li.dataset.covered = String(Boolean(item.covered));
       li.dataset.enclosed = String(Boolean(item.enclosed));
       li.dataset.open = String(Boolean(item.open));
@@ -141,48 +148,86 @@ const dataJson = JSON.stringify(searchData).replaceAll('<', '\\u003c');
       li.dataset.trailer = String(Boolean(item.trailer));
       li.dataset.car = String(Boolean(item.car));
       const media = document.createElement(item.photo ? 'figure' : 'div');
-      media.className = item.photo ? 'facility-thumb' : 'no-photo';
+      media.className = item.photo ? 'card-shot' : 'card-shot';
       if (!item.photo) {
-        media.setAttribute('aria-hidden', 'true');
-        media.innerHTML = '<span>No photo</span>';
+        const empty = document.createElement('div');
+        empty.className = 'card-empty';
+        empty.setAttribute('aria-hidden', 'true');
+        empty.textContent = 'No photo';
+        media.append(empty);
       } else {
         const image = document.createElement('img');
         image.src = pageHref(item.photo.files['640']);
         image.srcset = `${pageHref(item.photo.files['640'])} 640w, ${pageHref(item.photo.files['1024'])} 1024w`;
-        image.sizes = '76px';
+        image.sizes = '(min-width: 1000px) 380px, 100vw';
         image.width = item.photo.width;
         image.height = item.photo.height;
         image.alt = `Street-level photo of ${item.name}`;
         image.loading = 'lazy';
         image.decoding = 'async';
-        media.append(image);
-      }
-      const body = document.createElement('div');
-      const link = document.createElement('a');
-      const home = item.path || `cities/${item.cityId}/`;
-      link.className = 'near-name';
-      link.href = pageHref(`${home}#${item.slug}`);
-      link.textContent = item.name;
-      const price = document.createElement('p');
-      price.className = 'card-price';
-      price.textContent = item.monthly != null ? `From ${money(item.monthly)}/mo` : 'Price not posted';
-      const note = document.createElement('p');
-      note.className = 'fine';
-      note.textContent = miles != null ? `${item.place} · ${formatMiles(miles)}` : item.place;
-      const claim = document.createElement('a');
-      claim.href = `${pageHref('claim/')}?facility=${encodeURIComponent(item.name)}`;
-      claim.textContent = 'Claim this listing';
-      body.append(link, price, note);
-      if (item.photo) {
         const credit = document.createElement('a');
-        credit.className = 'fine';
+        credit.className = 'shot-credit';
         credit.href = item.photo.source_url;
         credit.target = '_blank';
         credit.rel = 'noopener noreferrer';
         credit.textContent = `Photo: ${item.photo.creator} / Mapillary, CC BY-SA 4.0`;
-        body.append(credit);
+        media.append(image, credit);
       }
-      body.append(claim);
+      const body = document.createElement('div');
+      body.className = 'card-face';
+      if (miles != null) {
+        const distance = document.createElement('p');
+        distance.className = 'distance-note';
+        distance.textContent = `${formatMiles(miles)} miles away`;
+        body.append(distance);
+      }
+      const name = document.createElement('h3');
+      name.textContent = item.name;
+      const address = document.createElement('p');
+      address.className = 'card-address';
+      const street = item.street ? `${item.street}, ` : '';
+      const postal = item.postal ? ` ${item.postal}` : '';
+      address.textContent = `${street}${item.place}${postal}`;
+      const price = document.createElement('p');
+      price.className = item.monthly != null ? 'starting-price' : 'starting-price is-missing';
+      if (item.monthly != null) {
+        const label = document.createElement('span');
+        label.textContent = 'Lowest published';
+        const amount = document.createElement('strong');
+        amount.textContent = `${money(item.monthly)}/mo`;
+        price.append(label, amount);
+      } else {
+        price.textContent = 'Price not posted';
+      }
+      if (item.rating != null && item.reviewCount != null) {
+        const stars = document.createElement('p');
+        stars.className = 'rating-line';
+        stars.textContent = `★ ${Number(item.rating).toFixed(1)} (${Number(item.reviewCount).toLocaleString('en-US')} Google reviews)`;
+        body.append(name, stars, address, price);
+      } else {
+        body.append(name, address, price);
+      }
+      const actions = document.createElement('div');
+      actions.className = 'card-actions';
+      const details = document.createElement('a');
+      details.className = 'view-details';
+      details.href = pageHref(`facilities/${item.slug}/`);
+      details.textContent = 'View details';
+      actions.append(details);
+      if (item.phone) {
+        const call = document.createElement('a');
+        call.className = 'call-link';
+        const digits = item.phone.replace(/[^\d+]/g, '');
+        call.href = `tel:${digits}`;
+        call.textContent = `Call ${item.phone}`;
+        actions.append(call);
+      }
+      const claim = document.createElement('a');
+      claim.className = 'fine';
+      claim.href = `${pageHref('claim/')}?facility=${encodeURIComponent(item.name)}`;
+      claim.textContent = 'Claim this listing';
+      actions.append(claim);
+      body.append(actions);
       li.append(media, body);
       return li;
     }

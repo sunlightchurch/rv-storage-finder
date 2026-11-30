@@ -38,6 +38,8 @@ const { compact = false } = Astro.props;
     lng: number;
     price: number | null;
     approx: 'exact' | 'zip';
+    rating?: number | null;
+    reviewCount?: number | null;
   };
 
   function pointsFromJson(layout: HTMLElement): MapPoint[] | null {
@@ -65,6 +67,8 @@ const { compact = false } = Astro.props;
           lng,
           price: card.dataset.monthly ? Number(card.dataset.monthly) : null,
           approx: card.dataset.approx === 'zip' ? 'zip' : 'exact',
+          rating: card.dataset.rating ? Number(card.dataset.rating) : null,
+          reviewCount: card.dataset.reviews ? Number(card.dataset.reviews) : null,
         }];
       });
   }

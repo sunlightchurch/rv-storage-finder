@@ -1,9 +1,11 @@
 ---
 import { href, type Listing } from '../lib/data';
 import Mark from './Mark.astro';
+import RatingLine from './RatingLine.astro';
 import { telHref } from '../lib/format';
 import { facilityPhoto } from '../lib/facility-photos';
-import { coverLabel, priceAmount, priceLines, type CoverKind } from '../lib/prices';
+import { priceHeadline, priceLineText, priceLines } from '../lib/prices';
+import { ratingFields } from '../lib/ratings';
 import { vehicleFlags } from '../lib/vehicles.mjs';
 
 interface Props {
@@ -16,22 +18,9 @@ const monthlyAmounts = lines.filter((line) => line.unit === 'mo').map((line) => 
 const monthlyMin = monthlyAmounts.length ? Math.min(...monthlyAmounts) : null;
 const flags = vehicleFlags(listing);
 const shot = facilityPhoto(listing.slug);
-const groups = (['open', 'covered', 'enclosed', null] as const)
-  .map((cover) => ({
-    cover,
-    lines: lines.filter((line) => line.cover === cover),
-  }))
-  .filter((group) => group.lines.length);
-const faceRows = groups
-  .flatMap((group) =>
-    group.lines
-      .filter((line) => line.unit === 'mo')
-      .map((line) => ({
-        label: group.cover ? `${coverLabel[group.cover as CoverKind]} parking` : 'Monthly',
-        amount: priceAmount(line),
-      })),
-  )
-  .slice(0, 2);
+const headline = priceHeadline(lines);
+const priceLabel = headline ? headline.replace(/^From /, '') : lines[0] ? priceLineText(lines[0], true) : null;
+const rating = ratingFields(listing.slug);
 const addressLine = `${listing.street}, ${listing.city}, ${listing.state_code}${listing.postal_code ? ` ${listing.postal_code}` : ''}`;
 const icons = [
   listing.vehicles.includes('rv') ? 'RV' : null,
@@ -61,6 +50,8 @@ const icons = [
   data-car={String(flags.car)}
   data-priced={String(Boolean(listing.price_notes))}
   data-monthly={monthlyMin ?? undefined}
+  data-rating={rating.rating}
+  data-reviews={rating.reviewCount}
   data-zip={listing.postal_code ? String(listing.postal_code).replace(/\D/g, '').slice(0, 5) : undefined}
   data-lat={listing.lat ?? undefined}
   data-lng={listing.lng ?? undefined}
@@ -100,19 +91,16 @@ const icons = [
       {listing.name}
       {listing.featured && <span class="badge">Featured</span>}
     </h3>
+    <RatingLine slug={listing.slug} />
     <p class="card-address">{addressLine}</p>
     {
-      faceRows.length ? (
-        <ul class="price-rows">
-          {faceRows.map((row) => (
-            <li>
-              <span>{row.label}</span>
-              <strong>{row.amount}</strong>
-            </li>
-          ))}
-        </ul>
+      priceLabel ? (
+        <p class="starting-price">
+          <span>{headline ? 'Lowest published' : 'Published rate'}</span>
+          <strong>{priceLabel}</strong>
+        </p>
       ) : (
-        <p class="price-rows price-missing">Price not posted</p>
+        <p class="starting-price is-missing">Price not posted</p>
       )
     }
     <ul class="icon-row" aria-label="Published features">

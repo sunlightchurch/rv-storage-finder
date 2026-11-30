@@ -348,9 +348,47 @@ function checkFacilityPhotos() {
   }
 }
 
+function checkGoogleRatings() {
+  const ratingsPath = path.join(root, 'src/data/google-ratings.json');
+  const ratings = JSON.parse(fs.readFileSync(ratingsPath, 'utf8'));
+  const listingSlugs = new Set();
+  const walk = (dir) => {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) walk(full);
+      else if (entry.name.endsWith('.yaml')) {
+        const text = fs.readFileSync(full, 'utf8');
+        for (const match of text.matchAll(/^  - slug: ([a-z0-9-]+)$/gm)) listingSlugs.add(match[1]);
+      }
+    }
+  };
+  walk(path.join(root, 'src/data'));
+  for (const [slug, row] of Object.entries(ratings)) {
+    if (!listingSlugs.has(slug)) fail(`${slug} has a Google rating but no listing.`);
+    if (typeof row.rating !== 'number' || row.rating < 1 || row.rating > 5) fail(`${slug} rating must be from 1 to 5.`);
+    if (!Number.isInteger(row.review_count) || row.review_count < 1) fail(`${slug} review count must be a positive integer.`);
+    if (typeof row.source_url !== 'string' || !row.source_url.startsWith('https://')) fail(`${slug} rating needs an https source.`);
+    if (typeof row.checked !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(row.checked)) fail(`${slug} rating needs a checked date.`);
+  }
+  const phoenix = fs.readFileSync(path.join(dist, 'cities/phoenix-az/index.html'), 'utf8');
+  const facility = fs.readFileSync(path.join(dist, 'facilities/advantage-boat-and-rv-surprise/index.html'), 'utf8');
+  if (!facility.includes('Storage units')) fail('Facility page is missing the unit list.');
+  if (!facility.includes('Features')) fail('Facility page is missing the amenity list.');
+  if (Object.keys(ratings).length === 0) {
+    if (phoenix.includes('Google rating') || phoenix.includes('Google reviews')) {
+      fail('Phoenix shows a Google rating, but no verified ratings are on file.');
+    }
+    if (facility.includes('Google rating') || facility.includes('Google reviews')) {
+      fail('A facility page shows a Google rating, but no verified ratings are on file.');
+    }
+  }
+  console.log(`Verified Google ratings on file: ${Object.keys(ratings).length}. Listings: ${listingSlugs.size}.`);
+}
+
 checkFacilityPhotos();
 checkPlacePhotos();
 checkMissingPricesCsv();
+checkGoogleRatings();
 
 if (failures.length) {
   console.error(`Verification failed (${failures.length}):`);
