@@ -327,7 +327,7 @@ function checkFacilityPhotos() {
         if (ids.has(photo.mapillary_image_id)) fail(`Mapillary image ${photo.mapillary_image_id} is reused.`);
         ids.add(photo.mapillary_image_id);
         if (!photo.creator || !photo.source_url?.includes('pKey=')) fail(`${slug} is missing a Mapillary credit.`);
-      } else if (kind === 'website' || kind === 'social' || kind === 'google') {
+      } else if (kind === 'website' || kind === 'social' || kind === 'google' || kind === 'satellite') {
         if (!photo.source_url?.startsWith('https://')) fail(`${slug} needs an https photo source.`);
       } else {
         fail(`${slug} has an unknown photo source.`);

@@ -5,7 +5,7 @@ export interface FacilityPhoto {
   creator: string;
   captured_at: string;
   source_url: string;
-  source_kind?: 'mapillary' | 'website' | 'social' | 'google';
+  source_kind?: 'mapillary' | 'website' | 'social' | 'google' | 'satellite';
   mapillary_image_id?: string;
   license: string;
   width: number;
@@ -20,6 +20,7 @@ export function facilityCredit(photo: FacilityPhoto, facilityName: string): stri
   if (photo.source_kind === 'website') return `Photo: ${facilityName} website`;
   if (photo.source_kind === 'social') return `Photo: ${facilityName} social page`;
   if (photo.source_kind === 'google') return `Photo: Google imagery of ${facilityName}`;
+  if (photo.source_kind === 'satellite') return 'Satellite imagery: Esri, Maxar, Earthstar Geographics';
   return `Photo: ${photo.creator} / Mapillary, CC BY-SA 4.0`;
 }
 

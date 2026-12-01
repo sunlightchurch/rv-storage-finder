@@ -70,7 +70,7 @@ const icons = [
           sizes="(min-width: 1000px) 320px, 100vw"
           width={shot.width}
           height={shot.height}
-          alt={`Street-level photo of ${listing.name}`}
+          alt={shot.source_kind === 'satellite' ? `Satellite view of ${listing.name}` : `Photo of ${listing.name}`}
           loading="lazy"
           decoding="async"
         />

@@ -24,11 +24,12 @@ const ratio = first ? Math.min(2.1, Math.max(1.25, first.width / first.height)) 
               sizes="(min-width: 900px) 760px, 100vw"
               width={photo.width}
               height={photo.height}
-              alt={`${name}, photo ${index + 1} of ${photos.length}`}
+              alt={photo.source_kind === 'satellite' ? `Satellite view of ${name}` : `${name}, photo ${index + 1} of ${photos.length}`}
               loading={index === 0 ? 'eager' : 'lazy'}
               decoding="async"
             />
             <figcaption>
+              {photo.source_kind === 'satellite' && <span>Satellite view. </span>}
               <a href={photo.source_url} rel="nofollow noopener" target="_blank">
                 {facilityCredit(photo, name)}
                 <span class="sr-only"> (opens in a new tab)</span>
