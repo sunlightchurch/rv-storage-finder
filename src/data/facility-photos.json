@@ -142,19 +142,86 @@
       "1024": "facility-photos/peoples-choice-storage-high-springs-main-1024.webp"
     }
   },
-  "recnation-rv-boat-storage-fort-worth-377": {
-    "creator": "gruzovik",
-    "captured_at": "2023-04-18",
-    "source_url": "https://www.mapillary.com/app/?pKey=491465026441812",
-    "mapillary_image_id": "491465026441812",
-    "license": "CC BY-SA 4.0",
-    "width": 1024,
-    "height": 576,
-    "files": {
-      "640": "facility-photos/recnation-rv-boat-storage-fort-worth-377-640.webp",
-      "1024": "facility-photos/recnation-rv-boat-storage-fort-worth-377-1024.webp"
+  "recnation-rv-boat-storage-fort-worth-377": [
+    {
+      "creator": "RecNation RV & Boat Storage (Highway 377)",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.recnationstorage.com/storage-facility/tx/fort-worth/16161-highway-377/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/recnation-rv-boat-storage-fort-worth-377-1-640.webp",
+        "1024": "facility-photos/recnation-rv-boat-storage-fort-worth-377-1-800.webp"
+      }
+    },
+    {
+      "creator": "RecNation RV & Boat Storage (Highway 377)",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.recnationstorage.com/storage-facility/tx/fort-worth/16161-highway-377/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 480,
+      "height": 360,
+      "files": {
+        "640": "facility-photos/recnation-rv-boat-storage-fort-worth-377-2-640.webp",
+        "1024": "facility-photos/recnation-rv-boat-storage-fort-worth-377-2-800.webp"
+      }
+    },
+    {
+      "creator": "RecNation RV & Boat Storage (Highway 377)",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.recnationstorage.com/storage-facility/tx/fort-worth/16161-highway-377/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/recnation-rv-boat-storage-fort-worth-377-3-640.webp",
+        "1024": "facility-photos/recnation-rv-boat-storage-fort-worth-377-3-800.webp"
+      }
+    },
+    {
+      "creator": "RecNation RV & Boat Storage (Highway 377)",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.recnationstorage.com/storage-facility/tx/fort-worth/16161-highway-377/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/recnation-rv-boat-storage-fort-worth-377-4-640.webp",
+        "1024": "facility-photos/recnation-rv-boat-storage-fort-worth-377-4-800.webp"
+      }
+    },
+    {
+      "creator": "RecNation RV & Boat Storage (Highway 377)",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.recnationstorage.com/storage-facility/tx/fort-worth/16161-highway-377/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/recnation-rv-boat-storage-fort-worth-377-5-640.webp",
+        "1024": "facility-photos/recnation-rv-boat-storage-fort-worth-377-5-800.webp"
+      }
+    },
+    {
+      "creator": "gruzovik",
+      "captured_at": "2023-04-18",
+      "source_url": "https://www.mapillary.com/app/?pKey=491465026441812",
+      "mapillary_image_id": "491465026441812",
+      "license": "CC BY-SA 4.0",
+      "width": 1024,
+      "height": 576,
+      "files": {
+        "640": "facility-photos/recnation-rv-boat-storage-fort-worth-377-640.webp",
+        "1024": "facility-photos/recnation-rv-boat-storage-fort-worth-377-1024.webp"
+      }
     }
-  },
+  ],
   "safari-rv-and-storage": {
     "creator": "stuart_lioce",
     "captured_at": "2020-06-30",
@@ -31426,6 +31493,32 @@
   ],
   "aaa-self-storage-west-el-paso": [
     {
+      "creator": "AAA Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://aaaselfstorageelpaso.com/storage-units/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 468,
+      "height": 351,
+      "files": {
+        "640": "facility-photos/aaa-self-storage-west-el-paso-1-640.webp",
+        "1024": "facility-photos/aaa-self-storage-west-el-paso-1-800.webp"
+      }
+    },
+    {
+      "creator": "AAA Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://aaaselfstorageelpaso.com/storage-units/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 317,
+      "files": {
+        "640": "facility-photos/aaa-self-storage-west-el-paso-2-640.webp",
+        "1024": "facility-photos/aaa-self-storage-west-el-paso-2-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -36074,6 +36167,45 @@
   ],
   "family-rv-storage-midland": [
     {
+      "creator": "Family RV & Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://familyrvstorage.storageunitsoftware.com/pages/about",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 640,
+      "height": 400,
+      "files": {
+        "640": "facility-photos/family-rv-storage-midland-1-640.webp",
+        "1024": "facility-photos/family-rv-storage-midland-1-800.webp"
+      }
+    },
+    {
+      "creator": "Family RV & Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://familyrvstorage.storageunitsoftware.com/pages/about",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 640,
+      "height": 458,
+      "files": {
+        "640": "facility-photos/family-rv-storage-midland-2-640.webp",
+        "1024": "facility-photos/family-rv-storage-midland-2-800.webp"
+      }
+    },
+    {
+      "creator": "Family RV & Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://familyrvstorage.storageunitsoftware.com/pages/about",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 288,
+      "files": {
+        "640": "facility-photos/family-rv-storage-midland-3-640.webp",
+        "1024": "facility-photos/family-rv-storage-midland-3-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -38297,6 +38429,58 @@
     }
   ],
   "lakeridge-boat-storage-del-rio": [
+    {
+      "creator": "Lakeridge Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.lakeridgeboatstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 470,
+      "files": {
+        "640": "facility-photos/lakeridge-boat-storage-del-rio-2-640.webp",
+        "1024": "facility-photos/lakeridge-boat-storage-del-rio-2-800.webp"
+      }
+    },
+    {
+      "creator": "Lakeridge Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.lakeridgeboatstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/lakeridge-boat-storage-del-rio-3-640.webp",
+        "1024": "facility-photos/lakeridge-boat-storage-del-rio-3-800.webp"
+      }
+    },
+    {
+      "creator": "Lakeridge Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.lakeridgeboatstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/lakeridge-boat-storage-del-rio-4-640.webp",
+        "1024": "facility-photos/lakeridge-boat-storage-del-rio-4-800.webp"
+      }
+    },
+    {
+      "creator": "Lakeridge Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.lakeridgeboatstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/lakeridge-boat-storage-del-rio-5-640.webp",
+        "1024": "facility-photos/lakeridge-boat-storage-del-rio-5-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -41089,6 +41273,71 @@
   ],
   "oasis-rv-boat-storage-midland": [
     {
+      "creator": "Oasis RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://oasisrvboat.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/oasis-rv-boat-storage-midland-1-640.webp",
+        "1024": "facility-photos/oasis-rv-boat-storage-midland-1-800.webp"
+      }
+    },
+    {
+      "creator": "Oasis RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://oasisrvboat.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 600,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/oasis-rv-boat-storage-midland-2-640.webp",
+        "1024": "facility-photos/oasis-rv-boat-storage-midland-2-800.webp"
+      }
+    },
+    {
+      "creator": "Oasis RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://oasisrvboat.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 600,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/oasis-rv-boat-storage-midland-3-640.webp",
+        "1024": "facility-photos/oasis-rv-boat-storage-midland-3-800.webp"
+      }
+    },
+    {
+      "creator": "Oasis RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://oasisrvboat.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 600,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/oasis-rv-boat-storage-midland-4-640.webp",
+        "1024": "facility-photos/oasis-rv-boat-storage-midland-4-800.webp"
+      }
+    },
+    {
+      "creator": "Oasis RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://oasisrvboat.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 600,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/oasis-rv-boat-storage-midland-5-640.webp",
+        "1024": "facility-photos/oasis-rv-boat-storage-midland-5-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -43793,6 +44042,19 @@
     }
   ],
   "shell-road-georgetown": [
+    {
+      "creator": "Shell Road RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.shellroadstorage.com/pages/amenities",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 739,
+      "height": 294,
+      "files": {
+        "640": "facility-photos/shell-road-georgetown-1-640.webp",
+        "1024": "facility-photos/shell-road-georgetown-1-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -51324,6 +51586,71 @@
   ],
   "wood-boat-spring": [
     {
+      "creator": "Wood Boat & RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.woodboatrvstorage.com/rv-self-storage-units-spring",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 738,
+      "files": {
+        "640": "facility-photos/wood-boat-spring-1-640.webp",
+        "1024": "facility-photos/wood-boat-spring-1-800.webp"
+      }
+    },
+    {
+      "creator": "Wood Boat & RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.woodboatrvstorage.com/rv-self-storage-units-spring",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 768,
+      "height": 708,
+      "files": {
+        "640": "facility-photos/wood-boat-spring-2-640.webp",
+        "1024": "facility-photos/wood-boat-spring-2-800.webp"
+      }
+    },
+    {
+      "creator": "Wood Boat & RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.woodboatrvstorage.com/rv-self-storage-units-spring",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/wood-boat-spring-3-640.webp",
+        "1024": "facility-photos/wood-boat-spring-3-800.webp"
+      }
+    },
+    {
+      "creator": "Wood Boat & RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.woodboatrvstorage.com/rv-self-storage-units-spring",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/wood-boat-spring-4-640.webp",
+        "1024": "facility-photos/wood-boat-spring-4-800.webp"
+      }
+    },
+    {
+      "creator": "Wood Boat & RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.woodboatrvstorage.com/rv-self-storage-units-spring",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/wood-boat-spring-5-640.webp",
+        "1024": "facility-photos/wood-boat-spring-5-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -51772,21 +52099,19 @@
       }
     }
   ],
-  "uhaul-050520": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/uhaul-050520-sat-640.webp",
-        "1024": "facility-photos/uhaul-050520-sat-800.webp"
-      }
+  "uhaul-050520": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/uhaul-050520-sat-640.webp",
+      "1024": "facility-photos/uhaul-050520-sat-800.webp"
     }
-  ],
+  },
   "royal-storage-albany": [
     {
       "creator": "Esri",
@@ -53528,36 +53853,32 @@
       }
     }
   ],
-  "howdy-boat-rv-marble-falls": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/howdy-boat-rv-marble-falls-sat-640.webp",
-        "1024": "facility-photos/howdy-boat-rv-marble-falls-sat-800.webp"
-      }
+  "howdy-boat-rv-marble-falls": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/howdy-boat-rv-marble-falls-sat-640.webp",
+      "1024": "facility-photos/howdy-boat-rv-marble-falls-sat-800.webp"
     }
-  ],
-  "lake-hills-rv-boat": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/lake-hills-rv-boat-sat-640.webp",
-        "1024": "facility-photos/lake-hills-rv-boat-sat-800.webp"
-      }
+  },
+  "lake-hills-rv-boat": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/lake-hills-rv-boat-sat-640.webp",
+      "1024": "facility-photos/lake-hills-rv-boat-sat-800.webp"
     }
-  ],
+  },
   "hwy-281-storage-marble-falls": [
     {
       "creator": "Hwy 281 Storage",
@@ -55258,6 +55579,71 @@
   ],
   "sunstar-humble": [
     {
+      "creator": "Sun Star Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://sunstarselfstorage.com/houston-parking-and-storage/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 436,
+      "files": {
+        "640": "facility-photos/sunstar-humble-1-640.webp",
+        "1024": "facility-photos/sunstar-humble-1-800.webp"
+      }
+    },
+    {
+      "creator": "Sun Star Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://sunstarselfstorage.com/houston-parking-and-storage/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/sunstar-humble-2-640.webp",
+        "1024": "facility-photos/sunstar-humble-2-800.webp"
+      }
+    },
+    {
+      "creator": "Sun Star Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://sunstarselfstorage.com/humble-outdoor-storage-facility/humble-24-hour-storage/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 424,
+      "files": {
+        "640": "facility-photos/sunstar-humble-3-640.webp",
+        "1024": "facility-photos/sunstar-humble-3-800.webp"
+      }
+    },
+    {
+      "creator": "Sun Star Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://sunstarselfstorage.com/humble-outdoor-storage-facility/humble-24-hour-storage/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 459,
+      "files": {
+        "640": "facility-photos/sunstar-humble-4-640.webp",
+        "1024": "facility-photos/sunstar-humble-4-800.webp"
+      }
+    },
+    {
+      "creator": "Sun Star Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://sunstarselfstorage.com/humble-outdoor-storage-facility/humble-24-hour-storage/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 673,
+      "height": 423,
+      "files": {
+        "640": "facility-photos/sunstar-humble-5-640.webp",
+        "1024": "facility-photos/sunstar-humble-5-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -55272,6 +55658,71 @@
     }
   ],
   "recnation-schiel": [
+    {
+      "creator": "RecNation RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.recnationstorage.com/storage-facility/tx/cypress/22614-schiel-road/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/recnation-schiel-1-640.webp",
+        "1024": "facility-photos/recnation-schiel-1-800.webp"
+      }
+    },
+    {
+      "creator": "RecNation RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.recnationstorage.com/storage-facility/tx/cypress/22614-schiel-road/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 480,
+      "height": 360,
+      "files": {
+        "640": "facility-photos/recnation-schiel-2-640.webp",
+        "1024": "facility-photos/recnation-schiel-2-800.webp"
+      }
+    },
+    {
+      "creator": "RecNation RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.recnationstorage.com/storage-facility/tx/cypress/22614-schiel-road/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/recnation-schiel-3-640.webp",
+        "1024": "facility-photos/recnation-schiel-3-800.webp"
+      }
+    },
+    {
+      "creator": "RecNation RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.recnationstorage.com/storage-facility/tx/cypress/22614-schiel-road/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/recnation-schiel-4-640.webp",
+        "1024": "facility-photos/recnation-schiel-4-800.webp"
+      }
+    },
+    {
+      "creator": "RecNation RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.recnationstorage.com/storage-facility/tx/cypress/22614-schiel-road/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/recnation-schiel-5-640.webp",
+        "1024": "facility-photos/recnation-schiel-5-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -56743,6 +57194,86 @@
       "files": {
         "640": "facility-photos/midgard-butler-sat-640.webp",
         "1024": "facility-photos/midgard-butler-sat-800.webp"
+      }
+    }
+  ],
+  "vintage-rv-storage": {
+    "creator": "Vintage RV Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.vintagervstorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 533,
+    "files": {
+      "640": "facility-photos/vintage-rv-storage-1-640.webp",
+      "1024": "facility-photos/vintage-rv-storage-1-800.webp"
+    }
+  },
+  "space-city-brookshire": [
+    {
+      "creator": "Space City Parking",
+      "captured_at": "2026-12-01",
+      "source_url": "https://spacecityparking.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/space-city-brookshire-1-640.webp",
+        "1024": "facility-photos/space-city-brookshire-1-800.webp"
+      }
+    },
+    {
+      "creator": "Space City Parking",
+      "captured_at": "2026-12-01",
+      "source_url": "https://spacecityparking.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 450,
+      "height": 340,
+      "files": {
+        "640": "facility-photos/space-city-brookshire-2-640.webp",
+        "1024": "facility-photos/space-city-brookshire-2-800.webp"
+      }
+    },
+    {
+      "creator": "Space City Parking",
+      "captured_at": "2026-12-01",
+      "source_url": "https://spacecityparking.com/about",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 600,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/space-city-brookshire-3-640.webp",
+        "1024": "facility-photos/space-city-brookshire-3-800.webp"
+      }
+    },
+    {
+      "creator": "Space City Parking",
+      "captured_at": "2026-12-01",
+      "source_url": "https://spacecityparking.com/about",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 600,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/space-city-brookshire-4-640.webp",
+        "1024": "facility-photos/space-city-brookshire-4-800.webp"
+      }
+    },
+    {
+      "creator": "Space City Parking",
+      "captured_at": "2026-12-01",
+      "source_url": "https://spacecityparking.com/about",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 450,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/space-city-brookshire-5-640.webp",
+        "1024": "facility-photos/space-city-brookshire-5-800.webp"
       }
     }
   ]
