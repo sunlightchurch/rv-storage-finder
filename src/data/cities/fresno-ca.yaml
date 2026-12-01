@@ -1,0 +1,47 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: fresno-ca
+city: Fresno
+state: California
+state_code: CA
+metro: Fresno
+summary: >-
+  Quality RV Storage Fresno prints enclosed and outdoor monthly rates at a
+  fenced lot on North Argyle Avenue.
+sparefoot_slug: Fresno-CA
+neighbor_path: california/fresno
+sparefoot_note: null
+photo: fresno
+listings:
+  - slug: quality-rv-storage-fresno
+    name: Quality RV Storage Fresno
+    street: 2891 N Argyle Ave
+    city: Fresno
+    state_code: CA
+    postal_code: "93727"
+    lat: null
+    lng: null
+    phone: "(559) 346-1345"
+    website: https://qualityrvstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: 45
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: >-
+      Enclosed RV storage is $225 per month. Outdoor RV storage is $100 per
+      month. Spaces are about 13.5 feet wide by 45 feet long.
+    waitlist: null
+    notes: >-
+      The page describes a fully fenced yard with a secured access control
+      gate, for a motorhome, travel trailer, or boat. It also offers a 10
+      percent discount for quarterly prepayment and 15 percent for annual
+      prepayment. Those discounts are not the monthly rates above.
+    sources:
+      - url: https://qualityrvstorage.com/
+        title: Official website
+    last_verified: "2026-12-01"

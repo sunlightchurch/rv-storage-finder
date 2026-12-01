@@ -1,0 +1,78 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: bend-or
+city: Bend
+state: Oregon
+state_code: OR
+metro: Bend
+summary: >-
+  Two Bend lots publish RV storage on their own sites. Toy House names covered
+  and uncovered parking. Deschutes prints a street and a gate, and no rate.
+sparefoot_slug: Bend-OR
+neighbor_path: oregon/bend
+sparefoot_note: null
+photo: bend
+listings:
+  - slug: toy-house-rv-storage
+    name: Toy House RV Storage
+    street: 20420 Robal Lane
+    city: Bend
+    state_code: OR
+    postal_code: "97701"
+    lat: null
+    lng: null
+    phone: "(541) 802-4014"
+    website: https://www.toyhousestorage.com/20420-robal-lane-bend-or-97701
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The location page says the lot is fenced and gated, with security cameras
+      recording 24 hours a day, and covered or uncovered parking for an RV,
+      boat, or car. Access hours are 6:00 AM to 11:00 PM every day. The page
+      says 24-hour access can be provided with advance notice. No dollar rate
+      is printed.
+    sources:
+      - url: https://www.toyhousestorage.com/20420-robal-lane-bend-or-97701
+        title: Official location page
+    last_verified: "2026-12-01"
+
+  - slug: deschutes-rv-storage
+    name: Deschutes RV Storage
+    street: 64970 Deschutes Pleasant Ridge Rd
+    city: Bend
+    state_code: OR
+    postal_code: "97701"
+    lat: null
+    lng: null
+    phone: "(541) 977-6980"
+    website: https://www.deschutesrvstorage.com/
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The site offers storage for motorhomes, boats, campers, trailers, cars,
+      and trucks, with 24/7 video surveillance and a controlled gate. One line
+      says gate access is 7:00 AM to 10:00 PM, and the contact block says the
+      RV lot is open 7:00 AM to 11:00 PM. No dollar rate is printed.
+    sources:
+      - url: https://www.deschutesrvstorage.com/
+        title: Official website
+    last_verified: "2026-12-01"

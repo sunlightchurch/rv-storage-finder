@@ -5982,3 +5982,59 @@
   license: CC BY-SA 3.0
   license_url: https://creativecommons.org/licenses/by-sa/3.0
   credit_required: true
+- id: bend
+  role: city
+  alt: "Downtown Bend Library in Bend, Oregon"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/bend-640.webp
+    "960": photos/bend-960.webp
+    "1280": photos/bend-1280.webp
+  author: Paul2520
+  source_url: https://commons.wikimedia.org/wiki/File:Downtown_Bend_Library.jpg
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit_required: false
+- id: fresno
+  role: city
+  alt: "Downtown Fresno, California"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/fresno-640.webp
+    "960": photos/fresno-960.webp
+    "1280": photos/fresno-1280.webp
+  author: "David Prasad"
+  source_url: https://commons.wikimedia.org/wiki/File:Downtown_Fresno_(23307493944).jpg
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  credit_required: true
+- id: harrisburg
+  role: city
+  alt: "West front of the Pennsylvania State Capitol in Harrisburg"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/harrisburg-640.webp
+    "960": photos/harrisburg-960.webp
+    "1280": photos/harrisburg-1280.webp
+  author: Acroterion
+  source_url: https://commons.wikimedia.org/wiki/File:Pennsylvania_State_Capitol_west_front_PA1.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: medford
+  role: city
+  alt: "A temple building in Medford, Oregon"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/medford-640.webp
+    "960": photos/medford-960.webp
+    "1280": photos/medford-1280.webp
+  author: Bobjgalindo
+  source_url: https://commons.wikimedia.org/wiki/File:Templo_de_Medford_Oregon.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
