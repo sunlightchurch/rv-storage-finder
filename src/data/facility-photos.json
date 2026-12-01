@@ -55191,5 +55191,80 @@
         "1024": "facility-photos/recnation-66th-sat-800.webp"
       }
     }
+  ],
+  "us-storage-lake-mead": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/us-storage-lake-mead-sat-640.webp",
+        "1024": "facility-photos/us-storage-lake-mead-sat-800.webp"
+      }
+    }
+  ],
+  "us-storage-charleston": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/us-storage-charleston-sat-640.webp",
+        "1024": "facility-photos/us-storage-charleston-sat-800.webp"
+      }
+    }
+  ],
+  "us-storage-boulder": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/us-storage-boulder-sat-640.webp",
+        "1024": "facility-photos/us-storage-boulder-sat-800.webp"
+      }
+    }
+  ],
+  "us-storage-narcoossee": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/us-storage-narcoossee-sat-640.webp",
+        "1024": "facility-photos/us-storage-narcoossee-sat-800.webp"
+      }
+    }
+  ],
+  "us-storage-aloma": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/us-storage-aloma-sat-640.webp",
+        "1024": "facility-photos/us-storage-aloma-sat-800.webp"
+      }
+    }
   ]
 }

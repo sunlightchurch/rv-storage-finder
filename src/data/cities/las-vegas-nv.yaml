@@ -1005,3 +1005,96 @@ listings:
     - url: "https://www.uhaul.com/Locations/Self-Storage-near-North-Las-Vegas-NV-89084/838071"
       title: "U-Haul Moving & Storage of Tule Springs location page"
   last_verified: "2026-11-20"
+
+- slug: us-storage-lake-mead
+  name: "US Storage Centers"
+  street: "5925 East Lake Mead Boulevard"
+  city: "Las Vegas"
+  state_code: NV
+  postal_code: "89156"
+  lat: null
+  lng: null
+  phone: "(702) 302-4476"
+  website: "https://www.usstoragecenters.com/storage-units/nv/las-vegas/5925-e-lake-mead-blvd"
+  vehicles: [rv, boat]
+  storage_types: [open, covered, enclosed]
+  max_length_ft: 40
+  clearance_ft: null
+  power_hookups: null
+  dump_station: null
+  wash_station: null
+  gated: null
+  cameras: null
+  access_24h: false
+  access_hours: "Access 6:00 AM-9:00 PM. Office 9:30 AM-6:00 PM."
+  price_notes: null
+  billing_term: month-to-month
+  waitlist: null
+  notes: >-
+    Covered, open, and a limited number of indoor spaces for RVs, boats, and trailers at 5925 East Lake Mead Boulevard. Open spaces run 15 to 35 feet, covered spaces 20 to 40 feet, and indoor spaces are 12 by 30. The page's unit grid shows starting prices with up to 50 percent off one month, so those figures are not a regular size rate.
+  sources:
+    - url: https://www.usstoragecenters.com/storage-units/nv/las-vegas/5925-e-lake-mead-blvd
+      title: "US Storage Centers on East Lake Mead"
+  last_verified: "2026-12-01"
+
+- slug: us-storage-charleston
+  name: "US Storage Centers"
+  street: "8470 West Charleston Boulevard"
+  city: "Las Vegas"
+  state_code: NV
+  postal_code: "89117"
+  lat: null
+  lng: null
+  phone: "(702) 765-4102"
+  website: "https://www.usstoragecenters.com/storage-units/nv/las-vegas/8470-w-charleston-blvd"
+  vehicles: [rv, boat]
+  storage_types: [open, covered]
+  max_length_ft: 70
+  clearance_ft: null
+  power_hookups: null
+  dump_station: null
+  wash_station: null
+  gated: null
+  cameras: null
+  access_24h: false
+  access_hours: "Access 6:00 AM-9:00 PM."
+  price_notes: null
+  billing_term: month-to-month
+  waitlist: null
+  notes: >-
+    Covered and uncovered parking for RVs, boats, and vehicles at 8470 West Charleston Boulevard, with spaces from 15 to 70 feet. The page's unit grid shows starting prices with up to 50 percent off one month, so those figures are not a regular size rate.
+  sources:
+    - url: https://www.usstoragecenters.com/storage-units/nv/las-vegas/8470-w-charleston-blvd
+      title: "US Storage Centers on West Charleston"
+  last_verified: "2026-12-01"
+
+- slug: us-storage-boulder
+  name: "US Storage Centers"
+  street: "4180 Boulder Highway"
+  city: "Las Vegas"
+  state_code: NV
+  postal_code: "89121"
+  lat: null
+  lng: null
+  phone: "(702) 903-7659"
+  website: "https://www.usstoragecenters.com/storage-units/nv/las-vegas/4180-boulder-hwy"
+  vehicles: [rv, boat]
+  storage_types: [open]
+  max_length_ft: 40
+  clearance_ft: null
+  power_hookups: null
+  dump_station: null
+  wash_station: null
+  gated: true
+  cameras: true
+  access_24h: false
+  access_hours: "Access 7:00 AM-7:00 PM. Office 8:30 AM-5:00 PM."
+  price_notes: null
+  billing_term: month-to-month
+  waitlist: null
+  notes: >-
+    RV and vehicle parking at 4180 Boulder Highway, with spaces from 10 to 40 feet. The page says the lot has an electronic gate and video recording. The unit grid shows starting prices with up to 50 percent off one month, so those figures are not a regular size rate.
+  sources:
+    - url: https://www.usstoragecenters.com/storage-units/nv/las-vegas/4180-boulder-hwy
+      title: "US Storage Centers on Boulder Highway"
+  last_verified: "2026-12-01"
