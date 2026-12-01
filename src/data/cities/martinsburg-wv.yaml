@@ -5,7 +5,7 @@ state: West Virginia
 state_code: WV
 metro: Martinsburg
 summary: >-
-  Rental Properties publishes outdoor RV and boat spaces on Lynn Haven Drive in Martinsburg, with monthly prices.
+  Rental Properties publishes outdoor RV and boat spaces on Lynn Haven Drive in Martinsburg, with monthly prices. North Queen Rentals publishes outdoor RV and boat parking on Butlers Chapel Road, also with monthly prices.
 sparefoot_slug: Martinsburg-WV
 neighbor_path: west-virginia/martinsburg
 sparefoot_note: null
@@ -40,4 +40,36 @@ listings:
     sources:
       - url: https://www.rpistoragewv.com/rv-boat-storage/
         title: "RV and boat storage"
+    last_verified: "2026-12-01"
+
+  - slug: north-queen-martinsburg
+    name: "North Queen Rentals"
+    street: "2771 Butlers Chapel Rd"
+    city: "Martinsburg"
+    state_code: WV
+    postal_code: "25403"
+    lat: null
+    lng: null
+    phone: "(304) 268-4387"
+    website: "https://northqueenrentals.com/rv-boat-storage/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 45
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "The storage lot is accessible 24/7. The contact line lists Monday-Saturday 8:00 AM-6:00 PM."
+    price_notes: "A 12 by 30 foot outdoor space is $65/mo. A 12 by 50 foot outdoor space is $95/mo."
+    billing_term: month-to-month
+    billing_detail: "Month-to-month, with no long-term contract. The first month is prorated from the move-in date."
+    waitlist: null
+    notes: >-
+      Outdoor parking for motorhomes, campers, and boats on trailers at 2771 Butlers Chapel Rd, Martinsburg. The page says the lot is fenced, gated, and covered by video surveillance, with customer access 24 hours a day. The 12 by 30 space fits about 25 feet. The 12 by 50 space fits about 45 feet.
+    sources:
+      - url: https://northqueenrentals.com/rv-boat-storage/
+        title: "North Queen RV and boat storage"
     last_verified: "2026-12-01"

@@ -6,7 +6,7 @@ state_code: AL
 metro: Montgomery
 summary: >-
   These facilities publish RV or boat storage in Montgomery, Dothan, Alexander
-  City, or Jackson's Gap. Each card uses only what that page states.
+  City, Jackson's Gap, or Eufaula. Each card uses only what that page states.
 sparefoot_slug: Montgomery-AL
 neighbor_path: alabama/montgomery
 sparefoot_note: null
@@ -325,4 +325,36 @@ listings:
     sources:
       - url: https://www.willowtreeboatandrvstorage.com/pages/rent
         title: Willow Tree Boat and RV Storage rent page
+    last_verified: "2026-12-01"
+
+  - slug: usa-eufaula
+    name: "USA Storage Solutions"
+    street: "516 AL-131"
+    city: "Eufaula"
+    state_code: AL
+    postal_code: "36027"
+    lat: null
+    lng: null
+    phone: "(334) 355-6166"
+    website: "https://www.usastoragesolutions.com/pages/eufaula"
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: 45
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Gate access 6:00 AM-9:00 PM daily."
+    price_notes: "Uncovered parking is $49 a month. A covered 15 by 40 foot space is $89 a month. A covered 20 by 40 foot space is $99 a month."
+    waitlist: null
+    notes: >-
+      Covered and uncovered parking for boats, RVs, and trailers at 516 AL-131, Eufaula. The rent page also prints half of those amounts, $24.50, $44.50, and $49.50, as a discount through June 30, 2027. Those sale amounts are not the regular monthly rate. The same address is repeated on the Lake Eufaula boat and RV page.
+    sources:
+      - url: https://www.usastoragesolutions.com/pages/eufaula
+        title: "RV and boat storage in Eufaula"
+      - url: https://www.usastoragesolutions.com/pages/lake-eufaula-boat-rv-storage
+        title: "Lake Eufaula boat and RV storage"
     last_verified: "2026-12-01"

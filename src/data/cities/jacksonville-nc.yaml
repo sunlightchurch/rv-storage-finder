@@ -5,9 +5,9 @@ state: North Carolina
 state_code: NC
 metro: Jacksonville
 summary: >-
-  These facilities publish an RV or boat storage page in Jacksonville or
-  Swansboro, North Carolina. Each card uses only what that page states. This is
-  Jacksonville, North Carolina, not Florida.
+  These facilities publish an RV or boat storage page in Jacksonville,
+  Swansboro, or Beulaville, North Carolina. Each card uses only what that page
+  states. This is Jacksonville, North Carolina, not Florida.
 sparefoot_slug: Jacksonville-NC
 neighbor_path: north-carolina/jacksonville
 sparefoot_note: null
@@ -268,3 +268,33 @@ listings:
       - url: "https://www.uhaul.com/Locations/Self-Storage-near-Jacksonville-NC-28540/878025"
         title: "U-Haul Moving & Storage of New River location page"
     last_verified: "2026-11-20"
+
+  - slug: usa-beulaville
+    name: "USA Storage Solutions"
+    street: "144 Crossover Rd"
+    city: "Beulaville"
+    state_code: NC
+    postal_code: "28518"
+    lat: null
+    lng: null
+    phone: "(910) 375-1501"
+    website: "https://www.usastoragesolutions.com/pages/rv-boat-storage-beulaville"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 45
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Gate access 6:00 AM-9:00 PM daily. There is no on-site office."
+    price_notes: "Outdoor boat and RV parking, 12 by 20 feet, is $29 a month. A 12 by 45 foot parking space is $49 a month."
+    waitlist: "The 12 by 20 outdoor boat and RV space and the 12 by 45 parking space are marked Waiting List."
+    notes: >-
+      Outdoor uncovered parking for RVs, boats, campers, and trailers at 144 Crossover Rd, Beulaville. The page says all RV and boat storage here is uncovered. The 12 by 30 outdoor line does not print a price.
+    sources:
+      - url: https://www.usastoragesolutions.com/pages/rv-boat-storage-beulaville
+        title: "RV and boat storage in Beulaville"
+    last_verified: "2026-12-01"

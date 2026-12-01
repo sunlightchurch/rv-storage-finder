@@ -54051,5 +54051,290 @@
         "1024": "facility-photos/dlx-forest-hills-sat-800.webp"
       }
     }
+  ],
+  "tilton-egg-harbor": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/tilton-egg-harbor-sat-640.webp",
+        "1024": "facility-photos/tilton-egg-harbor-sat-800.webp"
+      }
+    }
+  ],
+  "nashua-marine": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/nashua-marine-sat-640.webp",
+        "1024": "facility-photos/nashua-marine-sat-800.webp"
+      }
+    }
+  ],
+  "wickford-shipyard": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/wickford-shipyard-sat-640.webp",
+        "1024": "facility-photos/wickford-shipyard-sat-800.webp"
+      }
+    }
+  ],
+  "smithfield-mini-greenville": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/smithfield-mini-greenville-sat-640.webp",
+        "1024": "facility-photos/smithfield-mini-greenville-sat-800.webp"
+      }
+    }
+  ],
+  "compass-smithfield": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/compass-smithfield-sat-640.webp",
+        "1024": "facility-photos/compass-smithfield-sat-800.webp"
+      }
+    }
+  ],
+  "stuff-a-lot-allentown": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/stuff-a-lot-allentown-sat-640.webp",
+        "1024": "facility-photos/stuff-a-lot-allentown-sat-800.webp"
+      }
+    }
+  ],
+  "cast-away-lewes": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/cast-away-lewes-sat-640.webp",
+        "1024": "facility-photos/cast-away-lewes-sat-800.webp"
+      }
+    }
+  ],
+  "henlopen-lewes": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/henlopen-lewes-sat-640.webp",
+        "1024": "facility-photos/henlopen-lewes-sat-800.webp"
+      }
+    }
+  ],
+  "rt9-lewes": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/rt9-lewes-sat-640.webp",
+        "1024": "facility-photos/rt9-lewes-sat-800.webp"
+      }
+    }
+  ],
+  "mm-tanner-hwy-31": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/mm-tanner-hwy-31-sat-640.webp",
+        "1024": "facility-photos/mm-tanner-hwy-31-sat-800.webp"
+      }
+    }
+  ],
+  "mm-tanner-escue": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/mm-tanner-escue-sat-640.webp",
+        "1024": "facility-photos/mm-tanner-escue-sat-800.webp"
+      }
+    }
+  ],
+  "north-queen-martinsburg": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/north-queen-martinsburg-sat-640.webp",
+        "1024": "facility-photos/north-queen-martinsburg-sat-800.webp"
+      }
+    }
+  ],
+  "usa-cross-lanes": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/usa-cross-lanes-sat-640.webp",
+        "1024": "facility-photos/usa-cross-lanes-sat-800.webp"
+      }
+    }
+  ],
+  "premier-dillsburg": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/premier-dillsburg-sat-640.webp",
+        "1024": "facility-photos/premier-dillsburg-sat-800.webp"
+      }
+    }
+  ],
+  "storage-sense-dover-pa": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/storage-sense-dover-pa-sat-640.webp",
+        "1024": "facility-photos/storage-sense-dover-pa-sat-800.webp"
+      }
+    }
+  ],
+  "storage-point-portersville": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/storage-point-portersville-sat-640.webp",
+        "1024": "facility-photos/storage-point-portersville-sat-800.webp"
+      }
+    }
+  ],
+  "beach-city-hilton-head": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/beach-city-hilton-head-sat-640.webp",
+        "1024": "facility-photos/beach-city-hilton-head-sat-800.webp"
+      }
+    }
+  ],
+  "usa-eufaula": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/usa-eufaula-sat-640.webp",
+        "1024": "facility-photos/usa-eufaula-sat-800.webp"
+      }
+    }
+  ],
+  "usa-beulaville": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/usa-beulaville-sat-640.webp",
+        "1024": "facility-photos/usa-beulaville-sat-800.webp"
+      }
+    }
   ]
 }
