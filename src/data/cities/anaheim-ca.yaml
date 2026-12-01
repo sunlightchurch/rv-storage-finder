@@ -1,0 +1,195 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: anaheim-ca
+city: Anaheim
+state: California
+state_code: CA
+metro: Los Angeles
+summary: >-
+  RCMC and Pouch publish RV or boat storage in northern Orange County, in Brea, Buena Park, Fountain Valley, Lake Forest, and San Juan Capistrano. None of these pages prints a vehicle rate.
+sparefoot_slug: Anaheim-CA
+neighbor_path: california/anaheim
+sparefoot_note: null
+photo: anaheim
+listings:
+  - slug: rcmc-brea-kraemer
+    name: "RCMC RV & Boat Storage"
+    street: "418 S Kraemer Blvd"
+    city: "Brea"
+    state_code: CA
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(714) 292-1653"
+    website: "https://rcmcrvboatstorage.com/brea-kraemer-blvd"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor RV and boat storage. The page lists a gated entry, fencing, and video surveillance. No ZIP code and no rate are printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://rcmcrvboatstorage.com/brea-kraemer-blvd
+        title: "Brea on Kraemer Boulevard"
+    last_verified: "2026-12-01"
+
+  - slug: rcmc-brea-orbiter
+    name: "RCMC RV & Boat Storage"
+    street: "2830 Orbiter St"
+    city: "Brea"
+    state_code: CA
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(714) 292-1653"
+    website: "https://rcmcrvboatstorage.com/brea-orbiter-st"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor or outdoor storage for RVs, boats, and cars. The page lists a gated entry, fencing, and video surveillance. No ZIP code and no rate are printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://rcmcrvboatstorage.com/brea-orbiter-st
+        title: "Brea on Orbiter Street"
+    last_verified: "2026-12-01"
+
+  - slug: rcmc-buena-park
+    name: "RCMC RV & Boat Storage"
+    street: "8201 Orangethorpe Ave"
+    city: "Buena Park"
+    state_code: CA
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(714) 292-1653"
+    website: "https://rcmcrvboatstorage.com/buena-park-orangethorpe"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The location page is titled Buena Park and prints this street for RV and boat storage. One sentence on the page still says Corona. The lot is described as outdoor, gated, and under video surveillance. No ZIP code and no rate are printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://rcmcrvboatstorage.com/buena-park-orangethorpe
+        title: "Buena Park on Orangethorpe Avenue"
+    last_verified: "2026-12-01"
+
+  - slug: pouch-fountain-valley
+    name: "Pouch Self Storage"
+    street: "11345 Slater Ave"
+    city: "Fountain Valley"
+    state_code: CA
+    postal_code: "92708"
+    lat: null
+    lng: null
+    phone: "(714) 545-0903"
+    website: "https://www.pouchselfstorage.com/storage-locations/ca/fountain-valley/11345-slater-ave/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    fees:
+      deposit: "No deposit."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The location page lists RV spaces and covered parking for cars, boats, and RVs. The company FAQ names Fountain Valley as a boat and RV location. The lot is fenced and gated, with cameras. No vehicle rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.pouchselfstorage.com/storage-locations/ca/fountain-valley/11345-slater-ave/
+        title: "Fountain Valley"
+      - url: https://www.pouchselfstorage.com/faq/
+        title: "FAQ"
+    last_verified: "2026-12-01"
+
+  - slug: pouch-trabuco-lake-forest
+    name: "Pouch Self Storage"
+    street: "25301 Trabuco Road"
+    city: "Lake Forest"
+    state_code: CA
+    postal_code: "92630"
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The FAQ says Trabuco Self Storage in Lake Forest offers RV, car, and boat parking in a fenced and gated facility. The street is printed on the boat-storage page. No phone number and no rate are printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.pouchselfstorage.com/faq/
+        title: "FAQ"
+      - url: https://www.pouchselfstorage.com/boat-storage/
+        title: "Boat storage locations"
+    last_verified: "2026-12-01"
+
+  - slug: pouch-san-juan
+    name: "Pouch Self Storage"
+    street: "26411 Via De Anza"
+    city: "San Juan Capistrano"
+    state_code: CA
+    postal_code: "92675"
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The FAQ names San Juan Capistrano for vehicle storage, including boats and RVs. The street is printed on the boat-storage page. No phone number and no rate are printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.pouchselfstorage.com/faq/
+        title: "FAQ"
+      - url: https://www.pouchselfstorage.com/boat-storage/
+        title: "Boat storage locations"
+    last_verified: "2026-12-01"

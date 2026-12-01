@@ -1,0 +1,103 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: long-beach-ca
+city: Long Beach
+state: California
+state_code: CA
+metro: Los Angeles
+summary: >-
+  Cherry-Carson, Don Temple, and Pouch publish boat or RV storage in Long Beach. None of the pages prints a vehicle rate.
+sparefoot_slug: Long-Beach-CA
+neighbor_path: california/long-beach
+sparefoot_note: null
+photo: long-beach
+listings:
+  - slug: cherry-carson-long-beach
+    name: "Cherry-Carson RV & Self Storage"
+    street: "4160 Cherry Avenue"
+    city: "Long Beach"
+    state_code: CA
+    postal_code: "90807"
+    lat: null
+    lng: null
+    phone: "(562) 264-5293"
+    website: "https://www.cherrycarsonrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Parking for campers, trailers, boats, and RVs, covered or open, plus indoor units. The page says video and security run 24 hours. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.cherrycarsonrvstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: don-temple-spring
+    name: "Don Temple Storage"
+    street: "3750 E Spring Street"
+    city: "Long Beach"
+    state_code: CA
+    postal_code: "90806"
+    lat: null
+    lng: null
+    phone: "(562) 426-5555"
+    website: "https://www.dontemplestorage.com/boat-storage-long-beach"
+    vehicles: [boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "8:00 AM-6:00 PM, seven days a week."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor boat storage only at this address. The page says 3490 E Spring Street is self-storage units and does not have outdoor boat storage. The lot is fenced, with key-card entry and cameras. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.dontemplestorage.com/boat-storage-long-beach
+        title: "Boat storage"
+    last_verified: "2026-12-01"
+
+  - slug: pouch-cherry-long-beach
+    name: "Pouch Self Storage"
+    street: "1856 Cherry Avenue"
+    city: "Long Beach"
+    state_code: CA
+    postal_code: "90806"
+    lat: null
+    lng: null
+    phone: "(562) 375-0146"
+    website: "https://www.pouchselfstorage.com/storage-locations/ca/long-beach/boat-storage/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Long Beach page says the gated lot stores boats, RVs, and automobiles, with cameras and drive-up access. The company FAQ also names Long Beach as a boat and RV location. No vehicle rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.pouchselfstorage.com/storage-locations/ca/long-beach/boat-storage/
+        title: "Long Beach boat storage"
+      - url: https://www.pouchselfstorage.com/faq/
+        title: "FAQ"
+    last_verified: "2026-12-01"

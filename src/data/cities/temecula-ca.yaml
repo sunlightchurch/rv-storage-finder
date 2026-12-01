@@ -1,0 +1,41 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: temecula-ca
+city: Temecula
+state: California
+state_code: CA
+metro: Inland Empire
+summary: >-
+  Rainbow Canyon publishes RV and boat storage on Rainbow Canyon Road in Temecula. The page does not print a rate.
+sparefoot_slug: Temecula-CA
+neighbor_path: california/temecula
+sparefoot_note: null
+photo: temecula
+listings:
+  - slug: rainbow-canyon-temecula
+    name: "Rainbow Canyon RV & Boat Storage"
+    street: "47901 Rainbow Canyon Rd"
+    city: "Temecula"
+    state_code: CA
+    postal_code: "92592"
+    lat: null
+    lng: null
+    phone: "(951) 699-7069"
+    website: "https://www.rainbowcanyonstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Parking for RVs, boats, and trailers. The lot is fenced and gated, and the page says video surveillance runs 24 hours. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.rainbowcanyonstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"

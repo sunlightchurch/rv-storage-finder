@@ -1,0 +1,41 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: fontana-ca
+city: Fontana
+state: California
+state_code: CA
+metro: Inland Empire
+summary: >-
+  Victoria RV and Boat Storage publishes indoor and outdoor vehicle parking on Victoria Street in Fontana. The page does not print a rate.
+sparefoot_slug: Fontana-CA
+neighbor_path: california/fontana
+sparefoot_note: null
+photo: fontana
+listings:
+  - slug: victoria-fontana
+    name: "Victoria RV & Boat Storage"
+    street: "13701 Victoria St."
+    city: "Fontana"
+    state_code: CA
+    postal_code: "92336"
+    lat: null
+    lng: null
+    phone: "(909) 320-8458"
+    website: "https://victoriarvstorage.com/victoria-rv-boat-storage-fontana-facility/"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      A 12-acre facility with indoor units and outdoor parking for cars, boats, trucks, RVs, and trailers. The page says the property is fenced. Office hours are 8:00 AM-5:00 PM every day. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://victoriarvstorage.com/victoria-rv-boat-storage-fontana-facility/
+        title: "Fontana facility"
+    last_verified: "2026-12-01"

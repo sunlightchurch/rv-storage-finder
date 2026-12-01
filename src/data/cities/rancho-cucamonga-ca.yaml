@@ -1,0 +1,73 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: rancho-cucamonga-ca
+city: Rancho Cucamonga
+state: California
+state_code: CA
+metro: Inland Empire
+summary: >-
+  Victoria and Pouch publish RV or boat storage in Rancho Cucamonga, on Victoria Street and Baseline Road. Neither page prints a vehicle rate.
+sparefoot_slug: Rancho-Cucamonga-CA
+neighbor_path: california/rancho-cucamonga
+sparefoot_note: null
+photo: rancho-cucamonga
+listings:
+  - slug: victoria-rancho
+    name: "Victoria RV & Boat Storage"
+    street: "13670 Victoria St."
+    city: "Rancho Cucamonga"
+    state_code: CA
+    postal_code: "91739"
+    lat: null
+    lng: null
+    phone: "(909) 899-0778"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    access_hours: "Gate access 24 hours. Office Sunday-Saturday 8:00 AM-5:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Fontana facility page prints this second address as Victoria I, with 24-hour gate access. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://victoriarvstorage.com/victoria-rv-boat-storage-fontana-facility/
+        title: "Victoria locations"
+    last_verified: "2026-12-01"
+
+  - slug: pouch-baseline-rancho
+    name: "Pouch Self Storage"
+    street: "12360 Baseline Road"
+    city: "Rancho Cucamonga"
+    state_code: CA
+    postal_code: "91739"
+    lat: null
+    lng: null
+    phone: "(909) 803-9898"
+    website: "https://www.pouchselfstorage.com/storage-locations/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: true
+    wash_station: true
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The FAQ says the Victoria RV center offers covered and uncovered RV storage, propane, a dump station, and a wash rack, and names Rancho Cucamonga. The locations page prints this street and phone. No vehicle rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.pouchselfstorage.com/faq/
+        title: "FAQ"
+      - url: https://www.pouchselfstorage.com/storage-locations/
+        title: "Locations"
+    last_verified: "2026-12-01"

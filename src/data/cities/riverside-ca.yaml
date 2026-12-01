@@ -1,0 +1,42 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: riverside-ca
+city: Riverside
+state: California
+state_code: CA
+metro: Riverside
+summary: >-
+  Attic Self Storage publishes RV, boat, and vehicle storage on Arlington Avenue in Riverside. The page does not print a vehicle rate.
+sparefoot_slug: Riverside-CA
+neighbor_path: california/riverside
+sparefoot_note: null
+photo: riverside
+listings:
+  - slug: attic-self-storage-riverside
+    name: "Attic Self Storage"
+    street: "3375 Arlington Ave"
+    city: "Riverside"
+    state_code: CA
+    postal_code: "92506"
+    lat: null
+    lng: null
+    phone: "(951) 784-2051"
+    website: "https://www.atticselfstorage.net/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate 6:00 AM-6:45 PM, seven days. Office Monday-Saturday 9:00 AM-5:00 PM. Sunday office closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The feature list includes RV, boat, and vehicle storage, electronic gate access, and 24-hour video surveillance. No vehicle rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.atticselfstorage.net/
+        title: "Official website"
+    last_verified: "2026-12-01"

@@ -281,3 +281,32 @@ listings:
       - url: https://www.rvboatautostorage.com/
         title: Official website
     last_verified: "2026-11-20"
+
+  - slug: horns-auto-el-cajon
+    name: "Horns Auto RV Storage"
+    street: "9581 Labrador Lane"
+    city: "El Cajon"
+    state_code: CA
+    postal_code: "92021"
+    lat: null
+    lng: null
+    phone: "(619) 456-9880"
+    website: "https://hornsauto.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "A space for a car, mid-size truck, pop-up camper, or boat under 15 feet is $126 / month. Tow-behind trailers, large boats, or single items from 16 to 25 feet are $148 / month."
+    waitlist: null
+    notes: >-
+      RV, boat, and vehicle storage just off I-8. The page says it also stores units over 42 feet. No reusable photo of this lot was found.
+    sources:
+      - url: https://hornsauto.com/
+        title: "Official website"
+    last_verified: "2026-12-01"

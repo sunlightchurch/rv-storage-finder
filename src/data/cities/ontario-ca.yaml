@@ -1,0 +1,72 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: ontario-ca
+city: Ontario
+state: California
+state_code: CA
+metro: Inland Empire
+summary: >-
+  Cox Boat and RV Storage in Ontario and McBride's in Chino publish RV and boat storage. McBride's prints a starting price without a billing period. Cox does not print a rate.
+sparefoot_slug: Ontario-CA
+neighbor_path: california/ontario
+sparefoot_note: null
+photo: ontario
+listings:
+  - slug: cox-boat-rv-ontario
+    name: "Cox Boat & RV Storage"
+    street: "2091 South Cucamonga Avenue"
+    city: "Ontario"
+    state_code: CA
+    postal_code: "91761"
+    lat: null
+    lng: null
+    phone: "(909) 947-3757"
+    website: "https://coxboatandrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: true
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: false
+    access_hours: "7:00 AM-9:00 PM, 365 days a year."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Storage for motorhomes, campers, boats, and trailers. A dump station is included with rent. Cameras are on the lot, and a caretaker lives on the premises. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://coxboatandrvstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: mcbrides-chino
+    name: "McBride's RV & Boat Storage"
+    street: "7231 Kimball Ave"
+    city: "Chino"
+    state_code: CA
+    postal_code: "91708"
+    lat: null
+    lng: null
+    phone: "(909) 606-5700"
+    website: "https://mcbridesrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: true
+    wash_station: true
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: "Spaces start as low as $180 for a 9 by 12. The page does not say the billing period."
+    waitlist: null
+    notes: >-
+      The site links its address as 7231 Kimball Ave, Chino, CA 91708. It lists 24-hour access, a covered wash bay, and a sewer dump. No reusable photo of this lot was found.
+    sources:
+      - url: https://mcbridesrvstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"

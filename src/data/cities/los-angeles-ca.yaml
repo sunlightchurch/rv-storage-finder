@@ -1,0 +1,101 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: los-angeles-ca
+city: Los Angeles
+state: California
+state_code: CA
+metro: Los Angeles
+summary: >-
+  These lots publish RV or boat storage in the Los Angeles area, in Marina del Rey, Torrance, and Van Nuys. Spencer Street prints space prices without a billing period.
+sparefoot_slug: Los-Angeles-CA
+neighbor_path: california/los-angeles
+sparefoot_note: null
+photo: los-angeles
+listings:
+  - slug: marina-boat-rv-storage
+    name: "Marina Boat & RV Storage"
+    street: "4500 Lincoln Blvd."
+    city: "Marina del Rey"
+    state_code: CA
+    postal_code: "90292"
+    lat: null
+    lng: null
+    phone: "(310) 823-7979"
+    website: "http://www.marinaboatandrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: false
+    access_hours: "Open every day 7:00 AM-6:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Storage for boats, cars, RVs, and motorhomes. Spaces are 10 feet wide and 20 to 40 feet long. The lot is fenced, with video security. The page says to call for rates. No reusable photo of this lot was found.
+    sources:
+      - url: http://www.marinaboatandrvstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: spencer-street-torrance
+    name: "Spencer Street Self Storage"
+    street: "3925 Spencer Street"
+    city: "Torrance"
+    state_code: CA
+    postal_code: "90503"
+    lat: null
+    lng: null
+    phone: "(310) 370-4400"
+    website: "https://spencerstreetselfstorage.com/location/rv/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate 7:00 AM-9:00 PM daily. Office Monday-Saturday 9:00 AM-6:00 PM, Sunday 9:00 AM-5:00 PM."
+    price_notes: "The page prints $385.00, $250.00, $340.00, $400.00, and $445.00 beside 8 by 30 and 10 by 30 RV spaces. It does not say the billing period."
+    waitlist: null
+    notes: >-
+      Outdoor RV, boat, and trailer storage next to the leasing office. The lot is gated and video monitored. No reusable photo of this lot was found.
+    sources:
+      - url: https://spencerstreetselfstorage.com/location/rv/
+        title: "RV, boat, and trailer storage"
+    last_verified: "2026-12-01"
+
+  - slug: hollywood-rv-van-nuys
+    name: "Hollywood RV"
+    street: "7740 Balboa Blvd"
+    city: "Van Nuys"
+    state_code: CA
+    postal_code: "91406"
+    lat: null
+    lng: null
+    phone: "(818) 785-0949"
+    website: "https://hollywoodrvpark.com/accommodation/storage/"
+    vehicles: [rv]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The storage section says a few storage spaces are available for people traveling back and forth. The rest of the page describes RV sites, and those site prices are not used here. No storage rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://hollywoodrvpark.com/accommodation/storage/
+        title: "Storage"
+    last_verified: "2026-12-01"
