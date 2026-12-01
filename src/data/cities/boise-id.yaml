@@ -202,3 +202,63 @@ listings:
       - url: https://www.rocketstorageboise.com/
         title: Rocket Storage Boise
     last_verified: "2026-12-01"
+
+  - slug: karcher-nampa
+    name: "Karcher Boat and RV Storage"
+    street: "2221 Caldwell Blvd"
+    city: "Nampa"
+    state_code: ID
+    postal_code: "83651"
+    lat: null
+    lng: null
+    phone: "(208) 546-1311"
+    website: "https://www.karcherrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: true
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    access_hours: "Gate access 24 hours. Office Monday-Saturday 10:00 AM-6:00 PM. Sunday office closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Enclosed units with roll-up doors, a dump station, potable water, and optional electrical hookups. The page says cameras run 24 hours. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.karcherrvstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: south-40-meridian
+    name: "South 40 Storage"
+    street: "775 E. Columbia Rd"
+    city: "Meridian"
+    state_code: ID
+    postal_code: "83642"
+    lat: null
+    lng: null
+    phone: "(208) 899-1560"
+    website: "https://www.south40storage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    access_hours: "The page prints 7:00 AM-10:00 PM every day under office hours."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor storage for RVs, campers, boats, and vehicles. Video surveillance is listed. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.south40storage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
