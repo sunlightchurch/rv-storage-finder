@@ -3720,6 +3720,109 @@ body.sheet-open {
   font-size: 0.75rem;
 }
 
+.shot-carousel {
+  position: relative;
+}
+
+.shot-viewport {
+  position: relative;
+  width: 100%;
+  aspect-ratio: var(--shot-ratio, 1.6);
+  max-height: 32rem;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--stamp);
+}
+
+.shot-slide {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.shot-slide.is-active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.shot-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.shot-slide figcaption {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 1.4rem 0.75rem 0.55rem;
+  background: linear-gradient(transparent, rgb(8 18 14 / 72%));
+  color: #fff;
+  font-size: 0.78rem;
+}
+
+.shot-slide figcaption a {
+  color: #fff;
+}
+
+.shot-arrow {
+  position: absolute;
+  top: 42%;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 92%);
+  color: var(--ink);
+  font-size: 1.7rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.shot-prev {
+  left: 0.55rem;
+}
+
+.shot-next {
+  right: 0.55rem;
+}
+
+.shot-dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.4rem;
+  margin-top: 0.55rem;
+}
+
+.shot-dot {
+  width: 0.55rem;
+  height: 0.55rem;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: rgb(34 28 22 / 28%);
+  cursor: pointer;
+}
+
+.shot-dot.is-active {
+  background: var(--ink);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .shot-slide {
+    transition: opacity 160ms ease;
+  }
+}
+
 .summary-box {
   display: grid;
   align-content: start;

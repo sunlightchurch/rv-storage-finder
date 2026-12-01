@@ -304,29 +304,40 @@ function checkFacilityPhotos() {
   const catalog = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
   const slugs = Object.keys(catalog);
   const excluded = ['storage-oasis-santee', 'myplace-titusville', 'pcb-boat-rv-storage'];
-  const mapillary = slugs.filter((slug) => !catalog[slug].source_kind || catalog[slug].source_kind === 'mapillary');
-  if (mapillary.length !== 28) fail(`Expected 28 Mapillary facility photos, found ${mapillary.length}.`);
+  const galleryOf = (value) => (Array.isArray(value) ? value : value ? [value] : []);
+  let mapillaryCount = 0;
+  for (const slug of slugs) {
+    for (const photo of galleryOf(catalog[slug])) {
+      if (!photo.source_kind || photo.source_kind === 'mapillary') mapillaryCount += 1;
+    }
+  }
+  if (mapillaryCount !== 28) fail(`Expected 28 Mapillary facility photos, found ${mapillaryCount}.`);
   for (const slug of excluded) {
     if (catalog[slug]) fail(`${slug} was left out because the sign does not match the listing.`);
   }
   const ids = new Set();
   const files = new Set();
-  for (const [slug, photo] of Object.entries(catalog)) {
-    const kind = photo.source_kind || 'mapillary';
-    if (kind === 'mapillary') {
-      if (ids.has(photo.mapillary_image_id)) fail(`Mapillary image ${photo.mapillary_image_id} is reused.`);
-      ids.add(photo.mapillary_image_id);
-      if (!photo.creator || !photo.source_url?.includes('pKey=')) fail(`${slug} is missing a Mapillary credit.`);
-    } else if (kind === 'website' || kind === 'social') {
-      if (!photo.source_url?.startsWith('https://')) fail(`${slug} needs an https photo source.`);
-    } else {
-      fail(`${slug} has an unknown photo source.`);
-    }
-    for (const size of ['640', '1024']) {
-      const file = photo.files?.[size];
-      if (!file || files.has(file)) fail(`${slug} is missing a unique ${size} image.`);
-      files.add(file);
-      if (!fs.existsSync(path.join(root, 'public', file))) fail(`Missing public/${file}.`);
+  for (const [slug, value] of Object.entries(catalog)) {
+    const photos = galleryOf(value);
+    if (!photos.length) fail(`${slug} has an empty photo gallery.`);
+    if (photos.length > 6) fail(`${slug} has ${photos.length} photos. Keep it to 6.`);
+    for (const photo of photos) {
+      const kind = photo.source_kind || 'mapillary';
+      if (kind === 'mapillary') {
+        if (ids.has(photo.mapillary_image_id)) fail(`Mapillary image ${photo.mapillary_image_id} is reused.`);
+        ids.add(photo.mapillary_image_id);
+        if (!photo.creator || !photo.source_url?.includes('pKey=')) fail(`${slug} is missing a Mapillary credit.`);
+      } else if (kind === 'website' || kind === 'social' || kind === 'google') {
+        if (!photo.source_url?.startsWith('https://')) fail(`${slug} needs an https photo source.`);
+      } else {
+        fail(`${slug} has an unknown photo source.`);
+      }
+      for (const size of ['640', '1024']) {
+        const file = photo.files?.[size];
+        if (!file || files.has(file)) fail(`${slug} is missing a unique ${size} image.`);
+        files.add(file);
+        if (!fs.existsSync(path.join(root, 'public', file))) fail(`Missing public/${file}.`);
+      }
     }
   }
   const listingSlugs = new Set();
