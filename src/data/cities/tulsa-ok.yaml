@@ -8,7 +8,7 @@ state_code: OK
 metro: Tulsa
 summary: >-
   These facilities publish RV or boat storage in Tulsa, Glenpool, Broken
-  Arrow, or Sperry. Each card uses only what that page states.
+  Arrow, Mounds, or Sperry. Each card uses only what that page states.
 sparefoot_slug: Tulsa-OK
 neighbor_path: oklahoma/tulsa
 sparefoot_note: null
@@ -311,4 +311,124 @@ listings:
     sources:
       - url: https://www.lakeroadrvandboatstorage.com/
         title: "Lake Road RV and Boat Storage"
+    last_verified: "2026-12-01"
+
+  - slug: easy-stop-tulsa-21st
+    name: "Easy Stop Storage - Tulsa North"
+    street: "12565 East 21st Street"
+    city: "Tulsa"
+    state_code: OK
+    postal_code: "74129"
+    lat: null
+    lng: null
+    phone: "(918) 438-6464"
+    website: "https://www.easystopstorage.com/storage-units/oklahoma/tulsa/east-21st-street"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Daily 5:00 AM-11:00 PM. Office 9:00 AM-6:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The East 21st Street page lists uncovered RV parking and boat storage, plus motorcycle and vehicle parking. Access is by code gate during the posted hours, with no 24-hour option. No parking rate is printed.
+    sources:
+      - url: https://www.easystopstorage.com/storage-units/oklahoma/tulsa/east-21st-street
+        title: "Easy Stop Storage on East 21st Street"
+    last_verified: "2026-12-01"
+
+  - slug: tulsa-storage-yale
+    name: "Tulsa Storage Units & Parking"
+    street: "1540 N Yale Ave"
+    city: "Tulsa"
+    state_code: OK
+    postal_code: "74115"
+    lat: null
+    lng: null
+    phone: "(918) 874-0727"
+    website: "https://tulsaselfstorageunits.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 30
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    access_hours: "Office 7:00 AM-8:00 PM daily."
+    price_notes: "Front-lot parking, 10 by 30, is $55 a month. A second 10 by 30 parking space is also $55 a month."
+    waitlist: null
+    notes: >-
+      RV, boat, and auto parking at 1540 N Yale Ave. The page says parking is fenced and gated, with 24-hour access for RVs, boats, and autos.
+    sources:
+      - url: https://tulsaselfstorageunits.com/
+        title: "Tulsa Storage Units and Parking"
+    last_verified: "2026-12-01"
+
+  - slug: arborstone-mounds
+    name: "Arborstone Storage"
+    street: "10005 Hectorville Rd"
+    city: "Mounds"
+    state_code: OK
+    postal_code: "74047"
+    lat: null
+    lng: null
+    phone: "(918) 366-8272"
+    website: "https://www.arborstonestorage.com/self-storage/oklahoma/storage-units-mounds/"
+    vehicles: [rv]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Gate access 6:00 AM-10:00 PM daily."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Mounds page offers vehicle and RV parking at 10005 Hectorville Rd, with a code-protected gate. Gate access is 6:00 AM to 10:00 PM. Rentals are month to month. No RV parking rate is printed.
+    sources:
+      - url: https://www.arborstonestorage.com/self-storage/oklahoma/storage-units-mounds/
+        title: "Arborstone Storage in Mounds"
+    last_verified: "2026-12-01"
+
+  - slug: ko-storage-tulsa-virgin
+    name: "KO Storage of Tulsa - E Virgin St"
+    street: "6565 East Virgin St"
+    city: "Tulsa"
+    state_code: OK
+    postal_code: "74115"
+    lat: null
+    lng: null
+    phone: "(918) 858-4377"
+    website: "https://www.kostorage.com/storage-locations/oklahoma/tulsa/ko-storage-of-tulsa-east-virgin-st"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 20
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Uncovered 10 by 20 vehicle spaces at 6565 East Virgin St for cars, trucks, motorcycles, boats, and trailers. The lot is fenced and gated, with video surveillance. No monthly rate for those spaces is printed.
+    sources:
+      - url: https://www.kostorage.com/storage-locations/oklahoma/tulsa/ko-storage-of-tulsa-east-virgin-st
+        title: "KO Storage on East Virgin Street"
     last_verified: "2026-12-01"

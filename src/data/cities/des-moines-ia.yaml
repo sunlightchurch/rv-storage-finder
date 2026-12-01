@@ -5,7 +5,7 @@ state: Iowa
 state_code: IA
 metro: Des Moines
 summary: >-
-  These facilities publish RV or boat storage in Des Moines, nearby suburbs, Iowa City, Fairfax, Tipton, Stanwood, and Carlisle. Freedom Self Storage in Carlisle does not print a boat rate.
+  These facilities publish RV or boat storage in Des Moines, nearby suburbs, Iowa City, Fairfax, Tipton, Stanwood, Carlisle, and Mason City. Freedom Self Storage in Carlisle does not print a boat rate. Midwest Indoor Storage does not print a parking rate.
 sparefoot_slug: Des-Moines-IA
 neighbor_path: iowa/des-moines
 sparefoot_note: null
@@ -411,4 +411,33 @@ listings:
     sources:
       - url: https://freedomselfstoragecarlisle.com/
         title: "Freedom Self Storage Carlisle"
+    last_verified: "2026-12-01"
+
+  - slug: midwest-indoor-mason-city
+    name: "Midwest Indoor Storage"
+    street: "1720 S. Federal Ave"
+    city: "Mason City"
+    state_code: IA
+    postal_code: "50401"
+    lat: null
+    lng: null
+    phone: "(641) 552-0212"
+    website: "https://www.midwestindoorstorage.com/climate-controlled-storage-mason-city-ia/"
+    vehicles: [rv]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Mason City page says this location offers outdoor parking for vehicles, trailers, and other approved storage. No parking rate is printed.
+    sources:
+      - url: https://www.midwestindoorstorage.com/climate-controlled-storage-mason-city-ia/
+        title: "Midwest Indoor Storage in Mason City"
     last_verified: "2026-12-01"

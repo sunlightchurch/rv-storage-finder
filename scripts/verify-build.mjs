@@ -356,11 +356,18 @@ function checkFacilityPhotos() {
     if (!listingSlugs.has(slug)) fail(`Facility photo ${slug} does not match a listing.`);
   }
   const phoenix = fs.readFileSync(path.join(dist, 'cities/phoenix-az/index.html'), 'utf8');
-  if (!phoenix.includes('facility-photos/advantage-boat-and-rv-surprise-640.webp')) {
+  const advantage = fs.readFileSync(
+    path.join(dist, 'facilities/advantage-boat-and-rv-surprise/index.html'),
+    'utf8',
+  );
+  if (!phoenix.includes('facility-photos/advantage-boat-and-rv-surprise')) {
     fail('Phoenix is missing the Advantage Boat and RV photo.');
   }
-  if (!phoenix.includes('Photo: drkludge / Mapillary, CC BY-SA 4.0')) {
-    fail('Phoenix is missing the Mapillary credit.');
+  if (!advantage.includes('facility-photos/advantage-boat-and-rv-surprise-640.webp')) {
+    fail('The Advantage Boat and RV page is missing the Mapillary photo.');
+  }
+  if (!advantage.includes('Photo: drkludge / Mapillary, CC BY-SA 4.0')) {
+    fail('The Advantage Boat and RV page is missing the Mapillary credit.');
   }
   for (const slug of excluded) {
     if (phoenix.includes(`facility-photos/${slug}`)) fail(`${slug} photo was published.`);

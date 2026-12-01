@@ -65826,5 +65826,448 @@
         "1024": "facility-photos/lennox-rv-boat-5-800.webp"
       }
     }
-  ]
+  ],
+  "copperstone-roller-coaster": [
+    {
+      "creator": "Copperstone Stor-All",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.copperstonestorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 599,
+      "files": {
+        "640": "facility-photos/copperstone-roller-coaster-1-640.webp",
+        "1024": "facility-photos/copperstone-roller-coaster-1-800.webp"
+      }
+    },
+    {
+      "creator": "Copperstone Stor-All",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.copperstonestorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/copperstone-roller-coaster-2-640.webp",
+        "1024": "facility-photos/copperstone-roller-coaster-2-800.webp"
+      }
+    },
+    {
+      "creator": "Copperstone Stor-All",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.copperstonestorage.com/neighborhoods/downtown-missoula",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/copperstone-roller-coaster-3-640.webp",
+        "1024": "facility-photos/copperstone-roller-coaster-3-800.webp"
+      }
+    }
+  ],
+  "pelham-i85-greenville": {
+    "creator": "Pelham & I-85 Self Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://pelhamroadselfstorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 533,
+    "files": {
+      "640": "facility-photos/pelham-i85-greenville-1-640.webp",
+      "1024": "facility-photos/pelham-i85-greenville-1-800.webp"
+    }
+  },
+  "easy-stop-tulsa-21st": [
+    {
+      "creator": "Easy Stop Storage - Tulsa North",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.easystopstorage.com/storage-units/oklahoma/tulsa/east-21st-street",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 534,
+      "files": {
+        "640": "facility-photos/easy-stop-tulsa-21st-1-640.webp",
+        "1024": "facility-photos/easy-stop-tulsa-21st-1-800.webp"
+      }
+    },
+    {
+      "creator": "Easy Stop Storage - Tulsa North",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.easystopstorage.com/storage-units/oklahoma/tulsa/east-21st-street",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 600,
+      "height": 400,
+      "files": {
+        "640": "facility-photos/easy-stop-tulsa-21st-4-640.webp",
+        "1024": "facility-photos/easy-stop-tulsa-21st-4-800.webp"
+      }
+    },
+    {
+      "creator": "Easy Stop Storage - Tulsa North",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.easystopstorage.com/storage-units/oklahoma/tulsa/east-21st-street",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 534,
+      "files": {
+        "640": "facility-photos/easy-stop-tulsa-21st-5-640.webp",
+        "1024": "facility-photos/easy-stop-tulsa-21st-5-800.webp"
+      }
+    }
+  ],
+  "arborstone-mounds": [
+    {
+      "creator": "Arborstone Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arborstonestorage.com/self-storage/oklahoma/storage-units-mounds/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 474,
+      "files": {
+        "640": "facility-photos/arborstone-mounds-1-640.webp",
+        "1024": "facility-photos/arborstone-mounds-1-800.webp"
+      }
+    },
+    {
+      "creator": "Arborstone Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arborstonestorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 356,
+      "files": {
+        "640": "facility-photos/arborstone-mounds-2-640.webp",
+        "1024": "facility-photos/arborstone-mounds-2-800.webp"
+      }
+    },
+    {
+      "creator": "Arborstone Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arborstonestorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/arborstone-mounds-3-640.webp",
+        "1024": "facility-photos/arborstone-mounds-3-800.webp"
+      }
+    },
+    {
+      "creator": "Arborstone Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arborstonestorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/arborstone-mounds-4-640.webp",
+        "1024": "facility-photos/arborstone-mounds-4-800.webp"
+      }
+    }
+  ],
+  "midwest-indoor-mason-city": [
+    {
+      "creator": "Midwest Indoor Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.midwestindoorstorage.com/climate-controlled-storage-mason-city-ia/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/midwest-indoor-mason-city-1-640.webp",
+        "1024": "facility-photos/midwest-indoor-mason-city-1-800.webp"
+      }
+    },
+    {
+      "creator": "Midwest Indoor Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.midwestindoorstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/midwest-indoor-mason-city-3-640.webp",
+        "1024": "facility-photos/midwest-indoor-mason-city-3-800.webp"
+      }
+    },
+    {
+      "creator": "Midwest Indoor Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.midwestindoorstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 379,
+      "files": {
+        "640": "facility-photos/midwest-indoor-mason-city-4-640.webp",
+        "1024": "facility-photos/midwest-indoor-mason-city-4-800.webp"
+      }
+    },
+    {
+      "creator": "Midwest Indoor Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.midwestindoorstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/midwest-indoor-mason-city-5-640.webp",
+        "1024": "facility-photos/midwest-indoor-mason-city-5-800.webp"
+      }
+    }
+  ],
+  "storage-plus-carlsbad": [
+    {
+      "creator": "Storage Plus of Carlsbad",
+      "captured_at": "2026-12-01",
+      "source_url": "https://mystorageplus.com/location/storage-plus-of-carlsbad/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 1067,
+      "files": {
+        "640": "facility-photos/storage-plus-carlsbad-1-640.webp",
+        "1024": "facility-photos/storage-plus-carlsbad-1-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Plus of Carlsbad",
+      "captured_at": "2026-12-01",
+      "source_url": "https://mystorageplus.com/location/storage-plus-of-carlsbad/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 1067,
+      "files": {
+        "640": "facility-photos/storage-plus-carlsbad-2-640.webp",
+        "1024": "facility-photos/storage-plus-carlsbad-2-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Plus of Carlsbad",
+      "captured_at": "2026-12-01",
+      "source_url": "https://mystorageplus.com/location/storage-plus-of-carlsbad/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/storage-plus-carlsbad-3-640.webp",
+        "1024": "facility-photos/storage-plus-carlsbad-3-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Plus of Carlsbad",
+      "captured_at": "2026-12-01",
+      "source_url": "https://mystorageplus.com/location/storage-plus-of-carlsbad/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/storage-plus-carlsbad-4-640.webp",
+        "1024": "facility-photos/storage-plus-carlsbad-4-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Plus of Carlsbad",
+      "captured_at": "2026-12-01",
+      "source_url": "https://mystorageplus.com/location/storage-plus-of-carlsbad/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/storage-plus-carlsbad-5-640.webp",
+        "1024": "facility-photos/storage-plus-carlsbad-5-800.webp"
+      }
+    }
+  ],
+  "tulsa-storage-yale": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/tulsa-storage-yale-sat-640.webp",
+      "1024": "facility-photos/tulsa-storage-yale-sat-800.webp"
+    }
+  },
+  "ko-storage-tulsa-virgin": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/ko-storage-tulsa-virgin-sat-640.webp",
+      "1024": "facility-photos/ko-storage-tulsa-virgin-sat-800.webp"
+    }
+  },
+  "atherton-taylorsville": {
+    "creator": "Atherton Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://athertonstorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 533,
+    "files": {
+      "640": "facility-photos/atherton-taylorsville-1-640.webp",
+      "1024": "facility-photos/atherton-taylorsville-1-800.webp"
+    }
+  },
+  "st-george-storage-4340": [
+    {
+      "creator": "St. George Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.stgeorgestorageut.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/st-george-storage-4340-1-640.webp",
+        "1024": "facility-photos/st-george-storage-4340-1-800.webp"
+      }
+    },
+    {
+      "creator": "St. George Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.stgeorgestorageut.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/st-george-storage-4340-2-640.webp",
+        "1024": "facility-photos/st-george-storage-4340-2-800.webp"
+      }
+    },
+    {
+      "creator": "St. George Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.stgeorgestorageut.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/st-george-storage-4340-3-640.webp",
+        "1024": "facility-photos/st-george-storage-4340-3-800.webp"
+      }
+    },
+    {
+      "creator": "St. George Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.stgeorgestorageut.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 534,
+      "files": {
+        "640": "facility-photos/st-george-storage-4340-4-640.webp",
+        "1024": "facility-photos/st-george-storage-4340-4-800.webp"
+      }
+    }
+  ],
+  "bella-vista-washington": [
+    {
+      "creator": "Bella Vista Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://bvstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 373,
+      "files": {
+        "640": "facility-photos/bella-vista-washington-2-640.webp",
+        "1024": "facility-photos/bella-vista-washington-2-800.webp"
+      }
+    },
+    {
+      "creator": "Bella Vista Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://bvstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 373,
+      "files": {
+        "640": "facility-photos/bella-vista-washington-3-640.webp",
+        "1024": "facility-photos/bella-vista-washington-3-800.webp"
+      }
+    },
+    {
+      "creator": "Bella Vista Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://bvstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 373,
+      "files": {
+        "640": "facility-photos/bella-vista-washington-4-640.webp",
+        "1024": "facility-photos/bella-vista-washington-4-800.webp"
+      }
+    },
+    {
+      "creator": "Bella Vista Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://bvstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 373,
+      "files": {
+        "640": "facility-photos/bella-vista-washington-5-640.webp",
+        "1024": "facility-photos/bella-vista-washington-5-800.webp"
+      }
+    }
+  ],
+  "storageplus-midvalley": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/storageplus-midvalley-sat-640.webp",
+      "1024": "facility-photos/storageplus-midvalley-sat-800.webp"
+    }
+  },
+  "storageplus-300-west": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/storageplus-300-west-sat-640.webp",
+      "1024": "facility-photos/storageplus-300-west-sat-800.webp"
+    }
+  }
 }

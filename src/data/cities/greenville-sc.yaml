@@ -5,7 +5,7 @@ state: South Carolina
 state_code: SC
 metro: Greenville
 summary: >-
-  Midgard publishes outdoor parking for RVs and boats on West Butler Road in Greenville. The page does not print a parking rate.
+  Midgard publishes outdoor parking for RVs and boats on West Butler Road in Greenville. Pelham and I-85 offers car, boat, and RV storage on Pelham Road. Neither page prints a parking rate.
 sparefoot_slug: Greenville-SC
 neighbor_path: south-carolina/greenville
 sparefoot_note: null
@@ -38,4 +38,33 @@ listings:
     sources:
       - url: https://www.midgardselfstorage.com/south-carolina/greenville/w-butler-rd
         title: "Midgard Self Storage Greenville"
+    last_verified: "2026-12-01"
+
+  - slug: pelham-i85-greenville
+    name: "Pelham & I-85 Self Storage"
+    street: "5121 Pelham Road"
+    city: "Greenville"
+    state_code: SC
+    postal_code: "29615"
+    lat: null
+    lng: null
+    phone: "(864) 326-3672"
+    website: "https://pelhamroadselfstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Greenville page offers storage for a car, boat, or RV at 5121 Pelham Road. The facility is gated with individual access codes, and units are accessible at any time. The page does not say whether the vehicle spaces are covered. No parking rate is printed.
+    sources:
+      - url: https://pelhamroadselfstorage.com/
+        title: "Pelham and I-85 Self Storage"
     last_verified: "2026-12-01"

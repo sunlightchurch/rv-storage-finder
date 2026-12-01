@@ -5,8 +5,8 @@ state: New Mexico
 state_code: NM
 metro: Albuquerque
 summary: >-
-  These facilities publish RV or boat storage in Albuquerque, Rio Rancho, or
-  Bernalillo. Economy Storage does not print a parking rate. Each card uses only what that page states.
+  These facilities publish RV or boat storage in Albuquerque, Rio Rancho,
+  Bernalillo, or Carlsbad. Economy Storage does not print a parking rate. Each card uses only what that page states.
 sparefoot_slug: Albuquerque-NM
 neighbor_path: new-mexico/albuquerque
 sparefoot_note: null
@@ -229,4 +229,34 @@ listings:
     sources:
       - url: https://www.economystoragegroup.com/
         title: "Economy Storage"
+    last_verified: "2026-12-01"
+
+  - slug: storage-plus-carlsbad
+    name: "Storage Plus of Carlsbad"
+    street: "4615 National Parks Hwy"
+    city: "Carlsbad"
+    state_code: NM
+    postal_code: "88220"
+    lat: null
+    lng: null
+    phone: "(575) 237-5667"
+    website: "https://mystorageplus.com/location/storage-plus-of-carlsbad/"
+    vehicles: [rv]
+    storage_types: [covered, open]
+    max_length_ft: 20
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Gate access daily 6:00 AM-10:00 PM."
+    price_notes: "Outside parking is listed at $79 a month, with $69 shown as the current price. Covered RV parking, 20 feet, is listed at $99 a month, with $79 shown as the current price."
+    waitlist: null
+    notes: >-
+      The Carlsbad page lists outside parking and covered RV parking at 4615 National Parks Hwy. Gate access is daily from 6:00 AM to 10:00 PM.
+    sources:
+      - url: https://mystorageplus.com/location/storage-plus-of-carlsbad/
+        title: "Storage Plus of Carlsbad"
     last_verified: "2026-12-01"
