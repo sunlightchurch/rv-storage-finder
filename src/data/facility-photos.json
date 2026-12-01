@@ -32177,6 +32177,19 @@
   ],
   "adaptable-storage-topeka": [
     {
+      "creator": "Adaptable Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.adaptablestoragetopeka.com/storage-units",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 535,
+      "files": {
+        "640": "facility-photos/adaptable-storage-topeka-5-640.webp",
+        "1024": "facility-photos/adaptable-storage-topeka-5-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -32639,6 +32652,45 @@
     }
   ],
   "air-base-mini-storage": [
+    {
+      "creator": "Air Base Mini Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.airbaseministorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 572,
+      "height": 400,
+      "files": {
+        "640": "facility-photos/air-base-mini-storage-1-640.webp",
+        "1024": "facility-photos/air-base-mini-storage-1-800.webp"
+      }
+    },
+    {
+      "creator": "Air Base Mini Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.airbaseministorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 572,
+      "height": 400,
+      "files": {
+        "640": "facility-photos/air-base-mini-storage-3-640.webp",
+        "1024": "facility-photos/air-base-mini-storage-3-800.webp"
+      }
+    },
+    {
+      "creator": "Air Base Mini Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.airbaseministorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 572,
+      "height": 400,
+      "files": {
+        "640": "facility-photos/air-base-mini-storage-4-640.webp",
+        "1024": "facility-photos/air-base-mini-storage-4-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -33580,6 +33632,19 @@
     }
   ],
   "big-red-van-dorn": [
+    {
+      "creator": "Big Red Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.bigredselfstorage.com/boat-rv-storage",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/big-red-van-dorn-1-640.webp",
+        "1024": "facility-photos/big-red-van-dorn-1-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -38420,21 +38485,19 @@
       }
     }
   ],
-  "hh-service-van-horn": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/hh-service-van-horn-sat-640.webp",
-        "1024": "facility-photos/hh-service-van-horn-sat-800.webp"
-      }
+  "hh-service-van-horn": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/hh-service-van-horn-sat-640.webp",
+      "1024": "facility-photos/hh-service-van-horn-sat-800.webp"
     }
-  ],
+  },
   "high-desert-rv-boat-storage": [
     {
       "creator": "High Desert RV & Boat Storage",
@@ -38451,6 +38514,32 @@
     }
   ],
   "highline-johnston": [
+    {
+      "creator": "Highline Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.highlinestorage.com/locations/johnston-ia-50131",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/highline-johnston-1-640.webp",
+        "1024": "facility-photos/highline-johnston-1-800.webp"
+      }
+    },
+    {
+      "creator": "Highline Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.highlinestorage.com/locations/johnston-ia-50131/view-unit/12/30",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/highline-johnston-2-640.webp",
+        "1024": "facility-photos/highline-johnston-2-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -38482,6 +38571,71 @@
   ],
   "highline-ne-14th": [
     {
+      "creator": "Highline Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.highlinestorage.com/locations/ne-14th-st-6210",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/highline-ne-14th-1-640.webp",
+        "1024": "facility-photos/highline-ne-14th-1-800.webp"
+      }
+    },
+    {
+      "creator": "Highline Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.highlinestorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/highline-ne-14th-2-640.webp",
+        "1024": "facility-photos/highline-ne-14th-2-800.webp"
+      }
+    },
+    {
+      "creator": "Highline Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.highlinestorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/highline-ne-14th-3-640.webp",
+        "1024": "facility-photos/highline-ne-14th-3-800.webp"
+      }
+    },
+    {
+      "creator": "Highline Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.highlinestorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/highline-ne-14th-4-640.webp",
+        "1024": "facility-photos/highline-ne-14th-4-800.webp"
+      }
+    },
+    {
+      "creator": "Highline Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.highlinestorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/highline-ne-14th-5-640.webp",
+        "1024": "facility-photos/highline-ne-14th-5-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -38512,6 +38666,45 @@
   ],
   "highway-10-storage": [
     {
+      "creator": "Highway 10 Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagenearme.com/locations/arkansas-10-little-rock-ar-72223",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/highway-10-storage-1-640.webp",
+        "1024": "facility-photos/highway-10-storage-1-800.webp"
+      }
+    },
+    {
+      "creator": "Highway 10 Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagenearme.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/highway-10-storage-2-640.webp",
+        "1024": "facility-photos/highway-10-storage-2-800.webp"
+      }
+    },
+    {
+      "creator": "Highway 10 Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagenearme.com/locations/little-rock-ar-72223",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/highway-10-storage-3-640.webp",
+        "1024": "facility-photos/highway-10-storage-3-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -38541,6 +38734,32 @@
     }
   ],
   "highline-pleasant-hill": [
+    {
+      "creator": "Highline Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.highlinestorage.com/locations/pleasant-hill-ia-50327",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/highline-pleasant-hill-1-640.webp",
+        "1024": "facility-photos/highline-pleasant-hill-1-800.webp"
+      }
+    },
+    {
+      "creator": "Highline Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.highlinestorage.com/boat-rv-storage",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/highline-pleasant-hill-4-640.webp",
+        "1024": "facility-photos/highline-pleasant-hill-4-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -40808,6 +41027,45 @@
   ],
   "my-storage-jackson": [
     {
+      "creator": "My Storage Jackson",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.mystoragejackson.org/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/my-storage-jackson-1-640.webp",
+        "1024": "facility-photos/my-storage-jackson-1-800.webp"
+      }
+    },
+    {
+      "creator": "My Storage Jackson",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.mystoragejackson.org/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 800,
+      "files": {
+        "640": "facility-photos/my-storage-jackson-2-640.webp",
+        "1024": "facility-photos/my-storage-jackson-2-800.webp"
+      }
+    },
+    {
+      "creator": "My Storage Jackson",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.mystoragejackson.org/vehicle-parking/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/my-storage-jackson-3-640.webp",
+        "1024": "facility-photos/my-storage-jackson-3-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -41402,6 +41660,58 @@
     }
   ],
   "ohana-puuhale": [
+    {
+      "creator": "Ohana Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.ohanaselfstorage.com/units",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/ohana-puuhale-1-640.webp",
+        "1024": "facility-photos/ohana-puuhale-1-800.webp"
+      }
+    },
+    {
+      "creator": "Ohana Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.ohanaselfstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/ohana-puuhale-2-640.webp",
+        "1024": "facility-photos/ohana-puuhale-2-800.webp"
+      }
+    },
+    {
+      "creator": "Ohana Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.ohanaselfstorage.com/locations/honolulu-hi-96819/view-unit/1.3/2.6",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/ohana-puuhale-4-640.webp",
+        "1024": "facility-photos/ohana-puuhale-4-800.webp"
+      }
+    },
+    {
+      "creator": "Ohana Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.ohanaselfstorage.com/units",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/ohana-puuhale-5-640.webp",
+        "1024": "facility-photos/ohana-puuhale-5-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -42012,6 +42322,32 @@
     }
   ],
   "pioneer-public-storage": [
+    {
+      "creator": "Pioneer Public Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.pioneerpublicstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/pioneer-public-storage-2-640.webp",
+        "1024": "facility-photos/pioneer-public-storage-2-800.webp"
+      }
+    },
+    {
+      "creator": "Pioneer Public Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.pioneerpublicstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/pioneer-public-storage-3-640.webp",
+        "1024": "facility-photos/pioneer-public-storage-3-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -45238,21 +45574,19 @@
       }
     }
   ],
-  "santa-fe-executive-rv": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/santa-fe-executive-rv-sat-640.webp",
-        "1024": "facility-photos/santa-fe-executive-rv-sat-800.webp"
-      }
+  "santa-fe-executive-rv": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/santa-fe-executive-rv-sat-640.webp",
+      "1024": "facility-photos/santa-fe-executive-rv-sat-800.webp"
     }
-  ],
+  },
   "secure-rv-boat-storage-biloxi": [
     {
       "creator": "Secure RV & Boat Storage",
@@ -45804,6 +46138,19 @@
     }
   ],
   "south-40-meridian": [
+    {
+      "creator": "South 40 Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.south40storage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 498,
+      "files": {
+        "640": "facility-photos/south-40-meridian-1-640.webp",
+        "1024": "facility-photos/south-40-meridian-1-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -47253,6 +47600,32 @@
     }
   ],
   "sun-country-rv-radium-springs": [
+    {
+      "creator": "Sun Country RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.suncountryrvandboatstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/sun-country-rv-radium-springs-1-640.webp",
+        "1024": "facility-photos/sun-country-rv-radium-springs-1-800.webp"
+      }
+    },
+    {
+      "creator": "Sun Country RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.suncountryrvandboatstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/sun-country-rv-radium-springs-2-640.webp",
+        "1024": "facility-photos/sun-country-rv-radium-springs-2-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -53983,6 +54356,71 @@
   ],
   "zip-storage-rock-springs": [
     {
+      "creator": "Zip Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.zipstorageunits.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 338,
+      "files": {
+        "640": "facility-photos/zip-storage-rock-springs-1-640.webp",
+        "1024": "facility-photos/zip-storage-rock-springs-1-800.webp"
+      }
+    },
+    {
+      "creator": "Zip Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.zipstorageunits.com/pages/storage-units-dickinson-nd",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 506,
+      "files": {
+        "640": "facility-photos/zip-storage-rock-springs-2-640.webp",
+        "1024": "facility-photos/zip-storage-rock-springs-2-800.webp"
+      }
+    },
+    {
+      "creator": "Zip Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.zipstorageunits.com/pages/storage-units-laramie-wy",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/zip-storage-rock-springs-3-640.webp",
+        "1024": "facility-photos/zip-storage-rock-springs-3-800.webp"
+      }
+    },
+    {
+      "creator": "Zip Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.zipstorageunits.com/pages/storage-units-laramie-wy",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/zip-storage-rock-springs-4-640.webp",
+        "1024": "facility-photos/zip-storage-rock-springs-4-800.webp"
+      }
+    },
+    {
+      "creator": "Zip Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.zipstorageunits.com/pages/storage-units-laramie-wy",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/zip-storage-rock-springs-5-640.webp",
+        "1024": "facility-photos/zip-storage-rock-springs-5-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -54755,6 +55193,19 @@
   ],
   "blue-sky-rv-boat-bernalillo": [
     {
+      "creator": "Blue Sky RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.blueskyrvandboatstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 1041,
+      "files": {
+        "640": "facility-photos/blue-sky-rv-boat-bernalillo-1-640.webp",
+        "1024": "facility-photos/blue-sky-rv-boat-bernalillo-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -54825,6 +55276,19 @@
     }
   ],
   "aztec-rv-boat-storage": [
+    {
+      "creator": "Aztec RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.aztecrvboatstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/aztec-rv-boat-storage-1-640.webp",
+        "1024": "facility-photos/aztec-rv-boat-storage-1-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -54935,6 +55399,19 @@
     }
   ],
   "upsize-storage-fairfax": [
+    {
+      "creator": "Upsize Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.upsizestorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 590,
+      "files": {
+        "640": "facility-photos/upsize-storage-fairfax-1-640.webp",
+        "1024": "facility-photos/upsize-storage-fairfax-1-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -56574,6 +57051,19 @@
   ],
   "dubuque-storage-radford": [
     {
+      "creator": "Dubuque Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.dbqstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 800,
+      "files": {
+        "640": "facility-photos/dubuque-storage-radford-1-640.webp",
+        "1024": "facility-photos/dubuque-storage-radford-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -57459,6 +57949,19 @@
   ],
   "smithfield-mini-greenville": [
     {
+      "creator": "Smithfield Mini Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.smithfieldministorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 534,
+      "files": {
+        "640": "facility-photos/smithfield-mini-greenville-1-640.webp",
+        "1024": "facility-photos/smithfield-mini-greenville-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -57473,6 +57976,58 @@
     }
   ],
   "compass-smithfield": [
+    {
+      "creator": "Compass Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.compassselfstorage.com/about-us/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 771,
+      "height": 578,
+      "files": {
+        "640": "facility-photos/compass-smithfield-1-640.webp",
+        "1024": "facility-photos/compass-smithfield-1-800.webp"
+      }
+    },
+    {
+      "creator": "Compass Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.compassselfstorage.com/self-storage/ri/george-washington-highway/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/compass-smithfield-3-640.webp",
+        "1024": "facility-photos/compass-smithfield-3-800.webp"
+      }
+    },
+    {
+      "creator": "Compass Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.compassselfstorage.com/self-storage/ri/george-washington-highway/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/compass-smithfield-4-640.webp",
+        "1024": "facility-photos/compass-smithfield-4-800.webp"
+      }
+    },
+    {
+      "creator": "Compass Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.compassselfstorage.com/self-storage/ri/george-washington-highway/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/compass-smithfield-5-640.webp",
+        "1024": "facility-photos/compass-smithfield-5-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -57503,6 +58058,71 @@
     }
   ],
   "cast-away-lewes": [
+    {
+      "creator": "Cast-Away Outdoor RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.castawaystoragede.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/cast-away-lewes-1-640.webp",
+        "1024": "facility-photos/cast-away-lewes-1-800.webp"
+      }
+    },
+    {
+      "creator": "Cast-Away Outdoor RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.castawaystoragede.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 534,
+      "files": {
+        "640": "facility-photos/cast-away-lewes-2-640.webp",
+        "1024": "facility-photos/cast-away-lewes-2-800.webp"
+      }
+    },
+    {
+      "creator": "Cast-Away Outdoor RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.castawaystoragede.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 530,
+      "files": {
+        "640": "facility-photos/cast-away-lewes-3-640.webp",
+        "1024": "facility-photos/cast-away-lewes-3-800.webp"
+      }
+    },
+    {
+      "creator": "Cast-Away Outdoor RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.castawaystoragede.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/cast-away-lewes-4-640.webp",
+        "1024": "facility-photos/cast-away-lewes-4-800.webp"
+      }
+    },
+    {
+      "creator": "Cast-Away Outdoor RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.castawaystoragede.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 400,
+      "files": {
+        "640": "facility-photos/cast-away-lewes-5-640.webp",
+        "1024": "facility-photos/cast-away-lewes-5-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -57644,6 +58264,19 @@
   ],
   "north-queen-martinsburg": [
     {
+      "creator": "North Queen Rentals",
+      "captured_at": "2026-12-01",
+      "source_url": "https://northqueenrentals.com/about/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/north-queen-martinsburg-1-640.webp",
+        "1024": "facility-photos/north-queen-martinsburg-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -57658,6 +58291,32 @@
     }
   ],
   "usa-cross-lanes": [
+    {
+      "creator": "USA Storage Solutions",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.usastoragesolutions.com/pages/rv-boat-storage-cross-lanes",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 477,
+      "files": {
+        "640": "facility-photos/usa-cross-lanes-2-640.webp",
+        "1024": "facility-photos/usa-cross-lanes-2-800.webp"
+      }
+    },
+    {
+      "creator": "USA Storage Solutions",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.usastoragesolutions.com/pages/cross-lanes",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 595,
+      "files": {
+        "640": "facility-photos/usa-cross-lanes-3-640.webp",
+        "1024": "facility-photos/usa-cross-lanes-3-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -58067,6 +58726,45 @@
   ],
   "catamount-hartford": [
     {
+      "creator": "Catamount Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.catamountselfstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/catamount-hartford-2-640.webp",
+        "1024": "facility-photos/catamount-hartford-2-800.webp"
+      }
+    },
+    {
+      "creator": "Catamount Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.catamountselfstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/catamount-hartford-3-640.webp",
+        "1024": "facility-photos/catamount-hartford-3-800.webp"
+      }
+    },
+    {
+      "creator": "Catamount Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.catamountselfstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/catamount-hartford-5-640.webp",
+        "1024": "facility-photos/catamount-hartford-5-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -58082,6 +58780,45 @@
   ],
   "jonny-roger-milton": [
     {
+      "creator": "Jonny Roger Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.jonnyrogerstorage.com/637-us-7-po-box-821-milton-vt-05468",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 1067,
+      "files": {
+        "640": "facility-photos/jonny-roger-milton-1-640.webp",
+        "1024": "facility-photos/jonny-roger-milton-1-800.webp"
+      }
+    },
+    {
+      "creator": "Jonny Roger Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.jonnyrogerstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/jonny-roger-milton-3-640.webp",
+        "1024": "facility-photos/jonny-roger-milton-3-800.webp"
+      }
+    },
+    {
+      "creator": "Jonny Roger Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.jonnyrogerstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 613,
+      "files": {
+        "640": "facility-photos/jonny-roger-milton-5-640.webp",
+        "1024": "facility-photos/jonny-roger-milton-5-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -58096,6 +58833,71 @@
     }
   ],
   "bennington-self-storage": [
+    {
+      "creator": "Bennington Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://benningtonselfstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 400,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/bennington-self-storage-1-640.webp",
+        "1024": "facility-photos/bennington-self-storage-1-800.webp"
+      }
+    },
+    {
+      "creator": "Bennington Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://benningtonselfstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/bennington-self-storage-2-640.webp",
+        "1024": "facility-photos/bennington-self-storage-2-800.webp"
+      }
+    },
+    {
+      "creator": "Bennington Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://benningtonselfstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 400,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/bennington-self-storage-3-640.webp",
+        "1024": "facility-photos/bennington-self-storage-3-800.webp"
+      }
+    },
+    {
+      "creator": "Bennington Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://benningtonselfstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/bennington-self-storage-4-640.webp",
+        "1024": "facility-photos/bennington-self-storage-4-800.webp"
+      }
+    },
+    {
+      "creator": "Bennington Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://benningtonselfstorage.com/bennington-vermont-packing-supplies.php",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 400,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/bennington-self-storage-5-640.webp",
+        "1024": "facility-photos/bennington-self-storage-5-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -58777,6 +59579,71 @@
   ],
   "sense-londonderry": [
     {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/NH/Londonderry/sense-londonderry/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 579,
+      "files": {
+        "640": "facility-photos/sense-londonderry-1-640.webp",
+        "1024": "facility-photos/sense-londonderry-1-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/NH/Londonderry/sense-londonderry/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 602,
+      "files": {
+        "640": "facility-photos/sense-londonderry-2-640.webp",
+        "1024": "facility-photos/sense-londonderry-2-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/NH/Londonderry/sense-londonderry/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/sense-londonderry-3-640.webp",
+        "1024": "facility-photos/sense-londonderry-3-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/NH/Londonderry/sense-londonderry/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/sense-londonderry-4-640.webp",
+        "1024": "facility-photos/sense-londonderry-4-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/NH/Londonderry/sense-londonderry/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 597,
+      "height": 283,
+      "files": {
+        "640": "facility-photos/sense-londonderry-5-640.webp",
+        "1024": "facility-photos/sense-londonderry-5-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -59354,6 +60221,32 @@
   ],
   "bentonville-boat-rv": [
     {
+      "creator": "Bentonville Boat & RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://bentonvilleboatandrvstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 486,
+      "files": {
+        "640": "facility-photos/bentonville-boat-rv-2-640.webp",
+        "1024": "facility-photos/bentonville-boat-rv-2-800.webp"
+      }
+    },
+    {
+      "creator": "Bentonville Boat & RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://bentonvilleboatandrvstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 486,
+      "files": {
+        "640": "facility-photos/bentonville-boat-rv-3-640.webp",
+        "1024": "facility-photos/bentonville-boat-rv-3-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -59368,6 +60261,71 @@
     }
   ],
   "mockingbird-rogers": [
+    {
+      "creator": "Mockingbird Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://mockingbirdstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/mockingbird-rogers-1-640.webp",
+        "1024": "facility-photos/mockingbird-rogers-1-800.webp"
+      }
+    },
+    {
+      "creator": "Mockingbird Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://mockingbirdstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/mockingbird-rogers-2-640.webp",
+        "1024": "facility-photos/mockingbird-rogers-2-800.webp"
+      }
+    },
+    {
+      "creator": "Mockingbird Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://mockingbirdstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/mockingbird-rogers-3-640.webp",
+        "1024": "facility-photos/mockingbird-rogers-3-800.webp"
+      }
+    },
+    {
+      "creator": "Mockingbird Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://mockingbirdstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/mockingbird-rogers-4-640.webp",
+        "1024": "facility-photos/mockingbird-rogers-4-800.webp"
+      }
+    },
+    {
+      "creator": "Mockingbird Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://mockingbirdstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/mockingbird-rogers-5-640.webp",
+        "1024": "facility-photos/mockingbird-rogers-5-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -59477,22 +60435,33 @@
       }
     }
   ],
-  "access-amity-boise": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/access-amity-boise-sat-640.webp",
-        "1024": "facility-photos/access-amity-boise-sat-800.webp"
-      }
+  "access-amity-boise": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/access-amity-boise-sat-640.webp",
+      "1024": "facility-photos/access-amity-boise-sat-800.webp"
     }
-  ],
+  },
   "peaco-big-arm": [
+    {
+      "creator": "Peaco Boat & RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.peacostoragemt.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 599,
+      "files": {
+        "640": "facility-photos/peaco-big-arm-2-640.webp",
+        "1024": "facility-photos/peaco-big-arm-2-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -59507,21 +60476,19 @@
       }
     }
   ],
-  "best-rate-hulbert": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/best-rate-hulbert-sat-640.webp",
-        "1024": "facility-photos/best-rate-hulbert-sat-800.webp"
-      }
+  "best-rate-hulbert": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/best-rate-hulbert-sat-640.webp",
+      "1024": "facility-photos/best-rate-hulbert-sat-800.webp"
     }
-  ],
+  },
   "lake-road-ponca": [
     {
       "creator": "Lake Road RV & Boat Storage",
@@ -59887,6 +60854,32 @@
   ],
   "stomax-flora": [
     {
+      "creator": "StorageMax",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.stomax.com/locations/first-st-flora-ms-39071",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/stomax-flora-1-640.webp",
+        "1024": "facility-photos/stomax-flora-1-800.webp"
+      }
+    },
+    {
+      "creator": "StorageMax",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.stomax.com/locations/first-st-flora-ms-39071/view-unit/5/10",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/stomax-flora-2-640.webp",
+        "1024": "facility-photos/stomax-flora-2-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -59902,6 +60895,32 @@
   ],
   "stomax-brandon-oak": [
     {
+      "creator": "StorageMax",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.stomax.com/locations/oak-street-brandon-ms-39042",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/stomax-brandon-oak-1-640.webp",
+        "1024": "facility-photos/stomax-brandon-oak-1-800.webp"
+      }
+    },
+    {
+      "creator": "StorageMax",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.stomax.com/locations/oak-street-brandon-ms-39042",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/stomax-brandon-oak-2-640.webp",
+        "1024": "facility-photos/stomax-brandon-oak-2-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -59915,22 +60934,33 @@
       }
     }
   ],
-  "stomax-luckney": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/stomax-luckney-sat-640.webp",
-        "1024": "facility-photos/stomax-luckney-sat-800.webp"
-      }
+  "stomax-luckney": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/stomax-luckney-sat-640.webp",
+      "1024": "facility-photos/stomax-luckney-sat-800.webp"
     }
-  ],
+  },
   "stomax-tupelo": [
+    {
+      "creator": "StorageMax",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.stomax.com/locations/mccullough-blvd-tupelo-ms-38801",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/stomax-tupelo-1-640.webp",
+        "1024": "facility-photos/stomax-tupelo-1-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -59990,6 +61020,58 @@
   ],
   "prime-parking-rogers": [
     {
+      "creator": "Prime Parking NWA",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.primeparkingnwa.com/boat-storage",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 436,
+      "files": {
+        "640": "facility-photos/prime-parking-rogers-1-640.webp",
+        "1024": "facility-photos/prime-parking-rogers-1-800.webp"
+      }
+    },
+    {
+      "creator": "Prime Parking NWA",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.primeparkingnwa.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 500,
+      "height": 375,
+      "files": {
+        "640": "facility-photos/prime-parking-rogers-2-640.webp",
+        "1024": "facility-photos/prime-parking-rogers-2-800.webp"
+      }
+    },
+    {
+      "creator": "Prime Parking NWA",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.primeparkingnwa.com/rv-storage",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/prime-parking-rogers-3-640.webp",
+        "1024": "facility-photos/prime-parking-rogers-3-800.webp"
+      }
+    },
+    {
+      "creator": "Prime Parking NWA",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.primeparkingnwa.com/commercial-fleet-parking",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/prime-parking-rogers-4-640.webp",
+        "1024": "facility-photos/prime-parking-rogers-4-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -60004,6 +61086,19 @@
     }
   ],
   "alaska-park-eagle-river": [
+    {
+      "creator": "Alaska Park and Store",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.alaskaparkandstore.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 671,
+      "files": {
+        "640": "facility-photos/alaska-park-eagle-river-2-640.webp",
+        "1024": "facility-photos/alaska-park-eagle-river-2-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -60378,6 +61473,19 @@
   ],
   "storage-stables-us89": [
     {
+      "creator": "Storage Stables",
+      "captured_at": "2026-12-01",
+      "source_url": "https://storagestables.com/3400-s-us-89-jackson-wy-83001/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/storage-stables-us89-1-640.webp",
+        "1024": "facility-photos/storage-stables-us89-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -60408,6 +61516,45 @@
   ],
   "allied-15th-fayetteville": [
     {
+      "creator": "Allied Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.alliedselfstorageark.com/self-storage-fayetteville-ar-f8028",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 618,
+      "height": 340,
+      "files": {
+        "640": "facility-photos/allied-15th-fayetteville-1-640.webp",
+        "1024": "facility-photos/allied-15th-fayetteville-1-800.webp"
+      }
+    },
+    {
+      "creator": "Allied Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.alliedselfstorageark.com/self-storage-fayetteville-ar-f8028",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 618,
+      "height": 340,
+      "files": {
+        "640": "facility-photos/allied-15th-fayetteville-2-640.webp",
+        "1024": "facility-photos/allied-15th-fayetteville-2-800.webp"
+      }
+    },
+    {
+      "creator": "Allied Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.alliedselfstorageark.com/self-storage-fayetteville-ar-f8028",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 618,
+      "height": 340,
+      "files": {
+        "640": "facility-photos/allied-15th-fayetteville-5-640.webp",
+        "1024": "facility-photos/allied-15th-fayetteville-5-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -60423,6 +61570,45 @@
   ],
   "storage-center-conway": [
     {
+      "creator": "The Storage Center",
+      "captured_at": "2026-12-01",
+      "source_url": "https://thestoragecenter.com/facilities/ar/little-rock/425-west-6th-street-conway-ar/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/storage-center-conway-3-640.webp",
+        "1024": "facility-photos/storage-center-conway-3-800.webp"
+      }
+    },
+    {
+      "creator": "The Storage Center",
+      "captured_at": "2026-12-01",
+      "source_url": "https://thestoragecenter.com/facilities/ar/little-rock/425-west-6th-street-conway-ar/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 529,
+      "files": {
+        "640": "facility-photos/storage-center-conway-4-640.webp",
+        "1024": "facility-photos/storage-center-conway-4-800.webp"
+      }
+    },
+    {
+      "creator": "The Storage Center",
+      "captured_at": "2026-12-01",
+      "source_url": "https://thestoragecenter.com/facilities/ar/little-rock/425-west-6th-street-conway-ar/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/storage-center-conway-5-640.webp",
+        "1024": "facility-photos/storage-center-conway-5-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -60437,6 +61623,58 @@
     }
   ],
   "new-frontier-salem": [
+    {
+      "creator": "New Frontier Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://smartstopselfstorage.com/find-storage/ar/conway/2505-salem-rd",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 716,
+      "height": 477,
+      "files": {
+        "640": "facility-photos/new-frontier-salem-1-640.webp",
+        "1024": "facility-photos/new-frontier-salem-1-800.webp"
+      }
+    },
+    {
+      "creator": "New Frontier Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://smartstopselfstorage.com/find-storage/ar/conway/2505-salem-rd",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 450,
+      "height": 312,
+      "files": {
+        "640": "facility-photos/new-frontier-salem-3-640.webp",
+        "1024": "facility-photos/new-frontier-salem-3-800.webp"
+      }
+    },
+    {
+      "creator": "New Frontier Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://smartstopselfstorage.com/find-storage/ar/conway/2505-salem-rd",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 450,
+      "height": 312,
+      "files": {
+        "640": "facility-photos/new-frontier-salem-4-640.webp",
+        "1024": "facility-photos/new-frontier-salem-4-800.webp"
+      }
+    },
+    {
+      "creator": "New Frontier Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://smartstopselfstorage.com/find-storage/ar/conway/2505-salem-rd",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 450,
+      "height": 312,
+      "files": {
+        "640": "facility-photos/new-frontier-salem-5-640.webp",
+        "1024": "facility-photos/new-frontier-salem-5-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -60482,6 +61720,71 @@
     }
   ],
   "all-secure-bernice": [
+    {
+      "creator": "All Secure Mini Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.allsecurestoragear.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/all-secure-bernice-1-640.webp",
+        "1024": "facility-photos/all-secure-bernice-1-800.webp"
+      }
+    },
+    {
+      "creator": "All Secure Mini Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.allsecurestoragear.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/all-secure-bernice-2-640.webp",
+        "1024": "facility-photos/all-secure-bernice-2-800.webp"
+      }
+    },
+    {
+      "creator": "All Secure Mini Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.allsecurestoragear.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/all-secure-bernice-3-640.webp",
+        "1024": "facility-photos/all-secure-bernice-3-800.webp"
+      }
+    },
+    {
+      "creator": "All Secure Mini Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.allsecurestoragear.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/all-secure-bernice-4-640.webp",
+        "1024": "facility-photos/all-secure-bernice-4-800.webp"
+      }
+    },
+    {
+      "creator": "All Secure Mini Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.allsecurestoragear.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/all-secure-bernice-5-640.webp",
+        "1024": "facility-photos/all-secure-bernice-5-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -60674,6 +61977,32 @@
     }
   ],
   "securespace-leokane": [
+    {
+      "creator": "SecureSpace Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://securespace.com/storage-units/hi/waipahu-self-storage/94-130-leokane-st-waipahu-hi-96797",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 505,
+      "files": {
+        "640": "facility-photos/securespace-leokane-1-640.webp",
+        "1024": "facility-photos/securespace-leokane-1-800.webp"
+      }
+    },
+    {
+      "creator": "SecureSpace Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://securespace.com/storage-units/hi/waipahu-self-storage/94-130-leokane-st-waipahu-hi-96797",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 400,
+      "height": 252,
+      "files": {
+        "640": "facility-photos/securespace-leokane-3-640.webp",
+        "1024": "facility-photos/securespace-leokane-3-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -61182,6 +62511,58 @@
   ],
   "snapbox-goodman": [
     {
+      "creator": "Snapbox Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.gostoreit.com/locations/mississippi/horn-lake/snapbox-self-storage-goodman-road/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/snapbox-goodman-1-640.webp",
+        "1024": "facility-photos/snapbox-goodman-1-800.webp"
+      }
+    },
+    {
+      "creator": "Snapbox Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.gostoreit.com/locations/mississippi/horn-lake/snapbox-self-storage-goodman-road/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 534,
+      "files": {
+        "640": "facility-photos/snapbox-goodman-2-640.webp",
+        "1024": "facility-photos/snapbox-goodman-2-800.webp"
+      }
+    },
+    {
+      "creator": "Snapbox Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.gostoreit.com/locations/mississippi/horn-lake/snapbox-self-storage-goodman-road/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 534,
+      "files": {
+        "640": "facility-photos/snapbox-goodman-4-640.webp",
+        "1024": "facility-photos/snapbox-goodman-4-800.webp"
+      }
+    },
+    {
+      "creator": "Snapbox Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.gostoreit.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/snapbox-goodman-5-640.webp",
+        "1024": "facility-photos/snapbox-goodman-5-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -61320,6 +62701,58 @@
   ],
   "storite-jewel-lake": [
     {
+      "creator": "Storite Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storitestorageak.com/what-to-look-for-storage-facilities-anchorage-ak",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 448,
+      "files": {
+        "640": "facility-photos/storite-jewel-lake-1-640.webp",
+        "1024": "facility-photos/storite-jewel-lake-1-800.webp"
+      }
+    },
+    {
+      "creator": "Storite Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storitestorageak.com/blog/what-to-store-anchorage-self-storage-unit",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 534,
+      "files": {
+        "640": "facility-photos/storite-jewel-lake-2-640.webp",
+        "1024": "facility-photos/storite-jewel-lake-2-800.webp"
+      }
+    },
+    {
+      "creator": "Storite Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storitestorageak.com/what-to-look-for-storage-facilities-anchorage-ak",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 448,
+      "files": {
+        "640": "facility-photos/storite-jewel-lake-3-640.webp",
+        "1024": "facility-photos/storite-jewel-lake-3-800.webp"
+      }
+    },
+    {
+      "creator": "Storite Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storitestorageak.com/affordable-self-storage-anchorage",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 448,
+      "files": {
+        "640": "facility-photos/storite-jewel-lake-5-640.webp",
+        "1024": "facility-photos/storite-jewel-lake-5-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -61335,6 +62768,45 @@
   ],
   "storage-depot-hedgelawn": [
     {
+      "creator": "A Storage Depot",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.astoragedepot.com/locations/middletown-de-19709",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/storage-depot-hedgelawn-1-640.webp",
+        "1024": "facility-photos/storage-depot-hedgelawn-1-800.webp"
+      }
+    },
+    {
+      "creator": "A Storage Depot",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.astoragedepot.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/storage-depot-hedgelawn-2-640.webp",
+        "1024": "facility-photos/storage-depot-hedgelawn-2-800.webp"
+      }
+    },
+    {
+      "creator": "A Storage Depot",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.astoragedepot.com/locations/middletown-de-19709/view-unit/5/5",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/storage-depot-hedgelawn-4-640.webp",
+        "1024": "facility-photos/storage-depot-hedgelawn-4-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -61348,21 +62820,19 @@
       }
     }
   ],
-  "sentinel-main-middletown": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/sentinel-main-middletown-sat-640.webp",
-        "1024": "facility-photos/sentinel-main-middletown-sat-800.webp"
-      }
+  "sentinel-main-middletown": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/sentinel-main-middletown-sat-640.webp",
+      "1024": "facility-photos/sentinel-main-middletown-sat-800.webp"
     }
-  ],
+  },
   "fox-den-moon-meadows": [
     {
       "creator": "Esri",
@@ -61380,6 +62850,19 @@
   ],
   "newmarket-exeter": [
     {
+      "creator": "Newmarket Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://newmarketstorage.net/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 435,
+      "files": {
+        "640": "facility-photos/newmarket-exeter-1-640.webp",
+        "1024": "facility-photos/newmarket-exeter-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -61394,6 +62877,32 @@
     }
   ],
   "peterborough-hancock": [
+    {
+      "creator": "Self Storage of Peterborough",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.selfstorageofjaffrey.com/locations/storage-units-peterborough-03458",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/peterborough-hancock-1-640.webp",
+        "1024": "facility-photos/peterborough-hancock-1-800.webp"
+      }
+    },
+    {
+      "creator": "Self Storage of Peterborough",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.selfstorageofjaffrey.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/peterborough-hancock-2-640.webp",
+        "1024": "facility-photos/peterborough-hancock-2-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -61440,6 +62949,71 @@
   ],
   "all-american-westbrook": [
     {
+      "creator": "All American Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagepro.com/storage-units/maine/westbrook/all-american-storage-westbrook-3502033/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 348,
+      "height": 348,
+      "files": {
+        "640": "facility-photos/all-american-westbrook-1-640.webp",
+        "1024": "facility-photos/all-american-westbrook-1-800.webp"
+      }
+    },
+    {
+      "creator": "All American Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagepro.com/storage-units/maine/westbrook/all-american-storage-westbrook-3502033/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 500,
+      "height": 286,
+      "files": {
+        "640": "facility-photos/all-american-westbrook-2-640.webp",
+        "1024": "facility-photos/all-american-westbrook-2-800.webp"
+      }
+    },
+    {
+      "creator": "All American Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagepro.com/storage-units/maine/westbrook/all-american-storage-westbrook-3502033/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 570,
+      "height": 370,
+      "files": {
+        "640": "facility-photos/all-american-westbrook-3-640.webp",
+        "1024": "facility-photos/all-american-westbrook-3-800.webp"
+      }
+    },
+    {
+      "creator": "All American Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagepro.com/storage-units/maine/westbrook/all-american-storage-westbrook-3502033/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 705,
+      "files": {
+        "640": "facility-photos/all-american-westbrook-4-640.webp",
+        "1024": "facility-photos/all-american-westbrook-4-800.webp"
+      }
+    },
+    {
+      "creator": "All American Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagepro.com/storage-units/maine/westbrook/all-american-storage-westbrook-3502033/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/all-american-westbrook-5-640.webp",
+        "1024": "facility-photos/all-american-westbrook-5-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -61454,6 +63028,32 @@
     }
   ],
   "bomarc-carmel": [
+    {
+      "creator": "Bomarc Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.bomarcselfstorage.com/location/USA/ME/Newburgh/bomarc-newburgh-163771/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 599,
+      "files": {
+        "640": "facility-photos/bomarc-carmel-1-640.webp",
+        "1024": "facility-photos/bomarc-carmel-1-800.webp"
+      }
+    },
+    {
+      "creator": "Bomarc Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.bomarcselfstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/bomarc-carmel-2-640.webp",
+        "1024": "facility-photos/bomarc-carmel-2-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -61470,6 +63070,45 @@
   ],
   "infinity-1st-lincoln": [
     {
+      "creator": "Infinity Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.infinityselfstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 600,
+      "height": 419,
+      "files": {
+        "640": "facility-photos/infinity-1st-lincoln-1-640.webp",
+        "1024": "facility-photos/infinity-1st-lincoln-1-800.webp"
+      }
+    },
+    {
+      "creator": "Infinity Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.infinityselfstorage.com/420-west-a-street-suite-100-lincoln-ne-68522",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 367,
+      "files": {
+        "640": "facility-photos/infinity-1st-lincoln-2-640.webp",
+        "1024": "facility-photos/infinity-1st-lincoln-2-800.webp"
+      }
+    },
+    {
+      "creator": "Infinity Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.infinityselfstorage.com/420-west-a-street-suite-100-lincoln-ne-68522",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 500,
+      "height": 375,
+      "files": {
+        "640": "facility-photos/infinity-1st-lincoln-3-640.webp",
+        "1024": "facility-photos/infinity-1st-lincoln-3-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -61484,6 +63123,71 @@
     }
   ],
   "falcon-florence": [
+    {
+      "creator": "Falcon Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.falconstorage247.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/falcon-florence-1-640.webp",
+        "1024": "facility-photos/falcon-florence-1-800.webp"
+      }
+    },
+    {
+      "creator": "Falcon Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.falconstorage247.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/falcon-florence-2-640.webp",
+        "1024": "facility-photos/falcon-florence-2-800.webp"
+      }
+    },
+    {
+      "creator": "Falcon Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.falconstorage247.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/falcon-florence-3-640.webp",
+        "1024": "facility-photos/falcon-florence-3-800.webp"
+      }
+    },
+    {
+      "creator": "Falcon Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.falconstorage247.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/falcon-florence-4-640.webp",
+        "1024": "facility-photos/falcon-florence-4-800.webp"
+      }
+    },
+    {
+      "creator": "Falcon Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.falconstorage247.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/falcon-florence-5-640.webp",
+        "1024": "facility-photos/falcon-florence-5-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -61500,6 +63204,19 @@
   ],
   "anchor-watch-elmo": [
     {
+      "creator": "Anchor Watch Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.anchorwatch.us/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/anchor-watch-elmo-1-640.webp",
+        "1024": "facility-photos/anchor-watch-elmo-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -61514,6 +63231,71 @@
     }
   ],
   "lolo-mormon-creek": [
+    {
+      "creator": "Lolo Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.loloselfstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 420,
+      "height": 357,
+      "files": {
+        "640": "facility-photos/lolo-mormon-creek-1-640.webp",
+        "1024": "facility-photos/lolo-mormon-creek-1-800.webp"
+      }
+    },
+    {
+      "creator": "Lolo Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.loloselfstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 420,
+      "height": 357,
+      "files": {
+        "640": "facility-photos/lolo-mormon-creek-2-640.webp",
+        "1024": "facility-photos/lolo-mormon-creek-2-800.webp"
+      }
+    },
+    {
+      "creator": "Lolo Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.loloselfstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 420,
+      "height": 357,
+      "files": {
+        "640": "facility-photos/lolo-mormon-creek-3-640.webp",
+        "1024": "facility-photos/lolo-mormon-creek-3-800.webp"
+      }
+    },
+    {
+      "creator": "Lolo Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.loloselfstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/lolo-mormon-creek-4-640.webp",
+        "1024": "facility-photos/lolo-mormon-creek-4-800.webp"
+      }
+    },
+    {
+      "creator": "Lolo Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.loloselfstorage.com/about-us",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 500,
+      "height": 425,
+      "files": {
+        "640": "facility-photos/lolo-mormon-creek-5-640.webp",
+        "1024": "facility-photos/lolo-mormon-creek-5-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -61545,6 +63327,45 @@
   ],
   "all-seasons-florence": [
     {
+      "creator": "All Seasons RV & Mini-Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://allseasonsstoragerv.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 668,
+      "files": {
+        "640": "facility-photos/all-seasons-florence-1-640.webp",
+        "1024": "facility-photos/all-seasons-florence-1-800.webp"
+      }
+    },
+    {
+      "creator": "All Seasons RV & Mini-Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://allseasonsstoragerv.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 540,
+      "files": {
+        "640": "facility-photos/all-seasons-florence-2-640.webp",
+        "1024": "facility-photos/all-seasons-florence-2-800.webp"
+      }
+    },
+    {
+      "creator": "All Seasons RV & Mini-Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://allseasonsstoragerv.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 623,
+      "files": {
+        "640": "facility-photos/all-seasons-florence-3-640.webp",
+        "1024": "facility-photos/all-seasons-florence-3-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -61559,6 +63380,19 @@
     }
   ],
   "wye-jellystone": [
+    {
+      "creator": "Missoula Boat & RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://missoulaboatandrvstorage.storageunitsoftware.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 449,
+      "files": {
+        "640": "facility-photos/wye-jellystone-1-640.webp",
+        "1024": "facility-photos/wye-jellystone-1-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -61575,6 +63409,71 @@
   ],
   "parkway-wakarusa": [
     {
+      "creator": "Parkway Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.parkwaystorage.co/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 532,
+      "files": {
+        "640": "facility-photos/parkway-wakarusa-1-640.webp",
+        "1024": "facility-photos/parkway-wakarusa-1-800.webp"
+      }
+    },
+    {
+      "creator": "Parkway Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.parkwaystorage.co/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 377,
+      "files": {
+        "640": "facility-photos/parkway-wakarusa-2-640.webp",
+        "1024": "facility-photos/parkway-wakarusa-2-800.webp"
+      }
+    },
+    {
+      "creator": "Parkway Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.parkwaystorage.co/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 377,
+      "files": {
+        "640": "facility-photos/parkway-wakarusa-3-640.webp",
+        "1024": "facility-photos/parkway-wakarusa-3-800.webp"
+      }
+    },
+    {
+      "creator": "Parkway Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.parkwaystorage.co/gallery",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 377,
+      "files": {
+        "640": "facility-photos/parkway-wakarusa-4-640.webp",
+        "1024": "facility-photos/parkway-wakarusa-4-800.webp"
+      }
+    },
+    {
+      "creator": "Parkway Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.parkwaystorage.co/gallery",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 377,
+      "files": {
+        "640": "facility-photos/parkway-wakarusa-5-640.webp",
+        "1024": "facility-photos/parkway-wakarusa-5-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -61590,6 +63489,19 @@
   ],
   "freestate-franklin": [
     {
+      "creator": "Free State Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://freestatestorage.com/lawrence/clinton-lake-boat-storage",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 420,
+      "files": {
+        "640": "facility-photos/freestate-franklin-1-640.webp",
+        "1024": "facility-photos/freestate-franklin-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -61604,6 +63516,58 @@
     }
   ],
   "ustor-northwest-wichita": [
+    {
+      "creator": "U-STOR Northwest",
+      "captured_at": "2026-12-01",
+      "source_url": "https://ustorwichita.com/locations/u-stor-northwest/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/ustor-northwest-wichita-1-640.webp",
+        "1024": "facility-photos/ustor-northwest-wichita-1-800.webp"
+      }
+    },
+    {
+      "creator": "U-STOR Northwest",
+      "captured_at": "2026-12-01",
+      "source_url": "https://ustorwichita.com/locations/u-stor-northwest/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/ustor-northwest-wichita-3-640.webp",
+        "1024": "facility-photos/ustor-northwest-wichita-3-800.webp"
+      }
+    },
+    {
+      "creator": "U-STOR Northwest",
+      "captured_at": "2026-12-01",
+      "source_url": "https://ustorwichita.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/ustor-northwest-wichita-4-640.webp",
+        "1024": "facility-photos/ustor-northwest-wichita-4-800.webp"
+      }
+    },
+    {
+      "creator": "U-STOR Northwest",
+      "captured_at": "2026-12-01",
+      "source_url": "https://ustorwichita.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 392,
+      "files": {
+        "640": "facility-photos/ustor-northwest-wichita-5-640.webp",
+        "1024": "facility-photos/ustor-northwest-wichita-5-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -61635,6 +63599,19 @@
   ],
   "megastorage-meadow-view": [
     {
+      "creator": "MegaStorage Shawnee II",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.megastoragekansascity.com/pages/shawnee2",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/megastorage-meadow-view-1-640.webp",
+        "1024": "facility-photos/megastorage-meadow-view-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -61664,6 +63641,71 @@
     }
   ],
   "smart-storage-maurer": [
+    {
+      "creator": "Smart Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.absolutemgmt.com/storage-locations/ks/lenexa/8600-maurer-road-smart-storage-lenexa/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/smart-storage-maurer-1-640.webp",
+        "1024": "facility-photos/smart-storage-maurer-1-800.webp"
+      }
+    },
+    {
+      "creator": "Smart Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.absolutemgmt.com/storage-locations/ks/lenexa/8600-maurer-road-smart-storage-lenexa/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/smart-storage-maurer-2-640.webp",
+        "1024": "facility-photos/smart-storage-maurer-2-800.webp"
+      }
+    },
+    {
+      "creator": "Smart Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.absolutemgmt.com/storage-locations/ks/lenexa/8600-maurer-road-smart-storage-lenexa/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/smart-storage-maurer-3-640.webp",
+        "1024": "facility-photos/smart-storage-maurer-3-800.webp"
+      }
+    },
+    {
+      "creator": "Smart Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.absolutemgmt.com/storage-locations/ks/lenexa/8600-maurer-road-smart-storage-lenexa/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/smart-storage-maurer-4-640.webp",
+        "1024": "facility-photos/smart-storage-maurer-4-800.webp"
+      }
+    },
+    {
+      "creator": "Smart Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.absolutemgmt.com/storage-locations/ks/lenexa/8600-maurer-road-smart-storage-lenexa/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/smart-storage-maurer-5-640.webp",
+        "1024": "facility-photos/smart-storage-maurer-5-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -61721,6 +63763,45 @@
   ],
   "expressway-storehouse": [
     {
+      "creator": "Expressway Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.expresswayselfstorage.info/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 456,
+      "files": {
+        "640": "facility-photos/expressway-storehouse-1-640.webp",
+        "1024": "facility-photos/expressway-storehouse-1-800.webp"
+      }
+    },
+    {
+      "creator": "Expressway Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.expresswayselfstorage.info/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 383,
+      "files": {
+        "640": "facility-photos/expressway-storehouse-2-640.webp",
+        "1024": "facility-photos/expressway-storehouse-2-800.webp"
+      }
+    },
+    {
+      "creator": "Expressway Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.expresswayselfstorage.info/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 383,
+      "files": {
+        "640": "facility-photos/expressway-storehouse-3-640.webp",
+        "1024": "facility-photos/expressway-storehouse-3-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -61736,6 +63817,58 @@
   ],
   "farwest-stevensville": [
     {
+      "creator": "Far West Mini Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.farwestministorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 599,
+      "files": {
+        "640": "facility-photos/farwest-stevensville-1-640.webp",
+        "1024": "facility-photos/farwest-stevensville-1-800.webp"
+      }
+    },
+    {
+      "creator": "Far West Mini Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.farwestministorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 599,
+      "files": {
+        "640": "facility-photos/farwest-stevensville-2-640.webp",
+        "1024": "facility-photos/farwest-stevensville-2-800.webp"
+      }
+    },
+    {
+      "creator": "Far West Mini Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.farwestministorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 599,
+      "files": {
+        "640": "facility-photos/farwest-stevensville-3-640.webp",
+        "1024": "facility-photos/farwest-stevensville-3-800.webp"
+      }
+    },
+    {
+      "creator": "Far West Mini Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.farwestministorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 599,
+      "files": {
+        "640": "facility-photos/farwest-stevensville-4-640.webp",
+        "1024": "facility-photos/farwest-stevensville-4-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -61750,6 +63883,71 @@
     }
   ],
   "montana-secure-st-regis": [
+    {
+      "creator": "Montana Secure Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://montanasecurestorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 530,
+      "files": {
+        "640": "facility-photos/montana-secure-st-regis-1-640.webp",
+        "1024": "facility-photos/montana-secure-st-regis-1-800.webp"
+      }
+    },
+    {
+      "creator": "Montana Secure Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://montanasecurestorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 374,
+      "files": {
+        "640": "facility-photos/montana-secure-st-regis-2-640.webp",
+        "1024": "facility-photos/montana-secure-st-regis-2-800.webp"
+      }
+    },
+    {
+      "creator": "Montana Secure Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://montanasecurestorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/montana-secure-st-regis-3-640.webp",
+        "1024": "facility-photos/montana-secure-st-regis-3-800.webp"
+      }
+    },
+    {
+      "creator": "Montana Secure Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://montanasecurestorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/montana-secure-st-regis-4-640.webp",
+        "1024": "facility-photos/montana-secure-st-regis-4-800.webp"
+      }
+    },
+    {
+      "creator": "Montana Secure Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://montanasecurestorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/montana-secure-st-regis-5-640.webp",
+        "1024": "facility-photos/montana-secure-st-regis-5-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -61780,6 +63978,19 @@
     }
   ],
   "bozeman-mandeville": [
+    {
+      "creator": "Bozeman Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://bozemanselfstorage.net/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 479,
+      "files": {
+        "640": "facility-photos/bozeman-mandeville-1-640.webp",
+        "1024": "facility-photos/bozeman-mandeville-1-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -61826,6 +64037,32 @@
   ],
   "acme-countryside": [
     {
+      "creator": "ACME Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.acmestorage406.com/264-countryside-ln-belgrade-mt-59714",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 621,
+      "files": {
+        "640": "facility-photos/acme-countryside-1-640.webp",
+        "1024": "facility-photos/acme-countryside-1-800.webp"
+      }
+    },
+    {
+      "creator": "ACME Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.acmestorage406.com/2431-amsterdam-rd-belgrade-mt-59714",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/acme-countryside-2-640.webp",
+        "1024": "facility-photos/acme-countryside-2-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -61840,6 +64077,71 @@
     }
   ],
   "sroa-hwy10-missoula": [
+    {
+      "creator": "Storage Rentals of America",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.sroa.com/find-storage/montana/missoula/missoula-6385-us-hwy-10-w",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 534,
+      "files": {
+        "640": "facility-photos/sroa-hwy10-missoula-1-640.webp",
+        "1024": "facility-photos/sroa-hwy10-missoula-1-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Rentals of America",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.sroa.com/find-storage/montana/missoula/missoula-6385-us-hwy-10-w",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 534,
+      "files": {
+        "640": "facility-photos/sroa-hwy10-missoula-2-640.webp",
+        "1024": "facility-photos/sroa-hwy10-missoula-2-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Rentals of America",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.sroa.com/find-storage/montana/missoula/missoula-6385-us-hwy-10-w",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 534,
+      "files": {
+        "640": "facility-photos/sroa-hwy10-missoula-3-640.webp",
+        "1024": "facility-photos/sroa-hwy10-missoula-3-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Rentals of America",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.sroa.com/find-storage/montana/missoula/missoula-6385-us-hwy-10-w",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 534,
+      "files": {
+        "640": "facility-photos/sroa-hwy10-missoula-4-640.webp",
+        "1024": "facility-photos/sroa-hwy10-missoula-4-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Rentals of America",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.sroa.com/find-storage/montana/missoula/missoula-6385-us-hwy-10-w",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 534,
+      "files": {
+        "640": "facility-photos/sroa-hwy10-missoula-5-640.webp",
+        "1024": "facility-photos/sroa-hwy10-missoula-5-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -61871,6 +64173,71 @@
   ],
   "storage-units-dickinson": [
     {
+      "creator": "Storage Units of Dickinson",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storageofdickinson.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 1067,
+      "files": {
+        "640": "facility-photos/storage-units-dickinson-1-640.webp",
+        "1024": "facility-photos/storage-units-dickinson-1-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Units of Dickinson",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storageofdickinson.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 621,
+      "height": 609,
+      "files": {
+        "640": "facility-photos/storage-units-dickinson-2-640.webp",
+        "1024": "facility-photos/storage-units-dickinson-2-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Units of Dickinson",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storageofdickinson.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/storage-units-dickinson-3-640.webp",
+        "1024": "facility-photos/storage-units-dickinson-3-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Units of Dickinson",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storageofdickinson.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/storage-units-dickinson-4-640.webp",
+        "1024": "facility-photos/storage-units-dickinson-4-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Units of Dickinson",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storageofdickinson.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 576,
+      "height": 768,
+      "files": {
+        "640": "facility-photos/storage-units-dickinson-5-640.webp",
+        "1024": "facility-photos/storage-units-dickinson-5-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -61901,6 +64268,71 @@
   ],
   "sj-blake": [
     {
+      "creator": "SJ Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://sjstorage.net/storage-units-twin-falls",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 420,
+      "files": {
+        "640": "facility-photos/sj-blake-1-640.webp",
+        "1024": "facility-photos/sj-blake-1-800.webp"
+      }
+    },
+    {
+      "creator": "SJ Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://sjstorage.net/storage-units-twin-falls",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/sj-blake-2-640.webp",
+        "1024": "facility-photos/sj-blake-2-800.webp"
+      }
+    },
+    {
+      "creator": "SJ Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://sjstorage.net/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/sj-blake-3-640.webp",
+        "1024": "facility-photos/sj-blake-3-800.webp"
+      }
+    },
+    {
+      "creator": "SJ Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://sjstorage.net/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/sj-blake-4-640.webp",
+        "1024": "facility-photos/sj-blake-4-800.webp"
+      }
+    },
+    {
+      "creator": "SJ Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://sjstorage.net/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/sj-blake-5-640.webp",
+        "1024": "facility-photos/sj-blake-5-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -61930,6 +64362,45 @@
     }
   ],
   "teton-valley-driggs": [
+    {
+      "creator": "Teton Valley Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://tetonvalleystorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 641,
+      "files": {
+        "640": "facility-photos/teton-valley-driggs-1-640.webp",
+        "1024": "facility-photos/teton-valley-driggs-1-800.webp"
+      }
+    },
+    {
+      "creator": "Teton Valley Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://tetonvalleystorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/teton-valley-driggs-3-640.webp",
+        "1024": "facility-photos/teton-valley-driggs-3-800.webp"
+      }
+    },
+    {
+      "creator": "Teton Valley Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://tetonvalleystorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 1120,
+      "files": {
+        "640": "facility-photos/teton-valley-driggs-4-640.webp",
+        "1024": "facility-photos/teton-valley-driggs-4-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -61976,6 +64447,19 @@
   ],
   "grinnell-6th": [
     {
+      "creator": "Grinnell Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.grinnellstorageia.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/grinnell-6th-1-640.webp",
+        "1024": "facility-photos/grinnell-6th-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -61990,6 +64474,32 @@
     }
   ],
   "freedom-gateway-carlisle": [
+    {
+      "creator": "Freedom Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://freedomselfstoragecarlisle.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 656,
+      "height": 492,
+      "files": {
+        "640": "facility-photos/freedom-gateway-carlisle-3-640.webp",
+        "1024": "facility-photos/freedom-gateway-carlisle-3-800.webp"
+      }
+    },
+    {
+      "creator": "Freedom Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://freedomselfstoragecarlisle.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 656,
+      "height": 459,
+      "files": {
+        "640": "facility-photos/freedom-gateway-carlisle-5-640.webp",
+        "1024": "facility-photos/freedom-gateway-carlisle-5-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -62020,6 +64530,71 @@
     }
   ],
   "around-the-corner-erica": [
+    {
+      "creator": "Around the Corner Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.aroundthecornerselfstorage.com/self-storage-santa-fe-nm-f8437",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 618,
+      "height": 340,
+      "files": {
+        "640": "facility-photos/around-the-corner-erica-1-640.webp",
+        "1024": "facility-photos/around-the-corner-erica-1-800.webp"
+      }
+    },
+    {
+      "creator": "Around the Corner Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.aroundthecornerselfstorage.com/self-storage-santa-fe-nm-f8437",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 618,
+      "height": 340,
+      "files": {
+        "640": "facility-photos/around-the-corner-erica-2-640.webp",
+        "1024": "facility-photos/around-the-corner-erica-2-800.webp"
+      }
+    },
+    {
+      "creator": "Around the Corner Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.aroundthecornerselfstorage.com/self-storage-santa-fe-nm-f8437",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 618,
+      "height": 340,
+      "files": {
+        "640": "facility-photos/around-the-corner-erica-3-640.webp",
+        "1024": "facility-photos/around-the-corner-erica-3-800.webp"
+      }
+    },
+    {
+      "creator": "Around the Corner Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.aroundthecornerselfstorage.com/self-storage-santa-fe-nm-f8437",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 618,
+      "height": 340,
+      "files": {
+        "640": "facility-photos/around-the-corner-erica-4-640.webp",
+        "1024": "facility-photos/around-the-corner-erica-4-800.webp"
+      }
+    },
+    {
+      "creator": "Around the Corner Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.aroundthecornerselfstorage.com/self-storage-santa-fe-nm-f8437",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 618,
+      "height": 340,
+      "files": {
+        "640": "facility-photos/around-the-corner-erica-5-640.webp",
+        "1024": "facility-photos/around-the-corner-erica-5-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -63035,5 +65610,221 @@
       "640": "facility-photos/warren-st-george-covered-1-640.webp",
       "1024": "facility-photos/warren-st-george-covered-1-800.webp"
     }
-  }
+  },
+  "stomax-grants-crossing": [
+    {
+      "creator": "StorageMax",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.stomax.com/locations/grants-crossing-dr-brandon-ms-39047",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/stomax-grants-crossing-1-640.webp",
+        "1024": "facility-photos/stomax-grants-crossing-1-800.webp"
+      }
+    },
+    {
+      "creator": "StorageMax",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.stomax.com/locations/grants-crossing-dr-brandon-ms-39047",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/stomax-grants-crossing-2-640.webp",
+        "1024": "facility-photos/stomax-grants-crossing-2-800.webp"
+      }
+    },
+    {
+      "creator": "StorageMax",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.stomax.com/locations/grants-crossing-dr-brandon-ms-39047",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/stomax-grants-crossing-3-640.webp",
+        "1024": "facility-photos/stomax-grants-crossing-3-800.webp"
+      }
+    },
+    {
+      "creator": "StorageMax",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.stomax.com/locations/grants-crossing-dr-brandon-ms-39047",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/stomax-grants-crossing-5-640.webp",
+        "1024": "facility-photos/stomax-grants-crossing-5-800.webp"
+      }
+    }
+  ],
+  "sense-spring-hill": [
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/KS/Spring-Hill/sense-spring-hill-webster/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/sense-spring-hill-1-640.webp",
+        "1024": "facility-photos/sense-spring-hill-1-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/KS/Spring-Hill/sense-spring-hill-webster/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/sense-spring-hill-2-640.webp",
+        "1024": "facility-photos/sense-spring-hill-2-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/KS/Spring-Hill/sense-spring-hill-webster/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 599,
+      "files": {
+        "640": "facility-photos/sense-spring-hill-3-640.webp",
+        "1024": "facility-photos/sense-spring-hill-3-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/KS/Spring-Hill/sense-spring-hill-webster/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/sense-spring-hill-4-640.webp",
+        "1024": "facility-photos/sense-spring-hill-4-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/KS/Spring-Hill/sense-spring-hill-webster/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 599,
+      "files": {
+        "640": "facility-photos/sense-spring-hill-5-640.webp",
+        "1024": "facility-photos/sense-spring-hill-5-800.webp"
+      }
+    }
+  ],
+  "ash-hollow-lewellen": [
+    {
+      "creator": "Ash Hollow Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://ashhollowstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 438,
+      "files": {
+        "640": "facility-photos/ash-hollow-lewellen-1-640.webp",
+        "1024": "facility-photos/ash-hollow-lewellen-1-800.webp"
+      }
+    },
+    {
+      "creator": "Ash Hollow Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://ashhollowstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/ash-hollow-lewellen-2-640.webp",
+        "1024": "facility-photos/ash-hollow-lewellen-2-800.webp"
+      }
+    },
+    {
+      "creator": "Ash Hollow Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://ashhollowstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 723,
+      "files": {
+        "640": "facility-photos/ash-hollow-lewellen-3-640.webp",
+        "1024": "facility-photos/ash-hollow-lewellen-3-800.webp"
+      }
+    }
+  ],
+  "lennox-rv-boat": [
+    {
+      "creator": "Lennox RV Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.lennoxrvboatstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/lennox-rv-boat-1-640.webp",
+        "1024": "facility-photos/lennox-rv-boat-1-800.webp"
+      }
+    },
+    {
+      "creator": "Lennox RV Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.lennoxrvboatstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 1067,
+      "files": {
+        "640": "facility-photos/lennox-rv-boat-2-640.webp",
+        "1024": "facility-photos/lennox-rv-boat-2-800.webp"
+      }
+    },
+    {
+      "creator": "Lennox RV Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.lennoxrvboatstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/lennox-rv-boat-4-640.webp",
+        "1024": "facility-photos/lennox-rv-boat-4-800.webp"
+      }
+    },
+    {
+      "creator": "Lennox RV Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.lennoxrvboatstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/lennox-rv-boat-5-640.webp",
+        "1024": "facility-photos/lennox-rv-boat-5-800.webp"
+      }
+    }
+  ]
 }
