@@ -43592,5 +43592,4922 @@
         "1024": "facility-photos/sentry-storage-chula-vista-sat-800.webp"
       }
     }
+  ],
+  "signature-sw-22nd": [
+    {
+      "creator": "Signature Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.signaturestorage.com/self-storage/ia/des-moines/sw-22nd-st/rv-boat-storage",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 444,
+      "files": {
+        "640": "facility-photos/signature-sw-22nd-1-640.webp",
+        "1024": "facility-photos/signature-sw-22nd-1-800.webp"
+      }
+    }
+  ],
+  "seventh-street-storage-st-paul": [
+    {
+      "creator": "7th Street Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.7thstreetstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 493,
+      "files": {
+        "640": "facility-photos/seventh-street-storage-st-paul-1-640.webp",
+        "1024": "facility-photos/seventh-street-storage-st-paul-1-800.webp"
+      }
+    },
+    {
+      "creator": "7th Street Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.7thstreetstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 624,
+      "height": 416,
+      "files": {
+        "640": "facility-photos/seventh-street-storage-st-paul-2-640.webp",
+        "1024": "facility-photos/seventh-street-storage-st-paul-2-800.webp"
+      }
+    },
+    {
+      "creator": "7th Street Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.7thstreetstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 624,
+      "height": 416,
+      "files": {
+        "640": "facility-photos/seventh-street-storage-st-paul-3-640.webp",
+        "1024": "facility-photos/seventh-street-storage-st-paul-3-800.webp"
+      }
+    },
+    {
+      "creator": "7th Street Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.7thstreetstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 624,
+      "height": 390,
+      "files": {
+        "640": "facility-photos/seventh-street-storage-st-paul-4-640.webp",
+        "1024": "facility-photos/seventh-street-storage-st-paul-4-800.webp"
+      }
+    }
+  ],
+  "simco-boat-rv-storage": [
+    {
+      "creator": "Simco Boat & RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.simcoboatandrvstorage.com/pages/rent",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 150,
+      "height": 150,
+      "files": {
+        "640": "facility-photos/simco-boat-rv-storage-1-640.webp",
+        "1024": "facility-photos/simco-boat-rv-storage-1-800.webp"
+      }
+    },
+    {
+      "creator": "Simco Boat & RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.simcoboatandrvstorage.com/pages/rent",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 150,
+      "height": 150,
+      "files": {
+        "640": "facility-photos/simco-boat-rv-storage-2-640.webp",
+        "1024": "facility-photos/simco-boat-rv-storage-2-800.webp"
+      }
+    },
+    {
+      "creator": "Simco Boat & RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.simcoboatandrvstorage.com/pages/rent",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 150,
+      "height": 150,
+      "files": {
+        "640": "facility-photos/simco-boat-rv-storage-3-640.webp",
+        "1024": "facility-photos/simco-boat-rv-storage-3-800.webp"
+      }
+    },
+    {
+      "creator": "Simco Boat & RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.simcoboatandrvstorage.com/pages/rent",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 150,
+      "height": 150,
+      "files": {
+        "640": "facility-photos/simco-boat-rv-storage-4-640.webp",
+        "1024": "facility-photos/simco-boat-rv-storage-4-800.webp"
+      }
+    }
+  ],
+  "slipping-j-harrah": [
+    {
+      "creator": "Slipping J Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.slippingjstorage.com/pages/rent",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 150,
+      "height": 200,
+      "files": {
+        "640": "facility-photos/slipping-j-harrah-1-640.webp",
+        "1024": "facility-photos/slipping-j-harrah-1-800.webp"
+      }
+    }
+  ],
+  "shell-road-georgetown": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/shell-road-georgetown-sat-640.webp",
+        "1024": "facility-photos/shell-road-georgetown-sat-800.webp"
+      }
+    }
+  ],
+  "simply-storage-boise": [
+    {
+      "creator": "Simply Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.simplystorageidaho.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/simply-storage-boise-1-640.webp",
+        "1024": "facility-photos/simply-storage-boise-1-800.webp"
+      }
+    },
+    {
+      "creator": "Simply Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.simplystorageidaho.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 420,
+      "height": 357,
+      "files": {
+        "640": "facility-photos/simply-storage-boise-2-640.webp",
+        "1024": "facility-photos/simply-storage-boise-2-800.webp"
+      }
+    },
+    {
+      "creator": "Simply Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.simplystorageidaho.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 420,
+      "height": 357,
+      "files": {
+        "640": "facility-photos/simply-storage-boise-3-640.webp",
+        "1024": "facility-photos/simply-storage-boise-3-800.webp"
+      }
+    },
+    {
+      "creator": "Simply Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.simplystorageidaho.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 420,
+      "height": 357,
+      "files": {
+        "640": "facility-photos/simply-storage-boise-4-640.webp",
+        "1024": "facility-photos/simply-storage-boise-4-800.webp"
+      }
+    }
+  ],
+  "skyline-fort-lupton": [
+    {
+      "creator": "Skyline RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://skylinervandboatstorage.storageunitsoftware.com/pages/rent",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 148,
+      "height": 83,
+      "files": {
+        "640": "facility-photos/skyline-fort-lupton-1-640.webp",
+        "1024": "facility-photos/skyline-fort-lupton-1-800.webp"
+      }
+    },
+    {
+      "creator": "Skyline RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://skylinervandboatstorage.storageunitsoftware.com/pages/rent",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 150,
+      "height": 112,
+      "files": {
+        "640": "facility-photos/skyline-fort-lupton-2-640.webp",
+        "1024": "facility-photos/skyline-fort-lupton-2-800.webp"
+      }
+    }
+  ],
+  "south-salem-rv-and-storage": [
+    {
+      "creator": "South Salem RV & Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.southsalemrvandstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 600,
+      "height": 469,
+      "files": {
+        "640": "facility-photos/south-salem-rv-and-storage-1-640.webp",
+        "1024": "facility-photos/south-salem-rv-and-storage-1-800.webp"
+      }
+    },
+    {
+      "creator": "South Salem RV & Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.southsalemrvandstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 560,
+      "height": 372,
+      "files": {
+        "640": "facility-photos/south-salem-rv-and-storage-2-640.webp",
+        "1024": "facility-photos/south-salem-rv-and-storage-2-800.webp"
+      }
+    }
+  ],
+  "smith-boat-rv-storage-tulsa": [
+    {
+      "creator": "Smith Boat and RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.smithboatandrvstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 150,
+      "height": 113,
+      "files": {
+        "640": "facility-photos/smith-boat-rv-storage-tulsa-1-640.webp",
+        "1024": "facility-photos/smith-boat-rv-storage-tulsa-1-800.webp"
+      }
+    },
+    {
+      "creator": "Smith Boat and RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.smithboatandrvstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 150,
+      "height": 113,
+      "files": {
+        "640": "facility-photos/smith-boat-rv-storage-tulsa-2-640.webp",
+        "1024": "facility-photos/smith-boat-rv-storage-tulsa-2-800.webp"
+      }
+    },
+    {
+      "creator": "Smith Boat and RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.smithboatandrvstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 150,
+      "height": 200,
+      "files": {
+        "640": "facility-photos/smith-boat-rv-storage-tulsa-3-640.webp",
+        "1024": "facility-photos/smith-boat-rv-storage-tulsa-3-800.webp"
+      }
+    },
+    {
+      "creator": "Smith Boat and RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.smithboatandrvstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 150,
+      "height": 113,
+      "files": {
+        "640": "facility-photos/smith-boat-rv-storage-tulsa-4-640.webp",
+        "1024": "facility-photos/smith-boat-rv-storage-tulsa-4-800.webp"
+      }
+    }
+  ],
+  "south-40-meridian": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/south-40-meridian-sat-640.webp",
+        "1024": "facility-photos/south-40-meridian-sat-800.webp"
+      }
+    }
+  ],
+  "south-wharf-storage": [
+    {
+      "creator": "South Wharf",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.southwharf.com/boat-storage/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 401,
+      "files": {
+        "640": "facility-photos/south-wharf-storage-1-640.webp",
+        "1024": "facility-photos/south-wharf-storage-1-800.webp"
+      }
+    },
+    {
+      "creator": "South Wharf",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.southwharf.com/boat-storage/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 589,
+      "files": {
+        "640": "facility-photos/south-wharf-storage-2-640.webp",
+        "1024": "facility-photos/south-wharf-storage-2-800.webp"
+      }
+    },
+    {
+      "creator": "South Wharf",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.southwharf.com/boat-storage/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 589,
+      "files": {
+        "640": "facility-photos/south-wharf-storage-3-640.webp",
+        "1024": "facility-photos/south-wharf-storage-3-800.webp"
+      }
+    },
+    {
+      "creator": "South Wharf",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.southwharf.com/boat-storage/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 589,
+      "files": {
+        "640": "facility-photos/south-wharf-storage-4-640.webp",
+        "1024": "facility-photos/south-wharf-storage-4-800.webp"
+      }
+    }
+  ],
+  "southeast-boat-rv-storage-winston-salem": [
+    {
+      "creator": "Southeast Boat & RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://southeastboatandrv.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 534,
+      "files": {
+        "640": "facility-photos/southeast-boat-rv-storage-winston-salem-1-640.webp",
+        "1024": "facility-photos/southeast-boat-rv-storage-winston-salem-1-800.webp"
+      }
+    },
+    {
+      "creator": "Southeast Boat & RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://southeastboatandrv.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 530,
+      "files": {
+        "640": "facility-photos/southeast-boat-rv-storage-winston-salem-2-640.webp",
+        "1024": "facility-photos/southeast-boat-rv-storage-winston-salem-2-800.webp"
+      }
+    }
+  ],
+  "southwest-rv-storage": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/southwest-rv-storage-sat-640.webp",
+        "1024": "facility-photos/southwest-rv-storage-sat-800.webp"
+      }
+    }
+  ],
+  "southern-rv-vip-storage-mcdonough": [
+    {
+      "creator": "Southern RV VIP Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.southernrv.com/southern-rv-storage-mcdonough",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 1035,
+      "files": {
+        "640": "facility-photos/southern-rv-vip-storage-mcdonough-1-640.webp",
+        "1024": "facility-photos/southern-rv-vip-storage-mcdonough-1-800.webp"
+      }
+    },
+    {
+      "creator": "Southern RV VIP Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.southernrv.com/southern-rv-storage-mcdonough",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 800,
+      "files": {
+        "640": "facility-photos/southern-rv-vip-storage-mcdonough-2-640.webp",
+        "1024": "facility-photos/southern-rv-vip-storage-mcdonough-2-800.webp"
+      }
+    }
+  ],
+  "snl-storage-lecompton": [
+    {
+      "creator": "SNL Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.snlstoragellc.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 404,
+      "files": {
+        "640": "facility-photos/snl-storage-lecompton-1-640.webp",
+        "1024": "facility-photos/snl-storage-lecompton-1-800.webp"
+      }
+    },
+    {
+      "creator": "SNL Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.snlstoragellc.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 780,
+      "height": 386,
+      "files": {
+        "640": "facility-photos/snl-storage-lecompton-2-640.webp",
+        "1024": "facility-photos/snl-storage-lecompton-2-800.webp"
+      }
+    },
+    {
+      "creator": "SNL Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.snlstoragellc.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 396,
+      "files": {
+        "640": "facility-photos/snl-storage-lecompton-3-640.webp",
+        "1024": "facility-photos/snl-storage-lecompton-3-800.webp"
+      }
+    }
+  ],
+  "st-louis-rv-storage-old-monroe": [
+    {
+      "creator": "St. Louis RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.stlrvstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 608,
+      "height": 810,
+      "files": {
+        "640": "facility-photos/st-louis-rv-storage-old-monroe-1-640.webp",
+        "1024": "facility-photos/st-louis-rv-storage-old-monroe-1-800.webp"
+      }
+    },
+    {
+      "creator": "St. Louis RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.stlrvstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 700,
+      "height": 525,
+      "files": {
+        "640": "facility-photos/st-louis-rv-storage-old-monroe-2-640.webp",
+        "1024": "facility-photos/st-louis-rv-storage-old-monroe-2-800.webp"
+      }
+    },
+    {
+      "creator": "St. Louis RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.stlrvstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 510,
+      "height": 680,
+      "files": {
+        "640": "facility-photos/st-louis-rv-storage-old-monroe-3-640.webp",
+        "1024": "facility-photos/st-louis-rv-storage-old-monroe-3-800.webp"
+      }
+    },
+    {
+      "creator": "St. Louis RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.stlrvstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/st-louis-rv-storage-old-monroe-4-640.webp",
+        "1024": "facility-photos/st-louis-rv-storage-old-monroe-4-800.webp"
+      }
+    }
+  ],
+  "seven-storage-summerville": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/seven-storage-summerville-sat-640.webp",
+        "1024": "facility-photos/seven-storage-summerville-sat-800.webp"
+      }
+    }
+  ],
+  "spencer-street-torrance": [
+    {
+      "creator": "Spencer Street Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://spencerstreetselfstorage.com/location/rv/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/spencer-street-torrance-1-640.webp",
+        "1024": "facility-photos/spencer-street-torrance-1-800.webp"
+      }
+    }
+  ],
+  "stillwater-wheatland": [
+    {
+      "creator": "Stillwater Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.stillwaterstoragemo.com/pages/rent",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 150,
+      "height": 113,
+      "files": {
+        "640": "facility-photos/stillwater-wheatland-1-640.webp",
+        "1024": "facility-photos/stillwater-wheatland-1-800.webp"
+      }
+    },
+    {
+      "creator": "Stillwater Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.stillwaterstoragemo.com/pages/rent",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 150,
+      "height": 325,
+      "files": {
+        "640": "facility-photos/stillwater-wheatland-2-640.webp",
+        "1024": "facility-photos/stillwater-wheatland-2-800.webp"
+      }
+    },
+    {
+      "creator": "Stillwater Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.stillwaterstoragemo.com/pages/rent",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 150,
+      "height": 113,
+      "files": {
+        "640": "facility-photos/stillwater-wheatland-3-640.webp",
+        "1024": "facility-photos/stillwater-wheatland-3-800.webp"
+      }
+    },
+    {
+      "creator": "Stillwater Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.stillwaterstoragemo.com/pages/rent",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 150,
+      "height": 113,
+      "files": {
+        "640": "facility-photos/stillwater-wheatland-4-640.webp",
+        "1024": "facility-photos/stillwater-wheatland-4-800.webp"
+      }
+    }
+  ],
+  "stars-and-stripes-north-rhett": [
+    {
+      "creator": "Stars and Stripes Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://starsandstripesstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 1048,
+      "files": {
+        "640": "facility-photos/stars-and-stripes-north-rhett-1-640.webp",
+        "1024": "facility-photos/stars-and-stripes-north-rhett-1-800.webp"
+      }
+    },
+    {
+      "creator": "Stars and Stripes Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://starsandstripesstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 640,
+      "files": {
+        "640": "facility-photos/stars-and-stripes-north-rhett-2-640.webp",
+        "1024": "facility-photos/stars-and-stripes-north-rhett-2-800.webp"
+      }
+    }
+  ],
+  "sportsmans-slidell": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/sportsmans-slidell-sat-640.webp",
+        "1024": "facility-photos/sportsmans-slidell-sat-800.webp"
+      }
+    }
+  ],
+  "storage-depot-jonesboro": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/storage-depot-jonesboro-sat-640.webp",
+        "1024": "facility-photos/storage-depot-jonesboro-sat-800.webp"
+      }
+    }
+  ],
+  "stead-rv-boat-storage": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/stead-rv-boat-storage-sat-640.webp",
+        "1024": "facility-photos/stead-rv-boat-storage-sat-800.webp"
+      }
+    }
+  ],
+  "stateline-new-concord": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/stateline-new-concord-sat-640.webp",
+        "1024": "facility-photos/stateline-new-concord-sat-800.webp"
+      }
+    }
+  ],
+  "stl-boat-rv-wentzville": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/stl-boat-rv-wentzville-sat-640.webp",
+        "1024": "facility-photos/stl-boat-rv-wentzville-sat-800.webp"
+      }
+    }
+  ],
+  "storage-place-perry": [
+    {
+      "creator": "The Storage Place - Perry",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.thestorageplacefla.com/self-storage",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 567,
+      "height": 285,
+      "files": {
+        "640": "facility-photos/storage-place-perry-1-640.webp",
+        "1024": "facility-photos/storage-place-perry-1-800.webp"
+      }
+    }
+  ],
+  "storage-place-mayo-us-27": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/storage-place-mayo-us-27-sat-640.webp",
+        "1024": "facility-photos/storage-place-mayo-us-27-sat-800.webp"
+      }
+    }
+  ],
+  "storage-kings-north-bismarck": [
+    {
+      "creator": "Storage Kings",
+      "captured_at": "2026-12-01",
+      "source_url": "https://storagekingsnd.com/our-services/boat-and-rv-storage/boat-and-rv-storage-in-bismarck/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 800,
+      "files": {
+        "640": "facility-photos/storage-kings-north-bismarck-1-640.webp",
+        "1024": "facility-photos/storage-kings-north-bismarck-1-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Kings",
+      "captured_at": "2026-12-01",
+      "source_url": "https://storagekingsnd.com/our-services/boat-and-rv-storage/boat-and-rv-storage-in-bismarck/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 800,
+      "files": {
+        "640": "facility-photos/storage-kings-north-bismarck-2-640.webp",
+        "1024": "facility-photos/storage-kings-north-bismarck-2-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Kings",
+      "captured_at": "2026-12-01",
+      "source_url": "https://storagekingsnd.com/our-services/boat-and-rv-storage/boat-and-rv-storage-in-bismarck/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/storage-kings-north-bismarck-3-640.webp",
+        "1024": "facility-photos/storage-kings-north-bismarck-3-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Kings",
+      "captured_at": "2026-12-01",
+      "source_url": "https://storagekingsnd.com/our-services/boat-and-rv-storage/boat-and-rv-storage-in-bismarck/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/storage-kings-north-bismarck-4-640.webp",
+        "1024": "facility-photos/storage-kings-north-bismarck-4-800.webp"
+      }
+    }
+  ],
+  "storage-yard-castle-rock": [
+    {
+      "creator": "Storage Yard",
+      "captured_at": "2026-12-01",
+      "source_url": "https://storageyardllc.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 733,
+      "height": 486,
+      "files": {
+        "640": "facility-photos/storage-yard-castle-rock-1-640.webp",
+        "1024": "facility-photos/storage-yard-castle-rock-1-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Yard",
+      "captured_at": "2026-12-01",
+      "source_url": "https://storageyardllc.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/storage-yard-castle-rock-2-640.webp",
+        "1024": "facility-photos/storage-yard-castle-rock-2-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Yard",
+      "captured_at": "2026-12-01",
+      "source_url": "https://storageyardllc.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/storage-yard-castle-rock-3-640.webp",
+        "1024": "facility-photos/storage-yard-castle-rock-3-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Yard",
+      "captured_at": "2026-12-01",
+      "source_url": "https://storageyardllc.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/storage-yard-castle-rock-4-640.webp",
+        "1024": "facility-photos/storage-yard-castle-rock-4-800.webp"
+      }
+    }
+  ],
+  "storage-plus-boulder-city": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/storage-plus-boulder-city-sat-640.webp",
+        "1024": "facility-photos/storage-plus-boulder-city-sat-800.webp"
+      }
+    }
+  ],
+  "storage-r-us-gore-lawton": [
+    {
+      "creator": "Storage R Us",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storage-r-us.net/boat-rv-vehicle-storage-in-oklahoma/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 267,
+      "files": {
+        "640": "facility-photos/storage-r-us-gore-lawton-1-640.webp",
+        "1024": "facility-photos/storage-r-us-gore-lawton-1-800.webp"
+      }
+    },
+    {
+      "creator": "Storage R Us",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storage-r-us.net/boat-rv-vehicle-storage-in-oklahoma/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 534,
+      "files": {
+        "640": "facility-photos/storage-r-us-gore-lawton-2-640.webp",
+        "1024": "facility-photos/storage-r-us-gore-lawton-2-800.webp"
+      }
+    },
+    {
+      "creator": "Storage R Us",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storage-r-us.net/boat-rv-vehicle-storage-in-oklahoma/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 534,
+      "files": {
+        "640": "facility-photos/storage-r-us-gore-lawton-3-640.webp",
+        "1024": "facility-photos/storage-r-us-gore-lawton-3-800.webp"
+      }
+    },
+    {
+      "creator": "Storage R Us",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storage-r-us.net/boat-rv-vehicle-storage-in-oklahoma/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 534,
+      "files": {
+        "640": "facility-photos/storage-r-us-gore-lawton-4-640.webp",
+        "1024": "facility-photos/storage-r-us-gore-lawton-4-800.webp"
+      }
+    }
+  ],
+  "storage-place-mayo-fletcher": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/storage-place-mayo-fletcher-sat-640.webp",
+        "1024": "facility-photos/storage-place-mayo-fletcher-sat-800.webp"
+      }
+    }
+  ],
+  "storage-r-us-norman": [
+    {
+      "creator": "Storage R Us",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storage-r-us.net/locations/self-storage-norman-ok-highway-9/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 534,
+      "files": {
+        "640": "facility-photos/storage-r-us-norman-1-640.webp",
+        "1024": "facility-photos/storage-r-us-norman-1-800.webp"
+      }
+    },
+    {
+      "creator": "Storage R Us",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storage-r-us.net/locations/self-storage-norman-ok-highway-9/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 534,
+      "files": {
+        "640": "facility-photos/storage-r-us-norman-2-640.webp",
+        "1024": "facility-photos/storage-r-us-norman-2-800.webp"
+      }
+    },
+    {
+      "creator": "Storage R Us",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storage-r-us.net/locations/self-storage-norman-ok-highway-9/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 534,
+      "files": {
+        "640": "facility-photos/storage-r-us-norman-3-640.webp",
+        "1024": "facility-photos/storage-r-us-norman-3-800.webp"
+      }
+    },
+    {
+      "creator": "Storage R Us",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storage-r-us.net/locations/self-storage-norman-ok-highway-9/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 534,
+      "files": {
+        "640": "facility-photos/storage-r-us-norman-4-640.webp",
+        "1024": "facility-photos/storage-r-us-norman-4-800.webp"
+      }
+    }
+  ],
+  "stor-a-coach-eugene": [
+    {
+      "creator": "Stor-A-Coach",
+      "captured_at": "2026-12-01",
+      "source_url": "https://storacoach.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 351,
+      "files": {
+        "640": "facility-photos/stor-a-coach-eugene-1-640.webp",
+        "1024": "facility-photos/stor-a-coach-eugene-1-800.webp"
+      }
+    },
+    {
+      "creator": "Stor-A-Coach",
+      "captured_at": "2026-12-01",
+      "source_url": "https://storacoach.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 600,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/stor-a-coach-eugene-2-640.webp",
+        "1024": "facility-photos/stor-a-coach-eugene-2-800.webp"
+      }
+    },
+    {
+      "creator": "Stor-A-Coach",
+      "captured_at": "2026-12-01",
+      "source_url": "https://storacoach.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 600,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/stor-a-coach-eugene-3-640.webp",
+        "1024": "facility-photos/stor-a-coach-eugene-3-800.webp"
+      }
+    },
+    {
+      "creator": "Stor-A-Coach",
+      "captured_at": "2026-12-01",
+      "source_url": "https://storacoach.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 250,
+      "files": {
+        "640": "facility-photos/stor-a-coach-eugene-4-640.webp",
+        "1024": "facility-photos/stor-a-coach-eugene-4-800.webp"
+      }
+    }
+  ],
+  "store-safe-baton-rouge": [
+    {
+      "creator": "Store Safe",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.yourstoresafe.com/9242-baringer-foreman-rd-baton-rouge-la-70817",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 457,
+      "files": {
+        "640": "facility-photos/store-safe-baton-rouge-1-640.webp",
+        "1024": "facility-photos/store-safe-baton-rouge-1-800.webp"
+      }
+    },
+    {
+      "creator": "Store Safe",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.yourstoresafe.com/9242-baringer-foreman-rd-baton-rouge-la-70817",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/store-safe-baton-rouge-2-640.webp",
+        "1024": "facility-photos/store-safe-baton-rouge-2-800.webp"
+      }
+    }
+  ],
+  "storexpress-ambridge": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/storexpress-ambridge-sat-640.webp",
+        "1024": "facility-photos/storexpress-ambridge-sat-800.webp"
+      }
+    }
+  ],
+  "storagemart-noblesville-cumberland": [
+    {
+      "creator": "StorageMart",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storage-mart.com/indianapolis/rv-storage",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 720,
+      "height": 480,
+      "files": {
+        "640": "facility-photos/storagemart-noblesville-cumberland-1-640.webp",
+        "1024": "facility-photos/storagemart-noblesville-cumberland-1-800.webp"
+      }
+    },
+    {
+      "creator": "StorageMart",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storage-mart.com/indianapolis/rv-storage",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 720,
+      "height": 480,
+      "files": {
+        "640": "facility-photos/storagemart-noblesville-cumberland-2-640.webp",
+        "1024": "facility-photos/storagemart-noblesville-cumberland-2-800.webp"
+      }
+    },
+    {
+      "creator": "StorageMart",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storage-mart.com/indianapolis/rv-storage",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 720,
+      "height": 480,
+      "files": {
+        "640": "facility-photos/storagemart-noblesville-cumberland-3-640.webp",
+        "1024": "facility-photos/storagemart-noblesville-cumberland-3-800.webp"
+      }
+    },
+    {
+      "creator": "StorageMart",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storage-mart.com/indianapolis/rv-storage",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 455,
+      "height": 248,
+      "files": {
+        "640": "facility-photos/storagemart-noblesville-cumberland-4-640.webp",
+        "1024": "facility-photos/storagemart-noblesville-cumberland-4-800.webp"
+      }
+    }
+  ],
+  "storexpress-etna-butler": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/storexpress-etna-butler-sat-640.webp",
+        "1024": "facility-photos/storexpress-etna-butler-sat-800.webp"
+      }
+    }
+  ],
+  "store-space-dearborn-wyoming": [
+    {
+      "creator": "Store Space Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storespace.com/storage-locations/michigan/storage-units-in-dearborn/store-space-6470-wyoming-avenue-dearborn-48126",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/store-space-dearborn-wyoming-1-640.webp",
+        "1024": "facility-photos/store-space-dearborn-wyoming-1-800.webp"
+      }
+    },
+    {
+      "creator": "Store Space Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storespace.com/storage-locations/michigan/storage-units-in-dearborn/store-space-6470-wyoming-avenue-dearborn-48126",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/store-space-dearborn-wyoming-2-640.webp",
+        "1024": "facility-photos/store-space-dearborn-wyoming-2-800.webp"
+      }
+    },
+    {
+      "creator": "Store Space Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storespace.com/storage-locations/michigan/storage-units-in-dearborn/store-space-6470-wyoming-avenue-dearborn-48126",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/store-space-dearborn-wyoming-3-640.webp",
+        "1024": "facility-photos/store-space-dearborn-wyoming-3-800.webp"
+      }
+    },
+    {
+      "creator": "Store Space Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storespace.com/storage-locations/michigan/storage-units-in-dearborn/store-space-6470-wyoming-avenue-dearborn-48126",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/store-space-dearborn-wyoming-4-640.webp",
+        "1024": "facility-photos/store-space-dearborn-wyoming-4-800.webp"
+      }
+    }
+  ],
+  "storexpress-forest-hills": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/storexpress-forest-hills-sat-640.webp",
+        "1024": "facility-photos/storexpress-forest-hills-sat-800.webp"
+      }
+    }
+  ],
+  "store-it-all-largo": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/store-it-all-largo-sat-640.webp",
+        "1024": "facility-photos/store-it-all-largo-sat-800.webp"
+      }
+    }
+  ],
+  "storexpress-mckees-rocks": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/storexpress-mckees-rocks-sat-640.webp",
+        "1024": "facility-photos/storexpress-mckees-rocks-sat-800.webp"
+      }
+    }
+  ],
+  "storexpress-slippery-rock": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/storexpress-slippery-rock-sat-640.webp",
+        "1024": "facility-photos/storexpress-slippery-rock-sat-800.webp"
+      }
+    }
+  ],
+  "storexpress-export": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/storexpress-export-sat-640.webp",
+        "1024": "facility-photos/storexpress-export-sat-800.webp"
+      }
+    }
+  ],
+  "storexpress-south-hills": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/storexpress-south-hills-sat-640.webp",
+        "1024": "facility-photos/storexpress-south-hills-sat-800.webp"
+      }
+    }
+  ],
+  "storexpress-new-kensington": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/storexpress-new-kensington-sat-640.webp",
+        "1024": "facility-photos/storexpress-new-kensington-sat-800.webp"
+      }
+    }
+  ],
+  "storplace-mount-juliet": [
+    {
+      "creator": "StorPlace Self Storage Mt Juliet",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storplaceselfstorage.com/storage-units/tennessee/mt-juliet/storplace-of-mt-juliet-347047/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 570,
+      "height": 370,
+      "files": {
+        "640": "facility-photos/storplace-mount-juliet-1-640.webp",
+        "1024": "facility-photos/storplace-mount-juliet-1-800.webp"
+      }
+    }
+  ],
+  "storexpress-mount-pleasant": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/storexpress-mount-pleasant-sat-640.webp",
+        "1024": "facility-photos/storexpress-mount-pleasant-sat-800.webp"
+      }
+    }
+  ],
+  "storexpress-warren": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/storexpress-warren-sat-640.webp",
+        "1024": "facility-photos/storexpress-warren-sat-800.webp"
+      }
+    }
+  ],
+  "sugar-storage-salt-lake": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/sugar-storage-salt-lake-sat-640.webp",
+        "1024": "facility-photos/sugar-storage-salt-lake-sat-800.webp"
+      }
+    }
+  ],
+  "sunset-boat-yards": [
+    {
+      "creator": "Sunset Boat Yards",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.sunsetboatyards.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 375,
+      "files": {
+        "640": "facility-photos/sunset-boat-yards-1-640.webp",
+        "1024": "facility-photos/sunset-boat-yards-1-800.webp"
+      }
+    },
+    {
+      "creator": "Sunset Boat Yards",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.sunsetboatyards.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 483,
+      "files": {
+        "640": "facility-photos/sunset-boat-yards-2-640.webp",
+        "1024": "facility-photos/sunset-boat-yards-2-800.webp"
+      }
+    },
+    {
+      "creator": "Sunset Boat Yards",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.sunsetboatyards.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 490,
+      "height": 326,
+      "files": {
+        "640": "facility-photos/sunset-boat-yards-3-640.webp",
+        "1024": "facility-photos/sunset-boat-yards-3-800.webp"
+      }
+    },
+    {
+      "creator": "Sunset Boat Yards",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.sunsetboatyards.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 490,
+      "height": 326,
+      "files": {
+        "640": "facility-photos/sunset-boat-yards-4-640.webp",
+        "1024": "facility-photos/sunset-boat-yards-4-800.webp"
+      }
+    }
+  ],
+  "sunset-rv-storage-livonia": [
+    {
+      "creator": "Sunset RV Storage & Service",
+      "captured_at": "2026-12-01",
+      "source_url": "https://sunsetrvstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 600,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/sunset-rv-storage-livonia-1-640.webp",
+        "1024": "facility-photos/sunset-rv-storage-livonia-1-800.webp"
+      }
+    },
+    {
+      "creator": "Sunset RV Storage & Service",
+      "captured_at": "2026-12-01",
+      "source_url": "https://sunsetrvstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 600,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/sunset-rv-storage-livonia-2-640.webp",
+        "1024": "facility-photos/sunset-rv-storage-livonia-2-800.webp"
+      }
+    },
+    {
+      "creator": "Sunset RV Storage & Service",
+      "captured_at": "2026-12-01",
+      "source_url": "https://sunsetrvstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 600,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/sunset-rv-storage-livonia-3-640.webp",
+        "1024": "facility-photos/sunset-rv-storage-livonia-3-800.webp"
+      }
+    }
+  ],
+  "strongbox-brookhaven": [
+    {
+      "creator": "Strongbox Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.strongboxstoragewv.com/pages/parking",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/strongbox-brookhaven-1-640.webp",
+        "1024": "facility-photos/strongbox-brookhaven-1-800.webp"
+      }
+    },
+    {
+      "creator": "Strongbox Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.strongboxstoragewv.com/pages/parking",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 1067,
+      "files": {
+        "640": "facility-photos/strongbox-brookhaven-2-640.webp",
+        "1024": "facility-photos/strongbox-brookhaven-2-800.webp"
+      }
+    },
+    {
+      "creator": "Strongbox Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.strongboxstoragewv.com/pages/rent",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 150,
+      "height": 100,
+      "files": {
+        "640": "facility-photos/strongbox-brookhaven-3-640.webp",
+        "1024": "facility-photos/strongbox-brookhaven-3-800.webp"
+      }
+    }
+  ],
+  "superior-joyce": [
+    {
+      "creator": "Superior Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.superiorstorage.com/self-storage/arkansas/fayetteville/superior-storage-joyce-blvd/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 257,
+      "files": {
+        "640": "facility-photos/superior-joyce-1-640.webp",
+        "1024": "facility-photos/superior-joyce-1-800.webp"
+      }
+    },
+    {
+      "creator": "Superior Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.superiorstorage.com/self-storage/arkansas/fayetteville/superior-storage-joyce-blvd/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 534,
+      "files": {
+        "640": "facility-photos/superior-joyce-2-640.webp",
+        "1024": "facility-photos/superior-joyce-2-800.webp"
+      }
+    },
+    {
+      "creator": "Superior Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.superiorstorage.com/self-storage/arkansas/fayetteville/superior-storage-joyce-blvd/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 534,
+      "files": {
+        "640": "facility-photos/superior-joyce-3-640.webp",
+        "1024": "facility-photos/superior-joyce-3-800.webp"
+      }
+    },
+    {
+      "creator": "Superior Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.superiorstorage.com/self-storage/arkansas/fayetteville/superior-storage-joyce-blvd/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 534,
+      "files": {
+        "640": "facility-photos/superior-joyce-4-640.webp",
+        "1024": "facility-photos/superior-joyce-4-800.webp"
+      }
+    }
+  ],
+  "storquest-tallahassee-barcelona": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/storquest-tallahassee-barcelona-sat-640.webp",
+        "1024": "facility-photos/storquest-tallahassee-barcelona-sat-800.webp"
+      }
+    }
+  ],
+  "sun-country-rv-radium-springs": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/sun-country-rv-radium-springs-sat-640.webp",
+        "1024": "facility-photos/sun-country-rv-radium-springs-sat-800.webp"
+      }
+    }
+  ],
+  "syt-storage-billings": [
+    {
+      "creator": "SYT Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.sytstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 640,
+      "height": 359,
+      "files": {
+        "640": "facility-photos/syt-storage-billings-1-640.webp",
+        "1024": "facility-photos/syt-storage-billings-1-800.webp"
+      }
+    },
+    {
+      "creator": "SYT Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.sytstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 640,
+      "height": 233,
+      "files": {
+        "640": "facility-photos/syt-storage-billings-2-640.webp",
+        "1024": "facility-photos/syt-storage-billings-2-800.webp"
+      }
+    }
+  ],
+  "suntree-viera-business-storage": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/suntree-viera-business-storage-sat-640.webp",
+        "1024": "facility-photos/suntree-viera-business-storage-sat-800.webp"
+      }
+    }
+  ],
+  "tes-rv-bozeman": [
+    {
+      "creator": "TES RV",
+      "captured_at": "2026-12-01",
+      "source_url": "https://tesrvstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/tes-rv-bozeman-1-640.webp",
+        "1024": "facility-photos/tes-rv-bozeman-1-800.webp"
+      }
+    },
+    {
+      "creator": "TES RV",
+      "captured_at": "2026-12-01",
+      "source_url": "https://tesrvstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 400,
+      "height": 356,
+      "files": {
+        "640": "facility-photos/tes-rv-bozeman-2-640.webp",
+        "1024": "facility-photos/tes-rv-bozeman-2-800.webp"
+      }
+    }
+  ],
+  "tgif-la-grange": [
+    {
+      "creator": "TGIF Boat & RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.tgifboatandrvstorage.com/pages/rent",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 150,
+      "height": 113,
+      "files": {
+        "640": "facility-photos/tgif-la-grange-1-640.webp",
+        "1024": "facility-photos/tgif-la-grange-1-800.webp"
+      }
+    },
+    {
+      "creator": "TGIF Boat & RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.tgifboatandrvstorage.com/pages/rent",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 150,
+      "height": 113,
+      "files": {
+        "640": "facility-photos/tgif-la-grange-2-640.webp",
+        "1024": "facility-photos/tgif-la-grange-2-800.webp"
+      }
+    },
+    {
+      "creator": "TGIF Boat & RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.tgifboatandrvstorage.com/pages/rent",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 150,
+      "height": 112,
+      "files": {
+        "640": "facility-photos/tgif-la-grange-3-640.webp",
+        "1024": "facility-photos/tgif-la-grange-3-800.webp"
+      }
+    }
+  ],
+  "superstorage-macon": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/superstorage-macon-sat-640.webp",
+        "1024": "facility-photos/superstorage-macon-sat-800.webp"
+      }
+    }
+  ],
+  "suresafe-rv-boat-storage-fort-worth": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/suresafe-rv-boat-storage-fort-worth-sat-640.webp",
+        "1024": "facility-photos/suresafe-rv-boat-storage-fort-worth-sat-800.webp"
+      }
+    }
+  ],
+  "toho-marine-st-cloud": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/toho-marine-st-cloud-sat-640.webp",
+        "1024": "facility-photos/toho-marine-st-cloud-sat-800.webp"
+      }
+    }
+  ],
+  "three-three-four-self-storage-montgomery": [
+    {
+      "creator": "334 Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://334selfstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/three-three-four-self-storage-montgomery-1-640.webp",
+        "1024": "facility-photos/three-three-four-self-storage-montgomery-1-800.webp"
+      }
+    },
+    {
+      "creator": "334 Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://334selfstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 1067,
+      "files": {
+        "640": "facility-photos/three-three-four-self-storage-montgomery-2-640.webp",
+        "1024": "facility-photos/three-three-four-self-storage-montgomery-2-800.webp"
+      }
+    },
+    {
+      "creator": "334 Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://334selfstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/three-three-four-self-storage-montgomery-3-640.webp",
+        "1024": "facility-photos/three-three-four-self-storage-montgomery-3-800.webp"
+      }
+    },
+    {
+      "creator": "334 Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://334selfstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 1067,
+      "files": {
+        "640": "facility-photos/three-three-four-self-storage-montgomery-4-640.webp",
+        "1024": "facility-photos/three-three-four-self-storage-montgomery-4-800.webp"
+      }
+    }
+  ],
+  "three-rivers-carlisle": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/three-rivers-carlisle-sat-640.webp",
+        "1024": "facility-photos/three-rivers-carlisle-sat-800.webp"
+      }
+    }
+  ],
+  "three-way-campers-marietta": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/three-way-campers-marietta-sat-640.webp",
+        "1024": "facility-photos/three-way-campers-marietta-sat-800.webp"
+      }
+    }
+  ],
+  "toy-box-oshkosh": [
+    {
+      "creator": "Toy Box Boat and RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.toyboxboatandrvstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 449,
+      "files": {
+        "640": "facility-photos/toy-box-oshkosh-1-640.webp",
+        "1024": "facility-photos/toy-box-oshkosh-1-800.webp"
+      }
+    },
+    {
+      "creator": "Toy Box Boat and RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.toyboxboatandrvstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 534,
+      "files": {
+        "640": "facility-photos/toy-box-oshkosh-2-640.webp",
+        "1024": "facility-photos/toy-box-oshkosh-2-800.webp"
+      }
+    },
+    {
+      "creator": "Toy Box Boat and RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.toyboxboatandrvstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 534,
+      "files": {
+        "640": "facility-photos/toy-box-oshkosh-3-640.webp",
+        "1024": "facility-photos/toy-box-oshkosh-3-800.webp"
+      }
+    },
+    {
+      "creator": "Toy Box Boat and RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.toyboxboatandrvstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 534,
+      "files": {
+        "640": "facility-photos/toy-box-oshkosh-4-640.webp",
+        "1024": "facility-photos/toy-box-oshkosh-4-800.webp"
+      }
+    }
+  ],
+  "toy-storage-chula-vista": [
+    {
+      "creator": "Toy Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.rvboatautostorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 431,
+      "files": {
+        "640": "facility-photos/toy-storage-chula-vista-1-640.webp",
+        "1024": "facility-photos/toy-storage-chula-vista-1-800.webp"
+      }
+    },
+    {
+      "creator": "Toy Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.rvboatautostorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/toy-storage-chula-vista-2-640.webp",
+        "1024": "facility-photos/toy-storage-chula-vista-2-800.webp"
+      }
+    }
+  ],
+  "tomahawk-storage-portland": [
+    {
+      "creator": "Tomahawk Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.tomahawk-storage.com/rv-and-boat-storage",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 358,
+      "files": {
+        "640": "facility-photos/tomahawk-storage-portland-1-640.webp",
+        "1024": "facility-photos/tomahawk-storage-portland-1-800.webp"
+      }
+    },
+    {
+      "creator": "Tomahawk Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.tomahawk-storage.com/rv-and-boat-storage",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 458,
+      "files": {
+        "640": "facility-photos/tomahawk-storage-portland-2-640.webp",
+        "1024": "facility-photos/tomahawk-storage-portland-2-800.webp"
+      }
+    },
+    {
+      "creator": "Tomahawk Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.tomahawk-storage.com/rv-and-boat-storage",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 458,
+      "files": {
+        "640": "facility-photos/tomahawk-storage-portland-3-640.webp",
+        "1024": "facility-photos/tomahawk-storage-portland-3-800.webp"
+      }
+    },
+    {
+      "creator": "Tomahawk Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.tomahawk-storage.com/rv-and-boat-storage",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 458,
+      "files": {
+        "640": "facility-photos/tomahawk-storage-portland-4-640.webp",
+        "1024": "facility-photos/tomahawk-storage-portland-4-800.webp"
+      }
+    }
+  ],
+  "toy-shed-lake-charles": [
+    {
+      "creator": "The Toy Shed",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.toyshedllc.com/pages/rent",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 150,
+      "height": 200,
+      "files": {
+        "640": "facility-photos/toy-shed-lake-charles-1-640.webp",
+        "1024": "facility-photos/toy-shed-lake-charles-1-800.webp"
+      }
+    },
+    {
+      "creator": "The Toy Shed",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.toyshedllc.com/pages/rent",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 150,
+      "height": 113,
+      "files": {
+        "640": "facility-photos/toy-shed-lake-charles-2-640.webp",
+        "1024": "facility-photos/toy-shed-lake-charles-2-800.webp"
+      }
+    },
+    {
+      "creator": "The Toy Shed",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.toyshedllc.com/pages/rent",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 150,
+      "height": 113,
+      "files": {
+        "640": "facility-photos/toy-shed-lake-charles-3-640.webp",
+        "1024": "facility-photos/toy-shed-lake-charles-3-800.webp"
+      }
+    },
+    {
+      "creator": "The Toy Shed",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.toyshedllc.com/pages/rent",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 150,
+      "height": 113,
+      "files": {
+        "640": "facility-photos/toy-shed-lake-charles-4-640.webp",
+        "1024": "facility-photos/toy-shed-lake-charles-4-800.webp"
+      }
+    }
+  ],
+  "the-boat-house-cape-coral": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/the-boat-house-cape-coral-sat-640.webp",
+        "1024": "facility-photos/the-boat-house-cape-coral-sat-800.webp"
+      }
+    }
+  ],
+  "travelers-vip-rv-storage": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/travelers-vip-rv-storage-sat-640.webp",
+        "1024": "facility-photos/travelers-vip-rv-storage-sat-800.webp"
+      }
+    }
+  ],
+  "td-storage-okc": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/td-storage-okc-sat-640.webp",
+        "1024": "facility-photos/td-storage-okc-sat-800.webp"
+      }
+    }
+  ],
+  "tri-star-storage-albany": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/tri-star-storage-albany-sat-640.webp",
+        "1024": "facility-photos/tri-star-storage-albany-sat-800.webp"
+      }
+    }
+  ],
+  "two-ten-self-storage": [
+    {
+      "creator": "210 Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.210selfstorageworcester.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 312,
+      "files": {
+        "640": "facility-photos/two-ten-self-storage-1-640.webp",
+        "1024": "facility-photos/two-ten-self-storage-1-800.webp"
+      }
+    },
+    {
+      "creator": "210 Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.210selfstorageworcester.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/two-ten-self-storage-2-640.webp",
+        "1024": "facility-photos/two-ten-self-storage-2-800.webp"
+      }
+    },
+    {
+      "creator": "210 Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.210selfstorageworcester.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/two-ten-self-storage-3-640.webp",
+        "1024": "facility-photos/two-ten-self-storage-3-800.webp"
+      }
+    },
+    {
+      "creator": "210 Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.210selfstorageworcester.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/two-ten-self-storage-4-640.webp",
+        "1024": "facility-photos/two-ten-self-storage-4-800.webp"
+      }
+    }
+  ],
+  "two-silos-middletown": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/two-silos-middletown-sat-640.webp",
+        "1024": "facility-photos/two-silos-middletown-sat-800.webp"
+      }
+    }
+  ],
+  "u-own-it-orange-beach": [
+    {
+      "creator": "U-Own-It Boat & RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://uownitstorageal.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 750,
+      "height": 267,
+      "files": {
+        "640": "facility-photos/u-own-it-orange-beach-1-640.webp",
+        "1024": "facility-photos/u-own-it-orange-beach-1-800.webp"
+      }
+    },
+    {
+      "creator": "U-Own-It Boat & RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://uownitstorageal.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 350,
+      "height": 188,
+      "files": {
+        "640": "facility-photos/u-own-it-orange-beach-2-640.webp",
+        "1024": "facility-photos/u-own-it-orange-beach-2-800.webp"
+      }
+    }
+  ],
+  "twenty-fourth-street-storage-sacramento": [
+    {
+      "creator": "24th Street Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://24thstreetstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/twenty-fourth-street-storage-sacramento-1-640.webp",
+        "1024": "facility-photos/twenty-fourth-street-storage-sacramento-1-800.webp"
+      }
+    }
+  ],
+  "twenty-four-seven-farmington": [
+    {
+      "creator": "24-7 Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://247selfstoragelouisville.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 440,
+      "height": 405,
+      "files": {
+        "640": "facility-photos/twenty-four-seven-farmington-1-640.webp",
+        "1024": "facility-photos/twenty-four-seven-farmington-1-800.webp"
+      }
+    },
+    {
+      "creator": "24-7 Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://247selfstoragelouisville.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 440,
+      "height": 292,
+      "files": {
+        "640": "facility-photos/twenty-four-seven-farmington-2-640.webp",
+        "1024": "facility-photos/twenty-four-seven-farmington-2-800.webp"
+      }
+    },
+    {
+      "creator": "24-7 Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://247selfstoragelouisville.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 440,
+      "height": 292,
+      "files": {
+        "640": "facility-photos/twenty-four-seven-farmington-3-640.webp",
+        "1024": "facility-photos/twenty-four-seven-farmington-3-800.webp"
+      }
+    },
+    {
+      "creator": "24-7 Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://247selfstoragelouisville.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 440,
+      "height": 292,
+      "files": {
+        "640": "facility-photos/twenty-four-seven-farmington-4-640.webp",
+        "1024": "facility-photos/twenty-four-seven-farmington-4-800.webp"
+      }
+    }
+  ],
+  "u-haul-savannah-ogeechee": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/u-haul-savannah-ogeechee-sat-640.webp",
+        "1024": "facility-photos/u-haul-savannah-ogeechee-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-001446": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-001446-sat-640.webp",
+        "1024": "facility-photos/uhaul-001446-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-002375": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-002375-sat-640.webp",
+        "1024": "facility-photos/uhaul-002375-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-005188": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-005188-sat-640.webp",
+        "1024": "facility-photos/uhaul-005188-sat-800.webp"
+      }
+    }
+  ],
+  "u-haul-westchase-tampa": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/u-haul-westchase-tampa-sat-640.webp",
+        "1024": "facility-photos/u-haul-westchase-tampa-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-007527": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-007527-sat-640.webp",
+        "1024": "facility-photos/uhaul-007527-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-008453": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-008453-sat-640.webp",
+        "1024": "facility-photos/uhaul-008453-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-006555": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-006555-sat-640.webp",
+        "1024": "facility-photos/uhaul-006555-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-009483": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-009483-sat-640.webp",
+        "1024": "facility-photos/uhaul-009483-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-008473": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-008473-sat-640.webp",
+        "1024": "facility-photos/uhaul-008473-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-012485": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-012485-sat-640.webp",
+        "1024": "facility-photos/uhaul-012485-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-012411": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-012411-sat-640.webp",
+        "1024": "facility-photos/uhaul-012411-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-013265": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-013265-sat-640.webp",
+        "1024": "facility-photos/uhaul-013265-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-013269": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-013269-sat-640.webp",
+        "1024": "facility-photos/uhaul-013269-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-013532": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-013532-sat-640.webp",
+        "1024": "facility-photos/uhaul-013532-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-018246": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-018246-sat-640.webp",
+        "1024": "facility-photos/uhaul-018246-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-014636": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-014636-sat-640.webp",
+        "1024": "facility-photos/uhaul-014636-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-019234": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-019234-sat-640.webp",
+        "1024": "facility-photos/uhaul-019234-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-018708": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-018708-sat-640.webp",
+        "1024": "facility-photos/uhaul-018708-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-020569": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-020569-sat-640.webp",
+        "1024": "facility-photos/uhaul-020569-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-019708": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-019708-sat-640.webp",
+        "1024": "facility-photos/uhaul-019708-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-020086": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-020086-sat-640.webp",
+        "1024": "facility-photos/uhaul-020086-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-021749": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-021749-sat-640.webp",
+        "1024": "facility-photos/uhaul-021749-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-024758": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-024758-sat-640.webp",
+        "1024": "facility-photos/uhaul-024758-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-023605": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-023605-sat-640.webp",
+        "1024": "facility-photos/uhaul-023605-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-026212": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-026212-sat-640.webp",
+        "1024": "facility-photos/uhaul-026212-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-026261": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-026261-sat-640.webp",
+        "1024": "facility-photos/uhaul-026261-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-025360": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-025360-sat-640.webp",
+        "1024": "facility-photos/uhaul-025360-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-026430": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-026430-sat-640.webp",
+        "1024": "facility-photos/uhaul-026430-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-027345": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-027345-sat-640.webp",
+        "1024": "facility-photos/uhaul-027345-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-029338": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-029338-sat-640.webp",
+        "1024": "facility-photos/uhaul-029338-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-031203": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-031203-sat-640.webp",
+        "1024": "facility-photos/uhaul-031203-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-030415": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-030415-sat-640.webp",
+        "1024": "facility-photos/uhaul-030415-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-031713": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-031713-sat-640.webp",
+        "1024": "facility-photos/uhaul-031713-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-026702": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-026702-sat-640.webp",
+        "1024": "facility-photos/uhaul-026702-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-031351": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-031351-sat-640.webp",
+        "1024": "facility-photos/uhaul-031351-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-032513": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-032513-sat-640.webp",
+        "1024": "facility-photos/uhaul-032513-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-034747": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-034747-sat-640.webp",
+        "1024": "facility-photos/uhaul-034747-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-033274": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-033274-sat-640.webp",
+        "1024": "facility-photos/uhaul-033274-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-036265": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-036265-sat-640.webp",
+        "1024": "facility-photos/uhaul-036265-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-034376": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-034376-sat-640.webp",
+        "1024": "facility-photos/uhaul-034376-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-032783": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-032783-sat-640.webp",
+        "1024": "facility-photos/uhaul-032783-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-036725": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-036725-sat-640.webp",
+        "1024": "facility-photos/uhaul-036725-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-037523": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-037523-sat-640.webp",
+        "1024": "facility-photos/uhaul-037523-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-037667": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-037667-sat-640.webp",
+        "1024": "facility-photos/uhaul-037667-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-038039": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-038039-sat-640.webp",
+        "1024": "facility-photos/uhaul-038039-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-037425": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-037425-sat-640.webp",
+        "1024": "facility-photos/uhaul-037425-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-040379": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-040379-sat-640.webp",
+        "1024": "facility-photos/uhaul-040379-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-040783": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-040783-sat-640.webp",
+        "1024": "facility-photos/uhaul-040783-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-044683": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-044683-sat-640.webp",
+        "1024": "facility-photos/uhaul-044683-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-041138": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-041138-sat-640.webp",
+        "1024": "facility-photos/uhaul-041138-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-042786": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-042786-sat-640.webp",
+        "1024": "facility-photos/uhaul-042786-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-041477": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-041477-sat-640.webp",
+        "1024": "facility-photos/uhaul-041477-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-045331": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-045331-sat-640.webp",
+        "1024": "facility-photos/uhaul-045331-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-042194": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-042194-sat-640.webp",
+        "1024": "facility-photos/uhaul-042194-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-046441": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-046441-sat-640.webp",
+        "1024": "facility-photos/uhaul-046441-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-048444": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-048444-sat-640.webp",
+        "1024": "facility-photos/uhaul-048444-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-047274": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-047274-sat-640.webp",
+        "1024": "facility-photos/uhaul-047274-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-046575": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-046575-sat-640.webp",
+        "1024": "facility-photos/uhaul-046575-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-045430": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-045430-sat-640.webp",
+        "1024": "facility-photos/uhaul-045430-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-049584": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-049584-sat-640.webp",
+        "1024": "facility-photos/uhaul-049584-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-049604": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-049604-sat-640.webp",
+        "1024": "facility-photos/uhaul-049604-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-049387": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-049387-sat-640.webp",
+        "1024": "facility-photos/uhaul-049387-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-050569": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-050569-sat-640.webp",
+        "1024": "facility-photos/uhaul-050569-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-052609": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-052609-sat-640.webp",
+        "1024": "facility-photos/uhaul-052609-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-052266": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-052266-sat-640.webp",
+        "1024": "facility-photos/uhaul-052266-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-052737": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-052737-sat-640.webp",
+        "1024": "facility-photos/uhaul-052737-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-054477": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-054477-sat-640.webp",
+        "1024": "facility-photos/uhaul-054477-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-055622": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-055622-sat-640.webp",
+        "1024": "facility-photos/uhaul-055622-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-055741": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-055741-sat-640.webp",
+        "1024": "facility-photos/uhaul-055741-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-056064": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-056064-sat-640.webp",
+        "1024": "facility-photos/uhaul-056064-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-054736": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-054736-sat-640.webp",
+        "1024": "facility-photos/uhaul-054736-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1018420": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1018420-sat-640.webp",
+        "1024": "facility-photos/uhaul-1018420-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1016005": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1016005-sat-640.webp",
+        "1024": "facility-photos/uhaul-1016005-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1008085": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1008085-sat-640.webp",
+        "1024": "facility-photos/uhaul-1008085-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1015187": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1015187-sat-640.webp",
+        "1024": "facility-photos/uhaul-1015187-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1018433": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1018433-sat-640.webp",
+        "1024": "facility-photos/uhaul-1018433-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1024170": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1024170-sat-640.webp",
+        "1024": "facility-photos/uhaul-1024170-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1021670": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1021670-sat-640.webp",
+        "1024": "facility-photos/uhaul-1021670-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1021649": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1021649-sat-640.webp",
+        "1024": "facility-photos/uhaul-1021649-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1022371": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1022371-sat-640.webp",
+        "1024": "facility-photos/uhaul-1022371-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1022724": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1022724-sat-640.webp",
+        "1024": "facility-photos/uhaul-1022724-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1018700": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1018700-sat-640.webp",
+        "1024": "facility-photos/uhaul-1018700-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1025562": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1025562-sat-640.webp",
+        "1024": "facility-photos/uhaul-1025562-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1026359": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1026359-sat-640.webp",
+        "1024": "facility-photos/uhaul-1026359-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1024319": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1024319-sat-640.webp",
+        "1024": "facility-photos/uhaul-1024319-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1027302": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1027302-sat-640.webp",
+        "1024": "facility-photos/uhaul-1027302-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1027442": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1027442-sat-640.webp",
+        "1024": "facility-photos/uhaul-1027442-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1028065": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1028065-sat-640.webp",
+        "1024": "facility-photos/uhaul-1028065-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1028613": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1028613-sat-640.webp",
+        "1024": "facility-photos/uhaul-1028613-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1028483": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1028483-sat-640.webp",
+        "1024": "facility-photos/uhaul-1028483-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1028590": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1028590-sat-640.webp",
+        "1024": "facility-photos/uhaul-1028590-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1028769": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1028769-sat-640.webp",
+        "1024": "facility-photos/uhaul-1028769-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1028592": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1028592-sat-640.webp",
+        "1024": "facility-photos/uhaul-1028592-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1028873": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1028873-sat-640.webp",
+        "1024": "facility-photos/uhaul-1028873-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1028972": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1028972-sat-640.webp",
+        "1024": "facility-photos/uhaul-1028972-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1029101": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1029101-sat-640.webp",
+        "1024": "facility-photos/uhaul-1029101-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1028924": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1028924-sat-640.webp",
+        "1024": "facility-photos/uhaul-1028924-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1028770": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1028770-sat-640.webp",
+        "1024": "facility-photos/uhaul-1028770-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1029722": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1029722-sat-640.webp",
+        "1024": "facility-photos/uhaul-1029722-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1029895": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1029895-sat-640.webp",
+        "1024": "facility-photos/uhaul-1029895-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1030044": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1030044-sat-640.webp",
+        "1024": "facility-photos/uhaul-1030044-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1030245": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1030245-sat-640.webp",
+        "1024": "facility-photos/uhaul-1030245-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1029753": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1029753-sat-640.webp",
+        "1024": "facility-photos/uhaul-1029753-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1029869": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1029869-sat-640.webp",
+        "1024": "facility-photos/uhaul-1029869-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1030645": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1030645-sat-640.webp",
+        "1024": "facility-photos/uhaul-1030645-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1031382": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1031382-sat-640.webp",
+        "1024": "facility-photos/uhaul-1031382-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1030251": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1030251-sat-640.webp",
+        "1024": "facility-photos/uhaul-1030251-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1031462": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1031462-sat-640.webp",
+        "1024": "facility-photos/uhaul-1031462-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1031480": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1031480-sat-640.webp",
+        "1024": "facility-photos/uhaul-1031480-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1031336": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1031336-sat-640.webp",
+        "1024": "facility-photos/uhaul-1031336-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1030250": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1030250-sat-640.webp",
+        "1024": "facility-photos/uhaul-1030250-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1031682": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1031682-sat-640.webp",
+        "1024": "facility-photos/uhaul-1031682-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1032310": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1032310-sat-640.webp",
+        "1024": "facility-photos/uhaul-1032310-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1032789": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1032789-sat-640.webp",
+        "1024": "facility-photos/uhaul-1032789-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1033239": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1033239-sat-640.webp",
+        "1024": "facility-photos/uhaul-1033239-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1032780": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1032780-sat-640.webp",
+        "1024": "facility-photos/uhaul-1032780-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1033621": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1033621-sat-640.webp",
+        "1024": "facility-photos/uhaul-1033621-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1035910": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1035910-sat-640.webp",
+        "1024": "facility-photos/uhaul-1035910-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1033731": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1033731-sat-640.webp",
+        "1024": "facility-photos/uhaul-1033731-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1035713": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1035713-sat-640.webp",
+        "1024": "facility-photos/uhaul-1035713-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1034864": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1034864-sat-640.webp",
+        "1024": "facility-photos/uhaul-1034864-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1036307": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1036307-sat-640.webp",
+        "1024": "facility-photos/uhaul-1036307-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1035548": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1035548-sat-640.webp",
+        "1024": "facility-photos/uhaul-1035548-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1036309": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1036309-sat-640.webp",
+        "1024": "facility-photos/uhaul-1036309-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1036410": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1036410-sat-640.webp",
+        "1024": "facility-photos/uhaul-1036410-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1036130": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1036130-sat-640.webp",
+        "1024": "facility-photos/uhaul-1036130-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1036550": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1036550-sat-640.webp",
+        "1024": "facility-photos/uhaul-1036550-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1036604": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1036604-sat-640.webp",
+        "1024": "facility-photos/uhaul-1036604-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1036619": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1036619-sat-640.webp",
+        "1024": "facility-photos/uhaul-1036619-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1036709": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1036709-sat-640.webp",
+        "1024": "facility-photos/uhaul-1036709-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1037195": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1037195-sat-640.webp",
+        "1024": "facility-photos/uhaul-1037195-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1036647": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1036647-sat-640.webp",
+        "1024": "facility-photos/uhaul-1036647-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1036673": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1036673-sat-640.webp",
+        "1024": "facility-photos/uhaul-1036673-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1037230": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1037230-sat-640.webp",
+        "1024": "facility-photos/uhaul-1037230-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1037283": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1037283-sat-640.webp",
+        "1024": "facility-photos/uhaul-1037283-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1037220": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1037220-sat-640.webp",
+        "1024": "facility-photos/uhaul-1037220-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1037294": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1037294-sat-640.webp",
+        "1024": "facility-photos/uhaul-1037294-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1037328": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1037328-sat-640.webp",
+        "1024": "facility-photos/uhaul-1037328-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1037336": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1037336-sat-640.webp",
+        "1024": "facility-photos/uhaul-1037336-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1037419": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1037419-sat-640.webp",
+        "1024": "facility-photos/uhaul-1037419-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1037335": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1037335-sat-640.webp",
+        "1024": "facility-photos/uhaul-1037335-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1037450": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1037450-sat-640.webp",
+        "1024": "facility-photos/uhaul-1037450-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1037636": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1037636-sat-640.webp",
+        "1024": "facility-photos/uhaul-1037636-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1037833": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1037833-sat-640.webp",
+        "1024": "facility-photos/uhaul-1037833-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1038432": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1038432-sat-640.webp",
+        "1024": "facility-photos/uhaul-1038432-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1037466": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1037466-sat-640.webp",
+        "1024": "facility-photos/uhaul-1037466-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1037557": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1037557-sat-640.webp",
+        "1024": "facility-photos/uhaul-1037557-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1038144": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1038144-sat-640.webp",
+        "1024": "facility-photos/uhaul-1038144-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1038701": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1038701-sat-640.webp",
+        "1024": "facility-photos/uhaul-1038701-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1038710": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1038710-sat-640.webp",
+        "1024": "facility-photos/uhaul-1038710-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1038764": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1038764-sat-640.webp",
+        "1024": "facility-photos/uhaul-1038764-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1038702": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1038702-sat-640.webp",
+        "1024": "facility-photos/uhaul-1038702-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1038867": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1038867-sat-640.webp",
+        "1024": "facility-photos/uhaul-1038867-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1038954": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1038954-sat-640.webp",
+        "1024": "facility-photos/uhaul-1038954-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1038818": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1038818-sat-640.webp",
+        "1024": "facility-photos/uhaul-1038818-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1038945": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1038945-sat-640.webp",
+        "1024": "facility-photos/uhaul-1038945-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1038975": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1038975-sat-640.webp",
+        "1024": "facility-photos/uhaul-1038975-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1039169": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1039169-sat-640.webp",
+        "1024": "facility-photos/uhaul-1039169-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1039171": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1039171-sat-640.webp",
+        "1024": "facility-photos/uhaul-1039171-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1039174": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1039174-sat-640.webp",
+        "1024": "facility-photos/uhaul-1039174-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1039178": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1039178-sat-640.webp",
+        "1024": "facility-photos/uhaul-1039178-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1039297": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1039297-sat-640.webp",
+        "1024": "facility-photos/uhaul-1039297-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1039213": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1039213-sat-640.webp",
+        "1024": "facility-photos/uhaul-1039213-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1039505": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1039505-sat-640.webp",
+        "1024": "facility-photos/uhaul-1039505-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1039368": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1039368-sat-640.webp",
+        "1024": "facility-photos/uhaul-1039368-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1039296": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1039296-sat-640.webp",
+        "1024": "facility-photos/uhaul-1039296-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1039513": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1039513-sat-640.webp",
+        "1024": "facility-photos/uhaul-1039513-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1039464": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1039464-sat-640.webp",
+        "1024": "facility-photos/uhaul-1039464-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1039541": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1039541-sat-640.webp",
+        "1024": "facility-photos/uhaul-1039541-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1039542": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1039542-sat-640.webp",
+        "1024": "facility-photos/uhaul-1039542-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-1039374": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-1039374-sat-640.webp",
+        "1024": "facility-photos/uhaul-1039374-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-723076": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-723076-sat-640.webp",
+        "1024": "facility-photos/uhaul-723076-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-721056": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-721056-sat-640.webp",
+        "1024": "facility-photos/uhaul-721056-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-723066": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-723066-sat-640.webp",
+        "1024": "facility-photos/uhaul-723066-sat-800.webp"
+      }
+    }
+  ],
+  "uhaul-740072": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/uhaul-740072-sat-640.webp",
+        "1024": "facility-photos/uhaul-740072-sat-800.webp"
+      }
+    }
   ]
 }
