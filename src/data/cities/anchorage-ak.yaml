@@ -5,7 +5,7 @@ state: Alaska
 state_code: AK
 metro: Anchorage
 summary: >-
-  These Anchorage yards publish storage for boats and RVs. Neither page prints a monthly rate.
+  These Anchorage yards publish storage for boats and RVs. Alaska Park and Store in Eagle River prints monthly rates. Storite on Jewel Lake Road does not.
 sparefoot_slug: Anchorage-AK
 neighbor_path: alaska/anchorage
 sparefoot_note: null
@@ -98,4 +98,35 @@ listings:
     sources:
       - url: https://www.alaskaparkandstore.com/resource-center/anchorage-boat-storage
         title: "Alaska Park and Store boat storage"
+    last_verified: "2026-12-01"
+
+  - slug: storite-jewel-lake
+    name: "Storite Storage"
+    street: "8851 Jewel Lake Rd"
+    city: "Anchorage"
+    state_code: AK
+    postal_code: "99502"
+    lat: null
+    lng: null
+    phone: "(907) 248-0111"
+    website: "https://www.storitestorageak.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Open 10:00 AM-7:00 PM every day."
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      RV storage up to 40 feet and uncovered parking for boats, trailers, and other vehicles at 8851 Jewel Lake Rd, Anchorage. No rate is printed.
+    sources:
+      - url: https://www.storitestorageak.com/
+        title: "Storite Storage"
     last_verified: "2026-12-01"

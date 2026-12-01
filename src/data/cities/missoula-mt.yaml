@@ -5,7 +5,7 @@ state: Montana
 state_code: MT
 metro: Missoula
 summary: >-
-  O'Keefe Creek publishes RV and boat storage on Highway 10 West in Missoula. The page does not print a phone number or a rate.
+  These facilities publish RV or boat storage in Missoula, Lolo, Florence, or Elmo. Falcon's $45 figure is shown next to See Units, so it is not posted as a regular rate. The other new pages do not print a vehicle rate.
 sparefoot_slug: Missoula-MT
 neighbor_path: montana/missoula
 sparefoot_note: null
@@ -68,4 +68,185 @@ listings:
     sources:
       - url: https://www.peacostoragemt.com/
         title: "Peaco Boat and RV Storage"
+    last_verified: "2026-12-01"
+
+  - slug: falcon-florence
+    name: "Falcon Storage"
+    street: "5539 Old US Highway 93"
+    city: "Florence"
+    state_code: MT
+    postal_code: "59833"
+    lat: null
+    lng: null
+    phone: "(406) 285-3034"
+    website: "https://www.falconstorage247.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: 30
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      Boat and RV storage up to 30 feet at 5539 Old US Highway 93, Florence. The page shows that storage at $45 next to See Units, and self storage starting at $75, so neither is used as a regular space rate. Access is gated 24 hours, with digital video surveillance. This is Florence, not Missoula.
+    sources:
+      - url: https://www.falconstorage247.com/
+        title: "Falcon Storage"
+    last_verified: "2026-12-01"
+
+  - slug: anchor-watch-elmo
+    name: "Anchor Watch Storage"
+    street: "46967 1st Street"
+    city: "Elmo"
+    state_code: MT
+    postal_code: "59915"
+    lat: null
+    lng: null
+    phone: "(406) 849-5599"
+    website: "https://www.anchorwatch.us/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      Boat, RV, and household storage at 46967 1st Street, Elmo. No rate is printed. This is Elmo, not Missoula.
+    sources:
+      - url: https://www.anchorwatch.us/
+        title: "Anchor Watch Storage"
+    last_verified: "2026-12-01"
+
+  - slug: lolo-mormon-creek
+    name: "Lolo Self Storage"
+    street: "6415 Mormon Creek Rd."
+    city: "Lolo"
+    state_code: MT
+    postal_code: "59847"
+    lat: null
+    lng: null
+    phone: "(406) 500-5131"
+    website: "https://www.loloselfstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    access_hours: "Access daily, 24 hours. Office Monday-Friday 9:00 AM-5:00 PM. Closed Saturday and Sunday."
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      RV, boat, and vehicle parking at 6415 Mormon Creek Rd., Lolo. No rate is printed. This is Lolo, not Missoula.
+    sources:
+      - url: https://www.loloselfstorage.com/
+        title: "Lolo Self Storage"
+    last_verified: "2026-12-01"
+
+  - slug: buckhouse-lane
+    name: "Buckhouse Storage"
+    street: "4601 Buckhouse Lane"
+    city: "Missoula"
+    state_code: MT
+    postal_code: "59801"
+    lat: null
+    lng: null
+    phone: "(406) 544-3166"
+    website: "https://www.buckhousestorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      Boat, RV, and vehicle storage at 4601 Buckhouse Lane, Missoula. No rate is printed.
+    sources:
+      - url: https://www.buckhousestorage.com/
+        title: "Buckhouse Storage"
+    last_verified: "2026-12-01"
+
+  - slug: all-seasons-florence
+    name: "All Seasons RV & Mini-Storage"
+    street: "6300 Eastside Hwy"
+    city: "Florence"
+    state_code: MT
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(406) 273-4788"
+    website: "https://allseasonsstoragerv.com/"
+    vehicles: [rv]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      RV and mini storage at 6300 Eastside Hwy in Florence, with a keypad gate and indoor and outdoor units. The printed unit prices are size-guide figures, not a named RV space rate. The page prints a mailing ZIP of 59833 and does not put a ZIP on the street address. This is Florence, not Missoula.
+    sources:
+      - url: https://allseasonsstoragerv.com/
+        title: "All Seasons RV & Mini-Storage"
+    last_verified: "2026-12-01"
+
+  - slug: wye-jellystone
+    name: "Missoula Boat & RV Storage"
+    street: "9900 Jellystone Ave"
+    city: "Missoula"
+    state_code: MT
+    postal_code: "59808"
+    lat: null
+    lng: null
+    phone: "(800) 318-9644"
+    website: "https://missoulaboatandrvstorage.storageunitsoftware.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      Boat and RV storage at 9900 Jellystone Ave, Missoula, open 24/7 with an access card. No rate is printed.
+    sources:
+      - url: https://missoulaboatandrvstorage.storageunitsoftware.com/
+        title: "Missoula Boat & RV Storage"
     last_verified: "2026-12-01"
