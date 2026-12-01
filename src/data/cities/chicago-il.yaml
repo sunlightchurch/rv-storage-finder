@@ -5,7 +5,7 @@ state: Illinois
 state_code: IL
 metro: Chicago
 summary: >-
-  These facilities publish RV or boat storage in Chicago and the western suburbs. Cards keep the city printed on each page.
+  These facilities publish RV or boat storage in Chicago, the suburbs, and Hammond, Indiana. Cards keep the city printed on each page.
 sparefoot_slug: Chicago-IL
 neighbor_path: illinois/chicago
 sparefoot_note: null
@@ -160,4 +160,184 @@ listings:
         title: "Official website"
       - url: https://bieritzboatrvstorage.com/contact/
         title: "Contact"
+    last_verified: "2026-12-01"
+
+  - slug: a1-laraway-joliet
+    name: "A1 Will County Storage"
+    street: "1711 E. Laraway Rd"
+    city: "Joliet"
+    state_code: IL
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(815) 726-8819"
+    website: "https://www.chicagolandrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor or outdoor storage for cars, boats, and RVs, including Class A motorhomes. The page calls this Laraway Road lot 24-hour outdoor storage and describes private garages 15 by 47 feet with 14-foot doors and 20-amp electric. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.chicagolandrvstorage.com/
+        title: "A1 Will County Storage"
+    last_verified: "2026-12-01"
+
+  - slug: a1-cherry-hill-joliet
+    name: "A1 Will County Storage"
+    street: "2660 Cherry Hill Rd"
+    city: "Joliet"
+    state_code: IL
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(815) 726-8819"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The same page lists this second Joliet lot for cars, boats, and RVs, indoor or outdoor. It does not repeat the 24-hour outdoor hours for this street. No ZIP code and no rate are printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.chicagolandrvstorage.com/
+        title: "A1 Will County Storage"
+    last_verified: "2026-12-01"
+
+  - slug: joliet-storage-washington
+    name: "Joliet Storage"
+    street: "912 E. Washington Street"
+    city: "Joliet"
+    state_code: IL
+    postal_code: "60433"
+    lat: null
+    lng: null
+    phone: "(815) 549-6725"
+    website: "https://www.joliet-storage.com/contact-us"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    access_hours: "Unmanned site with keypad access 24 hours."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The contact page says the facility parks semi-trucks, RVs, and boats. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.joliet-storage.com/contact-us
+        title: "Contact"
+    last_verified: "2026-12-01"
+
+  - slug: pro-self-storage-wilmette
+    name: "Pro Self Storage"
+    street: "3632 E Lake Ave"
+    city: "Wilmette"
+    state_code: IL
+    postal_code: "60091"
+    lat: null
+    lng: null
+    phone: "(847) 256-2720"
+    website: "https://www.proself-storage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The page names this address for boat, RV, and vehicle storage, with camera monitoring and 24/7 access. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.proself-storage.com/
+        title: "Locations"
+    last_verified: "2026-12-01"
+
+  - slug: pro-self-storage-hammond
+    name: "Pro Self Storage"
+    street: "249 Kenwood St"
+    city: "Hammond"
+    state_code: IN
+    postal_code: "46324"
+    lat: null
+    lng: null
+    phone: "(219) 533-0385"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: false
+    access_hours: "Daily 6:00 AM-10:00 PM."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The same page names this Hammond address for boat, RV, and vehicle storage, with camera monitoring. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.proself-storage.com/
+        title: "Locations"
+    last_verified: "2026-12-01"
+
+  - slug: cubesmart-mount-prospect
+    name: "CubeSmart"
+    street: "1551 W Algonquin Rd"
+    city: "Mount Prospect"
+    state_code: IL
+    postal_code: "60056"
+    lat: null
+    lng: null
+    phone: "(847) 981-0770"
+    website: "https://www.cubesmart.com/illinois-self-storage/mount-prospect-self-storage/109.html"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Daily 6:00 AM-10:00 PM. Office Monday-Friday 9:30 AM-6:00 PM, Saturday 8:30 AM-5:00 PM. Sunday office closed."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The facility page says this store has RV storage and parking spaces for boats, plus outdoor parking and a resident manager. Unit prices on the page are not labeled as the RV or boat rate. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.cubesmart.com/illinois-self-storage/mount-prospect-self-storage/109.html
+        title: "CubeSmart Mount Prospect"
     last_verified: "2026-12-01"

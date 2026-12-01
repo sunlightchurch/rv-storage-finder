@@ -1,0 +1,72 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: springfield-ma
+city: Springfield
+state: Massachusetts
+state_code: MA
+metro: Springfield
+summary: >-
+  Good Storage in Springfield and Valley Vault in Westfield publish boat and RV storage. Neither page prints a rate.
+sparefoot_slug: Springfield-MA
+neighbor_path: massachusetts/springfield
+sparefoot_note: null
+photo: springfield
+listings:
+  - slug: good-storage-springfield
+    name: "Good Storage"
+    street: "271 Page Blvd"
+    city: "Springfield"
+    state_code: MA
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(413) 333-4878"
+    website: "https://www.goodstoragespringfield.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: 9
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "6:00 AM-10:00 PM daily. Office Monday-Friday 9:00 AM-5:00 PM, Saturday 8:00 AM-4:00 PM. Sunday office closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Drive-up storage with electronic gates, video surveillance, and boat and RV storage. Doors are as tall as 9 feet. No ZIP code and no rate are printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.goodstoragespringfield.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: valley-vault-westfield
+    name: "Valley Vault Storage"
+    street: "109 Summit Lock Rd"
+    city: "Westfield"
+    state_code: MA
+    postal_code: "01085"
+    lat: null
+    lng: null
+    phone: "(413) 388-7999"
+    website: "https://www.valleyvaultstorage.com/109-summit-lock-rd-westfield-ma-01085"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Access 24 hours. Office 9:00 AM-5:00 PM every day."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor heated boat and RV storage. Overhead doors are 14 feet high and ceilings are 16.5 feet. The lot is fenced and gated, with cameras and power in the units. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.valleyvaultstorage.com/109-summit-lock-rd-westfield-ma-01085
+        title: "Valley Vault Storage"
+    last_verified: "2026-12-01"

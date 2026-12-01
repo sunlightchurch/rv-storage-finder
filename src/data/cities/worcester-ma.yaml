@@ -1,0 +1,44 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: worcester-ma
+city: Worcester
+state: Massachusetts
+state_code: MA
+metro: Worcester
+summary: >-
+  210 Self Storage publishes uncovered parking for boats and campers on Southwest Cutoff in Worcester. The page does not print a rate.
+sparefoot_slug: Worcester-MA
+neighbor_path: massachusetts/worcester
+sparefoot_note: null
+photo: worcester
+listings:
+  - slug: two-ten-self-storage
+    name: "210 Self Storage"
+    street: "210 SW Cutoff"
+    city: "Worcester"
+    state_code: MA
+    postal_code: "01604"
+    lat: null
+    lng: null
+    phone: "(508) 812-9775"
+    website: "https://www.210selfstorageworcester.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "6:00 AM-10:00 PM daily. Office Monday-Saturday 10:00 AM-5:00 PM. Sunday office closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Uncovered parking for cars, boats, and campers. Vehicles must run and carry current registration and insurance. Tractor trailers are not accepted. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.210selfstorageworcester.com/
+        title: "Official website"
+      - url: https://www.210selfstorageworcester.com/contact-us
+        title: "Contact"
+    last_verified: "2026-12-01"

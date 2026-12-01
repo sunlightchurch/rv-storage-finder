@@ -5895,6 +5895,51 @@
   license_url: https://creativecommons.org/licenses/by-sa/2.0
   credit_required: true
 
+- id: nyc
+  role: city
+  alt: "The Brooklyn Bridge and Lower Manhattan"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/nyc-640.webp
+    "960": photos/nyc-960.webp
+    "1280": photos/nyc-1280.webp
+  author: "Christian David"
+  source_url: "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach,_New_York.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: worcester
+  role: city
+  alt: "Worcester City Hall in Massachusetts"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/worcester-640.webp
+    "960": photos/worcester-960.webp
+    "1280": photos/worcester-1280.webp
+  author: "JoeyBagODonuts"
+  source_url: "https://commons.wikimedia.org/wiki/File:Worcester_Massachusetts_City_Hall_from_Common.jpg"
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+
+- id: springfield
+  role: city
+  alt: "Springfield Municipal Group in Massachusetts"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/springfield-640.webp
+    "960": photos/springfield-960.webp
+    "1280": photos/springfield-1280.webp
+  author: "Dms1788"
+  source_url: "https://commons.wikimedia.org/wiki/File:Springfield_Municipal_Group_2012_12_24.JPG"
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+
 - id: life-rv-coast
   role: generic
   alt: A motorhome parked above the coast at sunset, not a storage facility

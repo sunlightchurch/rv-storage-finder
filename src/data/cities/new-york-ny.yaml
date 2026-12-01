@@ -1,0 +1,100 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: new-york-ny
+city: New York
+state: New York
+state_code: NY
+metro: New York
+summary: >-
+  Ben Hur in the Bronx, Minneford Marina on City Island, and the Rye Town boat basin publish RV or boat storage. None of the pages prints a monthly rate.
+sparefoot_slug: New-York-NY
+neighbor_path: new-york/new-york
+sparefoot_note: null
+photo: nyc
+listings:
+  - slug: ben-hur-bronx
+    name: "Ben Hur Moving & Storage"
+    street: "327 Walnut Avenue"
+    city: "Bronx"
+    state_code: NY
+    postal_code: "10454"
+    lat: null
+    lng: null
+    phone: "(929) 593-2437"
+    website: "https://www.benhur.com/services/storage/vehicle-storage/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Monday-Saturday 8:00 AM-6:00 PM. Sunday 8:00 AM-4:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Vehicle storage for cars, motorcycles, RVs, trucks, jet skis, and boats on trailers. The lot is fenced and the page says it is guarded 24 hours. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.benhur.com/services/storage/vehicle-storage/
+        title: "Vehicle storage"
+    last_verified: "2026-12-01"
+
+  - slug: minneford-marina
+    name: "Minneford Marina"
+    street: "150 City Island Avenue"
+    city: "City Island"
+    state_code: NY
+    postal_code: "10464"
+    lat: null
+    lng: null
+    phone: "(718) 885-2000"
+    website: "https://minnefordmarina.com/"
+    vehicles: [boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Dry rack storage, wet and dry rack storage, and winter storage for boats, plus jet-ski rack storage. Wet slips are also offered. The page says security and dockhands are on site 24 hours. No storage rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://minnefordmarina.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: rye-town-boat-basin
+    name: "Rye Town Boat Basin"
+    street: "1051 Boston Post Road"
+    city: "Rye"
+    state_code: NY
+    postal_code: "10580"
+    lat: null
+    lng: null
+    phone: "(914) 967-5400"
+    website: "https://www.ryeny.gov/government/boat-basin/boat-basin-key-services"
+    vehicles: [boat]
+    storage_types: []
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The town page lists winter storage, wet and dry, up to 40 feet, and summer trailer storage. Summer slips go to 37 feet. No rate is printed on this page. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.ryeny.gov/government/boat-basin/boat-basin-key-services
+        title: "Boat basin services"
+    last_verified: "2026-12-01"
