@@ -5,7 +5,7 @@ state: Kansas
 state_code: KS
 metro: Wichita
 summary: >-
-  Bayside and Hoffman publish boat and RV parking in Wichita. Hoffman prints a monthly space rate. Bayside does not.
+  Bayside, Hoffman, and U-STOR Northwest publish boat or RV parking in Wichita. Hoffman prints a monthly space rate, and U-STOR Northwest lists uncovered parking at $75 a month. Bayside does not print a rate.
 sparefoot_slug: Wichita-KS
 neighbor_path: kansas/wichita
 sparefoot_note: null
@@ -71,4 +71,34 @@ listings:
     sources:
       - url: https://hoffmanstorage.com/
         title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: ustor-northwest-wichita
+    name: "U-STOR Northwest"
+    street: "10625 W. 21st St. N"
+    city: "Wichita"
+    state_code: KS
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(316) 722-7181"
+    website: "https://ustorwichita.com/locations/u-stor-northwest/"
+    vehicles: [rv]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    access_hours: "Office Monday-Friday 8:00 AM-6:00 PM, Saturday 8:00 AM-5:00 PM, Sunday 11:00 AM-4:00 PM."
+    price_notes: "Uncovered outdoor parking is $75 a month."
+    waitlist: null
+    notes: >-
+      Uncovered RV storage, plus covered and climate-controlled car storage, at 10625 W. 21st St. N. Electronic gates and 24-hour surveillance. The page does not print a ZIP code. Household unit prices are separate from the outdoor parking rate.
+    sources:
+      - url: https://ustorwichita.com/locations/u-stor-northwest/
+        title: "U-STOR Northwest"
     last_verified: "2026-12-01"

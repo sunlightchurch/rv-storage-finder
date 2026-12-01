@@ -1,0 +1,76 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: lawrence-ks
+city: Lawrence
+state: Kansas
+state_code: KS
+metro: Lawrence
+summary: >-
+  Parkway Storage and Free State Storage publish RV or boat parking in Lawrence. Free State prints uncovered monthly parking rates. Parkway does not print a rate.
+sparefoot_slug: Lawrence-KS
+neighbor_path: kansas/lawrence
+sparefoot_note: null
+photo: lawrence
+listings:
+  - slug: parkway-wakarusa
+    name: "Parkway Storage"
+    street: "4921 Wakarusa Ct"
+    city: "Lawrence"
+    state_code: KS
+    postal_code: "66047"
+    lat: null
+    lng: null
+    phone: "(785) 749-3499"
+    website: "https://www.parkwaystorage.co/rv-boat-storage"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    access_hours: "Office Monday-Friday 9:00 AM-5:00 PM, Saturday 9:00 AM-12:00 PM, Sunday closed."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The RV and boat page says to bring a boat or RV to Parkway Storage for the season. The lot at 4921 Wakarusa Ct is fenced, with a computer-controlled gate, and the vehicle page says a unit can be accessed at any time. Billing is month to month. No rate is printed.
+    sources:
+      - url: https://www.parkwaystorage.co/rv-boat-storage
+        title: "Parkway Storage RV and boat storage"
+    last_verified: "2026-12-01"
+
+  - slug: freestate-franklin
+    name: "Free State Storage"
+    street: "2400 Franklin Rd"
+    city: "Lawrence"
+    state_code: KS
+    postal_code: "66046"
+    lat: null
+    lng: null
+    phone: "(785) 576-6234"
+    website: "https://freestatestorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate 6:00 AM-10:00 PM daily. Office Monday-Saturday 9:00 AM-6:00 PM, Sunday 12:00 PM-4:00 PM."
+    billing_term: month-to-month
+    fees:
+      lock_or_insurance: "Protection plan from $9 a month, or your own homeowners or renters policy."
+    price_notes: "Uncovered parking is $95 a month for a 10 by 20 ft space, $120 a month for a 10 by 30 ft space, and $140 a month for a 10 by 40 ft space."
+    waitlist: null
+    notes: >-
+      Paved uncovered parking for pop-up campers, small boats, travel trailers, motorhomes, and boats on trailers. Cameras record around the clock. A half-off offer on the first two months does not apply to parking spaces. The page says this lot was Storage Sense and is now Free State Storage.
+    sources:
+      - url: https://freestatestorage.com/
+        title: "Free State Storage"
+    last_verified: "2026-12-01"

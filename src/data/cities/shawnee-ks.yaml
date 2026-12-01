@@ -1,0 +1,80 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: shawnee-ks
+city: Shawnee
+state: Kansas
+state_code: KS
+metro: Kansas City
+summary: >-
+  Both MegaStorage lots in Shawnee publish enclosed boat and RV units with monthly rates. The company page assigns each street.
+sparefoot_slug: Shawnee-KS
+neighbor_path: kansas/shawnee
+sparefoot_note: null
+photo: shawnee
+listings:
+  - slug: megastorage-79th
+    name: "MegaStorage Shawnee"
+    street: "23425 W 79th Street"
+    city: "Shawnee"
+    state_code: KS
+    postal_code: "66227"
+    lat: null
+    lng: null
+    phone: "(913) 214-2154"
+    website: "https://www.megastoragekansascity.com/pages/shawnee"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 70
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    access_hours: "24-hour access. Office by appointment."
+    billing_term: month-to-month
+    fees:
+      deposit: "Reservation deposit equals one month of rent and is credited on the first invoice."
+      lock_or_insurance: "Proof of insurance is required."
+    price_notes: "A 30 by 14 ft unit is $546 a month. A 35 by 14 ft unit is $637 a month. A 40 by 14 ft unit with a 30-amp RV outlet is $728 a month. A 50 by 17 ft unit with a 30-amp RV outlet is $995 a month."
+    waitlist: null
+    notes: >-
+      Enclosed boat, RV, and contractor units at 23425 W 79th Street. Doors are 12 ft wide and 14 ft tall. Larger units add a 30-amp RV outlet beside a 120-volt outlet. A first-month dollar promotion on the company page is not the unit rate.
+    sources:
+      - url: https://www.megastoragekansascity.com/pages/shawnee
+        title: "MegaStorage Shawnee"
+    last_verified: "2026-12-01"
+
+  - slug: megastorage-meadow-view
+    name: "MegaStorage Shawnee II"
+    street: "7807 Meadow View Drive"
+    city: "Shawnee"
+    state_code: KS
+    postal_code: "66227"
+    lat: null
+    lng: null
+    phone: "(913) 214-2154"
+    website: "https://www.megastoragekansascity.com/pages/shawnee2"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 100
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    access_hours: "24-hour access. Office by appointment."
+    billing_term: month-to-month
+    fees:
+      deposit: "Reservation deposit equals one month of rent and is credited on the first invoice."
+      lock_or_insurance: "Proof of insurance is required."
+    price_notes: "A 40 by 14 ft unit with a 30-amp RV outlet is $728 a month. A 100 by 17 ft pull-through unit is $1,990 a month. A 100 by 28 ft unit is $3,500 a month."
+    waitlist: null
+    notes: >-
+      The Shawnee II page lists enclosed boat, RV, and contractor units, including pull-through buildings with 30-amp RV outlets. The company page prints this lot at 7807 Meadow View Drive. A first-month dollar promotion is not the unit rate.
+    sources:
+      - url: https://www.megastoragekansascity.com/pages/shawnee2
+        title: "MegaStorage Shawnee II"
+    last_verified: "2026-12-01"

@@ -5,7 +5,7 @@ state: Montana
 state_code: MT
 metro: Bozeman
 summary: >-
-  TES RV publishes RV, boat, and truck storage off I-90 in Bozeman. The page does not print a phone number or a rate.
+  TES RV, Best Rate, and Bozeman Self Storage publish RV or boat storage in Bozeman. ACME publishes RV and boat parking in Belgrade. Best Rate's figures are starting prices. The other pages do not print a regular vehicle rate.
 sparefoot_slug: Bozeman-MT
 neighbor_path: montana/bozeman
 sparefoot_note: null
@@ -68,4 +68,92 @@ listings:
     sources:
       - url: https://www.bestratestorage.com/pages/rv-storage-bozeman-mt
         title: "Best Rate Storage RV storage"
+    last_verified: "2026-12-01"
+
+  - slug: bozeman-mandeville
+    name: "Bozeman Self Storage"
+    street: "811 Mandeville Lane"
+    city: "Bozeman"
+    state_code: MT
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: "https://bozemanselfstorage.net/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor parking for a drift boat, RV, car, or work trailer at 811 Mandeville Lane, behind Murdoch's. Units have alarms, and an electronic gate allows access seven days a week. The page prints two phone numbers without assigning either to this lot, and it does not print a rate or a ZIP code.
+    sources:
+      - url: https://bozemanselfstorage.net/
+        title: "Bozeman Self Storage"
+    last_verified: "2026-12-01"
+
+  - slug: bozeman-nelson
+    name: "Bozeman Self Storage"
+    street: "443 Nelson Road"
+    city: "Bozeman"
+    state_code: MT
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The same page offers outdoor parking for a drift boat, RV, car, or work trailer at both Bozeman lots, and names 443 Nelson Road just off Frontage Road. No rate or ZIP code is printed.
+    sources:
+      - url: https://bozemanselfstorage.net/
+        title: "Bozeman Self Storage"
+    last_verified: "2026-12-01"
+
+  - slug: acme-countryside
+    name: "ACME Storage"
+    street: "264 Countryside Ln"
+    city: "Belgrade"
+    state_code: MT
+    postal_code: "59714"
+    lat: null
+    lng: null
+    phone: "(406) 539-1245"
+    website: "https://www.acmestorage406.com/264-countryside-ln-belgrade-mt-59714"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access 6:00 AM-10:00 PM daily. Office Monday-Friday 8:00 AM-6:00 PM, Saturday 10:00 AM-3:00 PM, Sunday 12:00 PM-3:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor and outdoor parking for vehicles, RVs, and boats at 264 Countryside Ln, Belgrade. The lot is fenced and gated, with cameras and power outlets. No rate is printed.
+    sources:
+      - url: https://www.acmestorage406.com/264-countryside-ln-belgrade-mt-59714
+        title: "ACME Storage on Countryside Lane"
     last_verified: "2026-12-01"
