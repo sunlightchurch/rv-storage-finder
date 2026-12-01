@@ -698,3 +698,33 @@ listings:
       - url: https://www.recnationstorage.com/rv-storage/fl/oviedo/
         title: "RecNation Oviedo"
     last_verified: "2026-12-01"
+
+  - slug: christmas-colonial
+    name: "Christmas RV & Boat Storage"
+    street: "25800 E. Colonial Drive"
+    city: "Christmas"
+    state_code: FL
+    postal_code: "32709"
+    lat: null
+    lng: null
+    phone: "(407) 568-1099"
+    website: "https://christmasstorage.net/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    price_notes: "Outdoor storage up to 20 feet is $90 a month. Over 20 up to 25 feet is $110 a month. Over 25 up to 30 feet is $125 a month. Over 30 up to 35 feet is $135 a month. Over 35 feet is $150 a month. Covered space up to 50 feet is $275 a month, or $325 a month with 30-amp power."
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      Outdoor and covered storage for RVs, boats, trailers, and cars at 25800 E. Colonial Drive, Christmas. The page says those prices include tax. Tenants have 24/7 gate access. The lot is double-fenced with two locked gates. The first visit is by appointment. No move-in fee or deposit. This is Christmas, Florida, not Orlando.
+    sources:
+      - url: https://christmasstorage.net/
+        title: "Christmas RV and Boat Storage"
+    last_verified: "2026-12-01"

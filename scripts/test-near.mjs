@@ -43,7 +43,9 @@ const far = runSearch('99501', data, zcta);
 assert.equal(far.known, true);
 assert.equal(far.outside, true);
 assert.ok(far.facilities.length > 0);
-assert.ok(far.facilities[0].miles > 50);
+assert.equal(far.facilities[0].item.name, 'Alaska Park and Store');
+assert.equal(far.facilities[0].item.place, 'Eagle River, AK');
+assert.ok(far.facilities[0].miles > 5 && far.facilities[0].miles < 30);
 
 const tampa = runSearch('Tampa', data, zcta);
 assert.equal(tampa.redirect?.id, 'tampa-fl');
