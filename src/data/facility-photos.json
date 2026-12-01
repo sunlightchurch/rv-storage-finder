@@ -32306,21 +32306,19 @@
       }
     }
   ],
-  "ah-storage-orlando": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/ah-storage-orlando-sat-640.webp",
-        "1024": "facility-photos/ah-storage-orlando-sat-800.webp"
-      }
+  "ah-storage-orlando": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/ah-storage-orlando-sat-640.webp",
+      "1024": "facility-photos/ah-storage-orlando-sat-800.webp"
     }
-  ],
+  },
   "ag-mini-storage-flagstaff": [
     {
       "creator": "Esri",
@@ -33041,6 +33039,19 @@
     }
   ],
   "barkers-belmont": [
+    {
+      "creator": "Barkers Boat & RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.barkerboatandrv.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/barkers-belmont-1-640.webp",
+        "1024": "facility-photos/barkers-belmont-1-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -33932,6 +33943,19 @@
     }
   ],
   "brentwood-rv-trailer": [
+    {
+      "creator": "Brentwood RV and Trailer Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.brentwoodrvandtrailerstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 375,
+      "files": {
+        "640": "facility-photos/brentwood-rv-trailer-1-640.webp",
+        "1024": "facility-photos/brentwood-rv-trailer-1-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -35352,6 +35376,19 @@
   ],
   "cubesmart-boynton-12560-military": [
     {
+      "creator": "CubeSmart Self Storage of Boynton Beach",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.cubesmart.com/florida-self-storage/boynton-beach-self-storage/drive-up/185.html",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 571,
+      "files": {
+        "640": "facility-photos/cubesmart-boynton-12560-military-1-640.webp",
+        "1024": "facility-photos/cubesmart-boynton-12560-military-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -35442,6 +35479,19 @@
   ],
   "cubesmart-naples-blvd": [
     {
+      "creator": "CubeSmart Self Storage of Naples",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.cubesmart.com/florida-self-storage/naples-self-storage/361.html",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 571,
+      "files": {
+        "640": "facility-photos/cubesmart-naples-blvd-1-640.webp",
+        "1024": "facility-photos/cubesmart-naples-blvd-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -35517,6 +35567,19 @@
   ],
   "cubesmart-miami-12701-sw-124th": [
     {
+      "creator": "CubeSmart Self Storage of Miami",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.cubesmart.com/florida-self-storage/miami-self-storage/medium/196.html",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 571,
+      "files": {
+        "640": "facility-photos/cubesmart-miami-12701-sw-124th-1-640.webp",
+        "1024": "facility-photos/cubesmart-miami-12701-sw-124th-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -35531,6 +35594,19 @@
     }
   ],
   "cubesmart-vero-beach-20th": [
+    {
+      "creator": "CubeSmart Self Storage of Vero Beach",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.cubesmart.com/florida-self-storage/vero-beach-self-storage/4762.html",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 571,
+      "files": {
+        "640": "facility-photos/cubesmart-vero-beach-20th-1-640.webp",
+        "1024": "facility-photos/cubesmart-vero-beach-20th-1-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -35620,19 +35696,34 @@
       }
     }
   ],
-  "cubesmart-winter-haven-cypress-gardens": {
-    "creator": "Esri",
-    "captured_at": "2026-12-01",
-    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-    "source_kind": "satellite",
-    "license": "Esri, Maxar, Earthstar Geographics",
-    "width": 800,
-    "height": 500,
-    "files": {
-      "640": "facility-photos/cubesmart-winter-haven-cypress-gardens-sat-640.webp",
-      "1024": "facility-photos/cubesmart-winter-haven-cypress-gardens-sat-800.webp"
+  "cubesmart-winter-haven-cypress-gardens": [
+    {
+      "creator": "CubeSmart Self Storage of Winter Haven",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.cubesmart.com/florida-self-storage/winter-haven-self-storage/4925.html",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 571,
+      "files": {
+        "640": "facility-photos/cubesmart-winter-haven-cypress-gardens-1-640.webp",
+        "1024": "facility-photos/cubesmart-winter-haven-cypress-gardens-1-800.webp"
+      }
+    },
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/cubesmart-winter-haven-cypress-gardens-sat-640.webp",
+        "1024": "facility-photos/cubesmart-winter-haven-cypress-gardens-sat-800.webp"
+      }
     }
-  },
+  ],
   "depot-storage-boat-rv": [
     {
       "creator": "Esri",
@@ -35963,6 +36054,32 @@
     }
   ],
   "drive-in-storage-waycross": [
+    {
+      "creator": "Drive In Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.ezdriveinstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 618,
+      "height": 340,
+      "files": {
+        "640": "facility-photos/drive-in-storage-waycross-1-640.webp",
+        "1024": "facility-photos/drive-in-storage-waycross-1-800.webp"
+      }
+    },
+    {
+      "creator": "Drive In Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.ezdriveinstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 618,
+      "height": 340,
+      "files": {
+        "640": "facility-photos/drive-in-storage-waycross-2-640.webp",
+        "1024": "facility-photos/drive-in-storage-waycross-2-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -38411,19 +38528,86 @@
       }
     }
   ],
-  "joliet-storage-washington": {
-    "creator": "Esri",
-    "captured_at": "2026-12-01",
-    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-    "source_kind": "satellite",
-    "license": "Esri, Maxar, Earthstar Geographics",
-    "width": 800,
-    "height": 500,
-    "files": {
-      "640": "facility-photos/joliet-storage-washington-sat-640.webp",
-      "1024": "facility-photos/joliet-storage-washington-sat-800.webp"
+  "joliet-storage-washington": [
+    {
+      "creator": "Joliet Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.joliet-storage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 364,
+      "files": {
+        "640": "facility-photos/joliet-storage-washington-1-640.webp",
+        "1024": "facility-photos/joliet-storage-washington-1-800.webp"
+      }
+    },
+    {
+      "creator": "Joliet Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.joliet-storage.com/912-e-washington-street-joliet-il-60433",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/joliet-storage-washington-2-640.webp",
+        "1024": "facility-photos/joliet-storage-washington-2-800.webp"
+      }
+    },
+    {
+      "creator": "Joliet Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.joliet-storage.com/912-e-washington-street-joliet-il-60433",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 592,
+      "files": {
+        "640": "facility-photos/joliet-storage-washington-3-640.webp",
+        "1024": "facility-photos/joliet-storage-washington-3-800.webp"
+      }
+    },
+    {
+      "creator": "Joliet Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.joliet-storage.com/912-e-washington-street-joliet-il-60433",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/joliet-storage-washington-4-640.webp",
+        "1024": "facility-photos/joliet-storage-washington-4-800.webp"
+      }
+    },
+    {
+      "creator": "Joliet Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.joliet-storage.com/912-e-washington-street-joliet-il-60433",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 389,
+      "files": {
+        "640": "facility-photos/joliet-storage-washington-5-640.webp",
+        "1024": "facility-photos/joliet-storage-washington-5-800.webp"
+      }
+    },
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/joliet-storage-washington-sat-640.webp",
+        "1024": "facility-photos/joliet-storage-washington-sat-800.webp"
+      }
     }
-  },
+  ],
   "instore-rv-storage-birmingham": [
     {
       "creator": "Instore RV Storage",
@@ -38920,6 +39104,19 @@
     }
   ],
   "leelanau-storage-traverse": [
+    {
+      "creator": "Leelanau Storage Space",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.leelanaustoragespace.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 338,
+      "files": {
+        "640": "facility-photos/leelanau-storage-traverse-1-640.webp",
+        "1024": "facility-photos/leelanau-storage-traverse-1-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -40073,21 +40270,19 @@
       }
     }
   ],
-  "mr-marine-boatworks-vero": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/mr-marine-boatworks-vero-sat-640.webp",
-        "1024": "facility-photos/mr-marine-boatworks-vero-sat-800.webp"
-      }
+  "mr-marine-boatworks-vero": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/mr-marine-boatworks-vero-sat-640.webp",
+      "1024": "facility-photos/mr-marine-boatworks-vero-sat-800.webp"
     }
-  ],
+  },
   "next-level-boat-and-rv-storage": [
     {
       "creator": "Esri",
@@ -40828,6 +41023,19 @@
     }
   ],
   "panhandle-security-storage": [
+    {
+      "creator": "Panhandle Security Storage - Amarillo",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.panhandlesecuritystorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 1067,
+      "files": {
+        "640": "facility-photos/panhandle-security-storage-1-640.webp",
+        "1024": "facility-photos/panhandle-security-storage-1-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -42000,6 +42208,19 @@
   ],
   "premier-storage-group-grovetown": [
     {
+      "creator": "Premier Storage Group",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.premierstoragegroup.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/premier-storage-group-grovetown-1-640.webp",
+        "1024": "facility-photos/premier-storage-group-grovetown-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -42549,21 +42770,19 @@
       }
     }
   ],
-  "ranch-rv-equipment-storage-el-cajon": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/ranch-rv-equipment-storage-el-cajon-sat-640.webp",
-        "1024": "facility-photos/ranch-rv-equipment-storage-el-cajon-sat-800.webp"
-      }
+  "ranch-rv-equipment-storage-el-cajon": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/ranch-rv-equipment-storage-el-cajon-sat-640.webp",
+      "1024": "facility-photos/ranch-rv-equipment-storage-el-cajon-sat-800.webp"
     }
-  ],
+  },
   "recnation-darby-loop": [
     {
       "creator": "Esri",
@@ -43267,6 +43486,71 @@
   ],
   "rem-mansfield-fm157": [
     {
+      "creator": "Mansfield Boat & RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.remstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/rem-mansfield-fm157-1-640.webp",
+        "1024": "facility-photos/rem-mansfield-fm157-1-800.webp"
+      }
+    },
+    {
+      "creator": "Mansfield Boat & RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.remstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/rem-mansfield-fm157-2-640.webp",
+        "1024": "facility-photos/rem-mansfield-fm157-2-800.webp"
+      }
+    },
+    {
+      "creator": "Mansfield Boat & RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.remstorage.com/305-smith-st-mansfield-tx-76063",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/rem-mansfield-fm157-3-640.webp",
+        "1024": "facility-photos/rem-mansfield-fm157-3-800.webp"
+      }
+    },
+    {
+      "creator": "Mansfield Boat & RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.remstorage.com/305-smith-st-mansfield-tx-76063",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/rem-mansfield-fm157-4-640.webp",
+        "1024": "facility-photos/rem-mansfield-fm157-4-800.webp"
+      }
+    },
+    {
+      "creator": "Mansfield Boat & RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.remstorage.com/305-smith-st-mansfield-tx-76063",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/rem-mansfield-fm157-5-640.webp",
+        "1024": "facility-photos/rem-mansfield-fm157-5-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -43296,6 +43580,58 @@
     }
   ],
   "reveille-rv-storage": [
+    {
+      "creator": "Reveille RV & Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://reveillervandstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/reveille-rv-storage-2-640.webp",
+        "1024": "facility-photos/reveille-rv-storage-2-800.webp"
+      }
+    },
+    {
+      "creator": "Reveille RV & Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://reveillervandstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/reveille-rv-storage-3-640.webp",
+        "1024": "facility-photos/reveille-rv-storage-3-800.webp"
+      }
+    },
+    {
+      "creator": "Reveille RV & Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://reveillervandstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/reveille-rv-storage-4-640.webp",
+        "1024": "facility-photos/reveille-rv-storage-4-800.webp"
+      }
+    },
+    {
+      "creator": "Reveille RV & Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://reveillervandstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/reveille-rv-storage-5-640.webp",
+        "1024": "facility-photos/reveille-rv-storage-5-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -44461,6 +44797,45 @@
     }
   ],
   "sentry-storage-chula-vista": [
+    {
+      "creator": "Sentry Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://sentrystorage.net/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 714,
+      "files": {
+        "640": "facility-photos/sentry-storage-chula-vista-1-640.webp",
+        "1024": "facility-photos/sentry-storage-chula-vista-1-800.webp"
+      }
+    },
+    {
+      "creator": "Sentry Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://sentrystorage.net/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 714,
+      "files": {
+        "640": "facility-photos/sentry-storage-chula-vista-3-640.webp",
+        "1024": "facility-photos/sentry-storage-chula-vista-3-800.webp"
+      }
+    },
+    {
+      "creator": "Sentry Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://sentrystorage.net/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 714,
+      "files": {
+        "640": "facility-photos/sentry-storage-chula-vista-5-640.webp",
+        "1024": "facility-photos/sentry-storage-chula-vista-5-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -45999,21 +46374,19 @@
       }
     }
   ],
-  "storexpress-warren": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/storexpress-warren-sat-640.webp",
-        "1024": "facility-photos/storexpress-warren-sat-800.webp"
-      }
+  "storexpress-warren": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/storexpress-warren-sat-640.webp",
+      "1024": "facility-photos/storexpress-warren-sat-800.webp"
     }
-  ],
+  },
   "sugar-storage-salt-lake": [
     {
       "creator": "Esri",
@@ -46278,6 +46651,58 @@
     }
   ],
   "suntree-viera-business-storage": [
+    {
+      "creator": "Suntree Viera Business & Storage Center",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.suntreevierastorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 391,
+      "files": {
+        "640": "facility-photos/suntree-viera-business-storage-1-640.webp",
+        "1024": "facility-photos/suntree-viera-business-storage-1-800.webp"
+      }
+    },
+    {
+      "creator": "Suntree Viera Business & Storage Center",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.suntreevierastorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 475,
+      "files": {
+        "640": "facility-photos/suntree-viera-business-storage-2-640.webp",
+        "1024": "facility-photos/suntree-viera-business-storage-2-800.webp"
+      }
+    },
+    {
+      "creator": "Suntree Viera Business & Storage Center",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.suntreevierastorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 720,
+      "height": 960,
+      "files": {
+        "640": "facility-photos/suntree-viera-business-storage-3-640.webp",
+        "1024": "facility-photos/suntree-viera-business-storage-3-800.webp"
+      }
+    },
+    {
+      "creator": "Suntree Viera Business & Storage Center",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.suntreevierastorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 720,
+      "height": 960,
+      "files": {
+        "640": "facility-photos/suntree-viera-business-storage-5-640.webp",
+        "1024": "facility-photos/suntree-viera-business-storage-5-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -48012,6 +48437,19 @@
   ],
   "uhaul-1016005": [
     {
+      "creator": "Siloam Mini Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.uhaul.com/Storage/Self-Storage-Unit-Size-Guide/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 613,
+      "height": 350,
+      "files": {
+        "640": "facility-photos/uhaul-1016005-1-640.webp",
+        "1024": "facility-photos/uhaul-1016005-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -48443,21 +48881,19 @@
       }
     }
   ],
-  "uhaul-1030245": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/uhaul-1030245-sat-640.webp",
-        "1024": "facility-photos/uhaul-1030245-sat-800.webp"
-      }
+  "uhaul-1030245": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/uhaul-1030245-sat-640.webp",
+      "1024": "facility-photos/uhaul-1030245-sat-800.webp"
     }
-  ],
+  },
   "uhaul-1029753": [
     {
       "creator": "Esri",
@@ -53300,6 +53736,19 @@
   ],
   "spicewood-boat-rv": [
     {
+      "creator": "Spicewood Boat & RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.spicewoodstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 511,
+      "files": {
+        "640": "facility-photos/spicewood-boat-rv-1-640.webp",
+        "1024": "facility-photos/spicewood-boat-rv-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -53524,6 +53973,19 @@
   ],
   "lake-travis-rv-checotah": [
     {
+      "creator": "Lake Travis RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.laketravisrvandboatstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 486,
+      "files": {
+        "640": "facility-photos/lake-travis-rv-checotah-1-640.webp",
+        "1024": "facility-photos/lake-travis-rv-checotah-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -53538,6 +54000,19 @@
     }
   ],
   "lake-travis-boat-spicewood": [
+    {
+      "creator": "Lake Travis Boat and RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.laketravisboatandrvstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 431,
+      "files": {
+        "640": "facility-photos/lake-travis-boat-spicewood-1-640.webp",
+        "1024": "facility-photos/lake-travis-boat-spicewood-1-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -53713,21 +54188,19 @@
       }
     }
   ],
-  "shasta-lake-rv-boat-redding": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/shasta-lake-rv-boat-redding-sat-640.webp",
-        "1024": "facility-photos/shasta-lake-rv-boat-redding-sat-800.webp"
-      }
+  "shasta-lake-rv-boat-redding": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/shasta-lake-rv-boat-redding-sat-640.webp",
+      "1024": "facility-photos/shasta-lake-rv-boat-redding-sat-800.webp"
     }
-  ],
+  },
   "circle-h-rv-park-yakima": [
     {
       "creator": "Esri",
@@ -53745,6 +54218,45 @@
   ],
   "mills-river-self-storage": [
     {
+      "creator": "Mills River Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.millsriverselfstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/mills-river-self-storage-1-640.webp",
+        "1024": "facility-photos/mills-river-self-storage-1-800.webp"
+      }
+    },
+    {
+      "creator": "Mills River Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.millsriverselfstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/mills-river-self-storage-3-640.webp",
+        "1024": "facility-photos/mills-river-self-storage-3-800.webp"
+      }
+    },
+    {
+      "creator": "Mills River Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.millsriverselfstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/mills-river-self-storage-4-640.webp",
+        "1024": "facility-photos/mills-river-self-storage-4-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -53758,21 +54270,19 @@
       }
     }
   ],
-  "tuck-rv-boat-bryson-city": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/tuck-rv-boat-bryson-city-sat-640.webp",
-        "1024": "facility-photos/tuck-rv-boat-bryson-city-sat-800.webp"
-      }
+  "tuck-rv-boat-bryson-city": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/tuck-rv-boat-bryson-city-sat-640.webp",
+      "1024": "facility-photos/tuck-rv-boat-bryson-city-sat-800.webp"
     }
-  ],
+  },
   "bc-storage-radisson": [
     {
       "creator": "B&C Storage - Radisson",
@@ -54065,6 +54575,32 @@
   ],
   "canyon-lake-north-storage": [
     {
+      "creator": "Canyon Lake North Boat & RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.canyonlakenorthstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 391,
+      "files": {
+        "640": "facility-photos/canyon-lake-north-storage-1-640.webp",
+        "1024": "facility-photos/canyon-lake-north-storage-1-800.webp"
+      }
+    },
+    {
+      "creator": "Canyon Lake North Boat & RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.canyonlakenorthstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 341,
+      "files": {
+        "640": "facility-photos/canyon-lake-north-storage-2-640.webp",
+        "1024": "facility-photos/canyon-lake-north-storage-2-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -54343,6 +54879,32 @@
   ],
   "cc-storage-chico": [
     {
+      "creator": "C&C Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://ccstorage.net/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 800,
+      "files": {
+        "640": "facility-photos/cc-storage-chico-2-640.webp",
+        "1024": "facility-photos/cc-storage-chico-2-800.webp"
+      }
+    },
+    {
+      "creator": "C&C Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://ccstorage.net/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 584,
+      "files": {
+        "640": "facility-photos/cc-storage-chico-5-640.webp",
+        "1024": "facility-photos/cc-storage-chico-5-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -54427,21 +54989,19 @@
       }
     }
   ],
-  "elite-rv-storage-landisville": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/elite-rv-storage-landisville-sat-640.webp",
-        "1024": "facility-photos/elite-rv-storage-landisville-sat-800.webp"
-      }
+  "elite-rv-storage-landisville": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/elite-rv-storage-landisville-sat-640.webp",
+      "1024": "facility-photos/elite-rv-storage-landisville-sat-800.webp"
     }
-  ],
+  },
   "green-turtle-dry-stack": [
     {
       "creator": "Esri",
@@ -55170,6 +55730,19 @@
   ],
   "guardian-burnet": [
     {
+      "creator": "Guardian RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.iluvtexas.net/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/guardian-burnet-2-640.webp",
+        "1024": "facility-photos/guardian-burnet-2-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -55462,19 +56035,47 @@
       }
     }
   ],
-  "lock-it-up-fremont": {
-    "creator": "Esri",
-    "captured_at": "2026-12-01",
-    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-    "source_kind": "satellite",
-    "license": "Esri, Maxar, Earthstar Geographics",
-    "width": 800,
-    "height": 500,
-    "files": {
-      "640": "facility-photos/lock-it-up-fremont-sat-640.webp",
-      "1024": "facility-photos/lock-it-up-fremont-sat-800.webp"
+  "lock-it-up-fremont": [
+    {
+      "creator": "Lock It Up - Fremont",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.lock-it-up.com/2780-hayes-ave-fremont-oh-43420",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/lock-it-up-fremont-1-640.webp",
+        "1024": "facility-photos/lock-it-up-fremont-1-800.webp"
+      }
+    },
+    {
+      "creator": "Lock It Up - Fremont",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.lock-it-up.com/2780-hayes-ave-fremont-oh-43420",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 400,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/lock-it-up-fremont-5-640.webp",
+        "1024": "facility-photos/lock-it-up-fremont-5-800.webp"
+      }
+    },
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/lock-it-up-fremont-sat-640.webp",
+        "1024": "facility-photos/lock-it-up-fremont-sat-800.webp"
+      }
     }
-  },
+  ],
   "lock-it-up-oregon": [
     {
       "creator": "Esri",
@@ -56189,6 +56790,71 @@
   ],
   "sense-bremen": [
     {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/GA/Bremen/sense-bremen/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 591,
+      "height": 444,
+      "files": {
+        "640": "facility-photos/sense-bremen-1-640.webp",
+        "1024": "facility-photos/sense-bremen-1-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/GA/Bremen/sense-bremen/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 579,
+      "height": 434,
+      "files": {
+        "640": "facility-photos/sense-bremen-2-640.webp",
+        "1024": "facility-photos/sense-bremen-2-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/GA/Bremen/sense-bremen/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/sense-bremen-3-640.webp",
+        "1024": "facility-photos/sense-bremen-3-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/GA/Bremen/sense-bremen/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 605,
+      "height": 454,
+      "files": {
+        "640": "facility-photos/sense-bremen-4-640.webp",
+        "1024": "facility-photos/sense-bremen-4-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/GA/Bremen/sense-bremen/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/sense-bremen-5-640.webp",
+        "1024": "facility-photos/sense-bremen-5-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -56845,6 +57511,71 @@
     }
   ],
   "sense-clarkesville": [
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/GA/Clarkesville/sense-clarkesville-hwy17/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/sense-clarkesville-1-640.webp",
+        "1024": "facility-photos/sense-clarkesville-1-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/GA/Clarkesville/sense-clarkesville-hwy17/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/sense-clarkesville-2-640.webp",
+        "1024": "facility-photos/sense-clarkesville-2-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/GA/Clarkesville/sense-clarkesville-hwy17/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/sense-clarkesville-3-640.webp",
+        "1024": "facility-photos/sense-clarkesville-3-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/GA/Clarkesville/sense-clarkesville-hwy17/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/sense-clarkesville-4-640.webp",
+        "1024": "facility-photos/sense-clarkesville-4-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/GA/Clarkesville/sense-clarkesville-hwy17/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/sense-clarkesville-5-640.webp",
+        "1024": "facility-photos/sense-clarkesville-5-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -59113,6 +59844,129 @@
       "files": {
         "640": "facility-photos/sense-claremont-5-640.webp",
         "1024": "facility-photos/sense-claremont-5-800.webp"
+      }
+    }
+  ],
+  "elite-rv-bakersfield": [
+    {
+      "creator": "Elite RV & Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storeitatelite.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/elite-rv-bakersfield-1-640.webp",
+        "1024": "facility-photos/elite-rv-bakersfield-1-800.webp"
+      }
+    },
+    {
+      "creator": "Elite RV & Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storeitatelite.com/pages/warehouse-storage-bakersfield",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 1067,
+      "files": {
+        "640": "facility-photos/elite-rv-bakersfield-3-640.webp",
+        "1024": "facility-photos/elite-rv-bakersfield-3-800.webp"
+      }
+    }
+  ],
+  "knightrider-truck-parking-mcallen": [
+    {
+      "creator": "KnightRider Truck Parking McAllen, TX",
+      "captured_at": "2026-12-01",
+      "source_url": "https://knightridertruckparkingmcallen.storageunitsoftware.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/knightrider-truck-parking-mcallen-1-640.webp",
+        "1024": "facility-photos/knightrider-truck-parking-mcallen-1-800.webp"
+      }
+    },
+    {
+      "creator": "KnightRider Truck Parking McAllen, TX",
+      "captured_at": "2026-12-01",
+      "source_url": "https://knightridertruckparkingmcallen.storageunitsoftware.com/pages/map",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/knightrider-truck-parking-mcallen-2-640.webp",
+        "1024": "facility-photos/knightrider-truck-parking-mcallen-2-800.webp"
+      }
+    }
+  ],
+  "hide-and-seek-storage-edinburg": [
+    {
+      "creator": "Hide & Seek Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.hideandseekstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/hide-and-seek-storage-edinburg-1-640.webp",
+        "1024": "facility-photos/hide-and-seek-storage-edinburg-1-800.webp"
+      }
+    },
+    {
+      "creator": "Hide & Seek Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.hideandseekstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/hide-and-seek-storage-edinburg-2-640.webp",
+        "1024": "facility-photos/hide-and-seek-storage-edinburg-2-800.webp"
+      }
+    },
+    {
+      "creator": "Hide & Seek Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.hideandseekstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/hide-and-seek-storage-edinburg-3-640.webp",
+        "1024": "facility-photos/hide-and-seek-storage-edinburg-3-800.webp"
+      }
+    },
+    {
+      "creator": "Hide & Seek Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.hideandseekstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/hide-and-seek-storage-edinburg-4-640.webp",
+        "1024": "facility-photos/hide-and-seek-storage-edinburg-4-800.webp"
+      }
+    },
+    {
+      "creator": "Hide & Seek Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.hideandseekstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/hide-and-seek-storage-edinburg-5-640.webp",
+        "1024": "facility-photos/hide-and-seek-storage-edinburg-5-800.webp"
       }
     }
   ]
