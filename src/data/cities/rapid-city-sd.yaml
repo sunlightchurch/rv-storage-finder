@@ -5,7 +5,7 @@ state: South Dakota
 state_code: SD
 metro: Rapid City
 summary: >-
-  Everything Outdoor Storage and Black Hills Outdoor publish boat or RV storage in Rapid City. Black Hills prints seasonal and yearly figures, not a monthly rate.
+  These facilities publish boat or RV storage in Rapid City or Spearfish. Each card uses only what that page states.
 sparefoot_slug: Rapid-City-SD
 neighbor_path: south-dakota/rapid-city
 sparefoot_note: null
@@ -68,4 +68,34 @@ listings:
     sources:
       - url: https://www.blackhillsoutdoor.com/--boats-and-rv-storage
         title: "Boats and RV storage"
+    last_verified: "2026-12-01"
+
+  - slug: red-hill-spearfish
+    name: Red Hill RV Storage
+    street: 19740 Red Hill Road
+    city: Spearfish
+    state_code: SD
+    postal_code: "57783"
+    lat: null
+    lng: null
+    phone: "(605) 580-7819"
+    website: https://www.redhillrvstorage.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: 50
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Uncovered parking is $55.00 per month for an RV 40 feet or smaller and $60.00 per month for an RV longer than 40 feet. Covered storage is $165 per month for 30 feet and $175 per month for 50 feet."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page lists uncovered and covered RV and boat storage at 19740 Red Hill Road. Covered spaces have a roof, three walls, and power for trickle charging. The page says stored RVs have to be 2010 or newer. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.redhillrvstorage.com/pages/rent
+        title: Red Hill RV Storage rent page
     last_verified: "2026-12-01"

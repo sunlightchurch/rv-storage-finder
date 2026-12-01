@@ -5,7 +5,7 @@ state: California
 state_code: CA
 metro: Riverside
 summary: >-
-  Attic Self Storage publishes RV, boat, and vehicle storage on Arlington Avenue in Riverside. The page does not print a vehicle rate.
+  These facilities publish RV or boat storage in Riverside or Perris. Each card uses only what that page states.
 sparefoot_slug: Riverside-CA
 neighbor_path: california/riverside
 sparefoot_note: null
@@ -39,4 +39,34 @@ listings:
     sources:
       - url: https://www.atticselfstorage.net/
         title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: central-rv-perris
+    name: Central RV & Boat Storage
+    street: 24991-CA 74
+    city: Perris
+    state_code: CA
+    postal_code: "92570"
+    lat: null
+    lng: null
+    phone: "(951) 613-0195"
+    website: https://www.centralrvboatstorage.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Back-in spaces are $100 per month for 20 by 13 and 20 by 12, $135 per month for 35 by 12, $125 per month for 35 by 13, and $165 per month for 40 by 13. Pull-through spaces are $150 per month for 30 by 12, $165 per month for 35 by 13, and $185 per month for 40 by 12."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page lists boat and RV parking at 24991-CA 74. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.centralrvboatstorage.com/pages/rent
+        title: Central RV and Boat Storage rent page
     last_verified: "2026-12-01"

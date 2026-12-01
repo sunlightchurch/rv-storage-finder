@@ -5,7 +5,7 @@ state: California
 state_code: CA
 metro: Los Angeles
 summary: >-
-  These lots publish RV or boat storage in the Los Angeles area, in Marina del Rey, Torrance, and Van Nuys. Spencer Street prints space prices without a billing period.
+  These lots publish RV or boat storage in the Los Angeles area and Bakersfield. Each card uses only what that page states.
 sparefoot_slug: Los-Angeles-CA
 neighbor_path: california/los-angeles
 sparefoot_note: null
@@ -98,4 +98,34 @@ listings:
     sources:
       - url: https://hollywoodrvpark.com/accommodation/storage/
         title: "Storage"
+    last_verified: "2026-12-01"
+
+  - slug: elite-rv-bakersfield
+    name: Elite RV & Storage
+    street: 8700 Scobee Street
+    city: Bakersfield
+    state_code: CA
+    postal_code: "93311"
+    lat: null
+    lng: null
+    phone: "(661) 750-7750"
+    website: https://www.storeitatelite.com/pages/rent
+    vehicles: [rv]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: 16
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: "Enclosed units are $1,014 per month for 65 by 20, $1,170 per month for 75 by 20, $1,092 per month for 70 by 20, and $1,490 per month for 98 by 20."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page lists enclosed RV storage at 8700 Scobee Street, behind a controlled gate with 24-hour video surveillance. The same sizes also show half off through December 31, 2026. That discount is not the regular rate. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.storeitatelite.com/pages/rent
+        title: Elite RV and Storage rent page
     last_verified: "2026-12-01"

@@ -5,7 +5,7 @@ state: South Dakota
 state_code: SD
 metro: Sioux Falls
 summary: >-
-  These facilities publish RV or boat storage around Sioux Falls, in Harrisburg, Worthing, and Hartford. I-29 Storage prints unit prices without a billing period.
+  These facilities publish RV or boat storage around Sioux Falls, including Harrisburg, Worthing, Hartford, and Lennox. Each card uses only what that page states.
 sparefoot_slug: Sioux-Falls-SD
 neighbor_path: south-dakota/sioux-falls
 sparefoot_note: null
@@ -97,4 +97,64 @@ listings:
     sources:
       - url: https://www.hartfordrvstorage.com/
         title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: lennox-rv-boat
+    name: Lennox RV Boat Storage
+    street: 1300 S. Main St.
+    city: Lennox
+    state_code: SD
+    postal_code: "57039"
+    lat: null
+    lng: null
+    phone: "(605) 525-3555"
+    website: https://www.lennoxrvboatstorage.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 45
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "An unheated 13 by 35 unit is $185.00 per month. A 14 by 45 unit is $240 per month. A 20 by 45 unit is $320 per month."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page lists enclosed RV and boat units at 1300 S. Main St. Each unit has an outlet and a light on a timer, and the page says the units are not heated. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.lennoxrvboatstorage.com/pages/rent
+        title: Lennox RV Boat Storage rent page
+    last_verified: "2026-12-01"
+
+  - slug: larrys-i29-sioux-falls
+    name: "Larry's I-29 Storage"
+    street: 25809 Cottonwood Ave
+    city: Sioux Falls
+    state_code: SD
+    postal_code: "57107"
+    lat: null
+    lng: null
+    phone: "(605) 359-1691"
+    website: https://www.larrysi29storage.com/pages/rent
+    vehicles: [rv]
+    storage_types: [enclosed]
+    max_length_ft: 46
+    clearance_ft: 16
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "A 15 by 46 unit described as great for RVs is $240 per month."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page lists that unit at 25809 Cottonwood Ave, with a 12-foot-wide by 14-foot-high door and an electric outlet. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.larrysi29storage.com/pages/rent
+        title: Larry's I-29 Storage rent page
     last_verified: "2026-12-01"

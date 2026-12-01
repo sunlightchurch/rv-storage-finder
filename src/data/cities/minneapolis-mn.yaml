@@ -5,7 +5,7 @@ state: Minnesota
 state_code: MN
 metro: Minneapolis-St. Paul
 summary: >-
-  These facilities publish RV or boat storage in Minneapolis, St. Paul, nearby suburbs, Spring Park, and Rochester. Each card uses only what that page states.
+  These facilities publish RV or boat storage in Minneapolis, St. Paul, nearby suburbs, Spring Park, Rochester, Laporte, and Bemidji. Each card uses only what that page states.
 sparefoot_slug: Minneapolis-MN
 neighbor_path: minnesota/minneapolis
 sparefoot_note: null
@@ -397,4 +397,64 @@ listings:
     sources:
       - url: https://www.uhaul.com/Locations/Self-Storage-near-Rochester-MN-55906/726028/
         title: U-Haul Storage of Rochester North
+    last_verified: "2026-12-01"
+
+  - slug: xspace-laporte
+    name: XSpace4U Storage
+    street: 28597 County Rd 93
+    city: Laporte
+    state_code: MN
+    postal_code: "56461"
+    lat: null
+    lng: null
+    phone: "(612) 859-9388"
+    website: https://www.xspace4u.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: 14
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "A west-side space of 36 by 20 is $190 per month. An east-side space of 36 by 20 is $200 per month."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page lists boat and RV storage at 28597 County Rd 93. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.xspace4u.com/pages/rent
+        title: XSpace4U Storage rent page
+    last_verified: "2026-12-01"
+
+  - slug: hide-n-seek-bemidji
+    name: Hide-N-Seek Mega Storage
+    street: 4664 Stacy Ann Dr NW
+    city: Bemidji
+    state_code: MN
+    postal_code: "56601"
+    lat: null
+    lng: null
+    phone: "(218) 760-9758"
+    website: https://www.hidenseekmegastorage.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 50
+    clearance_ft: 14
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: "An oversized RV unit of 14 by 50 is $375 per month."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page says the storage units are at 4664 Stacy Ann Dr NW and the office is at 1499 Anne St NW. It offers 24/7 access for RV, boat, and vehicle storage. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.hidenseekmegastorage.com/pages/rent
+        title: Hide-N-Seek Mega Storage rent page
     last_verified: "2026-12-01"

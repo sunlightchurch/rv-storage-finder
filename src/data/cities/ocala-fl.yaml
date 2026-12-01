@@ -477,3 +477,33 @@ listings:
       - url: "https://www.uhaul.com/Locations/Self-Storage-near-Salt-Springs-FL-32134/1037195"
         title: Affordable Storage Guys Salt Springs location page
     last_verified: "2026-11-20"
+
+  - slug: marion-county-rv-boat
+    name: RV & Boat Storage of Marion County
+    street: 7299 SE Maricamp Road
+    city: Ocala
+    state_code: FL
+    postal_code: "34472"
+    lat: null
+    lng: null
+    phone: "(352) 687-9900"
+    website: https://rvandboatmarioncounty.storageunitsoftware.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 45
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: "An outdoor space up to 30 feet is $65.00 per month. An outdoor space up to 45 feet is $75.00 per month."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page lists fenced, gated outdoor parking on sand and grass at 7299 SE Maricamp Road. The 30-foot space is described for cars, trucks, trailers, and boats. The 45-foot space is described for an RV, camper, or boat. No reusable photo of this lot was found.
+    sources:
+      - url: https://rvandboatmarioncounty.storageunitsoftware.com/pages/rent
+        title: RV and Boat Storage of Marion County rent page
+    last_verified: "2026-12-01"

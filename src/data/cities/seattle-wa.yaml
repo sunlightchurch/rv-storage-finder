@@ -7,7 +7,7 @@ state_code: WA
 metro: Seattle
 summary: >-
   These facilities publish RV or boat storage in the Seattle area, including
-  Bellingham and Lake Stevens. Each card uses only what that page states.
+  Bellingham, Lake Stevens, and Ellensburg. Each card uses only what that page states.
 sparefoot_slug: Seattle-WA
 neighbor_path: washington/seattle
 sparefoot_note: null
@@ -322,4 +322,34 @@ listings:
     sources:
       - url: https://www.everythingrvstorage.com/pages/rent
         title: Everything RV Storage rent page
+    last_verified: "2026-12-01"
+
+  - slug: reecer-creek-ellensburg
+    name: Reecer Creek Storage and RV
+    street: 1341 Reecer Creek Road
+    city: Ellensburg
+    state_code: WA
+    postal_code: "98926"
+    lat: null
+    lng: null
+    phone: "(509) 899-0115"
+    website: https://www.reecercreekstorage.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "RV, trailer, and boat parking up to 30 feet is $80 per month. Over 30 feet and under 35 feet is $90 per month. Over 35 feet is $100 per month."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page lists those RV, boat, and trailer prices effective August 1, 2025, at 1341 Reecer Creek Road. The same price list shows locker and car rates that are labeled per month on the unit cards. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.reecercreekstorage.com/pages/rent
+        title: Reecer Creek Storage and RV rent page
     last_verified: "2026-12-01"
