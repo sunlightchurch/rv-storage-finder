@@ -5,8 +5,8 @@ state: North Carolina
 state_code: NC
 metro: Fayetteville
 summary: >-
-  These facilities publish an RV or boat storage page in Fayetteville. Each card uses only
-  what that page states.
+  These facilities publish an RV or boat storage page in Fayetteville or Parkton.
+  Each card uses only what that page states.
 sparefoot_slug: Fayetteville-NC
 neighbor_path: north-carolina/fayetteville
 sparefoot_note: null
@@ -192,3 +192,33 @@ listings:
       https://www.uhaul.com/Locations/Self-Storage-near-Fayetteville-NC-28306/878029/
     title: U-Haul Fayetteville at Coliseum location page
   last_verified: '2026-11-18'
+
+- slug: usa-parkton
+  name: "USA Storage Solutions"
+  street: "2533 Carolina Church Rd"
+  city: "Parkton"
+  state_code: NC
+  postal_code: "28371"
+  lat: null
+  lng: null
+  phone: "(919) 756-6225"
+  website: "https://www.usastoragesolutions.com/pages/camper-and-boat-storage-parkton-nc"
+  vehicles: [rv, boat]
+  storage_types: [open]
+  max_length_ft: 45
+  clearance_ft: null
+  power_hookups: null
+  dump_station: null
+  wash_station: null
+  gated: true
+  cameras: true
+  access_24h: false
+  access_hours: "Gate access 6:00 AM-9:00 PM daily."
+  price_notes: "A 12 by 25 foot RV space is $34 a month. A 12 by 35 foot RV space is $39 a month."
+  waitlist: "The 12 by 25 foot RV space is marked Waiting List."
+  notes: >-
+    Outdoor uncovered parking for campers, boats, RVs, and trailers at 2533 Carolina Church Rd, Parkton. The page title says 99 percent off the first two months. The RV lines print one month price and do not show a second amount. A footer label says Beulaville; the street on this page is in Parkton, North Carolina.
+  sources:
+    - url: https://www.usastoragesolutions.com/pages/camper-and-boat-storage-parkton-nc
+      title: "Camper and boat storage in Parkton"
+  last_verified: "2026-12-01"

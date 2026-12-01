@@ -54336,5 +54336,305 @@
         "1024": "facility-photos/usa-beulaville-sat-800.webp"
       }
     }
+  ],
+  "usa-newport-tn": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/usa-newport-tn-sat-640.webp",
+        "1024": "facility-photos/usa-newport-tn-sat-800.webp"
+      }
+    }
+  ],
+  "usa-parkton": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/usa-parkton-sat-640.webp",
+        "1024": "facility-photos/usa-parkton-sat-800.webp"
+      }
+    }
+  ],
+  "usa-signal-mountain": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/usa-signal-mountain-sat-640.webp",
+        "1024": "facility-photos/usa-signal-mountain-sat-800.webp"
+      }
+    }
+  ],
+  "catamount-hartford": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/catamount-hartford-sat-640.webp",
+        "1024": "facility-photos/catamount-hartford-sat-800.webp"
+      }
+    }
+  ],
+  "jonny-roger-milton": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/jonny-roger-milton-sat-640.webp",
+        "1024": "facility-photos/jonny-roger-milton-sat-800.webp"
+      }
+    }
+  ],
+  "bennington-self-storage": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/bennington-self-storage-sat-640.webp",
+        "1024": "facility-photos/bennington-self-storage-sat-800.webp"
+      }
+    }
+  ],
+  "sense-bremen": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/sense-bremen-sat-640.webp",
+        "1024": "facility-photos/sense-bremen-sat-800.webp"
+      }
+    }
+  ],
+  "sense-scranton": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/sense-scranton-sat-640.webp",
+        "1024": "facility-photos/sense-scranton-sat-800.webp"
+      }
+    }
+  ],
+  "sense-cape-may": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/sense-cape-may-sat-640.webp",
+        "1024": "facility-photos/sense-cape-may-sat-800.webp"
+      }
+    }
+  ],
+  "sense-marmora": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/sense-marmora-sat-640.webp",
+        "1024": "facility-photos/sense-marmora-sat-800.webp"
+      }
+    }
+  ],
+  "sense-carlisle-trindle": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/sense-carlisle-trindle-sat-640.webp",
+        "1024": "facility-photos/sense-carlisle-trindle-sat-800.webp"
+      }
+    }
+  ],
+  "sense-lancaster-gehman": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/sense-lancaster-gehman-sat-640.webp",
+        "1024": "facility-photos/sense-lancaster-gehman-sat-800.webp"
+      }
+    }
+  ],
+  "sense-mechanicsburg": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/sense-mechanicsburg-sat-640.webp",
+        "1024": "facility-photos/sense-mechanicsburg-sat-800.webp"
+      }
+    }
+  ],
+  "sense-cumming": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/sense-cumming-sat-640.webp",
+        "1024": "facility-photos/sense-cumming-sat-800.webp"
+      }
+    }
+  ],
+  "charleston-auto-hanahan": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/charleston-auto-hanahan-sat-640.webp",
+        "1024": "facility-photos/charleston-auto-hanahan-sat-800.webp"
+      }
+    }
+  ],
+  "usa-warrenton": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/usa-warrenton-sat-640.webp",
+        "1024": "facility-photos/usa-warrenton-sat-800.webp"
+      }
+    }
+  ],
+  "sense-bethlehem": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/sense-bethlehem-sat-640.webp",
+        "1024": "facility-photos/sense-bethlehem-sat-800.webp"
+      }
+    }
+  ],
+  "sense-hammonton": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/sense-hammonton-sat-640.webp",
+        "1024": "facility-photos/sense-hammonton-sat-800.webp"
+      }
+    }
+  ],
+  "sense-easton": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/sense-easton-sat-640.webp",
+        "1024": "facility-photos/sense-easton-sat-800.webp"
+      }
+    }
+  ],
+  "sense-dahlonega": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/sense-dahlonega-sat-640.webp",
+        "1024": "facility-photos/sense-dahlonega-sat-800.webp"
+      }
+    }
   ]
 }

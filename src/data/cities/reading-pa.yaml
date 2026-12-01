@@ -130,3 +130,90 @@ listings:
       - url: https://stuff-a-lot.com/
         title: "Stuff-A-Lot"
     last_verified: "2026-12-01"
+
+  - slug: sense-scranton
+    name: "Storage Sense"
+    street: "1350 Von Storch Ave"
+    city: "Scranton"
+    state_code: PA
+    postal_code: "18509"
+    lat: null
+    lng: null
+    phone: "(570) 483-7233"
+    website: "https://www.storagesense.com/location/USA/PA/Scranton/sense-scranton/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access Monday-Sunday 6:00 AM-10:00 PM."
+    price_notes: null
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      Outdoor parking for RVs, boats, and other vehicles at 1350 Von Storch Ave, Scranton. The page lists vehicle spaces from 10 by 20 feet through 12 by 40 feet and says the lot is fenced and gated, with video recording. No dollar rate is printed.
+    sources:
+      - url: https://www.storagesense.com/location/USA/PA/Scranton/sense-scranton/
+        title: "Storage Sense Scranton"
+    last_verified: "2026-12-01"
+  - slug: sense-bethlehem
+    name: "Storage Sense"
+    street: "1022 Hellertown Rd"
+    city: "Bethlehem"
+    state_code: PA
+    postal_code: "18015"
+    lat: null
+    lng: null
+    phone: "(610) 258-0412"
+    website: "https://www.storagesense.com/location/USA/PA/Bethlehem/sense-bethlehem/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Bethlehem page lists outdoor parking and RV and boat storage at 1022 Hellertown Rd. It also names a separate annex at 815 Traveler Avenue, which this card does not use. No vehicle rate is printed.
+    sources:
+      - url: https://www.storagesense.com/location/USA/PA/Bethlehem/sense-bethlehem/
+        title: "Storage Sense Bethlehem"
+    last_verified: "2026-12-01"
+  - slug: sense-easton
+    name: "Storage Sense"
+    street: "270 Cedarville Road"
+    city: "Easton"
+    state_code: PA
+    postal_code: "18042"
+    lat: null
+    lng: null
+    phone: "(610) 250-8800"
+    website: "https://www.storagesense.com/location/USA/PA/Easton/sense-easton/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat and RV storage at 270 Cedarville Road, Easton, with outdoor parking. The page says the facility is gated and has 24-hour digital video recording. No vehicle rate is printed. The Bethlehem streets named on the same site are a different lot.
+    sources:
+      - url: https://www.storagesense.com/location/USA/PA/Easton/sense-easton/
+        title: "Storage Sense Easton"
+    last_verified: "2026-12-01"

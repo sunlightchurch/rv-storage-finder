@@ -438,3 +438,33 @@ listings:
     - url: "https://www.uhaul.com/Locations/Self-Storage-near-Augusta-GA-30909/783081"
       title: "U-Haul Moving & Storage at 520 location page"
   last_verified: "2026-11-20"
+
+- slug: usa-warrenton
+  name: "USA Storage Solutions"
+  street: "1907 Thomson Hwy"
+  city: "Warrenton"
+  state_code: GA
+  postal_code: "30828"
+  lat: null
+  lng: null
+  phone: "(706) 843-1071"
+  website: "https://www.usastoragesolutions.com/pages/warrenton"
+  vehicles: [rv, boat]
+  storage_types: [open]
+  max_length_ft: null
+  clearance_ft: null
+  power_hookups: null
+  dump_station: null
+  wash_station: null
+  gated: true
+  cameras: true
+  access_24h: false
+  access_hours: "Gate access 6:00 AM-9:00 PM daily."
+  price_notes: null
+  waitlist: null
+  notes: >-
+    The Warrenton page offers outdoor parking for cars, boats, and RVs at 1907 Thomson Hwy. A 12 by 40 foot outdoor space is labeled Coming Soon and prints $39 next to $19.50 through May 31, 2027. That coming-soon price is not used as the current monthly rate. A footer on the page also shows a North Carolina street; the address in the Warrenton heading is 1907 Thomson Hwy, Warrenton, Georgia.
+  sources:
+    - url: https://www.usastoragesolutions.com/pages/warrenton
+      title: "USA Storage Solutions Warrenton"
+  last_verified: "2026-12-01"
