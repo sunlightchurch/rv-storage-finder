@@ -5,8 +5,8 @@ state: North Carolina
 state_code: NC
 metro: Asheville
 summary: >-
-  These facilities publish an RV or boat storage page in Asheville, Arden, or
-  Fletcher. Each card uses only what that page states.
+  These facilities publish an RV or boat storage page in Asheville, Arden,
+  Fletcher, Mills River, or Bryson City. Each card uses only what that page states.
 sparefoot_slug: Asheville-NC
 neighbor_path: north-carolina/asheville
 sparefoot_note: null
@@ -275,3 +275,69 @@ listings:
       - url: "https://www.uhaul.com/Locations/Self-Storage-near-Arden-NC-28704/1018433"
         title: Arden-Asheville Self Storage location page
     last_verified: "2026-11-20"
+
+  - slug: mills-river-self-storage
+    name: Mills River Self Storage
+    street: 5703 Old Haywood Rd
+    city: Mills River
+    state_code: NC
+    postal_code: "28759"
+    lat: null
+    lng: null
+    phone: "(828) 890-0010"
+    website: https://www.millsriverselfstorage.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 42
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: >-
+      Outdoor RV or boat parking under 20 feet is $50 per month. Parking
+      under 30 feet is $60 per month. Parking from 30 to 36 feet is $65 per
+      month. Parking from 36 to 42 feet is $70 per month.
+    waitlist: null
+    notes: >-
+      The rent page lists those outdoor RV, boat, and trailer spaces at 5703
+      Old Haywood Rd. Household unit prices on the same page are not included.
+    sources:
+      - url: https://www.millsriverselfstorage.com/pages/rent
+        title: Rent page
+    last_verified: "2026-12-01"
+
+  - slug: tuck-rv-boat-bryson-city
+    name: Tuck RV & Boat Storage
+    street: 1011 Bryson Walk
+    city: Bryson City
+    state_code: NC
+    postal_code: "28713"
+    lat: null
+    lng: null
+    phone: "(770) 335-4970"
+    website: https://www.tuckrvstorage.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 30
+    clearance_ft: 16
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: >-
+      Indoor warehouse RV storage 20 by 10 is $140 per month. A 25 by 10
+      indoor space is $175 per month.
+    waitlist: null
+    notes: >-
+      The rent page lists indoor warehouse RV parking at 1011 Bryson Walk.
+      Outside spaces are shown as a longer-term price and are not included.
+      A 60 by 20 RV site is described as full hookup and is not storage.
+    sources:
+      - url: https://www.tuckrvstorage.com/pages/rent
+        title: Rent page
+    last_verified: "2026-12-01"
