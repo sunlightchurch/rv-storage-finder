@@ -6122,6 +6122,20 @@
   license: CC BY-SA 2.0
   license_url: https://creativecommons.org/licenses/by-sa/2.0
   credit_required: true
+- id: syracuse
+  role: city
+  alt: "Clinton Square in Syracuse, New York"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/syracuse-640.webp
+    "960": photos/syracuse-960.webp
+    "1280": photos/syracuse-1280.webp
+  author: Eddie891
+  source_url: https://commons.wikimedia.org/wiki/File:Clinton_Square_Erie_Canal_Stones.jpg
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  credit_required: true
 - id: medford
   role: city
   alt: "A temple building in Medford, Oregon"

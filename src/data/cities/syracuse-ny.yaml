@@ -1,0 +1,436 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: syracuse-ny
+city: Syracuse
+state: New York
+state_code: NY
+metro: Syracuse
+summary: >-
+  B&C Self Storage's vehicle page lists indoor and outdoor storage for RVs
+  and boats at these Syracuse-area streets. It does not print a rate for each
+  lot.
+sparefoot_slug: Syracuse-NY
+neighbor_path: new-york/syracuse
+sparefoot_note: null
+photo: syracuse
+listings:
+  - slug: bc-storage-radisson
+    name: B&C Storage - Radisson
+    street: 2732 W Entry Rd
+    city: Baldwinsville
+    state_code: NY
+    postal_code: "13027"
+    lat: null
+    lng: null
+    phone: "(315) 469-6200"
+    website: https://www.bcselfstorage.com/vehicle-storage
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The vehicle storage page lists this address for indoor and outdoor
+      storage of RVs, boats, campers, and trailers. It says indoor spaces go
+      up to 15 by 40, with 24-hour access and 24-hour video recordings. No
+      rate is printed for this street.
+    sources:
+      - url: https://www.bcselfstorage.com/vehicle-storage
+        title: Vehicle storage page
+    last_verified: "2026-12-01"
+
+  - slug: bc-storage-marcellus
+    name: B&C Storage - Marcellus
+    street: 2382 Lawrence Rd
+    city: Marcellus
+    state_code: NY
+    postal_code: "13108"
+    lat: null
+    lng: null
+    phone: "(315) 469-6200"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The same vehicle storage page lists this Marcellus street for RV and
+      boat storage. No rate is printed for this street.
+    sources:
+      - url: https://www.bcselfstorage.com/vehicle-storage
+        title: Vehicle storage page
+    last_verified: "2026-12-01"
+
+  - slug: bc-storage-bridgeport
+    name: B&C Storage - Bridgeport
+    street: 466 NY-31
+    city: Bridgeport
+    state_code: NY
+    postal_code: "13030"
+    lat: null
+    lng: null
+    phone: "(315) 469-6200"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The vehicle storage page lists this Bridgeport street for RV and boat
+      storage. No rate is printed for this street.
+    sources:
+      - url: https://www.bcselfstorage.com/vehicle-storage
+        title: Vehicle storage page
+    last_verified: "2026-12-01"
+
+  - slug: bc-storage-weedsport
+    name: B&C Storage - Weedsport
+    street: 2755 Trombley Rd
+    city: Weedsport
+    state_code: NY
+    postal_code: "13166"
+    lat: null
+    lng: null
+    phone: "(315) 469-6200"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The vehicle storage page lists this Weedsport street for RV and boat
+      storage. No rate is printed for this street.
+    sources:
+      - url: https://www.bcselfstorage.com/vehicle-storage
+        title: Vehicle storage page
+    last_verified: "2026-12-01"
+
+  - slug: bc-storage-baldwinsville-fair
+    name: B&C Storage - Baldwinsville
+    street: 7385 State Fair Blvd
+    city: Baldwinsville
+    state_code: NY
+    postal_code: "13027"
+    lat: null
+    lng: null
+    phone: "(315) 469-6200"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The vehicle storage page lists this Baldwinsville street for RV and
+      boat storage. No rate is printed for this street.
+    sources:
+      - url: https://www.bcselfstorage.com/vehicle-storage
+        title: Vehicle storage page
+    last_verified: "2026-12-01"
+
+  - slug: bc-storage-central-square
+    name: B&C Storage - Central Square
+    street: 257 US-11
+    city: Central Square
+    state_code: NY
+    postal_code: "13036"
+    lat: null
+    lng: null
+    phone: "(315) 469-6200"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The vehicle storage page lists this Central Square street for RV and
+      boat storage. No rate is printed for this street.
+    sources:
+      - url: https://www.bcselfstorage.com/vehicle-storage
+        title: Vehicle storage page
+    last_verified: "2026-12-01"
+
+  - slug: bc-storage-onondaga-hill
+    name: B&C Storage - Onondaga Hill
+    street: 4586 Nixon Park Dr
+    city: Syracuse
+    state_code: NY
+    postal_code: "13215"
+    lat: null
+    lng: null
+    phone: "(315) 469-6200"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The vehicle storage page lists this Syracuse street for RV and boat
+      storage. No rate is printed for this street.
+    sources:
+      - url: https://www.bcselfstorage.com/vehicle-storage
+        title: Vehicle storage page
+    last_verified: "2026-12-01"
+
+  - slug: bc-storage-drott
+    name: B&C Storage - East Syracuse Drott Drive
+    street: 5991 Drott Drive
+    city: East Syracuse
+    state_code: NY
+    postal_code: "13057"
+    lat: null
+    lng: null
+    phone: "(315) 469-6200"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The vehicle storage page lists this East Syracuse street for RV and
+      boat storage. No rate is printed for this street.
+    sources:
+      - url: https://www.bcselfstorage.com/vehicle-storage
+        title: Vehicle storage page
+    last_verified: "2026-12-01"
+
+  - slug: bc-storage-liverpool-morgan
+    name: B&C Storage - Liverpool
+    street: 7988 Morgan Rd
+    city: Liverpool
+    state_code: NY
+    postal_code: "13090"
+    lat: null
+    lng: null
+    phone: "(315) 469-6200"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The vehicle storage page lists this Liverpool street for RV and boat
+      storage. No rate is printed for this street.
+    sources:
+      - url: https://www.bcselfstorage.com/vehicle-storage
+        title: Vehicle storage page
+    last_verified: "2026-12-01"
+
+  - slug: bc-storage-tully
+    name: B&C Storage - Tully
+    street: 5720 Meeting House Rd
+    city: Tully
+    state_code: NY
+    postal_code: "13159"
+    lat: null
+    lng: null
+    phone: "(315) 469-6200"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The vehicle storage page lists this Tully street for RV and boat
+      storage. No rate is printed for this street.
+    sources:
+      - url: https://www.bcselfstorage.com/vehicle-storage
+        title: Vehicle storage page
+    last_verified: "2026-12-01"
+
+  - slug: bc-storage-north-syracuse
+    name: B&C Storage - North Syracuse
+    street: 7500 Buckley Rd
+    city: North Syracuse
+    state_code: NY
+    postal_code: "13212"
+    lat: null
+    lng: null
+    phone: "(315) 469-6200"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The vehicle storage page lists this North Syracuse street for RV and
+      boat storage. No rate is printed for this street.
+    sources:
+      - url: https://www.bcselfstorage.com/vehicle-storage
+        title: Vehicle storage page
+    last_verified: "2026-12-01"
+
+  - slug: bc-storage-liverpool-vine
+    name: B&C Storage - Liverpool Village
+    street: 1124 Vine St
+    city: Liverpool
+    state_code: NY
+    postal_code: "13088"
+    lat: null
+    lng: null
+    phone: "(315) 469-6200"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The vehicle storage page lists this Liverpool street for RV and boat
+      storage. No rate is printed for this street.
+    sources:
+      - url: https://www.bcselfstorage.com/vehicle-storage
+        title: Vehicle storage page
+    last_verified: "2026-12-01"
+
+  - slug: bc-storage-skaneateles
+    name: B&C Storage - Skaneateles
+    street: 4437 State St
+    city: Skaneateles
+    state_code: NY
+    postal_code: "13152"
+    lat: null
+    lng: null
+    phone: "(315) 469-6200"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The vehicle storage page lists this Skaneateles street for RV and boat
+      storage. No rate is printed for this street.
+    sources:
+      - url: https://www.bcselfstorage.com/vehicle-storage
+        title: Vehicle storage page
+    last_verified: "2026-12-01"
+
+  - slug: bc-storage-weller
+    name: B&C Storage - Weller Canning
+    street: 4600 Weller Canning Rd
+    city: Clay
+    state_code: NY
+    postal_code: "13041"
+    lat: null
+    lng: null
+    phone: "(315) 469-6200"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The vehicle storage page lists this Clay street for RV and boat
+      storage. No rate is printed for this street.
+    sources:
+      - url: https://www.bcselfstorage.com/vehicle-storage
+        title: Vehicle storage page
+    last_verified: "2026-12-01"
