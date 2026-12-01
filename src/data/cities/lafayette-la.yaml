@@ -6,8 +6,8 @@ state: Louisiana
 state_code: LA
 metro: Lafayette
 summary: >-
-  These facilities publish RV or boat storage in Lafayette, Scott, or Lake
-  Charles. Each card uses only what that page states.
+  These facilities publish RV or boat storage in Lafayette, Scott, Youngsville, or Lake
+  Charles. Each card uses only what that page states. Wildman Warehouse prints monthly space rates.
 sparefoot_slug: Lafayette-LA
 neighbor_path: louisiana/lafayette
 sparefoot_note: null
@@ -172,4 +172,66 @@ listings:
     sources:
       - url: https://www.toyshedllc.com/
         title: The Toy Shed
+    last_verified: "2026-12-01"
+
+  - slug: wildman-youngsville
+    name: "Wildman Warehouse"
+    street: "2809 Youngsville Hwy"
+    city: "Youngsville"
+    state_code: LA
+    postal_code: "70592"
+    lat: null
+    lng: null
+    phone: "(337) 541-0040"
+    website: "http://www.wildmanwarehouse.com/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: 85
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: true
+    gated: true
+    cameras: true
+    access_24h: true
+    fees:
+      admin: "$100"
+    price_notes: "An uncovered 12 by 10 foot space is $60 a month. An 18 by 12 is $65 a month. A 30 by 12.5 is $70 a month. A 45 by 12.5 is $75 a month. A 60 by 12.5 is $80 a month. An 85 by 12.5 is $100 a month. A covered 20 by 10 is $100 a month. A covered 25 by 12.5 is $125 a month. A covered 37 by 12.5 is $170 a month."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      RV and boat storage at 2809 Youngsville Hwy. The page says access is gated 24 hours and the lot has surveillance and a wash station. A $100 admin fee is due at signup. Uncovered spaces are also described as from $60 a month, which matches the 12 by 10 rate. This is Youngsville, not Lafayette.
+    sources:
+      - url: http://www.wildmanwarehouse.com/
+        title: "Wildman Warehouse"
+    last_verified: "2026-12-01"
+
+  - slug: plantation-big-lake
+    name: "Plantation Boat & RV Storage"
+    street: "6478B Big Lake Rd."
+    city: "Lake Charles"
+    state_code: LA
+    postal_code: "70605"
+    lat: null
+    lng: null
+    phone: "(337) 540-7166"
+    website: "https://www.plantationboatrvstorage.com/pages/rent"
+    vehicles: [rv, boat]
+    storage_types: [covered, enclosed]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      Boat and RV storage at 6478B Big Lake Rd., Lake Charles, in enclosed and covered bays with electricity and a gate code. The page says an enclosed 32 by 12 is about $220 a month and a covered bay is around $190, so those figures are not used as a posted monthly rate. This is Lake Charles.
+    sources:
+      - url: https://www.plantationboatrvstorage.com/pages/rent
+        title: "Plantation Boat and RV Storage"
     last_verified: "2026-12-01"

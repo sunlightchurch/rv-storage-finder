@@ -6,7 +6,7 @@ state_code: LA
 metro: New Orleans
 summary: >-
   These facilities publish RV or boat storage in New Orleans, Slidell,
-  Mandeville, or Covington. Each card uses only what that page states.
+  Mandeville, Covington, or Lacombe. Each card uses only what that page states.
 sparefoot_slug: New-Orleans-LA
 neighbor_path: louisiana/new-orleans
 sparefoot_note: null
@@ -298,4 +298,35 @@ listings:
     sources:
       - url: https://safe-stor.com/rv-boat-storage/
         title: Safe-Stor RV and boat storage
+    last_verified: "2026-12-01"
+
+  - slug: lacombe-highway-190
+    name: "Lacombe Boat & RV Storage"
+    street: "26246 Highway 190"
+    city: "Lacombe"
+    state_code: LA
+    postal_code: "70445"
+    lat: null
+    lng: null
+    phone: "(504) 655-4716"
+    website: "https://www.lacombeboatrv.com/"
+    vehicles: [rv, boat]
+    storage_types: [covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    access_hours: "24-hour access."
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      Boat and RV storage at 26246 Highway 190, Lacombe, with canopy-covered spaces, a text-to-open gate, and 15-amp electricity. No rate is printed. This is Lacombe, not New Orleans.
+    sources:
+      - url: https://www.lacombeboatrv.com/
+        title: "Lacombe Boat and RV Storage"
     last_verified: "2026-12-01"

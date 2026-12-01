@@ -1067,3 +1067,36 @@ listings:
     - url: https://www.storagesense.com/location/USA/GA/Cumming/sense-cumming-834/
       title: "Storage Sense Cumming"
   last_verified: "2026-12-01"
+
+- slug: kellogg-creek-acworth
+  name: "Kellogg Creek Boat and RV Storage"
+  street: "1450 Kellogg Creek Rd"
+  city: "Acworth"
+  state_code: GA
+  postal_code: "30102"
+  lat: null
+  lng: null
+  phone: "(770) 224-7277"
+  website: "https://www.kelloggcreekboatandrvstorage.com/"
+  vehicles: [rv, boat]
+  storage_types: [open]
+  max_length_ft: 60
+  clearance_ft: null
+  power_hookups: null
+  dump_station: null
+  wash_station: null
+  gated: true
+  cameras: true
+  access_24h: true
+  access_hours: "Gate access 24 hours with a code. Office by appointment."
+  price_notes: null
+  billing_term: null
+  waitlist: null
+  notes: >-
+    Boat, RV, camper, and vehicle parking at 1450 Kellogg Creek Rd, Acworth. The rates page lists outside parking sizes and says to call for rates. The lot has cameras. This is Acworth.
+  sources:
+    - url: https://www.kelloggcreekboatandrvstorage.com/
+      title: "Kellogg Creek Boat and RV Storage"
+    - url: https://www.kelloggcreekboatandrvstorage.com/self-storage/acworth-ga-30102
+      title: "Kellogg Creek rates"
+  last_verified: "2026-12-01"

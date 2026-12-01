@@ -55341,5 +55341,125 @@
         "1024": "facility-photos/new-frontier-salem-sat-800.webp"
       }
     }
+  ],
+  "all-secure-main-3900": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/all-secure-main-3900-sat-640.webp",
+        "1024": "facility-photos/all-secure-main-3900-sat-800.webp"
+      }
+    }
+  ],
+  "all-secure-main-3901": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/all-secure-main-3901-sat-640.webp",
+        "1024": "facility-photos/all-secure-main-3901-sat-800.webp"
+      }
+    }
+  ],
+  "all-secure-bernice": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/all-secure-bernice-sat-640.webp",
+        "1024": "facility-photos/all-secure-bernice-sat-800.webp"
+      }
+    }
+  ],
+  "wildman-youngsville": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/wildman-youngsville-sat-640.webp",
+        "1024": "facility-photos/wildman-youngsville-sat-800.webp"
+      }
+    }
+  ],
+  "lacombe-highway-190": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/lacombe-highway-190-sat-640.webp",
+        "1024": "facility-photos/lacombe-highway-190-sat-800.webp"
+      }
+    }
+  ],
+  "plantation-big-lake": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/plantation-big-lake-sat-640.webp",
+        "1024": "facility-photos/plantation-big-lake-sat-800.webp"
+      }
+    }
+  ],
+  "kellogg-creek-acworth": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/kellogg-creek-acworth-sat-640.webp",
+        "1024": "facility-photos/kellogg-creek-acworth-sat-800.webp"
+      }
+    }
+  ],
+  "securespace-leokane": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/securespace-leokane-sat-640.webp",
+        "1024": "facility-photos/securespace-leokane-sat-800.webp"
+      }
+    }
   ]
 }
