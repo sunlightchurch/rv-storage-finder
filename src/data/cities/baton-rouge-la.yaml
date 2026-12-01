@@ -5,8 +5,9 @@ state: Louisiana
 state_code: LA
 metro: Baton Rouge
 summary: >-
-  These facilities publish RV or boat storage in Baton Rouge. Store Safe and
-  College Drive do not print a vehicle rate. ProLocker and Cloverland do.
+  These facilities publish RV or boat storage in Baton Rouge, Shreveport, or
+  Bossier City. Store Safe, College Drive, Westside, and Park 'N Place do not
+  print a vehicle rate. ProLocker and Cloverland do.
 sparefoot_slug: Baton-Rouge-LA
 neighbor_path: louisiana/baton-rouge
 sparefoot_note: null
@@ -176,4 +177,65 @@ listings:
     sources:
       - url: https://www.walkersouthstorage.org/rv-boat-storage
         title: "Walker South RV and boat storage"
+    last_verified: "2026-12-01"
+
+  - slug: westside-westport
+    name: "Westside Mini-Storage"
+    street: "6625 Westport Ave"
+    city: "Shreveport"
+    state_code: LA
+    postal_code: "71129"
+    lat: null
+    lng: null
+    phone: "(318) 686-6335"
+    website: "https://www.westsideministorage.com/"
+    vehicles: [rv]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    access_hours: "Office 8:30 AM-4:30 PM. Closed Sunday and Wednesday."
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      Open parking inside the gates for vehicles, including travel trailers, at 6625 Westport Ave, Shreveport. Household unit prices and a dollar move-in special are not a parking rate. This is Shreveport, not Baton Rouge. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.westsideministorage.com/
+        title: "Westside Mini-Storage"
+    last_verified: "2026-12-01"
+
+  - slug: park-n-place-hamilton
+    name: "Park 'N Place RV & Boat Storage"
+    street: "455 Hamilton Road"
+    city: "Bossier City"
+    state_code: LA
+    postal_code: "71111"
+    lat: null
+    lng: null
+    phone: "(318) 549-4484"
+    website: "https://www.parknplacestorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: true
+    wash_station: true
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      Covered, enclosed, and open storage for RVs, boats, and automobiles at 455 Hamilton Road, Bossier City. The page says the lot has surveillance, a wash bay, and a dump station, plus water, ice, and air. No rate is printed. This is Bossier City, not Baton Rouge.
+    sources:
+      - url: https://www.parknplacestorage.com/
+        title: "Park 'N Place RV and Boat Storage"
     last_verified: "2026-12-01"

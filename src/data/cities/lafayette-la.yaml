@@ -6,8 +6,8 @@ state: Louisiana
 state_code: LA
 metro: Lafayette
 summary: >-
-  These facilities publish RV or boat storage in Lafayette, Scott, Youngsville, or Lake
-  Charles. Each card uses only what that page states. Wildman Warehouse prints monthly space rates.
+  These facilities publish RV or boat storage in Lafayette, Scott, Youngsville, Broussard, or Lake
+  Charles. Each card uses only what that page states. Wildman Warehouse prints monthly space rates. Delta's printed amounts are an introductory special.
 sparefoot_slug: Lafayette-LA
 neighbor_path: louisiana/lafayette
 sparefoot_note: null
@@ -234,4 +234,36 @@ listings:
     sources:
       - url: https://www.plantationboatrvstorage.com/pages/rent
         title: "Plantation Boat and RV Storage"
+    last_verified: "2026-12-01"
+
+  - slug: delta-wellhead
+    name: "Delta Boat & RV Storage"
+    street: "141 Wellhead Road"
+    city: "Broussard"
+    state_code: LA
+    postal_code: "70518"
+    lat: null
+    lng: null
+    phone: "(337) 837-6404"
+    website: "https://www.deltaboatrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: true
+    gated: true
+    cameras: true
+    access_24h: true
+    fees:
+      deposit: "$100"
+    price_notes: null
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      Outdoor uncovered boat and RV parking at 141 Wellhead Road, Broussard. The page says the yard is fenced, with a 24/7 automatic gate, cameras, and a vehicle washing area. The printed monthly amounts are a six-month introductory special, so they are not used as the regular rate. A $100 security deposit is required. This is Broussard, not Lafayette. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.deltaboatrvstorage.com/
+        title: "Delta Boat and RV Storage"
     last_verified: "2026-12-01"
