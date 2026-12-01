@@ -3,7 +3,7 @@ import { href, type Listing } from '../lib/data';
 import Mark from './Mark.astro';
 import RatingLine from './RatingLine.astro';
 import { telHref } from '../lib/format';
-import { facilityPhoto } from '../lib/facility-photos';
+import { facilityCredit, facilityPhoto } from '../lib/facility-photos';
 import { priceHeadline, priceLineText, priceLines } from '../lib/prices';
 import { ratingFields } from '../lib/ratings';
 import { vehicleFlags } from '../lib/vehicles.mjs';
@@ -75,7 +75,7 @@ const icons = [
           decoding="async"
         />
         <a class="shot-credit" href={shot.source_url} rel="noopener noreferrer" target="_blank">
-          Photo: {shot.creator} / Mapillary, CC BY-SA 4.0
+          {facilityCredit(shot, listing.name)}
         </a>
       ) : (
         <div class="card-empty" aria-hidden="true">

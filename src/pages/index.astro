@@ -9,6 +9,7 @@ import { medianOf } from '../lib/guides';
 import fs from 'node:fs';
 import nodePath from 'node:path';
 import yaml from 'js-yaml';
+import { facilityCredit, facilityPhoto } from '../lib/facility-photos';
 import { getPhoto, statePhoto } from '../lib/photos';
 import { formatMoney, formatMonthlyRange, monthlyByCover, monthlySpan, parsePriceNote } from '../lib/prices';
 import { breadcrumbNode, faqNode, pageGraph, webPageNode } from '../lib/schema';
@@ -23,6 +24,11 @@ const orderedStates = [...states].sort((a, b) => {
   return rank(a.slug) - rank(b.slug) || a.name.localeCompare(b.name);
 });
 const cities = states.flatMap((state) => state.cities);
+const facilityStrip = cities
+  .flatMap((city) => city.listings.map((listing) => ({ listing, shot: facilityPhoto(listing.slug) })))
+  .filter((item): item is { listing: (typeof cities)[number]['listings'][number]; shot: NonNullable<ReturnType<typeof facilityPhoto>> } => Boolean(item.shot))
+  .sort((a, b) => Number(b.shot.source_kind === 'website') - Number(a.shot.source_kind === 'website'))
+  .slice(0, 8);
 const stats = directoryStats();
 const heroVideo = yaml.load(
   fs.readFileSync(nodePath.join(process.cwd(), 'src/data/hero-video.yaml'), 'utf8'),
@@ -300,39 +306,38 @@ const schema = pageGraph([
         </li>
       </ol>
     </section>
-    <section class="life-band" aria-label="RV and boat life, not facility photos">
+    <section class="life-band" aria-label="Photos of storage facilities">
       <div>
-        <h2>On the road, not at the lot</h2>
+        <h2>The lots themselves</h2>
         <p>
-          These pictures show people, RVs, and boats. They are not a storage facility. A photo of a lot is
-          labeled with that facility’s name and a Mapillary credit.
+          Each picture is that facility, from the operator’s own site or a credited street-level photo.
+          A lot without one of those stays labeled “No photo.”
         </p>
       </div>
       <ul>
         {
-          (['life-rv-camp', 'life-rv-coast', 'life-boat-people'] as const).map((id) => {
-            const photo = getPhoto(id);
-            return (
-              <li>
-                <figure>
+          facilityStrip.map(({ listing, shot }) => (
+            <li>
+              <figure>
+                <a href={href(`/facilities/${listing.slug}/`)}>
                   <img
-                    src={href(`/${photo.files['960']}`)}
-                    alt={photo.alt}
-                    width={photo.width}
-                    height={photo.height}
+                    src={href(`/${shot.files['640']}`)}
+                    alt={`${listing.name} in ${listing.city}`}
+                    width={shot.width}
+                    height={shot.height}
                     loading="lazy"
                     decoding="async"
                   />
-                  <figcaption>
-                    <a href={photo.source_url} rel="noopener noreferrer" target="_blank">{photo.author}</a>
-                    {', '}
-                    <a href={photo.license_url}>{photo.license}</a>
-                    . Not a storage facility.
-                  </figcaption>
-                </figure>
-              </li>
-            );
-          })
+                </a>
+                <figcaption>
+                  <a href={href(`/facilities/${listing.slug}/`)}>{listing.name}</a>
+                  {`, ${listing.city}`}
+                  {'. '}
+                  <a href={shot.source_url} rel="noopener noreferrer" target="_blank">{facilityCredit(shot, listing.name)}</a>
+                </figcaption>
+              </figure>
+            </li>
+          ))
         }
       </ul>
     </section>

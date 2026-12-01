@@ -5,7 +5,8 @@ export interface FacilityPhoto {
   creator: string;
   captured_at: string;
   source_url: string;
-  mapillary_image_id: string;
+  source_kind?: 'mapillary' | 'website' | 'social';
+  mapillary_image_id?: string;
   license: string;
   width: number;
   height: number;
@@ -13,6 +14,12 @@ export interface FacilityPhoto {
     '640': string;
     '1024': string;
   };
+}
+
+export function facilityCredit(photo: FacilityPhoto, facilityName: string): string {
+  if (photo.source_kind === 'website') return `Photo: ${facilityName} website`;
+  if (photo.source_kind === 'social') return `Photo: ${facilityName} social page`;
+  return `Photo: ${photo.creator} / Mapillary, CC BY-SA 4.0`;
 }
 
 let cache: Record<string, FacilityPhoto> | null = null;

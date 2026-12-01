@@ -362,5 +362,2072 @@
       "640": "facility-photos/uhaul-931075-640.webp",
       "1024": "facility-photos/uhaul-931075-1024.webp"
     }
+  },
+  "dawson-road-self-storage": {
+    "creator": "Dawson Road Self Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.dawsonrdselfstorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 173,
+    "files": {
+      "640": "facility-photos/dawson-road-self-storage-640.webp",
+      "1024": "facility-photos/dawson-road-self-storage-800.webp"
+    }
+  },
+  "b3-rv-boat-trailer-storage": {
+    "creator": "B3 RV, Boat and Trailer Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.b3rvstorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 345,
+    "files": {
+      "640": "facility-photos/b3-rv-boat-trailer-storage-640.webp",
+      "1024": "facility-photos/b3-rv-boat-trailer-storage-800.webp"
+    }
+  },
+  "family-heirloom-storage-albany": {
+    "creator": "Family Heirloom Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://familyheirloomstorage.com/view-locations/georgia/albany-ga-31705",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 468,
+    "files": {
+      "640": "facility-photos/family-heirloom-storage-albany-640.webp",
+      "1024": "facility-photos/family-heirloom-storage-albany-800.webp"
+    }
+  },
+  "abilene-rv-and-boat-storage": {
+    "creator": "Abilene RV and Boat Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://abilenervboatstorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 533,
+    "files": {
+      "640": "facility-photos/abilene-rv-and-boat-storage-640.webp",
+      "1024": "facility-photos/abilene-rv-and-boat-storage-800.webp"
+    }
+  },
+  "easy-stop-storage-washington": {
+    "creator": "Easy Stop Storage - Amarillo",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.easystopstorage.com/storage-units/texas/amarillo/south-washington-street",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 534,
+    "files": {
+      "640": "facility-photos/easy-stop-storage-washington-640.webp",
+      "1024": "facility-photos/easy-stop-storage-washington-800.webp"
+    }
+  },
+  "stallion-storage-amarillo": {
+    "creator": "Stallion Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.stallionstoragetx.com/facility/stallion-storage-amarillo",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 500,
+    "height": 425,
+    "files": {
+      "640": "facility-photos/stallion-storage-amarillo-640.webp",
+      "1024": "facility-photos/stallion-storage-amarillo-800.webp"
+    }
+  },
+  "trenfield-rv-storage": {
+    "creator": "Trenfield RV LLC Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://trenfieldrv.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 533,
+    "height": 400,
+    "files": {
+      "640": "facility-photos/trenfield-rv-storage-640.webp",
+      "1024": "facility-photos/trenfield-rv-storage-800.webp"
+    }
+  },
+  "tate-rv-storage": {
+    "creator": "Tate RV Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://tatervstorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 600,
+    "files": {
+      "640": "facility-photos/tate-rv-storage-640.webp",
+      "1024": "facility-photos/tate-rv-storage-800.webp"
+    }
+  },
+  "go-store-it-fletcher": {
+    "creator": "Go Store It Self Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.gostoreit.com/locations/north-carolina/fletcher/206-old-airport-rd/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 631,
+    "height": 421,
+    "files": {
+      "640": "facility-photos/go-store-it-fletcher-640.webp",
+      "1024": "facility-photos/go-store-it-fletcher-800.webp"
+    }
+  },
+  "go-store-it-mills-gap-asheville": {
+    "creator": "Go Store It Self Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.gostoreit.com/locations/north-carolina/asheville/270-mills-gap-rd/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 533,
+    "files": {
+      "640": "facility-photos/go-store-it-mills-gap-asheville-640.webp",
+      "1024": "facility-photos/go-store-it-mills-gap-asheville-800.webp"
+    }
+  },
+  "myplace-self-storage-arden": {
+    "creator": "MyPlace Self-Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://myplaceselfstorage.com/storage-locations/nc/arden/2508-hendersonville-rd/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 533,
+    "files": {
+      "640": "facility-photos/myplace-self-storage-arden-640.webp",
+      "1024": "facility-photos/myplace-self-storage-arden-800.webp"
+    }
+  },
+  "myplace-self-storage-fletcher": {
+    "creator": "MyPlace Self-Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://myplaceselfstorage.com/storage-locations/nc/fletcher/575-mills-gap-rd/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 533,
+    "files": {
+      "640": "facility-photos/myplace-self-storage-fletcher-640.webp",
+      "1024": "facility-photos/myplace-self-storage-fletcher-800.webp"
+    }
+  },
+  "myplace-self-storage-sand-hill-asheville": {
+    "creator": "MyPlace Self-Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://myplaceselfstorage.com/storage-locations/nc/asheville/990-sand-hill-rd/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 600,
+    "files": {
+      "640": "facility-photos/myplace-self-storage-sand-hill-asheville-640.webp",
+      "1024": "facility-photos/myplace-self-storage-sand-hill-asheville-800.webp"
+    }
+  },
+  "top-dog-athens-storage": {
+    "creator": "Top Dog Athens Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://topdogathensstorage.storageunitsoftware.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 600,
+    "files": {
+      "640": "facility-photos/top-dog-athens-storage-640.webp",
+      "1024": "facility-photos/top-dog-athens-storage-800.webp"
+    }
+  },
+  "affordable-storage-amarillo": {
+    "creator": "Affordable Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://affordablesuperstorage.com/boat-rv-storage-amarillo/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 533,
+    "files": {
+      "640": "facility-photos/affordable-storage-amarillo-640.webp",
+      "1024": "facility-photos/affordable-storage-amarillo-800.webp"
+    }
+  },
+  "storagemart-atlanta-hwy": {
+    "creator": "StorageMart on Atlanta Highway",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.storage-mart.com/athens/30622-atlanta-hwy",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 533,
+    "files": {
+      "640": "facility-photos/storagemart-atlanta-hwy-640.webp",
+      "1024": "facility-photos/storagemart-atlanta-hwy-800.webp"
+    }
+  },
+  "devon-self-storage-lexington": {
+    "creator": "Devon Self Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.devonselfstorage.com/storage-locations/ga/athens/2375-lexington-rd",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 729,
+    "height": 486,
+    "files": {
+      "640": "facility-photos/devon-self-storage-lexington-640.webp",
+      "1024": "facility-photos/devon-self-storage-lexington-800.webp"
+    }
+  },
+  "storagemart-collins-industrial": {
+    "creator": "StorageMart on Collins Industrial Boulevard",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.storage-mart.com/athens/30601-collins-industrial-blvd",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 532,
+    "files": {
+      "640": "facility-photos/storagemart-collins-industrial-640.webp",
+      "1024": "facility-photos/storagemart-collins-industrial-800.webp"
+    }
+  },
+  "hidden-harbor-boat-rv-storage": {
+    "creator": "Hidden Harbor Boat & RV Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.hiddenharborboatstorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 600,
+    "files": {
+      "640": "facility-photos/hidden-harbor-boat-rv-storage-640.webp",
+      "1024": "facility-photos/hidden-harbor-boat-rv-storage-800.webp"
+    }
+  },
+  "general-storage-mcdonough": {
+    "creator": "General Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.generalstorageonline.com/locations/mc-donough-ga-30253",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 532,
+    "files": {
+      "640": "facility-photos/general-storage-mcdonough-640.webp",
+      "1024": "facility-photos/general-storage-mcdonough-800.webp"
+    }
+  },
+  "little-harbor-boat-rv-storage": {
+    "creator": "Little Harbor Boat & RV Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.littleharborboatstorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 600,
+    "files": {
+      "640": "facility-photos/little-harbor-boat-rv-storage-640.webp",
+      "1024": "facility-photos/little-harbor-boat-rv-storage-800.webp"
+    }
+  },
+  "north-harbor-boat-rv-storage": {
+    "creator": "North Harbor Boat & RV Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.northharborstorage.net/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 600,
+    "files": {
+      "640": "facility-photos/north-harbor-boat-rv-storage-640.webp",
+      "1024": "facility-photos/north-harbor-boat-rv-storage-800.webp"
+    }
+  },
+  "brookhaven-storage": {
+    "creator": "Brookhaven Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.universalstoragegroup.com/locations/georgia/brookhaven/brookhaven-storage-2740-apple-valley-rd-ne",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 800,
+    "files": {
+      "640": "facility-photos/brookhaven-storage-640.webp",
+      "1024": "facility-photos/brookhaven-storage-800.webp"
+    }
+  },
+  "parcrv-storage-service": {
+    "creator": "ParcRV Storage & Service",
+    "captured_at": "2026-12-01",
+    "source_url": "https://parcrv.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 768,
+    "height": 1024,
+    "files": {
+      "640": "facility-photos/parcrv-storage-service-640.webp",
+      "1024": "facility-photos/parcrv-storage-service-800.webp"
+    }
+  },
+  "public-storage-lawrenceville-buford-dr": {
+    "creator": "Public Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.publicstorage.com/self-storage-ga-lawrenceville/289.html",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 640,
+    "height": 427,
+    "files": {
+      "640": "facility-photos/public-storage-lawrenceville-buford-dr-640.webp",
+      "1024": "facility-photos/public-storage-lawrenceville-buford-dr-800.webp"
+    }
+  },
+  "space-shop-self-storage-delk": {
+    "creator": "Space Shop Self Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.spaceshopselfstorage.com/locations/georgia/marietta/3000-delk-rd-se/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 502,
+    "files": {
+      "640": "facility-photos/space-shop-self-storage-delk-640.webp",
+      "1024": "facility-photos/space-shop-self-storage-delk-800.webp"
+    }
+  },
+  "the-rv-loft": {
+    "creator": "The RV Loft",
+    "captured_at": "2026-12-01",
+    "source_url": "https://rvloft.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 600,
+    "files": {
+      "640": "facility-photos/the-rv-loft-640.webp",
+      "1024": "facility-photos/the-rv-loft-800.webp"
+    }
+  },
+  "southern-rv-vip-storage-mcdonough": {
+    "creator": "Southern RV VIP Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.southernrv.com/southern-rv-storage-mcdonough",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 1035,
+    "files": {
+      "640": "facility-photos/southern-rv-vip-storage-mcdonough-640.webp",
+      "1024": "facility-photos/southern-rv-vip-storage-mcdonough-800.webp"
+    }
+  },
+  "advantage-kelly-mill": {
+    "creator": "Advantage Boat Center",
+    "captured_at": "2026-12-01",
+    "source_url": "https://advantageboatcenter.com/locations/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 450,
+    "files": {
+      "640": "facility-photos/advantage-kelly-mill-640.webp",
+      "1024": "facility-photos/advantage-kelly-mill-800.webp"
+    }
+  },
+  "advantage-buford-dam": {
+    "creator": "Advantage Boat Center",
+    "captured_at": "2026-12-01",
+    "source_url": "https://advantageboatcenter.com/locations/buford-dam/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 600,
+    "files": {
+      "640": "facility-photos/advantage-buford-dam-640.webp",
+      "1024": "facility-photos/advantage-buford-dam-800.webp"
+    }
+  },
+  "compass-self-storage-crogan-street": {
+    "creator": "Compass Self Storage - Crogan Street",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.compassselfstorage.com/self-storage/ga/lawrenceville/crogan/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 973,
+    "files": {
+      "640": "facility-photos/compass-self-storage-crogan-street-640.webp",
+      "1024": "facility-photos/compass-self-storage-crogan-street-800.webp"
+    }
+  },
+  "three-way-campers-marietta": {
+    "creator": "Three Way Campers",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.threewaycampers.com/rv-storage",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 490,
+    "height": 346,
+    "files": {
+      "640": "facility-photos/three-way-campers-marietta-640.webp",
+      "1024": "facility-photos/three-way-campers-marietta-800.webp"
+    }
+  },
+  "waters-edge-cumming": {
+    "creator": "Waters Edge Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.watersedgestorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 450,
+    "files": {
+      "640": "facility-photos/waters-edge-cumming-640.webp",
+      "1024": "facility-photos/waters-edge-cumming-800.webp"
+    }
+  },
+  "go-store-it-augusta": {
+    "creator": "Go Store It - Augusta",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.gostoreit.com/locations/georgia/augusta/go-store-it-augusta/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 533,
+    "files": {
+      "640": "facility-photos/go-store-it-augusta-640.webp",
+      "1024": "facility-photos/go-store-it-augusta-800.webp"
+    }
+  },
+  "augusta-rv-evans": {
+    "creator": "Augusta RV",
+    "captured_at": "2026-12-01",
+    "source_url": "https://augustarv.net/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 533,
+    "files": {
+      "640": "facility-photos/augusta-rv-evans-640.webp",
+      "1024": "facility-photos/augusta-rv-evans-800.webp"
+    }
+  },
+  "storage-sense-evans": {
+    "creator": "Storage Sense - Evans",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.storagesense.com/location/USA/GA/Evans/sense-evans-1057/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 208,
+    "files": {
+      "640": "facility-photos/storage-sense-evans-640.webp",
+      "1024": "facility-photos/storage-sense-evans-800.webp"
+    }
+  },
+  "marietta-outdoor-winfred": {
+    "creator": "Marietta Outdoor Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://mariettaoutdoorstorage.com/rv-and-boat-storage-in-marietta/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 549,
+    "files": {
+      "640": "facility-photos/marietta-outdoor-winfred-640.webp",
+      "1024": "facility-photos/marietta-outdoor-winfred-800.webp"
+    }
+  },
+  "big-sky-truck-parking-augusta": {
+    "creator": "Big Sky Truck Parking of Augusta",
+    "captured_at": "2026-12-01",
+    "source_url": "https://bigskytruckparking.com/storage-locations/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 291,
+    "files": {
+      "640": "facility-photos/big-sky-truck-parking-augusta-640.webp",
+      "1024": "facility-photos/big-sky-truck-parking-augusta-800.webp"
+    }
+  },
+  "legacy-blanchard-evans": {
+    "creator": "Washington Rd Self Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.legacyselfstorage.com/boat-rv-storage",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 600,
+    "height": 400,
+    "files": {
+      "640": "facility-photos/legacy-blanchard-evans-640.webp",
+      "1024": "facility-photos/legacy-blanchard-evans-800.webp"
+    }
+  },
+  "legacy-washington-rd-4731": {
+    "creator": "Washington Road Self Storage - Legacy",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.legacyselfstorage.com/storage-locations/ga/evans/4731-washington-road",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 533,
+    "files": {
+      "640": "facility-photos/legacy-washington-rd-4731-640.webp",
+      "1024": "facility-photos/legacy-washington-rd-4731-800.webp"
+    }
+  },
+  "legacy-washington-rd-4492": {
+    "creator": "Washington Rd Self Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.legacyselfstorage.com/storage-locations/ga/evans/4492-washington-rd",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 450,
+    "files": {
+      "640": "facility-photos/legacy-washington-rd-4492-640.webp",
+      "1024": "facility-photos/legacy-washington-rd-4492-800.webp"
+    }
+  },
+  "william-few-storage": {
+    "creator": "William Few Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.williamfewstorage.com/boat-rv-storage",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 533,
+    "files": {
+      "640": "facility-photos/william-few-storage-640.webp",
+      "1024": "facility-photos/william-few-storage-800.webp"
+    }
+  },
+  "boat-town-austin": {
+    "creator": "Boat Town",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.boattown.com/boat-and-rv-self-service-storage",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 533,
+    "files": {
+      "640": "facility-photos/boat-town-austin-640.webp",
+      "1024": "facility-photos/boat-town-austin-800.webp"
+    }
+  },
+  "forest-creek-mini-storage": {
+    "creator": "Forest Creek Mini Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://forestcreekministorage.com/parking/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 420,
+    "files": {
+      "640": "facility-photos/forest-creek-mini-storage-640.webp",
+      "1024": "facility-photos/forest-creek-mini-storage-800.webp"
+    }
+  },
+  "bergstrom-storage": {
+    "creator": "Bergstrom Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.premiumspaces.com/storage-locations/tx/austin/530-bastrop-hwy-sb",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 450,
+    "files": {
+      "640": "facility-photos/bergstrom-storage-640.webp",
+      "1024": "facility-photos/bergstrom-storage-800.webp"
+    }
+  },
+  "storagedepot-austin-brushy-creek": {
+    "creator": "StorageDepot Austin Brushy Creek",
+    "captured_at": "2026-12-01",
+    "source_url": "https://storagedepotaustin.com/brushy-creek/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 640,
+    "height": 480,
+    "files": {
+      "640": "facility-photos/storagedepot-austin-brushy-creek-640.webp",
+      "1024": "facility-photos/storagedepot-austin-brushy-creek-800.webp"
+    }
+  },
+  "aaa-round-rock-sunrise": {
+    "creator": "AAA Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.aaastoragetx.com/locations/round-rock-tx-78665",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 600,
+    "files": {
+      "640": "facility-photos/aaa-round-rock-sunrise-640.webp",
+      "1024": "facility-photos/aaa-round-rock-sunrise-800.webp"
+    }
+  },
+  "aaa-pflugerville-685": {
+    "creator": "AAA Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.aaastoragetx.com/locations/pflugerville-tx-78660",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 600,
+    "files": {
+      "640": "facility-photos/aaa-pflugerville-685-640.webp",
+      "1024": "facility-photos/aaa-pflugerville-685-800.webp"
+    }
+  },
+  "riviera-marina-leander": {
+    "creator": "Riviera Marina",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.rivieramarina.com/dry-stack-boat-storage/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 600,
+    "files": {
+      "640": "facility-photos/riviera-marina-leander-640.webp",
+      "1024": "facility-photos/riviera-marina-leander-800.webp"
+    }
+  },
+  "recnation-leander-2243": {
+    "creator": "RecNation RV & Boat Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.recnationstorage.com/storage-facility/tx/leander/8748-rm-2243/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 600,
+    "files": {
+      "640": "facility-photos/recnation-leander-2243-640.webp",
+      "1024": "facility-photos/recnation-leander-2243-800.webp"
+    }
+  },
+  "aaa-vault-storage-orange": {
+    "creator": "AAA Vault Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://aaavaultstorage.com/services/vehicle-storage",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 640,
+    "height": 400,
+    "files": {
+      "640": "facility-photos/aaa-vault-storage-orange-640.webp",
+      "1024": "facility-photos/aaa-vault-storage-orange-800.webp"
+    }
+  },
+  "radiant-storage-college-street": {
+    "creator": "Radiant Storage - Beaumont | College Street",
+    "captured_at": "2026-12-01",
+    "source_url": "https://radiantstorage.net/storage-units/texas/beaumont/college-street",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 720,
+    "height": 403,
+    "files": {
+      "640": "facility-photos/radiant-storage-college-street-640.webp",
+      "1024": "facility-photos/radiant-storage-college-street-800.webp"
+    }
+  },
+  "my-garage-orange-interstate-10": {
+    "creator": "My Garage Self Storage | Interstate 10",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.mygarageselfstorage.com/storage-facility/tx/orange/interstate-10/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 450,
+    "files": {
+      "640": "facility-photos/my-garage-orange-interstate-10-640.webp",
+      "1024": "facility-photos/my-garage-orange-interstate-10-800.webp"
+    }
+  },
+  "storage-sense-port-arthur": {
+    "creator": "Storage Sense - Port Arthur",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.storagesense.com/location/USA/TX/Port-Arthur/sense-port-arthur-9999/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 600,
+    "files": {
+      "640": "facility-photos/storage-sense-port-arthur-640.webp",
+      "1024": "facility-photos/storage-sense-port-arthur-800.webp"
+    }
+  },
+  "laguna-sea-harlingen": {
+    "creator": "Laguna Sea Boat & RV Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://lagunaseaboatclub.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 298,
+    "files": {
+      "640": "facility-photos/laguna-sea-harlingen-640.webp",
+      "1024": "facility-photos/laguna-sea-harlingen-800.webp"
+    }
+  },
+  "ko-storage-harlingen-tyler": {
+    "creator": "KO Storage of Harlingen - E Tyler Ave",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.kostorage.com/storage-locations/texas/harlingen/ko-storage-of-harlingen-2426-e-tyler-ave",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 534,
+    "files": {
+      "640": "facility-photos/ko-storage-harlingen-tyler-640.webp",
+      "1024": "facility-photos/ko-storage-harlingen-tyler-800.webp"
+    }
+  },
+  "shallow-master-los-fresnos": {
+    "creator": "Shallow Master Boat & RV Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.islandrvboatstorage.com/36306-tx-100-los-fresnos-tx-78566",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 487,
+    "files": {
+      "640": "facility-photos/shallow-master-los-fresnos-640.webp",
+      "1024": "facility-photos/shallow-master-los-fresnos-800.webp"
+    }
+  },
+  "southern-comfort-south-padre": {
+    "creator": "Southern Comfort Boat Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://southernopportunities.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 600,
+    "files": {
+      "640": "facility-photos/southern-comfort-south-padre-640.webp",
+      "1024": "facility-photos/southern-comfort-south-padre-800.webp"
+    }
+  },
+  "south-padre-island-storage": {
+    "creator": "South Padre Island Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.southpadrestorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/south-padre-island-storage-640.webp",
+      "1024": "facility-photos/south-padre-island-storage-800.webp"
+    }
+  },
+  "spi-boat-storage": {
+    "creator": "South Padre Island Boat Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://spiexcursions.com/boatstoragesouthpadreisland/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 800,
+    "files": {
+      "640": "facility-photos/spi-boat-storage-640.webp",
+      "1024": "facility-photos/spi-boat-storage-800.webp"
+    }
+  },
+  "scarlett-self-storage-brunswick": {
+    "creator": "Scarlett Self Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.scarlettselfstorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 451,
+    "files": {
+      "640": "facility-photos/scarlett-self-storage-brunswick-640.webp",
+      "1024": "facility-photos/scarlett-self-storage-brunswick-800.webp"
+    }
+  },
+  "jekyll-harbor-dry-storage": {
+    "creator": "Jekyll Harbor Marina dry storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://jekyllharbor.com/dry-storage/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 293,
+    "files": {
+      "640": "facility-photos/jekyll-harbor-dry-storage-640.webp",
+      "1024": "facility-photos/jekyll-harbor-dry-storage-800.webp"
+    }
+  },
+  "wildhorse-rv-boat-storage": {
+    "creator": "Wildhorse RV & Boat Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.wildhorservboatstorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 640,
+    "height": 480,
+    "files": {
+      "640": "facility-photos/wildhorse-rv-boat-storage-640.webp",
+      "1024": "facility-photos/wildhorse-rv-boat-storage-800.webp"
+    }
+  },
+  "country-stor-house-holt-cary": {
+    "creator": "Country Stor-House",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.countrystorhouse.com/1804-holt-rd-cary-nc-27519",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 533,
+    "files": {
+      "640": "facility-photos/country-stor-house-holt-cary-640.webp",
+      "1024": "facility-photos/country-stor-house-holt-cary-800.webp"
+    }
+  },
+  "go-store-it-trinity-cary": {
+    "creator": "Go Store It Self Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.gostoreit.com/locations/north-carolina/raleigh/1101-trinity-rd/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 533,
+    "files": {
+      "640": "facility-photos/go-store-it-trinity-cary-640.webp",
+      "1024": "facility-photos/go-store-it-trinity-cary-800.webp"
+    }
+  },
+  "labrie-rv-storage": {
+    "creator": "LaBrie RV Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://labriervstorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 768,
+    "height": 1024,
+    "files": {
+      "640": "facility-photos/labrie-rv-storage-640.webp",
+      "1024": "facility-photos/labrie-rv-storage-800.webp"
+    }
+  },
+  "public-storage-chandler-arizona-ave": {
+    "creator": "Public Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.publicstorage.com/self-storage-az-chandler/6246.html",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 640,
+    "height": 427,
+    "files": {
+      "640": "facility-photos/public-storage-chandler-arizona-ave-640.webp",
+      "1024": "facility-photos/public-storage-chandler-arizona-ave-800.webp"
+    }
+  },
+  "anchor-self-storage-huntersville": {
+    "creator": "Anchor Self Storage of Huntersville",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.anchorhuntersville.com/boat-rv-storage",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 533,
+    "files": {
+      "640": "facility-photos/anchor-self-storage-huntersville-640.webp",
+      "1024": "facility-photos/anchor-self-storage-huntersville-800.webp"
+    }
+  },
+  "go-store-it-statesville-charlotte": {
+    "creator": "Go Store It Self Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.gostoreit.com/locations/north-carolina/charlotte/9805-statesville-rd/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 600,
+    "files": {
+      "640": "facility-photos/go-store-it-statesville-charlotte-640.webp",
+      "1024": "facility-photos/go-store-it-statesville-charlotte-800.webp"
+    }
+  },
+  "keep-it-stored-poplar-tent-concord": {
+    "creator": "Keep It Stored - Poplar Tent Rd",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.keepitstored.com/locations/poplar-tent-rd-concord-nc-28027/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 1200,
+    "files": {
+      "640": "facility-photos/keep-it-stored-poplar-tent-concord-640.webp",
+      "1024": "facility-photos/keep-it-stored-poplar-tent-concord-800.webp"
+    }
+  },
+  "keep-it-stored-pitts-school-concord": {
+    "creator": "Keep It Stored - Pitts School Rd",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.keepitstored.com/locations/pitts-school-rd-concord-nc-28027",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 533,
+    "files": {
+      "640": "facility-photos/keep-it-stored-pitts-school-concord-640.webp",
+      "1024": "facility-photos/keep-it-stored-pitts-school-concord-800.webp"
+    }
+  },
+  "mint-hill-self-storage-arlington-church-charlotte": {
+    "creator": "Mint Hill Self Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.minthillselfstorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 519,
+    "files": {
+      "640": "facility-photos/mint-hill-self-storage-arlington-church-charlotte-640.webp",
+      "1024": "facility-photos/mint-hill-self-storage-arlington-church-charlotte-800.webp"
+    }
+  },
+  "union-road-rv-storage-gastonia": {
+    "creator": "Union Road RV Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.unionroadrvstorage.com/5513-union-road-gastonia-nc-28056",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 800,
+    "files": {
+      "640": "facility-photos/union-road-rv-storage-gastonia-640.webp",
+      "1024": "facility-photos/union-road-rv-storage-gastonia-800.webp"
+    }
+  },
+  "luxe-20x50-storage-bryan": {
+    "creator": "LUXE 20x50 Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.20x50storage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 450,
+    "files": {
+      "640": "facility-photos/luxe-20x50-storage-bryan-640.webp",
+      "1024": "facility-photos/luxe-20x50-storage-bryan-800.webp"
+    }
+  },
+  "rivermill-storage": {
+    "creator": "RiverMill Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.rivermillstorage.com/indoor-boat-auto-and-rv-storage/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 500,
+    "height": 333,
+    "files": {
+      "640": "facility-photos/rivermill-storage-640.webp",
+      "1024": "facility-photos/rivermill-storage-800.webp"
+    }
+  },
+  "my-storage-block-columbus": {
+    "creator": "My Storage Block",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.lock-storage.com/2025-box-rd-columbus-ga-31907",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 680,
+    "height": 510,
+    "files": {
+      "640": "facility-photos/my-storage-block-columbus-640.webp",
+      "1024": "facility-photos/my-storage-block-columbus-800.webp"
+    }
+  },
+  "twenty-four-seven-self-parking-columbus": {
+    "creator": "24/7 Self Parking and Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://247parkstore.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 534,
+    "files": {
+      "640": "facility-photos/twenty-four-seven-self-parking-columbus-640.webp",
+      "1024": "facility-photos/twenty-four-seven-self-parking-columbus-800.webp"
+    }
+  },
+  "dowling-road-storage": {
+    "creator": "Dowling Road Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.dowlingroadstoragetx.com/vehicle-storage/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 533,
+    "files": {
+      "640": "facility-photos/dowling-road-storage-640.webp",
+      "1024": "facility-photos/dowling-road-storage-800.webp"
+    }
+  },
+  "arrington-self-storage-college-station": {
+    "creator": "Arrington Self Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arringtonstorage.com/vehicle-storage/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 668,
+    "height": 400,
+    "files": {
+      "640": "facility-photos/arrington-self-storage-college-station-640.webp",
+      "1024": "facility-photos/arrington-self-storage-college-station-800.webp"
+    }
+  },
+  "storage-sense-columbus": {
+    "creator": "Storage Sense - Columbus",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.storagesense.com/location/USA/GA/Columbus/sense-columbus/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 533,
+    "files": {
+      "640": "facility-photos/storage-sense-columbus-640.webp",
+      "1024": "facility-photos/storage-sense-columbus-800.webp"
+    }
+  },
+  "soaring-eagle-storage-conroe": {
+    "creator": "Soaring Eagle Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://soaringeaglestorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 600,
+    "files": {
+      "640": "facility-photos/soaring-eagle-storage-conroe-640.webp",
+      "1024": "facility-photos/soaring-eagle-storage-conroe-800.webp"
+    }
+  },
+  "storage-105-conroe": {
+    "creator": "Storage 105",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.storage105.com/rv-storage",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 564,
+    "files": {
+      "640": "facility-photos/storage-105-conroe-640.webp",
+      "1024": "facility-photos/storage-105-conroe-800.webp"
+    }
+  },
+  "toy-vault-montgomery": {
+    "creator": "Toy Vault",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.toyvaultconroe.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 800,
+    "files": {
+      "640": "facility-photos/toy-vault-montgomery-640.webp",
+      "1024": "facility-photos/toy-vault-montgomery-800.webp"
+    }
+  },
+  "lockaway-storage-lake-conroe": {
+    "creator": "Lockaway Storage - Lake Conroe",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.lockaway-storage.com/storage-units/texas/montgomery/lockaway-storage-lake-conroe-396004/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 519,
+    "files": {
+      "640": "facility-photos/lockaway-storage-lake-conroe-640.webp",
+      "1024": "facility-photos/lockaway-storage-lake-conroe-800.webp"
+    }
+  },
+  "safe-and-secure-flour-bluff": {
+    "creator": "Safe & Secure Storage of Flour Bluff",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.safeandsecurestoragetx.com/facility/safe--secure-storage-of-flour-bluff",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 500,
+    "height": 300,
+    "files": {
+      "640": "facility-photos/safe-and-secure-flour-bluff-640.webp",
+      "1024": "facility-photos/safe-and-secure-flour-bluff-800.webp"
+    }
+  },
+  "safeguard-boat-rv-padre-island": {
+    "creator": "Safeguard Mini Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://safeguardministorage.com/safeguard-self-storage-locations-in-texas/9642-s-padre-island-dr-boat-rv-storage",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 600,
+    "height": 600,
+    "files": {
+      "640": "facility-photos/safeguard-boat-rv-padre-island-640.webp",
+      "1024": "facility-photos/safeguard-boat-rv-padre-island-800.webp"
+    }
+  },
+  "outrig-boat-stop": {
+    "creator": "Outrig Boat Stop",
+    "captured_at": "2026-12-01",
+    "source_url": "https://outrig.com/locations/outrig-boat-stop/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 534,
+    "files": {
+      "640": "facility-photos/outrig-boat-stop-640.webp",
+      "1024": "facility-photos/outrig-boat-stop-800.webp"
+    }
+  },
+  "recnation-brezina": {
+    "creator": "RecNation RV & Boat Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.recnationstorage.com/storage-facility/tx/corpus-christi/7030-brezina-rd/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 450,
+    "files": {
+      "640": "facility-photos/recnation-brezina-640.webp",
+      "1024": "facility-photos/recnation-brezina-800.webp"
+    }
+  },
+  "affordable-boat-rv-storage-mckinney": {
+    "creator": "Affordable Boat & RV Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.mckinney-storage.com/units",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 800,
+    "files": {
+      "640": "facility-photos/affordable-boat-rv-storage-mckinney-640.webp",
+      "1024": "facility-photos/affordable-boat-rv-storage-mckinney-800.webp"
+    }
+  },
+  "padre-island-storage-bullfinch": {
+    "creator": "Padre Island Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://padreislandstorage.com/rv-boat-storage/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 533,
+    "files": {
+      "640": "facility-photos/padre-island-storage-bullfinch-640.webp",
+      "1024": "facility-photos/padre-island-storage-bullfinch-800.webp"
+    }
+  },
+  "recnation-robinson-28153": {
+    "creator": "RecNation RV & Boat Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.recnationstorage.com/storage-facility/tx/conroe/28153-robinson-rd/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 600,
+    "files": {
+      "640": "facility-photos/recnation-robinson-28153-640.webp",
+      "1024": "facility-photos/recnation-robinson-28153-800.webp"
+    }
+  },
+  "haslet-boat-rv-storage": {
+    "creator": "Haslet Boat & RV Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.hasletstorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 480,
+    "height": 408,
+    "files": {
+      "640": "facility-photos/haslet-boat-rv-storage-640.webp",
+      "1024": "facility-photos/haslet-boat-rv-storage-800.webp"
+    }
+  },
+  "myplace-self-storage-dallas-maple": {
+    "creator": "MyPlace Self-Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://myplaceselfstorage.com/storage-locations/tx/dallas/6434-maple-ave/dallas-rv-storage/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 259,
+    "files": {
+      "640": "facility-photos/myplace-self-storage-dallas-maple-640.webp",
+      "1024": "facility-photos/myplace-self-storage-dallas-maple-800.webp"
+    }
+  },
+  "lakeview-boat-rv-storage-grand-prairie": {
+    "creator": "Lakeview Boat & RV Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://lakeviewstorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 302,
+    "files": {
+      "640": "facility-photos/lakeview-boat-rv-storage-grand-prairie-640.webp",
+      "1024": "facility-photos/lakeview-boat-rv-storage-grand-prairie-800.webp"
+    }
+  },
+  "honey-bee-rv-storage-lewisville": {
+    "creator": "Honey Bee RV Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.honeybeerv.com/rv-storage-locations/tx/lewisville/801-s-railroad-st",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 495,
+    "files": {
+      "640": "facility-photos/honey-bee-rv-storage-lewisville-640.webp",
+      "1024": "facility-photos/honey-bee-rv-storage-lewisville-800.webp"
+    }
+  },
+  "outrig-storage-keller-east": {
+    "creator": "Outrig Storage Keller East",
+    "captured_at": "2026-12-01",
+    "source_url": "https://outrig.com/locations/keller-east/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 534,
+    "files": {
+      "640": "facility-photos/outrig-storage-keller-east-640.webp",
+      "1024": "facility-photos/outrig-storage-keller-east-800.webp"
+    }
+  },
+  "north-fort-worth-storage-haslet": {
+    "creator": "North Fort Worth Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://nfwstorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 533,
+    "files": {
+      "640": "facility-photos/north-fort-worth-storage-haslet-640.webp",
+      "1024": "facility-photos/north-fort-worth-storage-haslet-800.webp"
+    }
+  },
+  "recnation-rv-boat-storage-plano": {
+    "creator": "RecNation RV & Boat Storage (East Plano Pkwy)",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.recnationstorage.com/storage-facility/tx/plano/1700-e-plano-pkwy/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 600,
+    "files": {
+      "640": "facility-photos/recnation-rv-boat-storage-plano-640.webp",
+      "1024": "facility-photos/recnation-rv-boat-storage-plano-800.webp"
+    }
+  },
+  "rv-380-mckinney": {
+    "creator": "380 RV & Boat Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.380rvstorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 1067,
+    "files": {
+      "640": "facility-photos/rv-380-mckinney-640.webp",
+      "1024": "facility-photos/rv-380-mckinney-800.webp"
+    }
+  },
+  "texas-380-denton": {
+    "creator": "Texas 380 RV Storage & Park",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.texas380rv.com/facility/texas-380-rv-storage--park",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 500,
+    "height": 300,
+    "files": {
+      "640": "facility-photos/texas-380-denton-640.webp",
+      "1024": "facility-photos/texas-380-denton-800.webp"
+    }
+  },
+  "teasley-lane-denton": {
+    "creator": "Teasley Lane Self Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.teasleylanestorage.com/storage-types/boat-rv-and-vehicle-storage/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 498,
+    "files": {
+      "640": "facility-photos/teasley-lane-denton-640.webp",
+      "1024": "facility-photos/teasley-lane-denton-800.webp"
+    }
+  },
+  "deland-self-storage": {
+    "creator": "DeLand Self Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.deland-ss.com/vehicle-storage",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 848,
+    "files": {
+      "640": "facility-photos/deland-self-storage-640.webp",
+      "1024": "facility-photos/deland-self-storage-800.webp"
+    }
+  },
+  "max-vault-new-smyrna": {
+    "creator": "New Smyrna Beach Boat & Storage Vault",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.maxvaultstorage.com/storage-units/florida/new-smyrna-beach/new-smyrna-beach-boat-storage-vaults-3502383/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 251,
+    "files": {
+      "640": "facility-photos/max-vault-new-smyrna-640.webp",
+      "1024": "facility-photos/max-vault-new-smyrna-800.webp"
+    }
+  },
+  "acorn-mini-storage-port-orange": {
+    "creator": "Acorn Mini Storage of Port Orange",
+    "captured_at": "2026-12-01",
+    "source_url": "https://port-orange.acornmini.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 450,
+    "files": {
+      "640": "facility-photos/acorn-mini-storage-port-orange-640.webp",
+      "1024": "facility-photos/acorn-mini-storage-port-orange-800.webp"
+    }
+  },
+  "advantage-stonebrook-frisco": {
+    "creator": "Advantage Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.advantagestorage.net/storage-locations/tx/frisco/301-rose-lane/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 720,
+    "height": 480,
+    "files": {
+      "640": "facility-photos/advantage-stonebrook-frisco-640.webp",
+      "1024": "facility-photos/advantage-stonebrook-frisco-800.webp"
+    }
+  },
+  "stor-it-boat-rv-ormond-beach": {
+    "creator": "Stor-It Boat and RV Center, LLC",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.storitfl.com/99-portland-rd-ormond-beach-fl-32174",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 600,
+    "files": {
+      "640": "facility-photos/stor-it-boat-rv-ormond-beach-640.webp",
+      "1024": "facility-photos/stor-it-boat-rv-ormond-beach-800.webp"
+    }
+  },
+  "steel-rail-rv-boat-storage": {
+    "creator": "Steel Rail RV and Boat Outdoor Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://rvboatstoragepalmcoast.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 768,
+    "height": 768,
+    "files": {
+      "640": "facility-photos/steel-rail-rv-boat-storage-640.webp",
+      "1024": "facility-photos/steel-rail-rv-boat-storage-800.webp"
+    }
+  },
+  "all-aboard-palm-coast": {
+    "creator": "All Aboard Storage - Palm Coast Depot",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.allaboardstorage.com/storage-locations/florida/palm-coast/6372-sr-100-east",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 534,
+    "files": {
+      "640": "facility-photos/all-aboard-palm-coast-640.webp",
+      "1024": "facility-photos/all-aboard-palm-coast-800.webp"
+    }
+  },
+  "recnation-deland-international-speedway": {
+    "creator": "RecNation RV & Boat Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.recnationstorage.com/storage-facility/fl/deland/2425-e-international-speedway-blvd/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 600,
+    "files": {
+      "640": "facility-photos/recnation-deland-international-speedway-640.webp",
+      "1024": "facility-photos/recnation-deland-international-speedway-800.webp"
+    }
+  },
+  "myplace-alston-durham": {
+    "creator": "MyPlace Self-Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://myplaceselfstorage.com/storage-locations/nc/durham/3822-s-alston-ave/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 527,
+    "height": 396,
+    "files": {
+      "640": "facility-photos/myplace-alston-durham-640.webp",
+      "1024": "facility-photos/myplace-alston-durham-800.webp"
+    }
+  },
+  "ample-gold-center-durham": {
+    "creator": "Ample Storage Center - Gold Center Business Park",
+    "captured_at": "2026-12-01",
+    "source_url": "https://amplestoragecenter.com/locations/nc/durham/the-gold-center/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 640,
+    "height": 427,
+    "files": {
+      "640": "facility-photos/ample-gold-center-durham-640.webp",
+      "1024": "facility-photos/ample-gold-center-durham-800.webp"
+    }
+  },
+  "cardinal-north-durham-oxford": {
+    "creator": "Cardinal Self Storage - North Durham",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.cardinalselfstorage.com/self-storage/nc/durham/oxford-rd/boat-rv-storage",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 600,
+    "height": 400,
+    "files": {
+      "640": "facility-photos/cardinal-north-durham-oxford-640.webp",
+      "1024": "facility-photos/cardinal-north-durham-oxford-800.webp"
+    }
+  },
+  "rollingview-marina-durham": {
+    "creator": "Rollingview Marina",
+    "captured_at": "2026-12-01",
+    "source_url": "https://rollingviewmarina.com/boat-storage/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 748,
+    "files": {
+      "640": "facility-photos/rollingview-marina-durham-640.webp",
+      "1024": "facility-photos/rollingview-marina-durham-800.webp"
+    }
+  },
+  "las-tierras-self-storage": {
+    "creator": "Las Tierras Self Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.lastierrasselfstorage.com/boat-rv-storage",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 600,
+    "files": {
+      "640": "facility-photos/las-tierras-self-storage-640.webp",
+      "1024": "facility-photos/las-tierras-self-storage-800.webp"
+    }
+  },
+  "national-self-storage-horizon-city": {
+    "creator": "National Self Storage Horizon City",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.nationalselfstorage.com/storage-units/texas/horizon-city/national-self-storage-horizon-city-117789/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 519,
+    "files": {
+      "640": "facility-photos/national-self-storage-horizon-city-640.webp",
+      "1024": "facility-photos/national-self-storage-horizon-city-800.webp"
+    }
+  },
+  "regency-self-storage-lomaland": {
+    "creator": "Regency Self Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.regencyselfstorageelpaso.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 213,
+    "files": {
+      "640": "facility-photos/regency-self-storage-lomaland-640.webp",
+      "1024": "facility-photos/regency-self-storage-lomaland-800.webp"
+    }
+  },
+  "storquest-montwood": {
+    "creator": "StorQuest Self Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.storquest.com/self-storage/tx/el-paso/10966-montwood-drive",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 418,
+    "files": {
+      "640": "facility-photos/storquest-montwood-640.webp",
+      "1024": "facility-photos/storquest-montwood-800.webp"
+    }
+  },
+  "carolina-storage-ramsey-fayetteville": {
+    "creator": "Carolina Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.carolinastorage.com/locations/fayetteville-nc-28311",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 534,
+    "files": {
+      "640": "facility-photos/carolina-storage-ramsey-fayetteville-640.webp",
+      "1024": "facility-photos/carolina-storage-ramsey-fayetteville-800.webp"
+    }
+  },
+  "andrews-mcarthur-fayetteville": {
+    "creator": "Andrews McArthur Mini Storage LLC",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.andrewsmcarthurministorage.com/1630-mcarthur-rd-fayetteville-nc-28311",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 496,
+    "files": {
+      "640": "facility-photos/andrews-mcarthur-fayetteville-640.webp",
+      "1024": "facility-photos/andrews-mcarthur-fayetteville-800.webp"
+    }
+  },
+  "american-flag-reilly-fayetteville": {
+    "creator": "American Flag Storage Reilly Road",
+    "captured_at": "2026-12-01",
+    "source_url": "https://americanflagstorage.com/locations/nc/fayetteville/american-flag-reilly-road/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 534,
+    "files": {
+      "640": "facility-photos/american-flag-reilly-fayetteville-640.webp",
+      "1024": "facility-photos/american-flag-reilly-fayetteville-800.webp"
+    }
+  },
+  "anytime-storage-flagstaff": {
+    "creator": "Anytime Storage - N Grant St",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.anytimestorage.com/storage-units/az/flagstaff/508-n-grant-st",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 680,
+    "height": 382,
+    "files": {
+      "640": "facility-photos/anytime-storage-flagstaff-640.webp",
+      "1024": "facility-photos/anytime-storage-flagstaff-800.webp"
+    }
+  },
+  "flagstaff-ranch-dark-sky": {
+    "creator": "Flagstaff Ranch Self Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.flagstaffranchstorage.com/dark-sky-drive",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 534,
+    "files": {
+      "640": "facility-photos/flagstaff-ranch-dark-sky-640.webp",
+      "1024": "facility-photos/flagstaff-ranch-dark-sky-800.webp"
+    }
+  },
+  "dark-sky-storage-flagstaff": {
+    "creator": "Dark Sky Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://darkskystorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 600,
+    "files": {
+      "640": "facility-photos/dark-sky-storage-flagstaff-640.webp",
+      "1024": "facility-photos/dark-sky-storage-flagstaff-800.webp"
+    }
+  },
+  "mountainaire-mini-storage": {
+    "creator": "Mountainaire Mini Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.mountainairestorage.com/units-pricing",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 600,
+    "files": {
+      "640": "facility-photos/mountainaire-mini-storage-640.webp",
+      "1024": "facility-photos/mountainaire-mini-storage-800.webp"
+    }
+  },
+  "katlon-rv-boat-storage": {
+    "creator": "Katlon RV & Boat Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://flagstaffrvboatstorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 650,
+    "height": 371,
+    "files": {
+      "640": "facility-photos/katlon-rv-boat-storage-640.webp",
+      "1024": "facility-photos/katlon-rv-boat-storage-800.webp"
+    }
+  },
+  "florida-secure-pembroke-pines": {
+    "creator": "Florida Secure Self-Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.floridasecurestorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 600,
+    "files": {
+      "640": "facility-photos/florida-secure-pembroke-pines-640.webp",
+      "1024": "facility-photos/florida-secure-pembroke-pines-800.webp"
+    }
+  },
+  "hollywood-rv-boat-storage": {
+    "creator": "Hollywood RV / Boat Storage Facility",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.hollywoodfl.org/288/RV-Boat-Storage-Facility",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 145,
+    "files": {
+      "640": "facility-photos/hollywood-rv-boat-storage-640.webp",
+      "1024": "facility-photos/hollywood-rv-boat-storage-800.webp"
+    }
+  },
+  "intermarine-fort-lauderdale": {
+    "creator": "InterMarine Fort Lauderdale",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.intermarineboats.com/boat-storage",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 247,
+    "files": {
+      "640": "facility-photos/intermarine-fort-lauderdale-640.webp",
+      "1024": "facility-photos/intermarine-fort-lauderdale-800.webp"
+    }
+  },
+  "riverfront-marina-fort-lauderdale": {
+    "creator": "Riverfront Marina",
+    "captured_at": "2026-12-01",
+    "source_url": "https://riverfrontmarina.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 400,
+    "files": {
+      "640": "facility-photos/riverfront-marina-fort-lauderdale-640.webp",
+      "1024": "facility-photos/riverfront-marina-fort-lauderdale-800.webp"
+    }
+  },
+  "storage-sense-flagstaff": {
+    "creator": "Storage Sense - Flagstaff",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.storagesense.com/location/USA/AZ/Flagstaff/sense-flagstaff-1892/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 533,
+    "files": {
+      "640": "facility-photos/storage-sense-flagstaff-640.webp",
+      "1024": "facility-photos/storage-sense-flagstaff-800.webp"
+    }
+  },
+  "port-32-fort-lauderdale": {
+    "creator": "PORT 32 Fort Lauderdale",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.port32marinas.com/p32marinas/ft-lauderdale",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 533,
+    "files": {
+      "640": "facility-photos/port-32-fort-lauderdale-640.webp",
+      "1024": "facility-photos/port-32-fort-lauderdale-800.webp"
+    }
+  },
+  "bluegate-boat-rv-storage-bonita-springs": {
+    "creator": "BlueGate Boat & RV Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://bluegateboatrv.com/locations/florida/bonita-springs/bluegate-boat-rv-storage-bonita-springs/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 533,
+    "files": {
+      "640": "facility-photos/bluegate-boat-rv-storage-bonita-springs-640.webp",
+      "1024": "facility-photos/bluegate-boat-rv-storage-bonita-springs-800.webp"
+    }
+  },
+  "diplomat-rv-boat-storage-cape-coral": {
+    "creator": "Diplomat RV & Boat Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.diplomatrvboat.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 533,
+    "files": {
+      "640": "facility-photos/diplomat-rv-boat-storage-cape-coral-640.webp",
+      "1024": "facility-photos/diplomat-rv-boat-storage-cape-coral-800.webp"
+    }
+  },
+  "big-toys-rv-boat-storage-north-fort-myers": {
+    "creator": "Big Toys RV and Boat Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://bigtoysrvandboatstorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 1067,
+    "files": {
+      "640": "facility-photos/big-toys-rv-boat-storage-north-fort-myers-640.webp",
+      "1024": "facility-photos/big-toys-rv-boat-storage-north-fort-myers-800.webp"
+    }
+  },
+  "on-guard-rv-boat-storage-fort-myers": {
+    "creator": "On Guard RV Boat Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.onguardrvboatstorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 274,
+    "files": {
+      "640": "facility-photos/on-guard-rv-boat-storage-fort-myers-640.webp",
+      "1024": "facility-photos/on-guard-rv-boat-storage-fort-myers-800.webp"
+    }
+  },
+  "recnation-coral-springs-nw-42nd": {
+    "creator": "RecNation RV & Boat Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.recnationstorage.com/storage-facility/fl/coral-springs/12101-northwest-42nd-st/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 600,
+    "files": {
+      "640": "facility-photos/recnation-coral-springs-nw-42nd-640.webp",
+      "1024": "facility-photos/recnation-coral-springs-nw-42nd-800.webp"
+    }
+  },
+  "honey-bee-rv-storage-bonita-springs": {
+    "creator": "Honey Bee RV Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.honeybeerv.com/rv-storage-locations/fl/bonita-springs/24300-s-tamiami-trail",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 533,
+    "files": {
+      "640": "facility-photos/honey-bee-rv-storage-bonita-springs-640.webp",
+      "1024": "facility-photos/honey-bee-rv-storage-bonita-springs-800.webp"
+    }
+  },
+  "park-720-cape-coral": {
+    "creator": "Park 720",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.park720.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 533,
+    "files": {
+      "640": "facility-photos/park-720-cape-coral-640.webp",
+      "1024": "facility-photos/park-720-cape-coral-800.webp"
+    }
+  },
+  "metromaxx-rv-boat-storage-fort-myers": {
+    "creator": "MetroMaxx Recreational Vehicles & Boat Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.metro-maxx.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 533,
+    "files": {
+      "640": "facility-photos/metromaxx-rv-boat-storage-fort-myers-640.webp",
+      "1024": "facility-photos/metromaxx-rv-boat-storage-fort-myers-800.webp"
+    }
+  },
+  "senyah-open-air-storage-lehigh-acres": {
+    "creator": "Senyah Open Air Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.senyahopenairstorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 640,
+    "height": 457,
+    "files": {
+      "640": "facility-photos/senyah-open-air-storage-lehigh-acres-640.webp",
+      "1024": "facility-photos/senyah-open-air-storage-lehigh-acres-800.webp"
+    }
+  },
+  "store-space-10720-metro-parkway-fort-myers": {
+    "creator": "Store Space Self Storage – Fort Myers",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.storespace.com/storage-locations/florida/storage-units-in-fort-myers/store-space-10720-metro-parkway-fort-myers-33966",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 603,
+    "files": {
+      "640": "facility-photos/store-space-10720-metro-parkway-fort-myers-640.webp",
+      "1024": "facility-photos/store-space-10720-metro-parkway-fort-myers-800.webp"
+    }
+  },
+  "store-space-824-sw-42nd-terrace-cape-coral": {
+    "creator": "Store Space Self Storage – Cape Coral",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.storespace.com/storage-locations/florida/storage-units-in-cape-coral/store-space-824-sw-42nd-terrace-cape-coral-33914",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 483,
+    "files": {
+      "640": "facility-photos/store-space-824-sw-42nd-terrace-cape-coral-640.webp",
+      "1024": "facility-photos/store-space-824-sw-42nd-terrace-cape-coral-800.webp"
+    }
+  },
+  "store-space-26300-old-41-rd-bonita-springs": {
+    "creator": "Store Space Self Storage – Bonita Springs",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.storespace.com/storage-locations/florida/storage-units-in-bonita-springs/store-space-26300-old-41-rd-bonita-springs-34135",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 600,
+    "files": {
+      "640": "facility-photos/store-space-26300-old-41-rd-bonita-springs-640.webp",
+      "1024": "facility-photos/store-space-26300-old-41-rd-bonita-springs-800.webp"
+    }
+  },
+  "recnation-rv-boat-storage-old-metro-pkwy": {
+    "creator": "RecNation RV & Boat Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.recnationstorage.com/storage-facility/fl/fort-myers/3151-old-metro-pkwy/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 600,
+    "files": {
+      "640": "facility-photos/recnation-rv-boat-storage-old-metro-pkwy-640.webp",
+      "1024": "facility-photos/recnation-rv-boat-storage-old-metro-pkwy-800.webp"
+    }
+  },
+  "freedom-self-storage-lewis": {
+    "creator": "Freedom Self Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.freedomselfstoragefwb.com/outdoor-boat-rv-1/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 243,
+    "files": {
+      "640": "facility-photos/freedom-self-storage-lewis-640.webp",
+      "1024": "facility-photos/freedom-self-storage-lewis-800.webp"
+    }
+  },
+  "store-space-2320-e-mall-dr-fort-myers": {
+    "creator": "Store Space Self Storage – Fort Myers",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.storespace.com/storage-locations/florida/storage-units-in-fort-myers/store-space-2320-e-mall-dr-fort-myers-33901",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 600,
+    "files": {
+      "640": "facility-photos/store-space-2320-e-mall-dr-fort-myers-640.webp",
+      "1024": "facility-photos/store-space-2320-e-mall-dr-fort-myers-800.webp"
+    }
+  },
+  "east-bay-boat-rv-navarre": {
+    "creator": "East Bay Boat & RV Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.eastbayboatrvstorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 800,
+    "files": {
+      "640": "facility-photos/east-bay-boat-rv-navarre-640.webp",
+      "1024": "facility-photos/east-bay-boat-rv-navarre-800.webp"
+    }
+  },
+  "navarre-boat-rv-storage": {
+    "creator": "Navarre Boat & RV Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.navarreboatandrvstoragellc.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 470,
+    "files": {
+      "640": "facility-photos/navarre-boat-rv-storage-640.webp",
+      "1024": "facility-photos/navarre-boat-rv-storage-800.webp"
+    }
+  },
+  "browns-outdoor-storage-crestview": {
+    "creator": "Brown's Outdoor Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://brownsoutdoorstorage.com/outdoor-covered-storage-boats-rvs/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 450,
+    "files": {
+      "640": "facility-photos/browns-outdoor-storage-crestview-640.webp",
+      "1024": "facility-photos/browns-outdoor-storage-crestview-800.webp"
+    }
+  },
+  "441-self-storage-alachua": {
+    "creator": "441 Self Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://441self-storage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 534,
+    "files": {
+      "640": "facility-photos/441-self-storage-alachua-640.webp",
+      "1024": "facility-photos/441-self-storage-alachua-800.webp"
+    }
+  },
+  "midgard-self-storage-newberry": {
+    "creator": "Midgard Self Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.midgardselfstorage.com/florida/newberry/sw-143rd-st",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 478,
+    "files": {
+      "640": "facility-photos/midgard-self-storage-newberry-640.webp",
+      "1024": "facility-photos/midgard-self-storage-newberry-800.webp"
+    }
+  },
+  "peoples-choice-storage-high-springs-us-27": {
+    "creator": "People's Choice Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://peopleschoicestorage.com/locations/west-us-highway-27-high-springs-fl-32643",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 419,
+    "files": {
+      "640": "facility-photos/peoples-choice-storage-high-springs-us-27-640.webp",
+      "1024": "facility-photos/peoples-choice-storage-high-springs-us-27-800.webp"
+    }
+  },
+  "ultimate-boat-rv-storage-newberry": {
+    "creator": "Ultimate Boat & RV Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.ultimateboatrvstorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 131,
+    "files": {
+      "640": "facility-photos/ultimate-boat-rv-storage-newberry-640.webp",
+      "1024": "facility-photos/ultimate-boat-rv-storage-newberry-800.webp"
+    }
+  },
+  "the-canopy-boat-rv-storage": {
+    "creator": "The Canopy Boat & RV Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.thecanopystorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 274,
+    "files": {
+      "640": "facility-photos/the-canopy-boat-rv-storage-640.webp",
+      "1024": "facility-photos/the-canopy-boat-rv-storage-800.webp"
+    }
+  },
+  "whittles-mini-storage": {
+    "creator": "Whittle's Mini Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.whittlesministorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 360,
+    "files": {
+      "640": "facility-photos/whittles-mini-storage-640.webp",
+      "1024": "facility-photos/whittles-mini-storage-800.webp"
+    }
+  },
+  "texas-city-boat-rv-storage": {
+    "creator": "Texas City Boat & RV Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://texascityboatstorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 512,
+    "height": 297,
+    "files": {
+      "640": "facility-photos/texas-city-boat-rv-storage-640.webp",
+      "1024": "facility-photos/texas-city-boat-rv-storage-800.webp"
+    }
+  },
+  "bayside-self-storage-galveston": {
+    "creator": "Bayside Self Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.baysideselfstoragegalveston.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 640,
+    "height": 480,
+    "files": {
+      "640": "facility-photos/bayside-self-storage-galveston-640.webp",
+      "1024": "facility-photos/bayside-self-storage-galveston-800.webp"
+    }
+  },
+  "moses-lake-boat-rv-storage": {
+    "creator": "Moses Lake Boat and RV Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.moseslakeboatandrvstorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 640,
+    "height": 480,
+    "files": {
+      "640": "facility-photos/moses-lake-boat-rv-storage-640.webp",
+      "1024": "facility-photos/moses-lake-boat-rv-storage-800.webp"
+    }
+  },
+  "stor-anything-gainesville": {
+    "creator": "STOR ANYTHING",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.storanything.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 450,
+    "files": {
+      "640": "facility-photos/stor-anything-gainesville-640.webp",
+      "1024": "facility-photos/stor-anything-gainesville-800.webp"
+    }
   }
 }

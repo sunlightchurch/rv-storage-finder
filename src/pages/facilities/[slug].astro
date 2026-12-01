@@ -6,7 +6,7 @@ import Mark from '../../components/Mark.astro';
 import RatingLine from '../../components/RatingLine.astro';
 import ResultMap from '../../components/ResultMap.astro';
 import { facilityPath, getFacilities, href, type FacilityRecord } from '../../lib/data';
-import { facilityPhoto } from '../../lib/facility-photos';
+import { facilityCredit, facilityPhoto } from '../../lib/facility-photos';
 import {
   factClass,
   formatBool,
@@ -194,7 +194,7 @@ const schema = pageGraph([
                 />
                 <figcaption>
                   <a href={shot.source_url} rel="noopener noreferrer" target="_blank">
-                    Photo: {shot.creator} / Mapillary, CC BY-SA 4.0
+                    {facilityCredit(shot, listing.name)}
                   </a>
                 </figcaption>
               </figure>
