@@ -53706,5 +53706,65 @@
         "1024": "facility-photos/click-it-union-gap-sat-800.webp"
       }
     }
+  ],
+  "bamboo-mini-boone": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/bamboo-mini-boone-sat-640.webp",
+        "1024": "facility-photos/bamboo-mini-boone-sat-800.webp"
+      }
+    }
+  ],
+  "nature-bay-tipton": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/nature-bay-tipton-sat-640.webp",
+        "1024": "facility-photos/nature-bay-tipton-sat-800.webp"
+      }
+    }
+  ],
+  "nature-bay-stanwood": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/nature-bay-stanwood-sat-640.webp",
+        "1024": "facility-photos/nature-bay-stanwood-sat-800.webp"
+      }
+    }
+  ],
+  "switch-storage-chelan": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/switch-storage-chelan-sat-640.webp",
+        "1024": "facility-photos/switch-storage-chelan-sat-800.webp"
+      }
+    }
   ]
 }
