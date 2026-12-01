@@ -1,0 +1,43 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: topeka-ks
+city: Topeka
+state: Kansas
+state_code: KS
+metro: Topeka
+summary: >-
+  Adaptable Storage publishes RV and boat parking in Topeka at one monthly rate.
+sparefoot_slug: Topeka-KS
+neighbor_path: kansas/topeka
+sparefoot_note: null
+photo: topeka
+listings:
+  - slug: adaptable-storage-topeka
+    name: "Adaptable Storage"
+    street: "5525 SW Randolph Avenue"
+    city: "Topeka"
+    state_code: KS
+    postal_code: "66609"
+    lat: null
+    lng: null
+    phone: "(785) 862-8645"
+    website: "https://www.adaptablestoragetopeka.com/rv-boat-storage"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    fees:
+      deposit: "No deposit."
+    price_notes: "A parking spot for an RV or a boat is $45/month."
+    waitlist: null
+    notes: >-
+      The lot is fenced and lighted, with video surveillance and a key-fob gate. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.adaptablestoragetopeka.com/rv-boat-storage
+        title: "RV and boat storage"
+    last_verified: "2026-12-01"

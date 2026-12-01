@@ -1,0 +1,42 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: fargo-nd
+city: Fargo
+state: North Dakota
+state_code: ND
+metro: Fargo
+summary: >-
+  Greenwater Storage publishes indoor parking for RVs, boats, and other vehicles in north Fargo. The page does not print a vehicle rate.
+sparefoot_slug: Fargo-ND
+neighbor_path: north-dakota/fargo
+sparefoot_note: null
+photo: fargo
+listings:
+  - slug: greenwater-fargo
+    name: "Greenwater Storage"
+    street: "4201 14th Ave N"
+    city: "Fargo"
+    state_code: ND
+    postal_code: "58102"
+    lat: null
+    lng: null
+    phone: "(701) 751-1991"
+    website: "https://www.greenwaterstorage.com/4201-14th-ave-n-fargo-nd-58102"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Access 24 hours. Office Monday-Friday 9:00 AM-6:00 PM. Saturday and Sunday office closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor RV, boat, and vehicle parking with drive-up access. The page says the gate is controlled and video is recorded. Closed on Christmas, New Year's, and Thanksgiving. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.greenwaterstorage.com/4201-14th-ave-n-fargo-nd-58102
+        title: "Greenwater Storage"
+    last_verified: "2026-12-01"

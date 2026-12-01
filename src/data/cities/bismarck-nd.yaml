@@ -1,0 +1,99 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: bismarck-nd
+city: Bismarck
+state: North Dakota
+state_code: ND
+metro: Bismarck
+summary: >-
+  Denny's Storage and Storage Kings publish boat and RV space in Bismarck. None of the pages prints a vehicle rate.
+sparefoot_slug: Bismarck-ND
+neighbor_path: north-dakota/bismarck
+sparefoot_note: null
+photo: bismarck
+listings:
+  - slug: dennys-43rd-bismarck
+    name: "Denny's Storage"
+    street: "1444 43rd Ave NE"
+    city: "Bismarck"
+    state_code: ND
+    postal_code: "58503"
+    lat: null
+    lng: null
+    phone: "(701) 255-2804"
+    website: "https://www.dennysstorage.com/storage-units/north-dakota/bismarck/denny-s-storage-3502253/"
+    vehicles: [rv, boat]
+    storage_types: [covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The facility page lists RV, car, and boat storage, including enclosed RV storage, canopy parking, and indoor vehicle storage. Other Denny's addresses on the page are not described as boat or RV lots. No vehicle rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.dennysstorage.com/storage-units/north-dakota/bismarck/denny-s-storage-3502253/
+        title: "Denny's Storage Bismarck"
+    last_verified: "2026-12-01"
+
+  - slug: storage-kings-north-bismarck
+    name: "Storage Kings"
+    street: "2045 71st Ave NE"
+    city: "Bismarck"
+    state_code: ND
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(701) 751-0119"
+    website: "https://storagekingsnd.com/our-services/boat-and-rv-storage/boat-and-rv-storage-in-bismarck/"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      North Bismarck boat and RV storage, indoor and outdoor, for motorhomes, campers, boats on trailers, and fish houses. The page says cameras run 24/7. No ZIP code and no rate are printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://storagekingsnd.com/our-services/boat-and-rv-storage/boat-and-rv-storage-in-bismarck/
+        title: "Storage Kings boat and RV storage"
+    last_verified: "2026-12-01"
+
+  - slug: storage-kings-south-bismarck
+    name: "Storage Kings"
+    street: "4525 Centurion Drive"
+    city: "Bismarck"
+    state_code: ND
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(701) 751-0119"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      South Bismarck boat and RV storage on the same page, indoor and outdoor. No ZIP code and no rate are printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://storagekingsnd.com/our-services/boat-and-rv-storage/boat-and-rv-storage-in-bismarck/
+        title: "Storage Kings boat and RV storage"
+    last_verified: "2026-12-01"

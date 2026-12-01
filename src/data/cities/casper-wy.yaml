@@ -1,0 +1,42 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: casper-wy
+city: Casper
+state: Wyoming
+state_code: WY
+metro: Casper
+summary: >-
+  Casper RV Storage publishes uncovered space for RVs, boats, and trailers. The page prints a monthly rate.
+sparefoot_slug: Casper-WY
+neighbor_path: wyoming/casper
+sparefoot_note: null
+photo: casper
+listings:
+  - slug: casper-rv-storage
+    name: "Casper RV Storage"
+    street: "4901 CY Ave"
+    city: "Casper"
+    state_code: WY
+    postal_code: "82604"
+    lat: null
+    lng: null
+    phone: "(307) 577-0597"
+    website: "https://casperrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Access 24 hours. Office by appointment."
+    price_notes: "Spaces are $40/month."
+    waitlist: null
+    notes: >-
+      Uncovered outdoor storage. The lot is fenced, with video surveillance and a personal gate code. A dump station is described as a future plan, not as available. No reusable photo of this lot was found.
+    sources:
+      - url: https://casperrvstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"

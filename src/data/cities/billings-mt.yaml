@@ -1,0 +1,72 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: billings-mt
+city: Billings
+state: Montana
+state_code: MT
+metro: Billings
+summary: >-
+  SYT Storage and R E RV and Boat Storage publish RV and boat space in Billings. Both pages print monthly rates.
+sparefoot_slug: Billings-MT
+neighbor_path: montana/billings
+sparefoot_note: null
+photo: billings
+listings:
+  - slug: syt-storage-billings
+    name: "SYT Storage"
+    street: "1127 S 31st Street West"
+    city: "Billings"
+    state_code: MT
+    postal_code: "59102"
+    lat: null
+    lng: null
+    phone: "(406) 652-7603"
+    website: "https://www.sytstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 60
+    clearance_ft: 14
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    access_hours: "Gate access 24 hours. Office Monday-Friday 8:00 AM-4:00 PM."
+    price_notes: "Enclosed heated units: 22 by 30 feet $725/month, 22 by 50 feet $1,100/month, and 25 by 60 feet drive-through $1,450/month. Rates do not include monthly electric or gas use."
+    waitlist: null
+    notes: >-
+      Units built in 2020 with 14-foot overhead doors and a private man door. Boats, motorhomes, and trailers are listed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.sytstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: re-rv-boat-billings
+    name: "R E RV & Boat Storage"
+    street: "5017 HW 87 North Round Up Road"
+    city: "Billings"
+    state_code: MT
+    postal_code: "59105"
+    lat: null
+    lng: null
+    phone: "(406) 660-2280"
+    website: "https://www.rervboatstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    access_hours: "Gate access 24/7. Office Monday-Friday 9:00 AM-5:00 PM. Saturday and Sunday office closed."
+    price_notes: "Covered three-sided storage is $100 a month. Outside parking is $30 a month."
+    waitlist: null
+    notes: >-
+      Ten covered spaces with electric hookups and 45 open spaces. The lot is fenced, and the page says it is plowed in winter. A free first month with a 12-month contract is a special, not the regular rate. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.rervboatstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
