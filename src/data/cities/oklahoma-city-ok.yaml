@@ -6,9 +6,8 @@ state: Oklahoma
 state_code: OK
 metro: Oklahoma City
 summary: >-
-  These facilities publish RV or boat storage in Oklahoma City. No regular
-  monthly rate was printed on the pages opened for this batch. OKC Pro Storage
-  did not load, so it is not listed.
+  These facilities publish RV or boat storage in Oklahoma City or Harrah.
+  Each card uses only what that page states.
 sparefoot_slug: Oklahoma-City-OK
 neighbor_path: oklahoma/oklahoma-city
 sparefoot_note: null
@@ -153,3 +152,33 @@ listings:
       - url: https://www.okcstorage.net/
         title: Official website
     last_verified: "2026-11-30"
+
+  - slug: slipping-j-harrah
+    name: Slipping J Storage
+    street: 2150 N Peebly Rd
+    city: Harrah
+    state_code: OK
+    postal_code: "73045"
+    lat: null
+    lng: null
+    phone: "(405) 454-0241"
+    website: https://www.slippingjstorage.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [covered, enclosed]
+    max_length_ft: 55
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Open covered boat and RV parking is $150.00 per month. Enclosed boat and RV storage of 40 by 14 is $300 per month. RV storage is $400 per month with 20-amp power and $425 per month with 30-amp power."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page lists covered and enclosed boat and RV spaces at 2150 N Peebly Rd. The covered parking note says no electric. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.slippingjstorage.com/pages/rent
+        title: Slipping J Storage rent page
+    last_verified: "2026-12-01"

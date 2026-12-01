@@ -7,8 +7,8 @@ state: Oklahoma
 state_code: OK
 metro: Tulsa
 summary: >-
-  These facilities publish RV or boat storage in Tulsa, Glenpool, or Broken
-  Arrow. Each card uses only what that page states.
+  These facilities publish RV or boat storage in Tulsa, Glenpool, Broken
+  Arrow, or Sperry. Each card uses only what that page states.
 sparefoot_slug: Tulsa-OK
 neighbor_path: oklahoma/tulsa
 sparefoot_note: null
@@ -252,4 +252,34 @@ listings:
     sources:
       - url: https://click4storage.com/location/secure-boat-rv-storage-in-broken-arrow/
         title: Click Storage Broken Arrow
+    last_verified: "2026-12-01"
+
+  - slug: tallchief-sperry
+    name: Tallchief Boat & RV Storage
+    street: 11751 Lake Road
+    city: Sperry
+    state_code: OK
+    postal_code: "74073"
+    lat: null
+    lng: null
+    phone: "(918) 857-1766"
+    website: https://www.tallchiefboatrvstorage.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: 40
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Outside parking of 40 by 12 is $35 per month. Enclosed spaces are $90 per month for 30 by 10, $140 per month for 30 by 12, $150 per month for 32 by 12 and 40 by 12, and $225 per month for 40 by 12 with a remote door."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page lists outdoor and enclosed boat and RV storage at 11751 Lake Road. Several enclosed spaces include an outlet and a light. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.tallchiefboatrvstorage.com/pages/rent
+        title: Tallchief Boat and RV Storage rent page
     last_verified: "2026-12-01"

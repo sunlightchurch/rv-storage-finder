@@ -5,8 +5,8 @@ state: Georgia
 state_code: GA
 metro: Atlanta
 summary: These facilities publish an RV or boat storage page in the Atlanta area, including Marietta,
-  Kennesaw, Buford, Peachtree City, McDonough, Lawrenceville, and Atlanta. Each card uses only what
-  that page states.
+  Kennesaw, Buford, Peachtree City, McDonough, Lawrenceville, Oakwood, Acworth, Rossville, and Atlanta.
+  Each card uses only what that page states.
 sparefoot_slug: Atlanta-GA
 neighbor_path: georgia/atlanta
 sparefoot_note: This link opens Atlanta results. Several verified lots are in Marietta, Buford, McDonough,
@@ -917,4 +917,94 @@ listings:
   sources:
     - url: https://www.southernrv.com/southern-rv-storage-mcdonough
       title: "Southern RV VIP Storage"
+  last_verified: "2026-12-01"
+
+- slug: north-georgia-rossville
+  name: North Georgia Climate Storage
+  street: 12 Emmerson Drive
+  city: Rossville
+  state_code: GA
+  postal_code: "30741"
+  lat: null
+  lng: null
+  phone: "(423) 681-1707"
+  website: https://www.northgeorgiaclimatestorage.com/pages/rent
+  vehicles: [rv, boat]
+  storage_types: [open]
+  max_length_ft: 30
+  clearance_ft: null
+  power_hookups: null
+  dump_station: null
+  wash_station: null
+  gated: null
+  cameras: null
+  access_24h: null
+  price_notes: "Secured outdoor parking for RVs, boats, and trailers is $27 per month, $38 per month, or $65 per month by length."
+  billing_term: null
+  waitlist: null
+  notes: >-
+    The rent page lists those outdoor parking sizes at 12 Emmerson Drive. No reusable photo of this lot was found.
+  sources:
+    - url: https://www.northgeorgiaclimatestorage.com/pages/rent
+      title: North Georgia Climate Storage rent page
+  last_verified: "2026-12-01"
+
+- slug: clarks-creek-acworth
+  name: "Clark's Creek Boat Storage"
+  street: 5924 Allatoona Gateway
+  city: Acworth
+  state_code: GA
+  postal_code: "30102"
+  lat: null
+  lng: null
+  phone: "(678) 390-2561"
+  website: https://www.clarkscreekboatstorage.com/pages/rent
+  vehicles: [boat]
+  storage_types: []
+  max_length_ft: 40
+  clearance_ft: null
+  power_hookups: null
+  dump_station: null
+  wash_station: null
+  gated: null
+  cameras: null
+  access_24h: null
+  price_notes: "Spaces are $130.00 per month."
+  billing_term: null
+  waitlist: null
+  notes: >-
+    The rent page lists boat storage at 5924 Allatoona Gateway and shows 20 by 10 and 40 by 11 spaces at $130.00 per month. No reusable photo of this lot was found.
+  sources:
+    - url: https://www.clarkscreekboatstorage.com/pages/rent
+      title: Clark's Creek Boat Storage rent page
+  last_verified: "2026-12-01"
+
+- slug: oakwood-boat-rv
+  name: Oakwood Boat & RV Storage
+  street: 4302 McBrayer Rd
+  city: Oakwood
+  state_code: GA
+  postal_code: "30566"
+  lat: null
+  lng: null
+  phone: null
+  website: https://www.oakwoodboatrvstorage.com/pages/rent
+  vehicles: [rv, boat]
+  storage_types: [open, covered]
+  max_length_ft: 50
+  clearance_ft: 15
+  power_hookups: true
+  dump_station: true
+  wash_station: true
+  gated: true
+  cameras: true
+  access_24h: true
+  price_notes: "A covered jet-ski space is $100 per month. Covered boat and RV spaces are $165, $170, and $185 per month. Uncovered spaces are $120, $145, and $165 per month. Partially covered spaces are $145 per month. Three-sided covered spaces are $245 and $270 per month."
+  billing_term: null
+  waitlist: null
+  notes: >-
+    The rent page lists covered, partially covered, and uncovered boat and RV spaces at 4302 McBrayer Rd. It includes 20-amp power, a wash-down station, a dump station, cameras, and 24/7 gate access. No reusable photo of this lot was found.
+  sources:
+    - url: https://www.oakwoodboatrvstorage.com/pages/rent
+      title: Oakwood Boat and RV Storage rent page
   last_verified: "2026-12-01"

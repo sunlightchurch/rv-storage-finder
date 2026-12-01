@@ -5,7 +5,7 @@ state: Indiana
 state_code: IN
 metro: Indianapolis
 summary: >-
-  These facilities publish RV or boat storage in Indianapolis and Noblesville. Just Add Water prints seasonal boat prices, not a monthly rate.
+  These facilities publish RV or boat storage in Indianapolis, Noblesville, or Elwood. Each card uses only what that page states.
 sparefoot_slug: Indianapolis-IN
 neighbor_path: indiana/indianapolis
 sparefoot_note: null
@@ -157,4 +157,34 @@ listings:
     sources:
       - url: https://www.storage-mart.com/indianapolis/rv-storage
         title: "StorageMart Indianapolis RV storage"
+    last_verified: "2026-12-01"
+
+  - slug: noblesville-elwood
+    name: Fishers/Noblesville Boat & RV Storage
+    street: 10900 N. State Rd. 37
+    city: Elwood
+    state_code: IN
+    postal_code: "46036"
+    lat: null
+    lng: null
+    phone: "(317) 776-3000"
+    website: https://www.noblesvilleboatrv.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Uncovered parking at this address is $101 per month for 26 by 12, $111 per month for 30 by 12, and $126 per month for 40 by 12."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page prints 10900 N. State Rd. 37 for this lot. A later section titled Noblesville/Cicero does not print a second street, so those prices are not on this card. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.noblesvilleboatrv.com/pages/rent
+        title: Fishers and Noblesville Boat and RV Storage rent page
     last_verified: "2026-12-01"

@@ -5,7 +5,7 @@ state: Kentucky
 state_code: KY
 metro: Louisville
 summary: >-
-  These facilities publish RV or boat storage in Louisville or La Grange. Each card uses only what that page states.
+  These facilities publish RV or boat storage in Louisville, La Grange, Eddyville, or New Concord. Each card uses only what that page states.
 sparefoot_slug: Louisville-KY
 neighbor_path: kentucky/louisville
 sparefoot_note: null
@@ -158,4 +158,94 @@ listings:
     sources:
       - url: https://www.tgifboatandrvstorage.com/pages/rent
         title: TGIF Boat and RV Storage rent page
+    last_verified: "2026-12-01"
+
+  - slug: all-seasons-eddyville-6017
+    name: All Seasons Boat and RV
+    street: 80 State Route 6017
+    city: Eddyville
+    state_code: KY
+    postal_code: "42038"
+    lat: null
+    lng: null
+    phone: "(270) 625-8188"
+    website: https://allseasonsboatrv.storageunitsoftware.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: 45
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "The first facility lists 13 by 25 at $125 per month, 13 by 30 at $135 per month, and 13 by 35 at $155 per month."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page names two Eddyville streets and labels some spaces as the first facility. This card uses the first-facility vehicle spaces. No reusable photo of this lot was found.
+    sources:
+      - url: https://allseasonsboatrv.storageunitsoftware.com/pages/rent
+        title: All Seasons Boat and RV rent page
+    last_verified: "2026-12-01"
+
+  - slug: all-seasons-eddyville-93
+    name: All Seasons Boat and RV
+    street: 2845 St. Rt. 93 S
+    city: Eddyville
+    state_code: KY
+    postal_code: "42038"
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: 50
+    clearance_ft: 14
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "The second facility lists outdoor parking at $55 per month for 30 by 14 and $60 per month for 40 by 12. Covered spaces are $140 per month for 40 feet and $160 per month for 50 feet. Enclosed spaces are $220 per month for 38.5 feet and $250 per month for 50 feet."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page labels these sizes as the second facility at 2845 St. Rt. 93 S. No reusable photo of this lot was found.
+    sources:
+      - url: https://allseasonsboatrv.storageunitsoftware.com/pages/rent
+        title: All Seasons Boat and RV rent page
+    last_verified: "2026-12-01"
+
+  - slug: stateline-new-concord
+    name: State Line RV and Boat Storage
+    street: 14800 ky-121
+    city: New Concord
+    state_code: KY
+    postal_code: "42076"
+    lat: null
+    lng: null
+    phone: "(731) 333-3465"
+    website: https://www.statelineboatstorage.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 40
+    clearance_ft: 16
+    power_hookups: true
+    dump_station: null
+    wash_station: true
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "An RV or boat space of 40 by 14 is $195.00 per month."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page says each unit has an electric plug and a light, and that water is available in the parking lot to wash. A second figure of $205.00 per month is also printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.statelineboatstorage.com/pages/rent
+        title: State Line RV and Boat Storage rent page
     last_verified: "2026-12-01"

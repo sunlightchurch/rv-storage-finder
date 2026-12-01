@@ -6,9 +6,9 @@ state: Colorado
 state_code: CO
 metro: Denver
 summary: >-
-  These facilities publish RV or boat storage in Aurora, Centennial, and
-  Littleton. Each card uses the city on that page. None printed a regular
-  monthly vehicle rate.
+  These facilities publish RV or boat storage in the Denver area and nearby
+  Colorado towns, including Brighton, Fort Lupton, and New Castle. Each card
+  uses only what that page states.
 sparefoot_slug: Denver-CO
 neighbor_path: colorado/denver
 sparefoot_note: null
@@ -440,4 +440,94 @@ listings:
     sources:
       - url: https://4thstreetrv.com/
         title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: cmon-back-new-castle
+    name: "C'mon Back Boat and RV Storage"
+    street: 6255 County Rd 335
+    city: New Castle
+    state_code: CO
+    postal_code: "81647"
+    lat: null
+    lng: null
+    phone: "(970) 973-5532"
+    website: https://www.cmonbackstorage.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "A 20-foot space is $69 per month. A 30-foot space is $79 per month. A 40-foot space is $99 per month."
+    billing_term: null
+    waitlist: "The 20-foot and 40-foot spaces are marked Waiting List."
+    notes: >-
+      The rent page lists boat, RV, and trailer spaces at 6255 County Rd 335. Electricity on the 40-foot space is an extra charge. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.cmonbackstorage.com/pages/rent
+        title: C'mon Back Boat and RV Storage rent page
+    last_verified: "2026-12-01"
+
+  - slug: northstar-brighton
+    name: NorthStar RV Storage
+    street: 2185 County Road 17
+    city: Brighton
+    state_code: CO
+    postal_code: "80603"
+    lat: null
+    lng: null
+    phone: "(303) 435-5982"
+    website: https://www.northstarrvstoragetoddcreek.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Outdoor storage is $35 per month for up to 15 feet, $40 per month for up to 20 feet, $45 per month for up to 25 feet, $55 per month for 30 to 35 feet, and $60 per month for 35-foot pull-through spaces."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page lists outdoor and covered RV and boat storage at 2185 County Road 17. The monthly figures above match the one-month, six-month, and twelve-month prices printed for those rows. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.northstarrvstoragetoddcreek.com/pages/rent
+        title: NorthStar RV Storage rent page
+    last_verified: "2026-12-01"
+
+  - slug: skyline-fort-lupton
+    name: Skyline RV & Boat Storage
+    street: 13546 County Road 8
+    city: Fort Lupton
+    state_code: CO
+    postal_code: "80621"
+    lat: null
+    lng: null
+    phone: "(720) 400-3922"
+    website: https://skylinervandboatstorage.storageunitsoftware.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "A 20-foot back-in space is $40.00 per month. A 30-foot back-in space is $50.00 per month. A 40-foot back-in space is $59.58 per month."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page lists RV, boat, and automobile spaces at 13546 County Road 8. It also advertises the first two months free with a one-year commitment. That offer is not the monthly rate. No reusable photo of this lot was found.
+    sources:
+      - url: https://skylinervandboatstorage.storageunitsoftware.com/pages/rent
+        title: Skyline RV and Boat Storage rent page
     last_verified: "2026-12-01"
