@@ -5,7 +5,8 @@ state: Ohio
 state_code: OH
 metro: Columbus
 summary: >-
-  Lee's RV & Boat Storage in Hilliard and Alum Creek Storage in Delaware publish RV and boat storage for the Columbus area. Lee's prints monthly rates. Alum Creek does not.
+  These facilities publish RV or boat storage in the Columbus area, including
+  Hilliard, Delaware, and Westerville. Each card uses only what that page states.
 sparefoot_slug: Columbus-OH
 neighbor_path: ohio/columbus
 sparefoot_note: null
@@ -71,4 +72,66 @@ listings:
     sources:
       - url: https://alumcreekboatandrvstorage.com/
         title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: cardinal-westerville
+    name: Cardinal Self Storage
+    street: 415 Maxtown Rd
+    city: Westerville
+    state_code: OH
+    postal_code: "43082"
+    lat: null
+    lng: null
+    phone: "(614) 423-6991"
+    website: https://www.cardinalselfstorage.net/415-maxtown-rd-westerville-oh-43082-rv-storage
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: 45
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access 6:00 AM - 10:00 PM daily. Office Mon-Fri 9:00 AM - 6:00 PM, Sat 9:00 AM - 5:00 PM, Sun 10:00 AM - 3:00 PM."
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The location page lists indoor and outdoor boat and RV storage at 415 Maxtown Rd, including covered and uncovered parking. Indoor spaces are described from 30 to 45 feet. It lists a fence, a gate, 30 video cameras, and power outlets in premium units. No monthly rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.cardinalselfstorage.net/415-maxtown-rd-westerville-oh-43082-rv-storage
+        title: Cardinal Self Storage Westerville
+    last_verified: "2026-12-01"
+
+  - slug: westerville-premier
+    name: Westerville Premier Storage
+    street: 6165 Westerville Rd
+    city: Westerville
+    state_code: OH
+    postal_code: "43081"
+    lat: null
+    lng: null
+    phone: "(614) 924-9924"
+    website: https://www.westervillepremierstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    access_hours: "Listed access Mon-Sun 6:00 am - 9:00 pm. The page also says to ask about 24/7 access."
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The page lists uncovered outdoor boat and RV parking at 6165 Westerville Rd, with a fence, a gate, and video surveillance. Posted access hours are 6:00 am to 9:00 pm, and the page also says to ask about 24/7 access, so 24-hour access is not marked yes or no. No monthly rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.westervillepremierstorage.com/
+        title: Westerville Premier Storage
     last_verified: "2026-12-01"

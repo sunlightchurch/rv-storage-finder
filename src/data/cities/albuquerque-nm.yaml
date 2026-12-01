@@ -5,8 +5,8 @@ state: New Mexico
 state_code: NM
 metro: Albuquerque
 summary: >-
-  These facilities publish RV or boat storage in Albuquerque. None of the
-  pages printed a monthly rate.
+  These facilities publish RV or boat storage in Albuquerque or Rio Rancho.
+  Each card uses only what that page states.
 sparefoot_slug: Albuquerque-NM
 neighbor_path: new-mexico/albuquerque
 sparefoot_note: null
@@ -106,4 +106,65 @@ listings:
     sources:
       - url: https://rvusastorage.com/
         title: Official website
+    last_verified: "2026-12-01"
+
+  - slug: xtreme-storage-albuquerque
+    name: Xtreme Storage Albuquerque
+    street: 100 Trumbull Ave. SE
+    city: Albuquerque
+    state_code: NM
+    postal_code: "87102"
+    lat: null
+    lng: null
+    phone: "(505) 888-2430"
+    website: https://www.xtremestoragenm.com/pages/rv-boat-storage
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Outside parking is $75 per month for 20 by 10 and 25 by 12, $85 per month for 30 by 12 and 35 by 12, and $95 per month for 40 by 12. Covered parking is $135 per month for 25 by 10, $140 per month for 38 by 10, $175 per month for 40 by 13, 41 by 12, and 40 by 14, and $200 per month or $150 per month for 38 by 20. Indoor parking is $250 per month for 30 by 12 and $275 per month for 35 by 12 and 40 by 13."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The boat and RV page lists outside, covered, and indoor parking at 100 Trumbull Ave. SE. Covered spaces are described as enclosed on three sides. One covered 38 by 10 note says the 10-foot width is better for vehicles, campers, and boats than for Class A or Class C RVs. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.xtremestoragenm.com/pages/rv-boat-storage
+        title: Xtreme Storage boat and RV page
+    last_verified: "2026-12-01"
+
+  - slug: rio-rancho-rv-boat
+    name: Rio Rancho RV & Boat Storage
+    street: 1150 Veranda Dr SE
+    city: Rio Rancho
+    state_code: NM
+    postal_code: "87124"
+    lat: null
+    lng: null
+    phone: "(505) 892-8665"
+    website: https://rioranchorvandboatstoragenm.com/
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: true
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    access_hours: "Office Monday-Saturday 9:00 AM - 5:00 PM. Sunday closed."
+    price_notes: "Covered storage is $189/Mo. Outdoor storage is $119/Mo."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The page lists covered and outdoor RV and boat storage at 1150 Veranda Dr SE. It says the lot is fully fenced, with two keypad entry gates, surveillance cameras, a free dump station, and managers on site 24 hours. Office hours are Monday through Saturday, 9:00 AM to 5:00 PM. No reusable photo of this lot was found.
+    sources:
+      - url: https://rioranchorvandboatstoragenm.com/
+        title: Rio Rancho RV and Boat Storage
     last_verified: "2026-12-01"

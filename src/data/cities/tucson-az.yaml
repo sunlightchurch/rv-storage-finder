@@ -6,7 +6,8 @@ state_code: AZ
 metro: Tucson
 summary: >-
   These facilities publish an RV or boat storage page in Tucson or nearby
-  Marana, Oro Valley, or Sahuarita. Each card uses only what that page states.
+  Marana, Oro Valley, Sahuarita, or Green Valley. Each card uses only what
+  that page states.
 sparefoot_slug: Tucson-AZ
 neighbor_path: arizona/tucson
 sparefoot_note: null
@@ -601,3 +602,94 @@ listings:
       - url: "https://www.uhaul.com/Locations/Self-Storage-near-Tucson-AZ-85730/943054"
         title: "U-Haul Moving & Storage at Davis Monthan AFB location page"
     last_verified: "2026-11-20"
+
+  - slug: recnation-tucson-wilmot-6001
+    name: "RecNation RV & Boat Storage"
+    street: 6001 S Wilmot Rd
+    city: Tucson
+    state_code: AZ
+    postal_code: "85756"
+    lat: null
+    lng: null
+    phone: null
+    website: https://www.recnationstorage.com/rv-storage/az/tucson/
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: "RV spaces from $126/month."
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      The Tucson page lists this address for RV storage and says the facilities accept boats and boat trailers. It says every lease is month-to-month and that 24/7 gate access is available upon request. Security cameras run continuously. Outdoor and covered spaces are listed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/az/tucson/
+        title: RecNation Tucson RV storage
+    last_verified: "2026-12-01"
+
+  - slug: santa-cruz-valley-green-valley
+    name: Santa Cruz Valley Boat & RV Storage
+    street: 50 E. Duval Road
+    city: Green Valley
+    state_code: AZ
+    postal_code: "85614"
+    lat: null
+    lng: null
+    phone: "(520) 282-4085"
+    website: https://www.scvrvstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: false
+    access_hours: "Mon-Fri 8:00 am - 8:00 pm; Sat 9:00 am - 7:00 pm; Sun 9:00 am - 9:00 pm"
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The page offers outdoor RV and boat storage at 50 E. Duval Road, with spots from 12 by 15 feet to 12 by 50 feet, 24/7 surveillance, and controlled access. No monthly rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.scvrvstorage.com/
+        title: Santa Cruz Valley Boat and RV Storage
+    last_verified: "2026-12-01"
+
+  - slug: green-valley-rv-storage
+    name: Green Valley RV & Self Storage
+    street: "1730 W Duval Commerce Ct #5"
+    city: Green Valley
+    state_code: AZ
+    postal_code: "85614"
+    lat: null
+    lng: null
+    phone: "(520) 648-2492"
+    website: https://www.greenvalleystorage.com/
+    vehicles: [rv]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: null
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      The page says the facility at 1730 W Duval Commerce Ct specializes in RV storage, with drive-up roll-up units, electronic gate access, and month-to-month rentals. No monthly rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.greenvalleystorage.com/
+        title: Green Valley RV and Self Storage
+    last_verified: "2026-12-01"

@@ -5,7 +5,8 @@ state: Missouri
 state_code: MO
 metro: Kansas City
 summary: >-
-  Kansas City North Storage publishes enclosed and outdoor parking for RVs and boats. The uncovered rates on the page exclude boats.
+  These facilities publish RV or boat storage in Kansas City or nearby
+  Smithville, Trimble, or Odessa. Each card uses only what that page states.
 sparefoot_slug: Kansas-City-MO
 neighbor_path: missouri/kansas-city
 sparefoot_note: null
@@ -40,4 +41,96 @@ listings:
     sources:
       - url: https://www.kansascitynorthstorage.com/rv-boat-storage/
         title: "RV and boat storage"
+    last_verified: "2026-12-01"
+
+  - slug: recnation-smithville
+    name: "RecNation RV & Boat Storage"
+    street: 18316 Collins Rd
+    city: Smithville
+    state_code: MO
+    postal_code: "64089"
+    lat: null
+    lng: null
+    phone: "(816) 532-3890"
+    website: https://www.recnationstorage.com/rv-storage/mo/kansas-city/
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: "RV spaces from $74/month."
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      The Kansas City page lists this address for RV and boat storage and prints RV spaces from $74/month. The facility page says there is 24/7 camera coverage, remote gate access, and month-to-month leasing. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/mo/kansas-city/
+        title: RecNation Kansas City RV storage
+      - url: https://www.recnationstorage.com/storage-facility/mo/smithville/18316-collins-rd/
+        title: RecNation Smithville facility page
+    last_verified: "2026-12-01"
+
+  - slug: recnation-trimble
+    name: "RecNation RV & Boat Storage"
+    street: 6800 Highway 169
+    city: Trimble
+    state_code: MO
+    postal_code: "64492"
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "RV spaces from $36/month."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The Kansas City page lists this address for RV and boat storage and prints RV spaces from $36/month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/mo/kansas-city/
+        title: RecNation Kansas City RV storage
+    last_verified: "2026-12-01"
+
+  - slug: motor-haven-odessa
+    name: Motor Haven
+    street: 12583 N. Outer Rd.
+    city: Odessa
+    state_code: MO
+    postal_code: "64076"
+    lat: null
+    lng: null
+    phone: "(816) 867-0400"
+    website: https://www.motorhaven74.com/
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: true
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      The page lists enclosed RV and boat storage at 12583 N. Outer Rd., with 12-foot-wide doors that are 14 feet tall, a 120-volt outlet, month-to-month rent, 24-hour gated access, video surveillance, and an RV dump station. The headline is a fall special of $247 per month for 30 by 14, $547 for 50 by 15, and $747 for 55 by 20 with a walk-in door. That special is not recorded as the regular rate. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.motorhaven74.com/
+        title: Motor Haven
     last_verified: "2026-12-01"
