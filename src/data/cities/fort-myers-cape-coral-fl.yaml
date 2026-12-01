@@ -667,3 +667,93 @@ listings:
       - url: "https://www.storespace.com/storage-locations/florida/storage-units-in-fort-myers/store-space-2320-e-mall-dr-fort-myers-33901"
         title: Store Space Fort Myers location page
     last_verified: "2026-11-27"
+
+  - slug: recnation-laredo
+    name: "RecNation RV & Boat Storage"
+    street: "8930 Laredo Ave"
+    city: "Fort Myers"
+    state_code: FL
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: "https://www.recnationstorage.com/rv-storage/fl/fort-myers/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $137/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run continuously and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/fl/fort-myers/
+        title: "RecNation Fort Myers"
+    last_verified: "2026-12-01"
+
+  - slug: recnation-jetport
+    name: "RecNation RV & Boat Storage"
+    street: "14600 Jetport Loop"
+    city: "Fort Myers"
+    state_code: FL
+    postal_code: "33913"
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $220/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run continuously and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/fl/fort-myers/
+        title: "RecNation Fort Myers"
+    last_verified: "2026-12-01"
+
+  - slug: recnation-marion-punta-gorda
+    name: "RecNation RV & Boat Storage"
+    street: "25378 Marion Ave"
+    city: "Punta Gorda"
+    state_code: FL
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $53/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run continuously and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/fl/fort-myers/
+        title: "RecNation Fort Myers"
+    last_verified: "2026-12-01"

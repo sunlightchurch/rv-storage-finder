@@ -282,3 +282,96 @@ listings:
       - url: "https://www.uhaul.com/Locations/Self-Storage-near-Port-Saint-Lucie-FL-34952/037523"
         title: A Plus Storage location page
     last_verified: "2026-11-20"
+
+  - slug: manatee-marina-stuart
+    name: "Manatee Marina"
+    street: "4905 SE Dixie Hwy"
+    city: "Stuart"
+    state_code: FL
+    postal_code: "34997"
+    lat: null
+    lng: null
+    phone: "(772) 283-6714"
+    website: "https://www.manateemarina.com/storage-info/"
+    vehicles: [boat]
+    storage_types: [enclosed]
+    max_length_ft: 37
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    access_hours: "Marina 7:00 AM-5:00 PM daily. A security guard is on duty at night."
+    billing_detail: "Three months minimum. Annual contracts are paid in advance."
+    fees:
+      deposit: "One month security deposit on monthly dry-storage contracts."
+    price_notes: "Dry storage paid monthly is $325.00 for a boat 20 feet or less and $750.00 for 37 feet."
+    waitlist: null
+    notes: >-
+      Rates use overall length, including pulpits and swim platforms. An additional charge applies for T-tops, hard tops, radar arches, and extra-wide beams. One haul-out a day includes a freshwater hull wash. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.manateemarina.com/storage-info/
+        title: "Dry storage rates"
+    last_verified: "2026-12-01"
+
+  - slug: sailfish-marina-stuart
+    name: "Sailfish Marina of Stuart"
+    street: "3565 S.E. St. Lucie Blvd"
+    city: "Stuart"
+    state_code: FL
+    postal_code: "34997"
+    lat: null
+    lng: null
+    phone: "(772) 283-1122"
+    website: "https://sailfishmarinastuart.com/dockage-dry-storage/"
+    vehicles: [boat]
+    storage_types: [enclosed]
+    max_length_ft: 29
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Dry storage in and out 7:00 AM-5:00 PM, seven days."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Two high-and-dry barns store about 200 power boats up to 29 feet. Staff rinse the hull and flush the engines when the boat returns. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://sailfishmarinastuart.com/dockage-dry-storage/
+        title: "Dockage and dry storage"
+    last_verified: "2026-12-01"
+
+  - slug: pirates-cove-stuart
+    name: "Pirate's Cove Resort & Marina"
+    street: "4307 SE Bayview St."
+    city: "Stuart"
+    state_code: FL
+    postal_code: "34997"
+    lat: null
+    lng: null
+    phone: "(772) 287-2500"
+    website: "https://www.piratescoveresort.com/marina/"
+    vehicles: [boat]
+    storage_types: []
+    max_length_ft: 32
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Rack in and out Monday-Sunday 7:00 AM-5:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Dry rack storage for boats up to 32 feet, separate from the wet slips. One haul-out a day includes a freshwater rinse. Rates depend on length, beam, and accessories, and no dollar rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.piratescoveresort.com/marina/
+        title: "Marina"
+    last_verified: "2026-12-01"
