@@ -5,7 +5,7 @@ state: Minnesota
 state_code: MN
 metro: Minneapolis-St. Paul
 summary: >-
-  These facilities publish RV or boat storage in Minneapolis, St. Paul, and nearby suburbs. Mini Mall prices a space by the four-week period. The others do not print a monthly vehicle rate.
+  These facilities publish RV or boat storage in Minneapolis, St. Paul, nearby suburbs, Spring Park, and Rochester. Each card uses only what that page states.
 sparefoot_slug: Minneapolis-MN
 neighbor_path: minnesota/minneapolis
 sparefoot_note: null
@@ -336,4 +336,65 @@ listings:
     sources:
       - url: https://www.fivestarstorage.biz/storage-locations/mn/st-paul/1500-marshall-ave
         title: "Five Star Storage on Marshall Avenue"
+    last_verified: "2026-12-01"
+
+  - slug: sunset-boat-yards
+    name: Sunset Boat Yards
+    street: 4068 Sunset Drive
+    city: Spring Park
+    state_code: MN
+    postal_code: "55384"
+    lat: null
+    lng: null
+    phone: "(952) 471-9515"
+    website: https://www.sunsetboatyards.com/
+    vehicles: [boat]
+    storage_types: [enclosed]
+    max_length_ft: 23
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The page lists dry-stack storage on Lake Minnetonka at 4068 Sunset Drive for boats up to 23 feet, and says the boat stays in the warehouse except when it is in use. Winter storage is also named. No monthly rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.sunsetboatyards.com/
+        title: Sunset Boat Yards
+    last_verified: "2026-12-01"
+
+  - slug: uhaul-rochester-north
+    name: U-Haul Storage of Rochester North
+    street: 1264 Hadleyview Ct NE
+    city: Rochester
+    state_code: MN
+    postal_code: "55906"
+    lat: null
+    lng: null
+    phone: "(507) 216-6859"
+    website: https://www.uhaul.com/Locations/Self-Storage-near-Rochester-MN-55906/726028/
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    access_hours: "Mon-Sun: 24 hours"
+    price_notes: "Spaces tagged RV, boat, and vehicle parking: $59.95 per month (Outside Level, No Climate)."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The location page lists a space tagged RV, boat, and vehicle parking. Published storage access is Mon-Sun 24 hours. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.uhaul.com/Locations/Self-Storage-near-Rochester-MN-55906/726028/
+        title: U-Haul Storage of Rochester North
     last_verified: "2026-12-01"

@@ -5,8 +5,8 @@ state: Mississippi
 state_code: MS
 metro: Gulfport
 summary: >-
-  These facilities publish boat or RV storage in Gulfport. None of the three
-  pages printed a monthly storage rate.
+  These facilities publish boat or RV storage in Gulfport. Each card uses
+  only what that page states.
 sparefoot_slug: Gulfport-MS
 neighbor_path: mississippi/gulfport
 sparefoot_note: null
@@ -112,3 +112,34 @@ listings:
       - url: https://coastalboatnrvstorage.com/contact.html
         title: Coastal Boat and RV Storage contact
     last_verified: "2026-11-30"
+
+  - slug: captains-wharf-gulfport
+    name: Captain's Wharf Marina
+    street: 1408 Cowan Rd
+    city: Gulfport
+    state_code: MS
+    postal_code: "39507"
+    lat: null
+    lng: null
+    phone: "(228) 669-9237"
+    website: https://www.captainswharfmarina.com/dry-dock-gulfport
+    vehicles: [boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    access_hours: "Monday-Friday 8am-6pm. Saturday 7am-7pm. Sunday 7am-6pm."
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The page lists dry-dock boat storage at 1408 Cowan Rd and says the marina is now leasing. No dollar rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.captainswharfmarina.com/dry-dock-gulfport
+        title: Captain's Wharf dry dock
+    last_verified: "2026-12-01"

@@ -5,8 +5,8 @@ state: Alabama
 state_code: AL
 metro: Orange Beach
 summary: >-
-  These facilities publish boat or RV storage in Orange Beach. U-Own-It says
-  to call for a price. Advanced Marine prints a monthly membership fee.
+  These facilities publish boat or RV storage in Orange Beach. Each card uses
+  only what that page states.
 sparefoot_slug: Orange-Beach-AL
 neighbor_path: alabama/orange-beach
 sparefoot_note: null
@@ -110,3 +110,96 @@ listings:
       - url: https://www.advancedmarineandpower.com/storage.cfm
         title: Advanced Marine storage page
     last_verified: "2026-11-30"
+
+  - slug: romar-marina
+    name: Romar Marina
+    street: 26350 Cotton Bayou Drive
+    city: Orange Beach
+    state_code: AL
+    postal_code: "36561"
+    lat: null
+    lng: null
+    phone: "(251) 981-9771"
+    website: https://romarmarina.com/pricing.html
+    vehicles: [boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Wave runners and jet skis are $200 monthly. Two wave runners are $350 per month with an annual lease."
+    billing_term: month-to-month
+    billing_detail: "Permanent dry storage is month to month with a 4 month minimum."
+    waitlist: null
+    notes: >-
+      The pricing page lists dry storage at 26350 Cotton Bayou Drive. Monthly dry storage is $17.00 per foot, and permanent dry storage is $20.00 per foot month to month. Those boat rates are priced per foot. No reusable photo of this lot was found.
+    sources:
+      - url: https://romarmarina.com/pricing.html
+        title: Romar Marina pricing
+    last_verified: "2026-12-01"
+
+  - slug: happy-harbor-orange-beach
+    name: Happy Harbor Marina
+    street: 27212 Marina Road
+    city: Orange Beach
+    state_code: AL
+    postal_code: "36561"
+    lat: null
+    lng: null
+    phone: "(251) 981-6111"
+    website: https://www.happyharbors.com/boat-storage-at-happy-harbor
+    vehicles: [boat]
+    storage_types: [enclosed]
+    max_length_ft: 30
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: true
+    gated: null
+    cameras: null
+    access_24h: null
+    access_hours: "Forklifts run 8 a.m. to 5 p.m."
+    price_notes: "Boats 18 to 21 feet are $370 per month for a one-year term, $420 per month for 7 to 10 months, and $480 per month with a 6-month minimum. Boats 22 to 25 feet are $420, $470, and $530 per month on those same terms. Boats 26 to 30 feet are $470, $520, and $580 per month on those same terms."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The page lists dry-storage racks for boats up to 30 feet, and not pontoons or catamarans, at 27212 Marina Road. Dry storage includes unlimited launches and a freshwater rinse. Forklifts run from 8 a.m. to 5 p.m. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.happyharbors.com/boat-storage-at-happy-harbor
+        title: Happy Harbor dry storage
+    last_verified: "2026-12-01"
+
+  - slug: zekes-landing
+    name: Zeke's Landing Marina
+    street: 26619 Perdido Beach Boulevard
+    city: Orange Beach
+    state_code: AL
+    postal_code: "36561"
+    lat: null
+    lng: null
+    phone: "(251) 981-4044"
+    website: https://www.zekeslanding.com/dry-storage/
+    vehicles: [boat]
+    storage_types: [open, enclosed]
+    max_length_ft: 34
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: true
+    gated: null
+    cameras: true
+    access_24h: null
+    access_hours: "Splashing 8:00am-3:00pm. Pickup 3:00pm-6:00pm."
+    price_notes: null
+    billing_term: null
+    waitlist: "The page says to ask to be added to the dry-storage waitlist."
+    notes: >-
+      The dry-storage page lists a fully enclosed building and outdoor racks at 26619 Perdido Beach Boulevard. Inside dry storage is limited to 34 feet long and 10.5 feet wide. Pricing starts at $16.50 per foot of overall length. Pontoon boats are not accepted. The page lists video coverage and freshwater engine flushing. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.zekeslanding.com/dry-storage/
+        title: Zeke's Landing dry storage
+    last_verified: "2026-12-01"

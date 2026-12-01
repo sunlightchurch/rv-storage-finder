@@ -5,9 +5,8 @@ state: Louisiana
 state_code: LA
 metro: New Orleans
 summary: >-
-  These facilities publish outdoor RV or boat storage, indoor RV parking, or
-  indoor dry-stack boat storage in New Orleans. General DeGaulle prints a
-  dated move-in banner and no regular rate, so that card says price not posted.
+  These facilities publish RV or boat storage in New Orleans, Slidell,
+  Mandeville, or Covington. Each card uses only what that page states.
 sparefoot_slug: New-Orleans-LA
 neighbor_path: louisiana/new-orleans
 sparefoot_note: null
@@ -120,3 +119,183 @@ listings:
       - url: http://seabrookharbormarine.com/
         title: SeaBrook Harbor and Marine
     last_verified: "2026-11-30"
+
+  - slug: sportsmans-slidell
+    name: Sportsman's Boat/RV Storage and Marina
+    street: 55050 US-90
+    city: Slidell
+    state_code: LA
+    postal_code: "70461"
+    lat: null
+    lng: null
+    phone: "(504) 503-0421"
+    website: https://sportsmansstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: true
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The page lists boat and RV storage at 55050 US-90, with 24/7 access, paved floors, a private boat launch for tenants, and boat cleaning stations. No monthly rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://sportsmansstorage.com/
+        title: Sportsman's Boat and RV Storage
+    last_verified: "2026-12-01"
+
+  - slug: safe-stor-orleans
+    name: Safe-Stor
+    street: 1824 Orleans St.
+    city: Mandeville
+    state_code: LA
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(985) 845-7867"
+    website: https://safe-stor.com/rv-boat-storage/
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The RV and boat page names this as the dedicated Mandeville lot, with covered spaces, free ice, free electrical hookups, and a free vacuum for parking tenants. The same page says the properties are gated, with 24/7 video surveillance and a personal gate code. No monthly rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://safe-stor.com/rv-boat-storage/
+        title: Safe-Stor RV and boat storage
+    last_verified: "2026-12-01"
+
+  - slug: safe-stor-florida
+    name: Safe-Stor
+    street: 809 Florida St.
+    city: Mandeville
+    state_code: LA
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The RV and boat page lists this Mandeville address among its Northshore RV and boat locations. It says the properties are gated, with 24/7 video surveillance and a personal gate code. No monthly rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://safe-stor.com/rv-boat-storage/
+        title: Safe-Stor RV and boat storage
+    last_verified: "2026-12-01"
+
+  - slug: safe-stor-hwy-59
+    name: Safe-Stor
+    street: 1008 Hwy. 59
+    city: Mandeville
+    state_code: LA
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The RV and boat page lists this Mandeville address among its Northshore RV and boat locations. It says the properties are gated, with 24/7 video surveillance and a personal gate code. No monthly rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://safe-stor.com/rv-boat-storage/
+        title: Safe-Stor RV and boat storage
+    last_verified: "2026-12-01"
+
+  - slug: safe-stor-forest
+    name: Safe-Stor
+    street: 3704 Forest Dr.
+    city: Mandeville
+    state_code: LA
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The RV and boat page lists this Mandeville address among its Northshore RV and boat locations. It says the properties are gated, with 24/7 video surveillance and a personal gate code. No monthly rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://safe-stor.com/rv-boat-storage/
+        title: Safe-Stor RV and boat storage
+    last_verified: "2026-12-01"
+
+  - slug: safe-stor-covington
+    name: Safe-Stor
+    street: 74282 Hwy. 25
+    city: Covington
+    state_code: LA
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The RV and boat page lists this Covington address among its Northshore RV and boat locations. It says the properties are gated, with 24/7 video surveillance and a personal gate code. No monthly rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://safe-stor.com/rv-boat-storage/
+        title: Safe-Stor RV and boat storage
+    last_verified: "2026-12-01"
