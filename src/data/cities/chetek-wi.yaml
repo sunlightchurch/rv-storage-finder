@@ -1,0 +1,47 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: chetek-wi
+city: Chetek
+state: Wisconsin
+state_code: WI
+metro: Rice Lake
+summary: >-
+  Big Toyz Storage prints summer and outdoor monthly rates for boats, RVs,
+  and campers at 876 25th Street in Chetek.
+sparefoot_slug: Chetek-WI
+neighbor_path: wisconsin/chetek
+sparefoot_note: null
+photo: chetek
+listings:
+  - slug: big-toyz-storage-chetek
+    name: Big Toyz Storage
+    street: 876 25th Street
+    city: Chetek
+    state_code: WI
+    postal_code: "54728"
+    lat: null
+    lng: null
+    phone: "(715) 651-1245"
+    website: https://www.bigtoyzstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: 40
+    clearance_ft: 16
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: >-
+      Summer indoor storage for boats, RVs, and campers is $150 per month.
+      Outdoor storage is $40 per month on a 10 by 40 gravel pad.
+    waitlist: null
+    notes: >-
+      The page says the building is 16 feet high and has video security. Summer
+      indoor storage has a four-month minimum, June through September. Winter
+      indoor storage is priced per foot with a six-month minimum and is not
+      used as the monthly rate. The lot is at 876 25th Street.
+    sources:
+      - url: https://www.bigtoyzstorage.com/
+        title: Official website
+    last_verified: "2026-12-01"

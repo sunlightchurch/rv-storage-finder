@@ -1,0 +1,47 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: redding-ca
+city: Redding
+state: California
+state_code: CA
+metro: Redding
+summary: >-
+  Shasta Lake RV Boat and Mini Storage prints monthly prices for its largest
+  units, which the page says can hold a boat, at 14700 Wonderland Blvd.
+sparefoot_slug: Redding-CA
+neighbor_path: california/redding
+sparefoot_note: null
+photo: redding
+listings:
+  - slug: shasta-lake-rv-boat-redding
+    name: Shasta Lake RV Boat and Mini Storage
+    street: 14700 Wonderland Blvd
+    city: Redding
+    state_code: CA
+    postal_code: "96003"
+    lat: null
+    lng: null
+    phone: "(530) 275-5222"
+    website: https://www.shastalakestorage.com/pages/rent-storage-redding-ca-96003
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: 55
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: >-
+      A 12.3 by 45 unit that can hold a boat is $300 per month. A 12.3 by 55
+      unit that can hold a boat is $340 per month.
+    waitlist: null
+    notes: >-
+      The rent page is for Shasta Lake RV Boat and Mini Storage at 14700
+      Wonderland Blvd. Smaller units on the same page are described as
+      household storage and are not listed here. One larger size is marked as
+      a starting price and is not listed here.
+    sources:
+      - url: https://www.shastalakestorage.com/pages/rent-storage-redding-ca-96003
+        title: Rent page
+    last_verified: "2026-12-01"

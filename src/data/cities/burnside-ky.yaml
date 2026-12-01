@@ -1,0 +1,46 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: burnside-ky
+city: Burnside
+state: Kentucky
+state_code: KY
+metro: Somerset
+summary: >-
+  Lake Cumberland RV Rentals prints an outdoor boat storage rate at 156 White
+  Lane, south of General Burnside Island.
+sparefoot_slug: Burnside-KY
+neighbor_path: kentucky/burnside
+sparefoot_note: null
+photo: burnside
+listings:
+  - slug: lake-cumberland-boat-storage
+    name: Lake Cumberland RV Rentals
+    street: 156 White Lane
+    city: Burnside
+    state_code: KY
+    postal_code: "42519"
+    lat: null
+    lng: null
+    phone: "(606) 271-0491"
+    website: https://www.lakecumberlandrvrentals.com/boatstorage.html
+    vehicles: [boat]
+    storage_types: [open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: true
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: Outdoor storage is $45 per month.
+    waitlist: null
+    notes: >-
+      The boat storage page lists 12 by 40 units and outdoor storage at 156
+      White Lane. Gravel units are $700 per year and concrete units are $800
+      per year, so those yearly prices are not used as a monthly rate. The
+      page says electric is available in each unit, there is a divider between
+      units, and water is available for boat cleaning.
+    sources:
+      - url: https://www.lakecumberlandrvrentals.com/boatstorage.html
+        title: Boat storage page
+    last_verified: "2026-12-01"

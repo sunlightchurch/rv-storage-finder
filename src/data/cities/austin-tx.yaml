@@ -7,7 +7,7 @@ metro: Austin
 summary: >-
   These facilities publish an RV or boat storage page in Austin or nearby
   Round Rock, Georgetown, Leander, Cedar Park, Kyle, Pflugerville, Volente,
-  Manor, or Spicewood.
+  Manor, Spicewood, or Jonestown.
   Each card uses only what that page states. Coordinates are included only
   when the opened page prints them.
 sparefoot_slug: Austin-TX
@@ -1048,4 +1048,107 @@ listings:
     sources:
       - url: https://www.americanboatrv.com/pages/rent
         title: American Boat and RV Storage rent page
+    last_verified: "2026-12-01"
+
+  - slug: lake-travis-rv-checotah
+    name: Lake Travis RV & Boat Storage
+    street: 15601 Checotah Dr
+    city: Austin
+    state_code: TX
+    postal_code: "78734"
+    lat: null
+    lng: null
+    phone: "(512) 266-3290"
+    website: https://www.laketravisrvandboatstorage.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: >-
+      Open parking 24 by 9 is $55 per month. A trailer under 11 feet wide and
+      24 feet long is $65 per month. Open parking 35 by 11 is $75 per month.
+      Open parking 50 by 12 is $85 per month.
+    waitlist: null
+    notes: >-
+      The rent page lists those open boat, trailer, and RV spaces at 15601
+      Checotah Dr.
+    sources:
+      - url: https://www.laketravisrvandboatstorage.com/pages/rent
+        title: Rent page
+    last_verified: "2026-12-01"
+
+  - slug: lake-travis-boat-spicewood
+    name: Lake Travis Boat and RV Storage
+    street: 21000 State Highway 71 West
+    city: Spicewood
+    state_code: TX
+    postal_code: "78669"
+    lat: null
+    lng: null
+    phone: "(512) 423-7019"
+    website: https://www.laketravisboatandrvstorage.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [covered, enclosed, open]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: >-
+      A small canopy is $75 per month. Onsite uncovered parking 15 by 50 is
+      $60 per month. A large canopy 20 by 40 is $150 per month. Enclosed
+      storage 11 by 30 is $155 per month. Covered RV storage 12.5 by 45 is
+      $155 per month and 12.5 by 50 is $175 per month. Covered RV storage 15
+      by 50 is $400 per month.
+    waitlist: null
+    notes: >-
+      The rent page lists those boat and RV spaces at 21000 State Highway 71
+      West. Covered spaces have gravel floors. The 12.5-foot covered spaces
+      include 20-amp service and say air conditioners and refrigerators cannot
+      be run.
+    sources:
+      - url: https://www.laketravisboatandrvstorage.com/pages/rent
+        title: Rent page
+    last_verified: "2026-12-01"
+
+  - slug: easy-st-jonestown
+    name: Easy St. Storage
+    street: 18803 FM 1431
+    city: Jonestown
+    state_code: TX
+    postal_code: "78645"
+    lat: null
+    lng: null
+    phone: "(713) 320-5251"
+    website: https://easytxstorage.com/parking/rv-motorhome-parking/
+    vehicles: [rv]
+    storage_types: [open]
+    max_length_ft: 45
+    clearance_ft: null
+    power_hookups: false
+    dump_station: false
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    access_hours: "6:00 AM to 10:00 PM every day"
+    price_notes: Open RV and motorhome parking starts at $65 per month.
+    waitlist: null
+    notes: >-
+      The page describes open-air parking on FM 1431 in Jonestown for
+      motorhomes and travel trailers. It says there is no shore power and no
+      dump station or water. Access is 6:00 AM to 10:00 PM every day. The rate
+      starts at $65 per month and then depends on the rig.
+    sources:
+      - url: https://easytxstorage.com/parking/rv-motorhome-parking/
+        title: RV parking page
     last_verified: "2026-12-01"

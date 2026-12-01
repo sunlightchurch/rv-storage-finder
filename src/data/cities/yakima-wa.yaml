@@ -1,0 +1,47 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: yakima-wa
+city: Yakima
+state: Washington
+state_code: WA
+metro: Yakima
+summary: >-
+  Circle H RV Park & Storage names storage lots at 1107 S 18th Street. The
+  page does not print a monthly storage rate.
+sparefoot_slug: Yakima-WA
+neighbor_path: washington/yakima
+sparefoot_note: null
+photo: yakima
+listings:
+  - slug: circle-h-rv-park-yakima
+    name: Circle H RV Park & Storage
+    street: 1107 S 18th St
+    city: Yakima
+    state_code: WA
+    postal_code: "98901"
+    lat: null
+    lng: null
+    phone: "(509) 457-3683"
+    website: http://www.circlehrvpark.com/
+    vehicles: [rv]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    fees:
+      deposit: "$50 security deposit"
+    waitlist: null
+    notes: >-
+      The site is Circle H RV Park & Storage at 1107 S 18th St and has a
+      Storage & Lots section. It says units and lots require a $50 security
+      deposit and that the facility provides the lock. No monthly storage
+      rate is printed.
+    sources:
+      - url: http://www.circlehrvpark.com/
+        title: Official website
+    last_verified: "2026-12-01"

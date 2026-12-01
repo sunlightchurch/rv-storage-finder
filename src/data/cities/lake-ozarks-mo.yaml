@@ -1,0 +1,144 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: lake-ozarks-mo
+city: Lake of the Ozarks
+state: Missouri
+state_code: MO
+metro: Lake of the Ozarks
+summary: >-
+  These facilities publish boat or RV storage around Table Rock Lake and the
+  Lake of the Ozarks. Each card uses only what that page states.
+sparefoot_slug: Lake-Ozark-MO
+neighbor_path: missouri/lake-ozark
+sparefoot_note: null
+photo: lake-ozarks
+listings:
+  - slug: table-rock-storage-shell-knob
+    name: Table Rock Storage
+    street: 24958 State Highway 39
+    city: Shell Knob
+    state_code: MO
+    postal_code: "65747"
+    lat: null
+    lng: null
+    phone: "(417) 858-6006"
+    website: https://www.tablerockstoragemo.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: 60
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: >-
+      Uncovered 12 by 40 storage is $35 per month. An open lot 60 by 20 is $50
+      per month. Covered 13 by 40 parking with 110 service is $95 per month.
+      Covered 13 by 45 parking with 110 service is $105 per month. Covered 13
+      by 45 parking with 30-amp service is $110 per month.
+    waitlist: null
+    notes: >-
+      The rent page says uncovered storage is inside a fenced and gated area
+      and is well lit. Covered spaces have a gravel floor and an open front.
+      The 30-amp service is individually metered. Longer-term prices marked
+      with an asterisk are not listed here.
+    sources:
+      - url: https://www.tablerockstoragemo.com/pages/rent
+        title: Rent page
+    last_verified: "2026-12-01"
+
+  - slug: lake-house-storage-reeds-spring
+    name: Lake House Storage
+    street: 14843 Business 13
+    city: Reeds Spring
+    state_code: MO
+    postal_code: "65737"
+    lat: null
+    lng: null
+    phone: "(417) 598-4979"
+    website: https://www.lakehousestorage.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: 30
+    clearance_ft: 12
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: >-
+      Covered boat and RV storage 30 by 12 is $65 per month. Outdoor open
+      parking 30 by 12 is $29 per month.
+    waitlist: null
+    notes: >-
+      The rent page says both spaces have 24-hour keypad access and 24-hour
+      camera security, about 10 minutes from Table Rock Lake.
+    sources:
+      - url: https://www.lakehousestorage.com/pages/rent
+        title: Rent page
+    last_verified: "2026-12-01"
+
+  - slug: big-oak-storage-camdenton
+    name: Big Oak Self Storage
+    street: 485 W. Hwy 54
+    city: Camdenton
+    state_code: MO
+    postal_code: "65020"
+    lat: null
+    lng: null
+    phone: "(573) 346-2233"
+    website: https://www.bigoakstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: true
+    wash_station: true
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The site offers covered storage and outside parking up to 40 feet for
+      boats, trailers, and RVs, plus a boat and RV wash station and an RV dump
+      station. It lists video surveillance, a gated entrance, perimeter
+      fencing, and 24-hour gated access. No dollar rate is printed.
+    sources:
+      - url: https://www.bigoakstorage.com/
+        title: Official website
+    last_verified: "2026-12-01"
+
+  - slug: als-54-boat-storage
+    name: Al's 54 Boat Storage
+    street: 254 Storage Rd
+    city: Eldon
+    state_code: MO
+    postal_code: "65026"
+    lat: null
+    lng: null
+    phone: "(573) 392-7113"
+    website: https://als54storage.com/
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 44
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The page offers enclosed units for boats, RVs, campers, and trailers,
+      from 27 to 44 feet long, with CCTV cameras and access 24 hours a day.
+      No dollar rate is printed.
+    sources:
+      - url: https://als54storage.com/
+        title: Official website
+    last_verified: "2026-12-01"
