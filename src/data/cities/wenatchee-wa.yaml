@@ -5,8 +5,8 @@ state: Washington
 state_code: WA
 metro: Wenatchee
 summary: >-
-  EZ Access Storage publishes covered RV parking and boat storage at 7 S
-  Riverside Place in Rock Island, between East Wenatchee and Rock Island.
+  EZ Access Storage publishes covered RV parking in Rock Island. Switch
+  Storage publishes boat and RV storage by the foot in Chelan.
 sparefoot_slug: Wenatchee-WA
 neighbor_path: washington/wenatchee
 sparefoot_note: null
@@ -43,4 +43,36 @@ listings:
     sources:
       - url: https://www.ezaccess-storage.com/
         title: Official website
+    last_verified: "2026-12-01"
+
+  - slug: switch-storage-chelan
+    name: Switch Storage
+    street: 39 Howser Rd
+    city: Chelan
+    state_code: WA
+    postal_code: "98816"
+    lat: null
+    lng: null
+    phone: "(509) 387-6275"
+    website: https://switchstorage.net/
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The homepage lists indoor heated and outdoor boat and RV storage at 39
+      Howser Rd. Outdoor storage is $2.50 a foot, including the tongue, and
+      indoor heated storage is $6 a foot. Those per-foot rates are not a flat
+      monthly price. Weekday hours are 8 am to 4 pm.
+    sources:
+      - url: https://switchstorage.net/
+        title: Switch Storage homepage
     last_verified: "2026-12-01"

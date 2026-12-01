@@ -6,7 +6,7 @@ state_code: NC
 metro: Asheville
 summary: >-
   These facilities publish an RV or boat storage page in Asheville, Arden,
-  Fletcher, Mills River, or Bryson City. Each card uses only what that page states.
+  Fletcher, Mills River, Bryson City, or Boone. Each card uses only what that page states.
 sparefoot_slug: Asheville-NC
 neighbor_path: north-carolina/asheville
 sparefoot_note: null
@@ -340,4 +340,36 @@ listings:
     sources:
       - url: https://www.tuckrvstorage.com/pages/rent
         title: Rent page
+    last_verified: "2026-12-01"
+
+  - slug: bamboo-mini-boone
+    name: Bamboo Mini Storage
+    street: 268 Bamboo Rd
+    city: Boone
+    state_code: NC
+    postal_code: "28607"
+    lat: null
+    lng: null
+    phone: "(828) 264-6676"
+    website: https://www.bambooministorage.com/
+    vehicles: [rv]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: Outdoor parking for an RV, car, or trailer is $55 per month.
+    waitlist: null
+    notes: >-
+      The homepage lists outdoor parking for RVs, cars, and trailers at 268
+      Bamboo Rd for $55 per month. The lot is gated and has video
+      surveillance. Indoor unit prices on the same page are household sizes
+      and are not listed here.
+    sources:
+      - url: https://www.bambooministorage.com/
+        title: Bamboo Mini Storage homepage
     last_verified: "2026-12-01"

@@ -1,0 +1,47 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: la-crosse-wi
+city: La Crosse
+state: Wisconsin
+state_code: WI
+metro: La Crosse
+summary: >-
+  Valley Storage offers indoor space for boats and campers at W4544 Eddie
+  Avenue. The page says the exact monthly price varies and to call for a quote.
+sparefoot_slug: La-Crosse-WI
+neighbor_path: wisconsin/la-crosse
+sparefoot_note: null
+photo: la-crosse
+listings:
+  - slug: valley-storage-la-crosse
+    name: Valley Storage
+    street: W4544 Eddie Ave
+    city: La Crosse
+    state_code: WI
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(608) 799-0233"
+    website: https://www.valleystoragelax.com/pole-building
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: false
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The pole-building page lists indoor storage for boats, campers, and RVs
+      at W4544 Eddie Ave. It says summer indoor camper rates typically vary
+      from $140 to $175 a month and that exact pricing varies by size, so no
+      single rate is posted. Winter storage is $700 to $800 for the season
+      from October 1 through April 30. Maximum height is 11 feet 6 inches, and
+      electric is not included. No ZIP code is printed.
+    sources:
+      - url: https://www.valleystoragelax.com/pole-building
+        title: Pole building storage page
+    last_verified: "2026-12-01"

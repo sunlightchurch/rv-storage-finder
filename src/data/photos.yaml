@@ -6429,3 +6429,17 @@
   license: CC BY-SA 3.0
   license_url: https://creativecommons.org/licenses/by-sa/3.0
   credit_required: true
+- id: la-crosse
+  role: city
+  alt: "The La Crosse Center in La Crosse, Wisconsin"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/la-crosse-640.webp
+    "960": photos/la-crosse-960.webp
+    "1280": photos/la-crosse-1280.webp
+  author: "Royalbroil"
+  source_url: https://commons.wikimedia.org/wiki/File:LaCrosseCenterOct2009.jpg
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true

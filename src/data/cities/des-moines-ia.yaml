@@ -5,7 +5,7 @@ state: Iowa
 state_code: IA
 metro: Des Moines
 summary: >-
-  These facilities publish RV or boat storage in Des Moines, nearby suburbs, Iowa City, and Fairfax. Each card uses only what that page states.
+  These facilities publish RV or boat storage in Des Moines, nearby suburbs, Iowa City, Fairfax, Tipton, and Stanwood. Each card uses only what that page states.
 sparefoot_slug: Des-Moines-IA
 neighbor_path: iowa/des-moines
 sparefoot_note: null
@@ -314,4 +314,72 @@ listings:
     sources:
       - url: https://www.upsizestorage.com/pages/rent
         title: Rent page
+    last_verified: "2026-12-01"
+
+  - slug: nature-bay-tipton
+    name: Nature Bay Storage - Tipton
+    street: 43 Spruce St
+    city: Tipton
+    state_code: IA
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(319) 509-6551"
+    website: https://www.naturebaystorage.com/outdoor-storage
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "6 AM-10 PM daily"
+    price_notes: A 12 by 50 open outdoor space is $50 per month.
+    fees:
+      deposit: "$50 one-time"
+    waitlist: null
+    notes: >-
+      The outdoor storage page lists a fenced 12 by 50 space at 43 Spruce St
+      for RVs, campers, boats, and trailers. The price is per month before
+      sales tax. Unit access is 6 AM to 10 PM daily. No ZIP code is printed.
+    sources:
+      - url: https://www.naturebaystorage.com/outdoor-storage
+        title: Outdoor storage page
+    last_verified: "2026-12-01"
+
+  - slug: nature-bay-stanwood
+    name: Nature Bay Storage - Stanwood
+    street: 108 Boling Ave
+    city: Stanwood
+    state_code: IA
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(319) 509-6551"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "6 AM-10 PM daily"
+    price_notes: A 12 by 50 outdoor space is $50 per month.
+    fees:
+      deposit: "$50 one-time"
+    waitlist: null
+    notes: >-
+      The same page lists a fenced 12 by 50 space at 108 Boling Ave for Class
+      A RVs, fifth-wheels, and boats. The price is per month before sales
+      tax. No ZIP code is printed.
+    sources:
+      - url: https://www.naturebaystorage.com/outdoor-storage
+        title: Outdoor storage page
     last_verified: "2026-12-01"
