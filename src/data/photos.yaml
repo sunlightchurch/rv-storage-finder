@@ -3792,6 +3792,244 @@
   license: CC BY-SA 3.0
   license_url: https://creativecommons.org/licenses/by-sa/3.0
   credit_required: true
+- id: utah
+  role: state
+  alt: "Utah State Capitol in Salt Lake City"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/utah-640.webp
+    "960": photos/utah-960.webp
+    "1280": photos/utah-1280.webp
+  author: LoneStarMike
+  source_url: "https://commons.wikimedia.org/wiki/File:UtahStateCapitol-Mar2008-a.JPG"
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+- id: new-mexico
+  role: state
+  alt: "New Mexico State Capitol in Santa Fe"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/new-mexico-640.webp
+    "960": photos/new-mexico-960.webp
+    "1280": photos/new-mexico-1280.webp
+  author: Einar E. Kvaran
+  source_url: "https://commons.wikimedia.org/wiki/File:NewMexicoCapitolSantaFe.jpg"
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+- id: oregon
+  role: state
+  alt: "Oregon State Capitol in Salem"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/oregon-640.webp
+    "960": photos/oregon-960.webp
+    "1280": photos/oregon-1280.webp
+  author: M.O. Stevens
+  source_url: "https://commons.wikimedia.org/wiki/File:Oregon_State_Capitol_1.jpg"
+  license: Public domain
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  credit_required: false
+- id: washington
+  role: state
+  alt: "Washington State Capitol in Olympia"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/washington-640.webp
+    "960": photos/washington-960.webp
+    "1280": photos/washington-1280.webp
+  author: Martin Kraft
+  source_url: "https://commons.wikimedia.org/wiki/File:MK03170_Washington_State_Capitol_(Olympia).jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: missouri
+  role: state
+  alt: "Missouri State Capitol in Jefferson City"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/missouri-640.webp
+    "960": photos/missouri-960.webp
+    "1280": photos/missouri-1280.webp
+  author: Farragutful
+  source_url: "https://commons.wikimedia.org/wiki/File:2019_Missouri_State_Capitol_01.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: idaho
+  role: state
+  alt: "East steps of the Idaho State Capitol in Boise"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/idaho-640.webp
+    "960": photos/idaho-960.webp
+    "1280": photos/idaho-1280.webp
+  author: Tamanoeconomico
+  source_url: "https://commons.wikimedia.org/wiki/File:East_Steps,_Idaho_State_Capitol.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: virginia
+  role: state
+  alt: "Virginia State Capitol in Richmond"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/virginia-640.webp
+    "960": photos/virginia-960.webp
+    "1280": photos/virginia-1280.webp
+  author: Ron Cogswell
+  source_url: "https://commons.wikimedia.org/wiki/File:State_Capitol_of_the_Commonwealth_of_Virginia_(7358972234).jpg"
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  credit_required: true
+- id: montgomery
+  role: city
+  alt: "Montgomery, Alabama"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/montgomery-640.webp
+    "960": photos/montgomery-960.webp
+    "1280": photos/montgomery-1280.webp
+  author: Chris Pruitt
+  source_url: "https://commons.wikimedia.org/wiki/File:Montgomery_Alabama_panorama.jpg"
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+- id: jackson-ms
+  role: city
+  alt: "Downtown Jackson, Mississippi"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/jackson-ms-640.webp
+    "960": photos/jackson-ms-960.webp
+    "1280": photos/jackson-ms-1280.webp
+  author: Jackgarrard601
+  source_url: "https://commons.wikimedia.org/wiki/File:Downtown_Jackson_Skyline.png"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: salt-lake-city
+  role: city
+  alt: "Salt Lake City skyline from Ensign Peak"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/salt-lake-city-640.webp
+    "960": photos/salt-lake-city-960.webp
+    "1280": photos/salt-lake-city-1280.webp
+  author: Iansmh98
+  source_url: "https://commons.wikimedia.org/wiki/File:Salt_Lake_City_skyline_(2020)_from_Ensign_Peak.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: albuquerque
+  role: city
+  alt: "Albuquerque, New Mexico"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/albuquerque-640.webp
+    "960": photos/albuquerque-960.webp
+    "1280": photos/albuquerque-1280.webp
+  author: Quintin Soloviev
+  source_url: "https://commons.wikimedia.org/wiki/File:Albuquerque,_New_Mexico.jpg"
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  credit_required: true
+- id: portland
+  role: city
+  alt: "Portland, Oregon at night"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/portland-640.webp
+    "960": photos/portland-960.webp
+    "1280": photos/portland-1280.webp
+  author: Fcb981
+  source_url: "https://commons.wikimedia.org/wiki/File:Portland_Night_panorama.jpg"
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+- id: norman
+  role: city
+  alt: "Downtown Norman, Oklahoma"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/norman-640.webp
+    "960": photos/norman-960.webp
+    "1280": photos/norman-1280.webp
+  author: CreeperBoy844
+  source_url: "https://commons.wikimedia.org/wiki/File:BNSF_In_Downtown_Norman_OK.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: seattle
+  role: city
+  alt: "Seattle skyline"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/seattle-640.webp
+    "960": photos/seattle-960.webp
+    "1280": photos/seattle-1280.webp
+  author: Daniel Schwen
+  source_url: "https://commons.wikimedia.org/wiki/File:Seattle_3.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: st-louis
+  role: city
+  alt: "The Gateway Arch in St. Louis, Missouri"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/st-louis-640.webp
+    "960": photos/st-louis-960.webp
+    "1280": photos/st-louis-1280.webp
+  author: Sam valadi
+  source_url: "https://commons.wikimedia.org/wiki/File:Gateway_Arch_-_St._Louis_-_Missouri_(17275578342).jpg"
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  credit_required: true
+- id: boise
+  role: city
+  alt: "Boise, Idaho"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/boise-640.webp
+    "960": photos/boise-960.webp
+    "1280": photos/boise-1280.webp
+  author: Jyoni Shuler
+  source_url: "https://commons.wikimedia.org/wiki/File:Boise,_Idaho.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: richmond
+  role: city
+  alt: "Richmond, Virginia skyline"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/richmond-640.webp
+    "960": photos/richmond-960.webp
+    "1280": photos/richmond-1280.webp
+  author: Bdl2001
+  source_url: "https://commons.wikimedia.org/wiki/File:Richmond,_Virginia_Skyline_March_2025.jpg"
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  credit_required: true
 - id: life-rv-coast
   role: generic
   alt: A motorhome parked above the coast at sunset, not a storage facility

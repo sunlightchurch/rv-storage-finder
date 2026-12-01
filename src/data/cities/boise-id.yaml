@@ -1,0 +1,204 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: boise-id
+city: Boise
+state: Idaho
+state_code: ID
+metro: Boise
+summary: >-
+  These facilities publish RV or boat storage in Boise. Rocket Storage prints
+  monthly ranges. The others do not print a regular rate.
+sparefoot_slug: Boise-ID
+neighbor_path: idaho/boise
+sparefoot_note: null
+photo: boise
+listings:
+  - slug: simply-storage-boise
+    name: Simply Storage
+    street: 8440 W Victory Rd
+    city: Boise
+    state_code: ID
+    postal_code: "83709"
+    lat: null
+    lng: null
+    phone: "(208) 906-0055"
+    website: https://www.simplystorageidaho.com/
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access 5:00 AM-10:00 PM daily. Office Monday-Friday 9:00 AM-5:00 PM. Saturday and Sunday closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat and RV parking. The page says the lot is fenced, the gate uses a
+      keypad, and video surveillance runs 24 hours. No rate is printed. No
+      reusable photo of this lot was found.
+    sources:
+      - url: https://www.simplystorageidaho.com/
+        title: Official website
+    last_verified: "2026-12-01"
+
+  - slug: se-boise-rv-storage
+    name: SE Boise RV Storage
+    street: 7031 S Federal Way
+    city: Boise
+    state_code: ID
+    postal_code: "83716"
+    lat: null
+    lng: null
+    phone: "(208) 991-2723"
+    website: https://www.boiservstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: true
+    wash_station: true
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered, uncovered, and enclosed storage for RVs and boats, including
+      canopy parking and roll-up enclosed spaces. The page says cameras run 24
+      hours, electrical service is available, and there is an RV disposal
+      station and a wash station. It says 24-hour gate access is an option,
+      not the posted default. No rate is printed. No reusable photo of this
+      lot was found.
+    sources:
+      - url: https://www.boiservstorage.com/
+        title: Official website
+    last_verified: "2026-12-01"
+
+  - slug: dillon-rv-storage-boise
+    name: Dillon RV Storage
+    street: 6772 W. Targee St
+    city: Boise
+    state_code: ID
+    postal_code: "83709"
+    lat: null
+    lng: null
+    phone: "(208) 562-8901"
+    website: https://www.dillonrv.com/storage
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Pickup and drop-off by appointment. Office Monday-Friday 9:00 AM-6:00 PM, Saturday 9:00 AM-5:00 PM, Sunday closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered and uncovered storage for RVs and boats. The page says
+      electrical service is available up to 20 amps and the lot is paved. The
+      rates heading does not print dollar amounts. No reusable photo of this
+      lot was found.
+    sources:
+      - url: https://www.dillonrv.com/storage
+        title: Dillon RV storage
+    last_verified: "2026-12-01"
+
+  - slug: simco-boat-rv-storage
+    name: Simco Boat & RV Storage
+    street: 2971 Simco Rd
+    city: Boise
+    state_code: ID
+    postal_code: "83716"
+    lat: null
+    lng: null
+    phone: "(208) 713-5471"
+    website: https://www.simcoboatandrvstorage.com/
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat and RV storage. The page says access is 24 hours. It does not
+      describe cover, a gate, or a rate. No reusable photo of this lot was
+      found.
+    sources:
+      - url: https://www.simcoboatandrvstorage.com/
+        title: Official website
+    last_verified: "2026-12-01"
+
+  - slug: rocket-storage-boise-indoor
+    name: Rocket Indoor Storage
+    street: 1183 Exchange St
+    city: Boise
+    state_code: ID
+    postal_code: "83716"
+    lat: null
+    lng: null
+    phone: "(208) 907-3561"
+    website: https://www.rocketstorageboise.com/
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: Enclosed units start at $195 per month.
+    waitlist: null
+    notes: >-
+      Indoor units for RVs and boats. The page says access is 24/7 and the
+      space is climate controlled. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.rocketstorageboise.com/
+        title: Rocket Storage Boise
+    last_verified: "2026-12-01"
+
+  - slug: rocket-storage-boise-outdoor
+    name: Rocket Outdoor Storage
+    street: 1200 Lake Hazel Ln
+    city: Boise
+    state_code: ID
+    postal_code: "83705"
+    lat: null
+    lng: null
+    phone: "(208) 907-3561"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: Outdoor spaces range from $50 to $175 per month.
+    waitlist: null
+    notes: >-
+      Outdoor spaces for trailers and larger vehicles that do not need a
+      cover. The page does not say the gate hours for this lot. No reusable
+      photo of this lot was found.
+    sources:
+      - url: https://www.rocketstorageboise.com/
+        title: Rocket Storage Boise
+    last_verified: "2026-12-01"

@@ -1,0 +1,266 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+# Shoreline and Orting lots keep those cities. Jack Block Park has no street number, so it is not listed.
+id: seattle-wa
+city: Seattle
+state: Washington
+state_code: WA
+metro: Seattle
+summary: >-
+  These yards are the street addresses Bridge Storage prints for outside RV
+  and camper parking. The company page prints sample rates that vary by lot,
+  so no single lot rate is shown.
+sparefoot_slug: Seattle-WA
+neighbor_path: washington/seattle
+sparefoot_note: null
+photo: seattle
+listings:
+  - slug: bridge-storage-salmon-bay
+    name: Bridge Storage Salmon Bay
+    street: 5209 Shilshole Ave NW
+    city: Seattle
+    state_code: WA
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(206) 204-2222"
+    website: https://www.bridgestoragewa.com/rv-camper-storage
+    vehicles: [rv]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    access_hours: "Yard access 24/7. Office weekdays 9:00 AM-4:00 PM. Weekends closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outside parking for RVs and campers. The company page says the yards are
+      fenced and access is 24/7. It prints sample monthly rates of $75, $250,
+      and $285 for smaller spots, $300, $325, and $350 for medium spots, and
+      $450 and $550 for larger spaces, and says the rate depends on the lot.
+      No ZIP is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.bridgestoragewa.com/rv-camper-storage
+        title: Bridge Storage RV and camper yards
+    last_verified: "2026-12-01"
+
+  - slug: bridge-storage-south-park
+    name: Bridge Storage South Park
+    street: 8700 16th Avenue S
+    city: Seattle
+    state_code: WA
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(206) 204-2222"
+    website: null
+    vehicles: [rv]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      One of the outside RV and camper yards on the Bridge Storage page. The
+      page says yard access is 24/7 and the yards are fenced. No ZIP or
+      lot-specific rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.bridgestoragewa.com/rv-camper-storage
+        title: Bridge Storage RV and camper yards
+    last_verified: "2026-12-01"
+
+  - slug: bridge-storage-marginal-way
+    name: Bridge Storage Marginal Way
+    street: 9128 10th Avenue S
+    city: Seattle
+    state_code: WA
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(206) 204-2222"
+    website: null
+    vehicles: [rv]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      One of the outside RV and camper yards on the Bridge Storage page. No
+      ZIP or lot-specific rate is printed. No reusable photo of this lot was
+      found.
+    sources:
+      - url: https://www.bridgestoragewa.com/rv-camper-storage
+        title: Bridge Storage RV and camper yards
+    last_verified: "2026-12-01"
+
+  - slug: bridge-storage-shoreline
+    name: Bridge Storage Shoreline
+    street: 903 North 128th
+    city: Shoreline
+    state_code: WA
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(206) 204-2222"
+    website: null
+    vehicles: [rv]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Bridge Storage page labels this yard Shoreline, at 903 North 128th.
+      It does not print a ZIP or a lot-specific rate. No reusable photo of
+      this lot was found.
+    sources:
+      - url: https://www.bridgestoragewa.com/rv-camper-storage
+        title: Bridge Storage RV and camper yards
+    last_verified: "2026-12-01"
+
+  - slug: bridge-storage-nickerson
+    name: Bridge Storage Nickerson
+    street: 4025 13th Ave W
+    city: Seattle
+    state_code: WA
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(206) 204-2222"
+    website: null
+    vehicles: [rv]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      One of the outside RV and camper yards on the Bridge Storage page. A
+      containers yard is listed at the same address and is not repeated. No
+      ZIP or lot-specific rate is printed. No reusable photo of this lot was
+      found.
+    sources:
+      - url: https://www.bridgestoragewa.com/rv-camper-storage
+        title: Bridge Storage RV and camper yards
+    last_verified: "2026-12-01"
+
+  - slug: bridge-storage-22nd-avenue
+    name: Bridge Storage 22nd Avenue
+    street: 4253 22nd Avenue W
+    city: Seattle
+    state_code: WA
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(206) 204-2222"
+    website: null
+    vehicles: [rv]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      One of the outside RV and camper yards on the Bridge Storage page. No
+      ZIP or lot-specific rate is printed. No reusable photo of this lot was
+      found.
+    sources:
+      - url: https://www.bridgestoragewa.com/rv-camper-storage
+        title: Bridge Storage RV and camper yards
+    last_verified: "2026-12-01"
+
+  - slug: bridge-storage-sullivan
+    name: Bridge Storage Sullivan
+    street: 300 S Sullivan Street
+    city: Seattle
+    state_code: WA
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(206) 204-2222"
+    website: null
+    vehicles: [rv]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      One of the outside RV and camper yards on the Bridge Storage page. No
+      ZIP or lot-specific rate is printed. No reusable photo of this lot was
+      found.
+    sources:
+      - url: https://www.bridgestoragewa.com/rv-camper-storage
+        title: Bridge Storage RV and camper yards
+    last_verified: "2026-12-01"
+
+  - slug: bridge-storage-orting
+    name: Bridge Storage Orting
+    street: 14515 134th Street Court E
+    city: Orting
+    state_code: WA
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(206) 204-2222"
+    website: null
+    vehicles: [rv]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Bridge Storage page lists this yard in Orting. No ZIP or
+      lot-specific rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.bridgestoragewa.com/rv-camper-storage
+        title: Bridge Storage RV and camper yards
+    last_verified: "2026-12-01"
