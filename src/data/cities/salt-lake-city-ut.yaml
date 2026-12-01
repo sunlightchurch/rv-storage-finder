@@ -1,0 +1,178 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+# West Valley City lots keep that city.
+id: salt-lake-city-ut
+city: Salt Lake City
+state: Utah
+state_code: UT
+metro: Salt Lake City
+summary: >-
+  These facilities publish RV or boat storage in Salt Lake City or West Valley
+  City. Millcreek prints monthly rates. The others do not print a billing period
+  or a regular rate.
+sparefoot_slug: Salt-Lake-City-UT
+neighbor_path: utah/salt-lake-city
+sparefoot_note: null
+photo: salt-lake-city
+listings:
+  - slug: sugar-storage-salt-lake
+    name: Sugar Storage
+    street: 2005 S 800 E
+    city: Salt Lake City
+    state_code: UT
+    postal_code: "84105"
+    lat: null
+    lng: null
+    phone: "(801) 532-3457"
+    website: https://www.sugarstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    access_hours: "Office 9:00 AM-5:00 PM daily."
+    price_notes: >-
+      A 10 by 20 stall starts at $150. A 10 by 25 stall starts at $165. A 16
+      by 20 stall starts at $165. The page does not say the billing period.
+    waitlist: null
+    notes: >-
+      Outdoor storage for RVs, campers, boats, and trailers in Sugar House. No
+      reusable photo of this lot was found.
+    sources:
+      - url: https://www.sugarstorage.com/
+        title: Official website
+    last_verified: "2026-12-01"
+
+  - slug: full-service-storage-salt-lake
+    name: Full Service Storage
+    street: 3490 W 1820 S
+    city: Salt Lake City
+    state_code: UT
+    postal_code: "84104"
+    lat: null
+    lng: null
+    phone: "(801) 373-3855"
+    website: https://fullservicestorage.com/
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor and outdoor storage for RVs, trailers, and boats at Suite B. The
+      page says indoor storage has DVR-monitored cameras, an alarm, and
+      controlled access. Valet pickup and delivery in Salt Lake and Utah
+      counties is $75. No storage rate is printed. No reusable photo of this
+      lot was found.
+    sources:
+      - url: https://fullservicestorage.com/
+        title: Full Service Storage
+    last_verified: "2026-12-01"
+
+  - slug: full-service-storage-west-valley
+    name: Full Service Storage
+    street: 2222 W 2300 S
+    city: West Valley City
+    state_code: UT
+    postal_code: "84119"
+    lat: null
+    lng: null
+    phone: "(801) 373-3855"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The same page lists a second lot at Suite B in West Valley City for RV,
+      trailer, and boat storage. It does not print a separate rate for this
+      address. No reusable photo of this lot was found.
+    sources:
+      - url: https://fullservicestorage.com/
+        title: Full Service Storage
+    last_verified: "2026-12-01"
+
+  - slug: millcreek-storage-salt-lake
+    name: Millcreek Storage
+    street: 2980 S. 460 W
+    city: Salt Lake City
+    state_code: UT
+    postal_code: "84115"
+    lat: null
+    lng: null
+    phone: "(385) 449-6506"
+    website: https://www.millcreekstorage.net/
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "5:30 AM-10:30 PM."
+    price_notes: >-
+      Outdoor spaces are $80.00 a month for 30 feet, $95.00 a month for 40
+      feet, and $110.00 a month for 50 feet. One month is free when the year
+      is prepaid.
+    waitlist: null
+    notes: >-
+      Outdoor storage for RVs, trailers, and boats. The page says cameras
+      monitor the property, the gate is password controlled, and access is
+      5:30 AM to 10:30 PM. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.millcreekstorage.net/
+        title: Official website
+    last_verified: "2026-12-01"
+
+  - slug: high-desert-rv-boat-storage
+    name: High Desert RV & Boat Storage
+    street: 2670 S 3270 W
+    city: West Valley City
+    state_code: UT
+    postal_code: "84119"
+    lat: null
+    lng: null
+    phone: "(801) 803-6493"
+    website: https://highdesertstg.com/
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Open-air and climate-controlled indoor storage for RVs and boats. The
+      page says the lot is gated and security is monitored 24/7. No rate is
+      printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://highdesertstg.com/
+        title: Official website
+    last_verified: "2026-12-01"

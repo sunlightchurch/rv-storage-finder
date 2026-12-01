@@ -1,0 +1,112 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: portland-or
+city: Portland
+state: Oregon
+state_code: OR
+metro: Portland
+summary: >-
+  These facilities publish RV or boat storage in Portland. None of the pages
+  printed a monthly rate.
+sparefoot_slug: Portland-OR
+neighbor_path: oregon/portland
+sparefoot_note: null
+photo: portland
+listings:
+  - slug: key-storage-portland
+    name: Key Storage
+    street: 6908 N. Roberts Ave
+    city: Portland
+    state_code: OR
+    postal_code: "97203"
+    lat: null
+    lng: null
+    phone: "(503) 317-9442"
+    website: https://www.keystorageportland.com/
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "5:00 AM-10:00 PM daily."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      RV and boat storage in St. Johns. The page says access is 5:00 AM to
+      10:00 PM every day. No rate is printed. No reusable photo of this lot
+      was found.
+    sources:
+      - url: https://www.keystorageportland.com/
+        title: Official website
+    last_verified: "2026-12-01"
+
+  - slug: pdx-auto-storage
+    name: PDX Auto Storage
+    street: 5327 NE Columbia Blvd
+    city: Portland
+    state_code: OR
+    postal_code: "97218"
+    lat: null
+    lng: null
+    phone: "(503) 257-1140"
+    website: https://www.pdxautostorage.com/
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    access_hours: "Business hours Monday-Friday 10:00 AM-5:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Storage for boats and RVs at 5327 NE Columbia Blvd. The page says the
+      facility stays locked, staff are on site, and video surveillance runs 24
+      hours. A mailing address at 8220 NE Holladay St is also printed. No rate
+      is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.pdxautostorage.com/
+        title: Official website
+    last_verified: "2026-12-01"
+
+  - slug: tomahawk-storage-portland
+    name: Tomahawk Storage
+    street: 51 N Tomahawk Island Dr
+    city: Portland
+    state_code: OR
+    postal_code: "97217"
+    lat: null
+    lng: null
+    phone: "(503) 283-2444"
+    website: https://www.tomahawk-storage.com/rv-and-boat-storage
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: 70
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered and uncovered RV and boat spaces on Hayden Island, up to 70 feet
+      and longer. The page says the lot is fenced with barbed wire, cameras
+      include nighttime infrared, and renters have electronic access during
+      daylight hours. Security monitoring is described as 24/7. No rate is
+      printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.tomahawk-storage.com/rv-and-boat-storage
+        title: Tomahawk RV and boat storage
+    last_verified: "2026-12-01"

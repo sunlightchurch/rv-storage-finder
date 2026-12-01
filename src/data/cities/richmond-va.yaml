@@ -1,0 +1,175 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+# Ashland lots keep that city.
+id: richmond-va
+city: Richmond
+state: Virginia
+state_code: VA
+metro: Richmond
+summary: >-
+  These facilities publish RV or boat storage in Richmond or Ashland. RVs in
+  RVA prints a per-foot rate. The others do not print a regular monthly rate.
+sparefoot_slug: Richmond-VA
+neighbor_path: virginia/richmond
+sparefoot_note: null
+photo: richmond
+listings:
+  - slug: rvs-in-rva
+    name: RVs in RVA
+    street: 4500 Oakleys Lane
+    city: Richmond
+    state_code: VA
+    postal_code: "23231"
+    lat: null
+    lng: null
+    phone: "(804) 338-9402"
+    website: https://rvsinrva.com/
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: The page says the rate is $2.50 per foot, with a $70 per month minimum.
+    waitlist: null
+    notes: >-
+      Outdoor parking for RVs, boats, trucks, and other equipment near Richmond
+      International Airport. The page says the fence is locked. No reusable
+      photo of this lot was found.
+    sources:
+      - url: https://rvsinrva.com/
+        title: Official website
+    last_verified: "2026-12-01"
+
+  - slug: mega-rv-storage-vermeer
+    name: Mega RV Storage Vermeer Place
+    street: 10502 Vermeer Place
+    city: Ashland
+    state_code: VA
+    postal_code: "23005"
+    lat: null
+    lng: null
+    phone: "(804) 998-3331"
+    website: https://megastorageva.com/
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: 70
+    clearance_ft: null
+    power_hookups: true
+    dump_station: true
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    access_hours: "Customer access 24/7. Office Monday-Friday 9:00 AM-5:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Surface, pull-through, and covered RV and boat parking in Ashland. The
+      page says spaces are 14 feet wide and up to 70 feet long, with 30-amp
+      service, a dump station, and water. No rate is printed. No reusable
+      photo of this lot was found.
+    sources:
+      - url: https://megastorageva.com/
+        title: Mega RV Storage
+    last_verified: "2026-12-01"
+
+  - slug: mega-rv-storage-cobbs
+    name: Mega RV Storage Cobbs Road
+    street: 11051 Cobbs Rd
+    city: Ashland
+    state_code: VA
+    postal_code: "23005"
+    lat: null
+    lng: null
+    phone: "(804) 998-3331"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: 82
+    clearance_ft: null
+    power_hookups: true
+    dump_station: true
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Surface, covered, and enclosed RV and boat parking, including spaces up
+      to 82 feet. The page says both Ashland lots have 24/7 gated access,
+      30-amp service, a dump station, and water. No rate is printed. No
+      reusable photo of this lot was found.
+    sources:
+      - url: https://megastorageva.com/
+        title: Mega RV Storage
+    last_verified: "2026-12-01"
+
+  - slug: richmond-recreational-storage
+    name: Richmond Recreational Storage
+    street: 10357 Old Keeton Road
+    city: Ashland
+    state_code: VA
+    postal_code: "23005"
+    lat: null
+    lng: null
+    phone: "(804) 655-2626"
+    website: https://www.richmondrecreationalstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: 14
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: The page says the facility is full and asks people to email to be put on a waitlist.
+    notes: >-
+      Indoor storage for RVs, motorhomes, trailers, and boats. Entry doors are
+      14 feet. The page says security staff are on site 24 hours and the
+      building is heated. No rate is printed. No reusable photo of this lot
+      was found.
+    sources:
+      - url: https://www.richmondrecreationalstorage.com/
+        title: Official website
+    last_verified: "2026-12-01"
+
+  - slug: go-store-it-richmond-courthouse
+    name: Go Store It
+    street: 27 North Courthouse Road
+    city: Richmond
+    state_code: VA
+    postal_code: "23236"
+    lat: null
+    lng: null
+    phone: "(804) 464-4282"
+    website: https://www.gostoreit.com/locations/virginia/richmond/27-n-courthouse-rd/
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Gated outdoor parking for vehicles, boats, and RVs, including a 40-foot
+      parking space. The page says the lot has a keypad and 24/7 video
+      recording. Dollar amounts printed for other unit sizes are not labeled
+      as the vehicle rate. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.gostoreit.com/locations/virginia/richmond/27-n-courthouse-rd/
+        title: Go Store It Richmond
+    last_verified: "2026-12-01"

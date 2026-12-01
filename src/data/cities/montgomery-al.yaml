@@ -1,0 +1,238 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: montgomery-al
+city: Montgomery
+state: Alabama
+state_code: AL
+metro: Montgomery
+summary: >-
+  These facilities publish RV or boat storage in Montgomery. Maxwell lists
+  three addresses. None of the pages printed a regular monthly vehicle rate.
+sparefoot_slug: Montgomery-AL
+neighbor_path: alabama/montgomery
+sparefoot_note: null
+photo: montgomery
+listings:
+  - slug: piper-storage-montgomery
+    name: Piper Storage
+    street: 3501 Wetumpka Hwy
+    city: Montgomery
+    state_code: AL
+    postal_code: "36110"
+    lat: null
+    lng: null
+    phone: "(334) 209-4949"
+    website: https://www.piperstorage.com/
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    access_hours: "Office Monday-Friday 9:00 AM-5:00 PM. Saturday and Sunday closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The page offers boat and RV storage and lists RV parking at 3501
+      Wetumpka Hwy. It does not describe cover or print a vehicle rate. No
+      reusable photo of this lot was found.
+    sources:
+      - url: https://www.piperstorage.com/
+        title: Official website
+    last_verified: "2026-12-01"
+
+  - slug: alabama-rv-and-storage-montgomery
+    name: Alabama RV & Storage
+    street: 3041 Wetumpka Highway
+    city: Montgomery
+    state_code: AL
+    postal_code: "36110"
+    lat: null
+    lng: null
+    phone: "(334) 270-1100"
+    website: https://www.alabamarvandstorage.com/rv-boat-storage/
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor storage for RVs and boats. The page says indoor storage is
+      coming and is not listed as available. The lot is fenced, water and
+      electrical outlets are at many spaces, and someone is on the property
+      24/7. The street ZIP printed next to the highway address is 36110. A
+      mailing ZIP of 36121 is also printed. No rate is printed. No reusable
+      photo of this lot was found.
+    sources:
+      - url: https://www.alabamarvandstorage.com/rv-boat-storage/
+        title: Alabama RV and Storage
+    last_verified: "2026-12-01"
+
+  - slug: three-three-four-self-storage-montgomery
+    name: 334 Self Storage
+    street: 6820 Oats Drive
+    city: Montgomery
+    state_code: AL
+    postal_code: "36117"
+    lat: null
+    lng: null
+    phone: "(334) 531-1391"
+    website: https://334selfstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Enclosed units and outdoor parking for RVs and boats. The page says the
+      lot is gated and fenced, with keypad entry and 24/7 video surveillance.
+      No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://334selfstorage.com/
+        title: Official website
+    last_verified: "2026-12-01"
+
+  - slug: maxwell-self-storage-day-west
+    name: Maxwell Self Storage Day Street West
+    street: 3620 Day St
+    city: Montgomery
+    state_code: AL
+    postal_code: "36108"
+    lat: null
+    lng: null
+    phone: "(334) 490-4700"
+    website: https://www.maxwellselfstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "5:00 AM-11:00 PM, 365 days a year."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The company page lists covered and indoor RV and boat parking and this
+      Day Street West address. A banner offers the first month free. No
+      regular vehicle rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.maxwellselfstorage.com/
+        title: Maxwell Self Storage
+    last_verified: "2026-12-01"
+
+  - slug: maxwell-self-storage-day-east
+    name: Maxwell Self Storage Day Street East
+    street: 2931 Day Street
+    city: Montgomery
+    state_code: AL
+    postal_code: "36108"
+    lat: null
+    lng: null
+    phone: "(334) 490-4700"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "5:00 AM-11:00 PM, 365 days a year."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The same company page lists this second Day Street address for covered
+      and indoor RV and boat parking. No regular vehicle rate is printed. No
+      reusable photo of this lot was found.
+    sources:
+      - url: https://www.maxwellselfstorage.com/
+        title: Maxwell Self Storage
+    last_verified: "2026-12-01"
+
+  - slug: maxwell-self-storage-bell-street
+    name: Maxwell Self Storage Bell Street
+    street: 1951 Bell St
+    city: Montgomery
+    state_code: AL
+    postal_code: "36104"
+    lat: null
+    lng: null
+    phone: "(334) 490-4700"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "5:00 AM-11:00 PM, 365 days a year."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The same company page lists this Bell Street address for covered and
+      indoor RV and boat parking. No regular vehicle rate is printed. No
+      reusable photo of this lot was found.
+    sources:
+      - url: https://www.maxwellselfstorage.com/
+        title: Maxwell Self Storage
+    last_verified: "2026-12-01"
+
+  - slug: fort-knox-self-storage-montgomery
+    name: Fort Knox Self Storage
+    street: 441 Hackel Drive
+    city: Montgomery
+    state_code: AL
+    postal_code: "36117"
+    lat: null
+    lng: null
+    phone: "(334) 833-1004"
+    website: https://www.montgomery-storage.com/
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The location site lists vehicle, RV, and boat storage among the options
+      at 441 Hackel Drive, along with drive-up household storage and U-Haul
+      trucks. It does not print a vehicle rate. No reusable photo of this lot
+      was found.
+    sources:
+      - url: https://www.montgomery-storage.com/
+        title: Fort Knox Self Storage
+    last_verified: "2026-12-01"

@@ -1,0 +1,109 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: albuquerque-nm
+city: Albuquerque
+state: New Mexico
+state_code: NM
+metro: Albuquerque
+summary: >-
+  These facilities publish RV or boat storage in Albuquerque. None of the
+  pages printed a monthly rate.
+sparefoot_slug: Albuquerque-NM
+neighbor_path: new-mexico/albuquerque
+sparefoot_note: null
+photo: albuquerque
+listings:
+  - slug: albuquerque-boat-rv-storage-center
+    name: Albuquerque Boat/RV Storage Center
+    street: 155 El Pueblo Rd NW
+    city: Albuquerque
+    state_code: NM
+    postal_code: "87114"
+    lat: null
+    lng: null
+    phone: "(505) 792-1500"
+    website: https://www.abqboatrvstorage.com/155-el-pueblo-rd-nw-albuquerque-nm-87114
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Gate open 24 hours. Office 9:00 AM-5:00 PM daily."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      RV, car, and boat parking. The page says the gate uses a code, video
+      surveillance runs 24 hours, and the lot is fenced. No rate is printed.
+      No reusable photo of this lot was found.
+    sources:
+      - url: https://www.abqboatrvstorage.com/155-el-pueblo-rd-nw-albuquerque-nm-87114
+        title: Albuquerque Boat/RV Storage Center
+    last_verified: "2026-12-01"
+
+  - slug: albuquerque-rv-boat-storage-vista-oriente
+    name: Albuquerque RV & Boat Storage
+    street: 2210 Vista Oriente Street NW
+    city: Albuquerque
+    state_code: NM
+    postal_code: "87120"
+    lat: null
+    lng: null
+    phone: "(505) 492-2908"
+    website: https://abqrvandboatstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    access_hours: "Monday-Saturday 9:00 AM-5:00 PM. After hours by appointment."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered, enclosed, and outdoor storage for RVs and boats just off I-40
+      at the Unser exit. No rate is printed. No reusable photo of this lot was
+      found.
+    sources:
+      - url: https://abqrvandboatstorage.com/
+        title: Official website
+    last_verified: "2026-12-01"
+
+  - slug: rv-usa-albuquerque
+    name: RV USA
+    street: 11117 Skyline NE
+    city: Albuquerque
+    state_code: NM
+    postal_code: "87123"
+    lat: null
+    lng: null
+    phone: "(505) 604-9182"
+    website: https://rvusastorage.com/
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: true
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Storage for RVs, fifth wheels, trailers, and boats. The page says there
+      is HD video surveillance, a unique gate code, and free air, potable
+      water, and a sewer dump available 24/7. No rate is printed. No reusable
+      photo of this lot was found.
+    sources:
+      - url: https://rvusastorage.com/
+        title: Official website
+    last_verified: "2026-12-01"

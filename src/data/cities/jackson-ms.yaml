@@ -1,0 +1,119 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+# I-55 Self Storage describes boat and RV parking but does not print a street, so it is not listed.
+id: jackson-ms
+city: Jackson
+state: Mississippi
+state_code: MS
+metro: Jackson
+summary: >-
+  These facilities publish RV or boat storage in Jackson. None of the pages
+  printed a monthly vehicle rate.
+sparefoot_slug: Jackson-MS
+neighbor_path: mississippi/jackson
+sparefoot_note: null
+photo: jackson-ms
+listings:
+  - slug: my-storage-jackson
+    name: My Storage Jackson
+    street: 4735 Robinson Rd
+    city: Jackson
+    state_code: MS
+    postal_code: "39204"
+    lat: null
+    lng: null
+    phone: "(601) 869-0830"
+    website: https://www.mystoragejackson.org/vehicle-parking/
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 30
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    access_hours: "Gate 24 hours. Phone support 9:00 AM-7:00 PM, seven days."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor parking for boats, campers, and trailers. A 12 by 30 space is
+      described. The page says rent depends on size and the current prices are
+      on an online list, but those figures are not printed on the page. No
+      reusable photo of this lot was found.
+    sources:
+      - url: https://www.mystoragejackson.org/vehicle-parking/
+        title: My Storage Jackson vehicle parking
+    last_verified: "2026-12-01"
+
+  - slug: american-mini-storage-jackson
+    name: American Mini Storage
+    street: 2372 US Hwy 80 S
+    city: Jackson
+    state_code: MS
+    postal_code: "39204"
+    lat: null
+    lng: null
+    phone: "(601) 891-5215"
+    website: https://www.jackson-ministorage.com/
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Daily 7:00 AM-7:00 PM. Office Tuesday-Saturday 10:00 AM-5:00 PM. Sunday and Monday closed."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor and outdoor boat storage, and the home page also lists RV, auto,
+      and boat storage. Access is by keypad. A banner offers the first full
+      month for $1. No regular vehicle rate is printed. A facility block also
+      prints (601) 352-6279. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.jackson-ministorage.com/
+        title: American Mini Storage
+      - url: https://www.jackson-ministorage.com/boat-storage
+        title: American Mini Storage boat storage
+    last_verified: "2026-12-01"
+
+  - slug: american-premier-storage-jackson
+    name: American Premier Storage
+    street: 2141 Woodland Way
+    city: Jackson
+    state_code: MS
+    postal_code: "39209"
+    lat: null
+    lng: null
+    phone: "(601) 688-6574"
+    website: https://www.jackson-selfstorage.com/boat-storage
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Daily 7:00 AM-7:00 PM. Office Tuesday-Saturday 10:00 AM-5:00 PM. Sunday and Monday closed."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor and outdoor boat storage, and the page also lists RV storage. The
+      lot is fenced and lighted, with keypad access and 24/7 video
+      surveillance. The header phone is (601) 688-6574. A facility block also
+      prints (769) 301-3612. No rate is printed. No reusable photo of this lot
+      was found.
+    sources:
+      - url: https://www.jackson-selfstorage.com/boat-storage
+        title: American Premier Storage boat storage
+    last_verified: "2026-12-01"

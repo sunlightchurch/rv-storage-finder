@@ -1,0 +1,178 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: norman-ok
+city: Norman
+state: Oklahoma
+state_code: OK
+metro: Oklahoma City
+summary: >-
+  These facilities publish RV or boat storage in Norman. Storage R Us prints
+  open RV storage and does not mention boats. Floyd's page says a posted $25
+  starting price is out of date and does not print the replacement figures.
+sparefoot_slug: Norman-OK
+neighbor_path: oklahoma/norman
+sparefoot_note: null
+photo: norman
+listings:
+  - slug: floyds-rv-storage-norman
+    name: Floyd's RV
+    street: 912 N. Adkins Hill Rd
+    city: Norman
+    state_code: OK
+    postal_code: "73072"
+    lat: null
+    lng: null
+    phone: "(405) 288-2355"
+    website: https://www.floydsrvs.com/default_page-rvstorage
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: true
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      RV, boat, and automotive storage. The page says the lot has a security
+      fence and cameras, access is 7 days a week, a manager lives on the lot,
+      and there is a dump station and a water hose. Rigs up to 40 feet are
+      accepted. The page says a billboard that reads starting at $25 is out of
+      date and that newer prices are listed, but those replacement figures are
+      not printed in the page text. A toll-free number, (800) 464-6755, is
+      also printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.floydsrvs.com/default_page-rvstorage
+        title: Floyd's RV storage
+    last_verified: "2026-12-01"
+
+  - slug: american-self-storage-norman
+    name: American Self Storage
+    street: 2111 East Alameda St
+    city: Norman
+    state_code: OK
+    postal_code: "73071"
+    lat: null
+    lng: null
+    phone: "(405) 876-4702"
+    website: https://www.americanselfstorageok.com/2111-alameda-norman-ok-73071
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate Monday-Sunday 7:00 AM-9:00 PM. Support Monday-Friday 9:00 AM-6:00 PM, Saturday 9:00 AM-1:00 PM, Sunday closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor and covered parking for RVs and boats. The page says the lot is
+      fenced and gated, video surveillance runs 24 hours, and power outlets
+      are available. No rate is printed. No reusable photo of this lot was
+      found.
+    sources:
+      - url: https://www.americanselfstorageok.com/2111-alameda-norman-ok-73071
+        title: American Self Storage Norman
+    last_verified: "2026-12-01"
+
+  - slug: overflow-garage-norman-sycamore
+    name: Overflow Garage Norman South
+    street: 1045 W Sycamore Rd
+    city: Norman
+    state_code: OK
+    postal_code: "73072"
+    lat: null
+    lng: null
+    phone: "(405) 292-4224"
+    website: https://www.overflowgarage.com/storage-locations/ok/norman/1045-w-sycamore-rd
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: true
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor and outdoor boat and RV parking, including covered and uncovered
+      spaces. The page says access is 24 hours, the lot is fenced and gated,
+      and there is an RV dump station, an air compressor, power outlets, and
+      digital video recording. No rate is printed. No reusable photo of this
+      lot was found.
+    sources:
+      - url: https://www.overflowgarage.com/storage-locations/ok/norman/1045-w-sycamore-rd
+        title: Overflow Garage Norman South
+    last_verified: "2026-12-01"
+
+  - slug: overflow-garage-norman-melba
+    name: Overflow Garage Norman North
+    street: 2931 Melba Ln
+    city: Norman
+    state_code: OK
+    postal_code: "73072"
+    lat: null
+    lng: null
+    phone: "(405) 292-4224"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Sycamore Road page also lists this second Norman address, 0.3 miles
+      away, with the same phone. It does not repeat the amenity list for this
+      address alone. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.overflowgarage.com/storage-locations/ok/norman/1045-w-sycamore-rd
+        title: Overflow Garage Norman locations
+    last_verified: "2026-12-01"
+
+  - slug: storage-r-us-norman
+    name: Storage R Us
+    street: 3301 SE 44th St
+    city: Norman
+    state_code: OK
+    postal_code: "73072"
+    lat: null
+    lng: null
+    phone: "(405) 387-4008"
+    website: https://www.storage-r-us.net/locations/self-storage-norman-ok-highway-9/
+    vehicles: [rv]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate 7:00 AM-9:00 PM daily. Office Monday-Friday 9:00 AM-6:00 PM, Saturday 9:00 AM-3:00 PM, Sunday closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Open RV storage off Highway 9. The page says the lot has digital video
+      surveillance, an electronic gate, and a fence. It does not mention boat
+      storage or print a rate. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.storage-r-us.net/locations/self-storage-norman-ok-highway-9/
+        title: Storage R Us Norman
+    last_verified: "2026-12-01"

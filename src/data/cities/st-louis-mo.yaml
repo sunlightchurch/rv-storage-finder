@@ -1,0 +1,146 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+# Old Monroe, Eureka, High Ridge, and Valley Park keep the cities printed on each page.
+id: st-louis-mo
+city: St. Louis
+state: Missouri
+state_code: MO
+metro: St. Louis
+summary: >-
+  These facilities publish RV or boat storage in the St. Louis area. St. Louis
+  RV & Boat Storage is in Old Monroe. Big River's three lots are in Eureka,
+  High Ridge, and Valley Park. None printed a monthly rate.
+sparefoot_slug: St-Louis-MO
+neighbor_path: missouri/st-louis
+sparefoot_note: null
+photo: st-louis
+listings:
+  - slug: st-louis-rv-storage-old-monroe
+    name: St. Louis RV & Boat Storage
+    street: 2185 State Hwy C
+    city: Old Monroe
+    state_code: MO
+    postal_code: "63369"
+    lat: null
+    lng: null
+    phone: "(636) 275-9305"
+    website: https://www.stlrvstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Gate access 24/7. Staff hours are described as 9:00 AM-5:00 PM Monday-Friday."
+    price_notes: null
+    waitlist: "Covered and climate-controlled storage are described as planned. The page says to call to get on a waiting list for those."
+    notes: >-
+      Outdoor RV and boat storage in Old Monroe. The page says the gate and
+      security monitoring are 24/7, and spaces are 12 feet wide. Covered
+      storage is not open yet. No rate is printed. No reusable photo of this
+      lot was found.
+    sources:
+      - url: https://www.stlrvstorage.com/
+        title: St. Louis RV and Boat Storage
+      - url: https://www.stlrvstorage.com/our-facility
+        title: Facility amenities
+    last_verified: "2026-12-01"
+
+  - slug: big-river-boat-rv-eureka
+    name: Big River Boat & RV Storage
+    street: 1600 S Outer Rd
+    city: Eureka
+    state_code: MO
+    postal_code: "63025"
+    lat: null
+    lng: null
+    phone: "(636) 441-9888"
+    website: https://www.bigriverboatandrv.com/
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor, covered, and enclosed boat and RV parking in Eureka. The page
+      also prints 1500 S Outer Rd for this lot. Access is a 24/7 keypad, with
+      video surveillance. Electric hookups and a dump station are described as
+      coming in 2026, so they are not listed as available. No rate is printed.
+      No reusable photo of this lot was found.
+    sources:
+      - url: https://www.bigriverboatandrv.com/
+        title: Big River Boat and RV Storage
+    last_verified: "2026-12-01"
+
+  - slug: big-river-boat-rv-high-ridge
+    name: Big River Boat & RV Storage
+    street: 2232 Gravois Rd
+    city: High Ridge
+    state_code: MO
+    postal_code: "63049"
+    lat: null
+    lng: null
+    phone: "(636) 496-8368"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Parking and pull-through spaces for boats and RVs in High Ridge. The
+      page says access is a 24/7 keypad and the lot has video surveillance. It
+      does not say whether these spaces are covered. No rate is printed. No
+      reusable photo of this lot was found.
+    sources:
+      - url: https://www.bigriverboatandrv.com/
+        title: Big River Boat and RV Storage
+    last_verified: "2026-12-01"
+
+  - slug: big-river-boat-rv-valley-park
+    name: Big River Boat & RV Storage
+    street: 68 N Elam Ave
+    city: Valley Park
+    state_code: MO
+    postal_code: "63088"
+    lat: null
+    lng: null
+    phone: "(636) 496-8368"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Parking and pull-through spaces for boats and RVs in Valley Park, plus a
+      garage. The page says access is a 24/7 keypad and the lot has video
+      surveillance. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.bigriverboatandrv.com/
+        title: Big River Boat and RV Storage
+    last_verified: "2026-12-01"
