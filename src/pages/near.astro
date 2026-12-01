@@ -170,7 +170,11 @@ const dataJson = JSON.stringify(searchData).replaceAll('<', '\\u003c');
         credit.href = item.photo.source_url;
         credit.target = '_blank';
         credit.rel = 'noopener noreferrer';
-        credit.textContent = `Photo: ${item.photo.creator} / Mapillary, CC BY-SA 4.0`;
+        credit.textContent = item.photo.source_kind === 'website'
+          ? `Photo: ${item.name} website`
+          : item.photo.source_kind === 'social'
+            ? `Photo: ${item.name} social page`
+            : `Photo: ${item.photo.creator} / Mapillary, CC BY-SA 4.0`;
         media.append(image, credit);
       }
       const body = document.createElement('div');

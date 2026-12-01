@@ -17,7 +17,7 @@ import { fitPagesForCity } from '../../lib/fit';
 import { termLabel } from '../../lib/terms';
 import { ratingFields } from '../../lib/ratings';
 import { normalizeZip, zipCentroids } from '../../lib/zips';
-import { facilityPhoto } from '../../lib/facility-photos';
+import { facilityCredit, facilityPhoto } from '../../lib/facility-photos';
 import { getPhoto } from '../../lib/photos';
 import { breadcrumbNode, faqNode, itemListNode, pageGraph, webPageNode } from '../../lib/schema';
 
@@ -123,7 +123,7 @@ const compareListings = city.listings.map((listing) => ({
     if (!shot) return null;
     return {
       src: href(`/${shot.files['640']}`),
-      credit: `${shot.creator} / Mapillary, CC BY-SA 4.0`,
+      credit: facilityCredit(shot, listing.name).replace(/^Photo: /, ''),
       source: shot.source_url,
     };
   })(),

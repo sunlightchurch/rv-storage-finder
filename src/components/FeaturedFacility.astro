@@ -1,6 +1,6 @@
 ---
 import { href, type Listing } from '../lib/data';
-import { facilityPhoto } from '../lib/facility-photos';
+import { facilityCredit, facilityPhoto } from '../lib/facility-photos';
 import { formatTypes, formatVehicles, telHref } from '../lib/format';
 import { priceHeadline, priceLines } from '../lib/prices';
 
@@ -71,7 +71,7 @@ const cards = listings
               <a class="view-details" href={href(`/facilities/${card.listing.slug}/`)}>View facility</a>
               <p class="fine">
                 <a href={card.shot.source_url} rel="noopener noreferrer" target="_blank">
-                  Photo: {card.shot.creator} / Mapillary, CC BY-SA 4.0
+                  {facilityCredit(card.shot, card.listing.name)}
                 </a>
               </p>
             </div>
