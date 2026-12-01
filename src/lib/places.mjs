@@ -80,7 +80,13 @@ function addPlace(cities, facilities, place, zcta) {
       street: listing.street || null,
       postal: listing.postal_code ? String(listing.postal_code) : null,
       ...vehicleFlags(listing),
-      ...(facilityPhotos[listing.slug] ? { photo: facilityPhotos[listing.slug] } : {}),
+      ...(facilityPhotos[listing.slug]
+        ? {
+            photo: Array.isArray(facilityPhotos[listing.slug])
+              ? facilityPhotos[listing.slug][0]
+              : facilityPhotos[listing.slug],
+          }
+        : {}),
       ...(facilityRatings[listing.slug]
         ? {
             rating: facilityRatings[listing.slug].rating,

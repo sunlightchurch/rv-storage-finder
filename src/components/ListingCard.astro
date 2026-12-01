@@ -109,6 +109,13 @@ const icons = [
     <div class="card-actions">
       <a class="view-details" href={href(`/facilities/${listing.slug}/`)}>View details</a>
       {listing.phone && <a class="call-link" href={telHref(listing.phone)}>Call {listing.phone}</a>}
+      {
+        listing.website && (
+          <a class="call-link" href={listing.website} rel="nofollow noopener" target="_blank">
+            Website<span class="sr-only"> for {listing.name} (opens in a new tab)</span>
+          </a>
+        )
+      }
       <label class="compare-pick">
         <input type="checkbox" data-compare-pick value={listing.slug} />
         Compare

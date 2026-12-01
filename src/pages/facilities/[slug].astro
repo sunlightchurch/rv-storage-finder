@@ -6,7 +6,8 @@ import Mark from '../../components/Mark.astro';
 import RatingLine from '../../components/RatingLine.astro';
 import ResultMap from '../../components/ResultMap.astro';
 import { facilityPath, getFacilities, href, type FacilityRecord } from '../../lib/data';
-import { facilityCredit, facilityPhoto } from '../../lib/facility-photos';
+import FacilityCarousel from '../../components/FacilityCarousel.astro';
+import { facilityGallery } from '../../lib/facility-photos';
 import {
   factClass,
   formatBool,
@@ -36,7 +37,7 @@ interface Props {
 
 const { record } = Astro.props;
 const { listing } = record;
-const shot = facilityPhoto(listing.slug);
+const shots = facilityGallery(listing.slug);
 const path = facilityPath(listing.slug);
 const addressLine = `${listing.street}, ${listing.city}, ${listing.state_code}${listing.postal_code ? ` ${listing.postal_code}` : ''}`;
 function asHtml(value: string): string {
@@ -174,6 +175,13 @@ const schema = pageGraph([
             <a href={telHref(listing.phone)}>Call {listing.phone}</a>
           )
         }
+        {
+          listing.website && (
+            <a href={listing.website} rel="nofollow noopener" target="_blank">
+              Website<span class="sr-only"> for {listing.name} (opens in a new tab)</span>
+            </a>
+          )
+        }
         <RatingLine slug={listing.slug} />
       </div>
     </header>
@@ -181,23 +189,8 @@ const schema = pageGraph([
       <div class="facility-main">
         <div class="facility-hero">
           {
-            shot ? (
-              <figure class="facility-hero-photo">
-                <img
-                  src={href(`/${shot.files['1024']}`)}
-                  srcset={`${href(`/${shot.files['640']}`)} 640w, ${href(`/${shot.files['1024']}`)} 1024w`}
-                  sizes="(min-width: 900px) 760px, 100vw"
-                  width={shot.width}
-                  height={shot.height}
-                  alt={`Street-level photo of ${listing.name}`}
-                  decoding="async"
-                />
-                <figcaption>
-                  <a href={shot.source_url} rel="noopener noreferrer" target="_blank">
-                    {facilityCredit(shot, listing.name)}
-                  </a>
-                </figcaption>
-              </figure>
+            shots.length ? (
+              <FacilityCarousel photos={shots} name={listing.name} />
             ) : (
               <div class="facility-hero-empty">
                 <Mark size={72} />
@@ -231,7 +224,7 @@ const schema = pageGraph([
           }
           {
             listing.website && (
-              <a class="action-secondary" href={listing.website} rel="noopener noreferrer" target="_blank">
+              <a class="action-secondary" href={listing.website} rel="nofollow noopener" target="_blank">
                 Facility website<span class="sr-only"> for {listing.name} (opens in a new tab)</span>
               </a>
             )

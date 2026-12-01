@@ -1,0 +1,120 @@
+---
+import { href } from '../lib/data';
+import { facilityCredit, type FacilityPhoto } from '../lib/facility-photos';
+
+interface Props {
+  photos: FacilityPhoto[];
+  name: string;
+}
+
+const { photos, name } = Astro.props;
+const first = photos[0];
+const ratio = first ? Math.min(2.1, Math.max(1.25, first.width / first.height)) : 1.6;
+---
+
+{
+  first && (
+    <div class="shot-carousel" data-carousel style={`--shot-ratio: ${ratio}`}>
+      <div class="shot-viewport">
+        {photos.map((photo, index) => (
+          <figure class:list={['shot-slide', index === 0 && 'is-active']} data-slide={index}>
+            <img
+              src={href(`/${photo.files['1024']}`)}
+              srcset={`${href(`/${photo.files['640']}`)} 640w, ${href(`/${photo.files['1024']}`)} 1024w`}
+              sizes="(min-width: 900px) 760px, 100vw"
+              width={photo.width}
+              height={photo.height}
+              alt={`${name}, photo ${index + 1} of ${photos.length}`}
+              loading={index === 0 ? 'eager' : 'lazy'}
+              decoding="async"
+            />
+            <figcaption>
+              <a href={photo.source_url} rel="nofollow noopener" target="_blank">
+                {facilityCredit(photo, name)}
+                <span class="sr-only"> (opens in a new tab)</span>
+              </a>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+      {
+        photos.length > 1 && (
+          <>
+            <button class="shot-arrow shot-prev" type="button" data-carousel-prev aria-label="Previous photo">
+              <span aria-hidden="true">‹</span>
+            </button>
+            <button class="shot-arrow shot-next" type="button" data-carousel-next aria-label="Next photo">
+              <span aria-hidden="true">›</span>
+            </button>
+            <div class="shot-dots" role="tablist" aria-label="Photos">
+              {photos.map((_, index) => (
+                <button
+                  class:list={['shot-dot', index === 0 && 'is-active']}
+                  type="button"
+                  role="tab"
+                  data-carousel-dot={index}
+                  aria-label={`Photo ${index + 1}`}
+                  aria-selected={index === 0 ? 'true' : 'false'}
+                />
+              ))}
+            </div>
+          </>
+        )
+      }
+    </div>
+  )
+}
+
+<script>
+  function show(root: HTMLElement, next: number) {
+    const slides = [...root.querySelectorAll<HTMLElement>('[data-slide]')];
+    const dots = [...root.querySelectorAll<HTMLButtonElement>('[data-carousel-dot]')];
+    if (!slides.length) return;
+    const index = (next + slides.length) % slides.length;
+    slides.forEach((slide, item) => slide.classList.toggle('is-active', item === index));
+    dots.forEach((dot, item) => {
+      const on = item === index;
+      dot.classList.toggle('is-active', on);
+      dot.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    root.dataset.index = String(index);
+  }
+
+  function setup(root: HTMLElement) {
+    if (root.dataset.ready === 'true') return;
+    root.dataset.ready = 'true';
+    root.dataset.index = '0';
+    root.querySelector<HTMLButtonElement>('[data-carousel-prev]')?.addEventListener('click', () => {
+      show(root, Number(root.dataset.index || 0) - 1);
+    });
+    root.querySelector<HTMLButtonElement>('[data-carousel-next]')?.addEventListener('click', () => {
+      show(root, Number(root.dataset.index || 0) + 1);
+    });
+    root.querySelectorAll<HTMLButtonElement>('[data-carousel-dot]').forEach((dot) => {
+      dot.addEventListener('click', () => show(root, Number(dot.dataset.carouselDot || 0)));
+    });
+    let startX = 0;
+    let tracking = false;
+    root.addEventListener(
+      'touchstart',
+      (event) => {
+        startX = event.changedTouches[0]?.clientX ?? 0;
+        tracking = true;
+      },
+      { passive: true },
+    );
+    root.addEventListener(
+      'touchend',
+      (event) => {
+        if (!tracking) return;
+        tracking = false;
+        const dx = (event.changedTouches[0]?.clientX ?? startX) - startX;
+        if (Math.abs(dx) < 40) return;
+        show(root, Number(root.dataset.index || 0) + (dx < 0 ? 1 : -1));
+      },
+      { passive: true },
+    );
+  }
+
+  document.querySelectorAll<HTMLElement>('[data-carousel]').forEach(setup);
+</script>

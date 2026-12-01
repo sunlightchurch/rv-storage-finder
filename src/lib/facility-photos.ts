@@ -5,7 +5,7 @@ export interface FacilityPhoto {
   creator: string;
   captured_at: string;
   source_url: string;
-  source_kind?: 'mapillary' | 'website' | 'social';
+  source_kind?: 'mapillary' | 'website' | 'social' | 'google';
   mapillary_image_id?: string;
   license: string;
   width: number;
@@ -19,23 +19,30 @@ export interface FacilityPhoto {
 export function facilityCredit(photo: FacilityPhoto, facilityName: string): string {
   if (photo.source_kind === 'website') return `Photo: ${facilityName} website`;
   if (photo.source_kind === 'social') return `Photo: ${facilityName} social page`;
+  if (photo.source_kind === 'google') return `Photo: Google imagery of ${facilityName}`;
   return `Photo: ${photo.creator} / Mapillary, CC BY-SA 4.0`;
 }
 
-let cache: Record<string, FacilityPhoto> | null = null;
+let cache: Record<string, FacilityPhoto | FacilityPhoto[]> | null = null;
 
-function load(): Record<string, FacilityPhoto> {
+function load(): Record<string, FacilityPhoto | FacilityPhoto[]> {
   if (!cache) {
     const file = path.join(process.cwd(), 'src/data/facility-photos.json');
-    cache = JSON.parse(fs.readFileSync(file, 'utf8')) as Record<string, FacilityPhoto>;
+    cache = JSON.parse(fs.readFileSync(file, 'utf8')) as Record<string, FacilityPhoto | FacilityPhoto[]>;
   }
   return cache;
 }
 
-export function facilityPhoto(slug: string): FacilityPhoto | null {
-  return load()[slug] ?? null;
+export function facilityGallery(slug: string): FacilityPhoto[] {
+  const value = load()[slug];
+  if (!value) return [];
+  return Array.isArray(value) ? value : [value];
 }
 
-export function facilityPhotos(): Record<string, FacilityPhoto> {
+export function facilityPhoto(slug: string): FacilityPhoto | null {
+  return facilityGallery(slug)[0] ?? null;
+}
+
+export function facilityPhotos(): Record<string, FacilityPhoto | FacilityPhoto[]> {
   return load();
 }
