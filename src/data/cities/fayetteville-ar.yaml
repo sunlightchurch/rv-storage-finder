@@ -5,7 +5,7 @@ state: Arkansas
 state_code: AR
 metro: Fayetteville
 summary: >-
-  Three Fayetteville facilities publish RV or boat parking. Superior Storage prints an average monthly parking price. The other two do not print a vehicle rate.
+  Four Fayetteville facilities publish RV or boat parking. Superior Storage prints an average monthly parking price. The other three do not print a vehicle rate.
 sparefoot_slug: Fayetteville-AR
 neighbor_path: arkansas/fayetteville
 sparefoot_note: null
@@ -98,4 +98,34 @@ listings:
     sources:
       - url: https://www.superiorstorage.com/self-storage/arkansas/fayetteville/superior-storage-joyce-blvd/
         title: "Superior Storage on Joyce Boulevard"
+    last_verified: "2026-12-01"
+
+  - slug: allied-15th-fayetteville
+    name: "Allied Storage"
+    street: "85 West 15th Street"
+    city: "Fayetteville"
+    state_code: AR
+    postal_code: ""
+    lat: null
+    lng: null
+    phone: "(479) 443-5455"
+    website: "https://www.alliedselfstorageark.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      Uncovered parking for RVs, cars, and boats at 85 West 15th Street, Fayetteville. The page says the lot has cameras, a gate, lighting, and a security fence, and that access is seven days a week. It does not print hours or a rate. The page does not print a ZIP code.
+    sources:
+      - url: https://www.alliedselfstorageark.com/
+        title: "Allied Storage"
     last_verified: "2026-12-01"
