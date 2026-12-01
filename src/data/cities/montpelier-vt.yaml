@@ -5,7 +5,7 @@ state: Vermont
 state_code: VT
 metro: Montpelier
 summary: >-
-  Pioneer Public Storage and Abby's Self Storage publish boat storage in Montpelier. Neither page prints a rate.
+  Pioneer Public Storage and Abby's Self Storage publish boat storage in Montpelier. Catamount Self Storage publishes indoor RV and boat storage in Hartford. None of these pages prints a monthly rate.
 sparefoot_slug: Montpelier-VT
 neighbor_path: vermont/montpelier
 sparefoot_note: null
@@ -70,4 +70,33 @@ listings:
         title: "Official website"
       - url: https://abbysselfstorage.com/contact/
         title: "Contact"
+    last_verified: "2026-12-01"
+
+  - slug: catamount-hartford
+    name: "Catamount Self Storage"
+    street: "1295 Rte 14"
+    city: "Hartford"
+    state_code: VT
+    postal_code: "05001"
+    lat: null
+    lng: null
+    phone: "(802) 294-8648"
+    website: "https://www.catamountselfstorage.com/rv-boat-powersports-storage-upper-valley-vt"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor RV, boat, and vehicle storage at 1295 Rte 14, Hartford. The page says some units have power and that fourteen units have radiant floor heat. It says access is 24/7 and the facility is gated. No rate is printed. This is Hartford, Vermont, not Hartford in another state.
+    sources:
+      - url: https://www.catamountselfstorage.com/rv-boat-powersports-storage-upper-valley-vt
+        title: "RV and boat storage in Hartford"
     last_verified: "2026-12-01"

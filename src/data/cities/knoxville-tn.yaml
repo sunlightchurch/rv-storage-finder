@@ -6,8 +6,8 @@ state: Tennessee
 state_code: TN
 metro: Knoxville
 summary: >-
-  These facilities publish RV or boat storage in Knoxville, Heiskell, or
-  Jacksboro. A regular monthly RV rate is not printed.
+  These facilities publish RV or boat storage in Knoxville, Heiskell,
+  Jacksboro, or Newport. Newport prints a regular monthly parking rate.
 sparefoot_slug: Knoxville-TN
 neighbor_path: tennessee/knoxville
 sparefoot_note: null
@@ -138,4 +138,35 @@ listings:
     sources:
       - url: https://www.lakenorrisstorage.com/pages/rent
         title: Rent page
+    last_verified: "2026-12-01"
+
+  - slug: usa-newport-tn
+    name: "USA Storage Solutions"
+    street: "108 Carson Springs Rd"
+    city: "Newport"
+    state_code: TN
+    postal_code: "37821"
+    lat: null
+    lng: null
+    phone: "(423) 465-6015"
+    website: "https://www.usastoragesolutions.com/pages/boat-rv-storage-newport-tn"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate access 6:00 AM-9:00 PM daily. Office Monday-Friday 9:00 AM-5:00 PM and Saturday 9:00 AM-1:00 PM."
+    price_notes: "Boat or car parking, 12 by 20 feet, is $49 a month. A 12 by 40 foot RV space is $69 a month."
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      Outdoor parking for boats, pontoons, campers, and RVs at 108 Carson Springs Rd, Newport. Those two lines also print $24.50 and $34.50 through April 30, 2027. The lower amounts are not the regular monthly rate. A footer label says Beulaville; the street on this page is in Newport, Tennessee.
+    sources:
+      - url: https://www.usastoragesolutions.com/pages/boat-rv-storage-newport-tn
+        title: "Boat and RV storage in Newport"
     last_verified: "2026-12-01"

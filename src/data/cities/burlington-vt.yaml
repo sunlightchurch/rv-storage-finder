@@ -5,7 +5,7 @@ state: Vermont
 state_code: VT
 metro: Burlington
 summary: >-
-  Leisure World in South Burlington and the Community Sailing Center in Burlington publish boat storage. The sailing center's prices are a winter season, not a monthly rate.
+  Leisure World in South Burlington and the Community Sailing Center in Burlington publish boat storage. Jonny Roger Storage publishes enclosed boat and RV bays in Milton. Bennington Self Storage publishes outdoor boat and RV parking in Bennington. The sailing center's prices are a winter season, not a monthly rate.
 sparefoot_slug: Burlington-VT
 neighbor_path: vermont/burlington
 sparefoot_note: null
@@ -69,4 +69,63 @@ listings:
     sources:
       - url: https://communitysailingcenter.org/boat-storage-hoist/
         title: "Boat storage and hoist"
+    last_verified: "2026-12-01"
+
+  - slug: jonny-roger-milton
+    name: "Jonny Roger Storage"
+    street: "637 Route 7 S"
+    city: "Milton"
+    state_code: VT
+    postal_code: "05468"
+    lat: null
+    lng: null
+    phone: "(802) 559-2056"
+    website: "https://www.jonnyrogerstorage.com/637-us-7-po-box-821-milton-vt-05468"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Gate access is 24 hours. Office Monday-Friday 8:00 AM-5:00 PM. Saturday and Sunday office closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Enclosed boat and RV bays at 637 Route 7 S, Milton. The page also prints 637 US-7 and P.O. Box 821. It says the lot has cameras, a gate, and 24-hour access. No rate is printed.
+    sources:
+      - url: https://www.jonnyrogerstorage.com/637-us-7-po-box-821-milton-vt-05468
+        title: "Jonny Roger Storage in Milton"
+    last_verified: "2026-12-01"
+  - slug: bennington-self-storage
+    name: "Bennington Self Storage"
+    street: "25 Morse Road"
+    city: "Bennington"
+    state_code: VT
+    postal_code: "05201"
+    lat: null
+    lng: null
+    phone: "(802) 447-3238"
+    website: "https://benningtonselfstorage.com/bennington-vt.php"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Access 24 hours. Office Monday-Saturday 8:30 AM-5:00 PM. Sunday closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor parking for boats, campers, and RVs at 25 Morse Road, Bennington. The page says the lot is fenced, with keypad access, cameras, and 24-hour access. No vehicle rate is printed. This is Bennington, Vermont, not Burlington.
+    sources:
+      - url: https://benningtonselfstorage.com/bennington-vt.php
+        title: "Bennington Self Storage"
     last_verified: "2026-12-01"

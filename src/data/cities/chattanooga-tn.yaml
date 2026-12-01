@@ -7,7 +7,7 @@ state_code: TN
 metro: Chattanooga
 summary: >-
   These facilities publish an RV or boat storage page and are in Chattanooga or
-  nearby, including Hixson, Ooltewah, and Harrison near Chickamauga Lake. Each
+  nearby, including Hixson, Ooltewah, Harrison, and Signal Mountain. Each
   card uses only what that page states.
 sparefoot_slug: Chattanooga-TN
 neighbor_path: tennessee/chattanooga
@@ -191,3 +191,34 @@ listings:
       - url: https://www.usastoragecenters.com/locations/ooltewah-tn-37363
         title: Official location page
     last_verified: "2026-11-20"
+
+  - slug: usa-signal-mountain
+    name: "USA Storage Solutions"
+    street: "839 US-127"
+    city: "Signal Mountain"
+    state_code: TN
+    postal_code: "37377"
+    lat: null
+    lng: null
+    phone: "(423) 800-7754"
+    website: "https://www.usastoragesolutions.com/pages/boat-rv-storage-signal-mountain-us-127"
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: 45
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate access 6:00 AM-9:00 PM daily."
+    price_notes: "Uncovered parking for a small boat is $39 a month. A 20 by 12 foot uncovered space is $49 a month. A 12 by 30 foot RV space is $59 a month. A 45 by 12 foot RV space is $69 a month."
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      The page also offers covered parking at 839 US-127, Signal Mountain, also called Katy Lane. Each uncovered price above is printed next to half that amount through May 31, 2027. The half-off amounts are not the regular monthly rate. A footer label says Beulaville; the street on this page is in Signal Mountain, Tennessee.
+    sources:
+      - url: https://www.usastoragesolutions.com/pages/boat-rv-storage-signal-mountain-us-127
+        title: "Boat and RV storage in Signal Mountain"
+    last_verified: "2026-12-01"

@@ -368,3 +368,32 @@ listings:
       - url: https://hiltonheadstorage.com/
         title: "Beach City Boat and RV Storage"
     last_verified: "2026-12-01"
+
+  - slug: charleston-auto-hanahan
+    name: "Charleston Auto Storage"
+    street: "1211 Palm Street"
+    city: "Hanahan"
+    state_code: SC
+    postal_code: "29410"
+    lat: null
+    lng: null
+    phone: "(843) 767-0112"
+    website: "https://www.charlestonautostorage.com/index.html"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "A regular boat or camper space is $85 per month."
+    waitlist: null
+    notes: >-
+      The Hanahan page also lists longer boat, camper, and RV spaces from $95 to $120 a month. That is a range, not one size. A regular vehicle space is $60 a month, and the park-to-fly prices are car parking, not RV storage. Winter office hours are Monday through Saturday, 10:00 AM to 5:00 PM. The lot manager line is (843) 747-5023.
+    sources:
+      - url: https://www.charlestonautostorage.com/index.html
+        title: "Charleston Auto Storage"
+    last_verified: "2026-12-01"
