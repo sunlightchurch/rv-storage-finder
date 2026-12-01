@@ -5,7 +5,7 @@ state: Washington
 state_code: WA
 metro: Tacoma
 summary: >-
-  Midland and Adventure publish RV and boat storage in Tacoma. Adventure prints monthly parking rates. Midland does not print a rate on its home page.
+  These facilities publish RV or boat storage in Tacoma or Tumwater. Each card uses only what that page states.
 sparefoot_slug: Tacoma-WA
 neighbor_path: washington/tacoma
 sparefoot_note: null
@@ -69,4 +69,35 @@ listings:
     sources:
       - url: https://adventurervstorage.com/
         title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: american-boat-tumwater
+    name: American Boat and RV Storage
+    street: 9601 Old Hwy 99 SE Unit B
+    city: Tumwater
+    state_code: WA
+    postal_code: "98511"
+    lat: null
+    lng: null
+    phone: "(360) 943-2628"
+    website: https://www.americanboatstorage.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Uncovered parking without power is $125.00 per month for 30 by 12 and 40 by 12, and $135 per month for 50 by 12. Uncovered parking with power is $170 per month for 40 by 12."
+    billing_term: null
+    billing_detail: "A three-month lease is required on storage rentals."
+    waitlist: null
+    notes: >-
+      The rent page lists uncovered boat, RV, and trailer parking at 9601 Old Hwy 99 SE Unit B and says the lot has no covered storage. One item is allowed per space. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.americanboatstorage.com/pages/rent
+        title: American Boat and RV Storage rent page
     last_verified: "2026-12-01"

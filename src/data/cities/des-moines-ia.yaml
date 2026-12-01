@@ -5,7 +5,7 @@ state: Iowa
 state_code: IA
 metro: Des Moines
 summary: >-
-  These facilities publish RV or boat storage in Des Moines and nearby Johnston, Pleasant Hill, Carlisle, and Adel. None of the pages prints a monthly vehicle rate.
+  These facilities publish RV or boat storage in Des Moines, nearby suburbs, and Iowa City. Each card uses only what that page states.
 sparefoot_slug: Des-Moines-IA
 neighbor_path: iowa/des-moines
 sparefoot_note: null
@@ -250,4 +250,34 @@ listings:
     sources:
       - url: https://www.westsideoutdoorstorage.com/
         title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: vs-rv-iowa-city
+    name: "V's RV/Large Storage"
+    street: 3037 IWV Road SW
+    city: Iowa City
+    state_code: IA
+    postal_code: "52246"
+    lat: null
+    lng: null
+    phone: "(319) 333-4845"
+    website: https://www.vsrvstorage.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 50
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "RV and boat units start at $270 per month for 35 by 14, $325 per month for 35 by 17, $305 per month for 40 by 14, $400 per month for 40 by 17, $345 per month for 45 by 14, $385 per month for 50 by 14, $446 per month for 50 by 17, and $750 per month for 50 by 30."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page lists RV and boat storage at 3037 IWV Road SW. Doors are 14 feet tall and 12 feet wide, with a 20-amp outlet included. Two other sizes are marked as a longer-term price and are not included here. Household storage is at a different address. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.vsrvstorage.com/pages/rent
+        title: V's RV storage rent page
     last_verified: "2026-12-01"
