@@ -262,3 +262,35 @@ listings:
       - url: https://www.south40storage.com/
         title: "Official website"
     last_verified: "2026-12-01"
+
+  - slug: access-amity-boise
+    name: "Access Mini Storage"
+    street: "3462 E. Amity Road"
+    city: "Boise"
+    state_code: ID
+    postal_code: "83716"
+    lat: null
+    lng: null
+    phone: "(208) 433-0900"
+    website: "https://accessministorage.com/sizes-rates/boat-rv-parking/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate access 6:00 AM-11:00 PM. Office Tuesday-Friday 9:00 AM-6:00 PM, closed 1:00 PM-2:00 PM, and Saturday 10:00 AM-3:00 PM."
+    fees:
+      admin: "$10 one-time administration fee"
+    price_notes: "Outside parking for a boat or RV up to 20 feet is $75 a month. Up to 25 feet is $80 a month. Up to 30 feet is $90 a month. Up to 40 feet is $95 a month."
+    waitlist: null
+    notes: >-
+      The boat and RV parking page says all of those rates are per month. There is no deposit. The lot is fenced and lighted, with a code gate and video cameras.
+    sources:
+      - url: https://accessministorage.com/sizes-rates/boat-rv-parking/
+        title: "Access Mini Storage boat and RV parking"
+    last_verified: "2026-12-01"

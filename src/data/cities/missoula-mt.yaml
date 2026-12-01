@@ -40,3 +40,32 @@ listings:
       - url: https://www.okeefecreekrvandboatstorage.com/
         title: "Official website"
     last_verified: "2026-12-01"
+
+  - slug: peaco-big-arm
+    name: "Peaco Boat & RV Storage"
+    street: "38261 US-93"
+    city: "Big Arm"
+    state_code: MT
+    postal_code: "59910"
+    lat: null
+    lng: null
+    phone: "(406) 240-8089"
+    website: "https://www.peacostoragemt.com/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed, covered, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Enclosed, covered, and open storage for boats and RVs at 38261 US-93, Big Arm, near Flathead Lake. The page prints starting rates of $5, $4, and $2 per foot per month and says the rate may vary. Those figures are not a flat monthly price. Indoor storage has electrical outlets. Covered and outdoor storage do not.
+    sources:
+      - url: https://www.peacostoragemt.com/
+        title: "Peaco Boat and RV Storage"
+    last_verified: "2026-12-01"

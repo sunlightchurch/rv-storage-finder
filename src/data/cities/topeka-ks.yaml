@@ -41,3 +41,63 @@ listings:
       - url: https://www.adaptablestoragetopeka.com/rv-boat-storage
         title: "RV and boat storage"
     last_verified: "2026-12-01"
+
+  - slug: midwest-rv-ottawa
+    name: "Midwest RV"
+    street: "3332 Nebraska Rd"
+    city: "Ottawa"
+    state_code: KS
+    postal_code: "66067"
+    lat: null
+    lng: null
+    phone: "(785) 242-5622"
+    website: "https://www.midwestrv.net/storage/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    access_hours: "Sales Monday-Saturday 8:00 AM-6:00 PM. Sunday by appointment."
+    price_notes: "RV, boat, and vehicle storage is $75 per month."
+    waitlist: null
+    notes: >-
+      The storage page offers space for RVs, boats, and vehicles at 3332 Nebraska Rd, Ottawa, Kansas, with no long-term commitment. It does not say whether the spaces are covered. This is Ottawa, Kansas.
+    sources:
+      - url: https://www.midwestrv.net/storage/
+        title: "Midwest RV storage"
+    last_verified: "2026-12-01"
+
+  - slug: sense-spring-hill
+    name: "Storage Sense"
+    street: "19380 Webster St"
+    city: "Spring Hill"
+    state_code: KS
+    postal_code: "66083"
+    lat: null
+    lng: null
+    phone: "(913) 204-0432"
+    website: "https://www.storagesense.com/location/USA/KS/Spring-Hill/sense-spring-hill-webster/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Access Monday-Sunday 6:00 AM-10:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Drive-up units and oversized spaces for RVs, boats, and vehicles at 19380 Webster St, Spring Hill, Kansas. The page says entry is by keypad. No vehicle rate is printed. A second phone number on the page is for lock support, not this lot. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.storagesense.com/location/USA/KS/Spring-Hill/sense-spring-hill-webster/
+        title: "Storage Sense Spring Hill"
+    last_verified: "2026-12-01"

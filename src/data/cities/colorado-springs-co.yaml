@@ -5,8 +5,8 @@ state: Colorado
 state_code: CO
 metro: Colorado Springs
 summary: >-
-  These facilities publish RV or boat storage in Colorado Springs. None of
-  the pages printed a regular monthly rate.
+  These facilities publish RV or boat storage in Colorado Springs or Pueblo West.
+  Wrangler prints monthly storage rates. The RV-park site rates on that page are not storage.
 sparefoot_slug: Colorado-Springs-CO
 neighbor_path: colorado/colorado-springs
 sparefoot_note: null
@@ -172,3 +172,61 @@ listings:
       - url: https://pikespeakstorage.com/
         title: Official website
     last_verified: "2026-11-30"
+
+  - slug: wrangler-platte
+    name: "Wrangler RV Park"
+    street: "6225 E. Platte Avenue"
+    city: "Colorado Springs"
+    state_code: CO
+    postal_code: "80915"
+    lat: null
+    lng: null
+    phone: "(719) 591-1402"
+    website: "http://www.wranglerrvpark.com/products.html"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "A monthly storage space of 20 feet or less is $55 a month. A space from 20 feet to 34 feet is $65 a month. A space from 35 feet to 50 feet is $100 a month."
+    waitlist: null
+    notes: >-
+      Open storage for cars, trailers, RVs, and boats at 6225 E. Platte Avenue. The pull-through monthly rate of $765 and the back-in monthly rate of $745 are RV-park sites with hookups, not storage. Those site rates are not used here.
+    sources:
+      - url: http://www.wranglerrvpark.com/products.html
+        title: "Wrangler rates"
+    last_verified: "2026-12-01"
+
+  - slug: red-rocks-pueblo-west
+    name: "Red Rocks Boat & RV Storage"
+    street: "24 Fabrication Dr."
+    city: "Pueblo West"
+    state_code: CO
+    postal_code: "81007"
+    lat: null
+    lng: null
+    phone: "(719) 789-1000"
+    website: "https://www.redrocksboatandrv.com"
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Open and covered boat and RV storage at 24 Fabrication Dr., Pueblo West. The same page lists this lot with the Colorado Springs lot and says both have a personal gate code and 24-hour video monitoring. No rate is printed.
+    sources:
+      - url: https://www.redrocksboatandrv.com
+        title: "Red Rocks Boat and RV Storage"
+    last_verified: "2026-12-01"

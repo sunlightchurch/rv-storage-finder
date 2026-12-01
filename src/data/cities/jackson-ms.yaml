@@ -6,7 +6,7 @@ state: Mississippi
 state_code: MS
 metro: Jackson
 summary: >-
-  These facilities publish RV or boat storage in Jackson or Olive Branch.
+  These facilities publish RV or boat storage in Jackson, Olive Branch, Flora, Brandon, or Tupelo.
   Each card uses only what that page states.
 sparefoot_slug: Jackson-MS
 neighbor_path: mississippi/jackson
@@ -146,4 +146,154 @@ listings:
     sources:
       - url: https://www.allsafervandboat.com/pages/rent
         title: All Safe RV and Boat Storage rent page
+    last_verified: "2026-12-01"
+
+  - slug: stomax-flora
+    name: "StorageMax"
+    street: "173 1st Street"
+    city: "Flora"
+    state_code: MS
+    postal_code: "39071"
+    lat: null
+    lng: null
+    phone: "(601) 401-8883"
+    website: "https://www.stomax.com/locations/first-st-flora-ms-39071"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate 6:00 AM-9:00 PM daily."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor boat and RV storage at 173 1st Street, Flora. The page says the lot is fenced, with video surveillance, and that leases are month to month. No rate is printed.
+    sources:
+      - url: https://www.stomax.com/locations/first-st-flora-ms-39071
+        title: "StorageMax Flora"
+    last_verified: "2026-12-01"
+
+  - slug: stomax-brandon-oak
+    name: "StorageMax"
+    street: "1140 Oak St"
+    city: "Brandon"
+    state_code: MS
+    postal_code: "39042"
+    lat: null
+    lng: null
+    phone: "(601) 440-2322"
+    website: "https://www.stomax.com/locations/oak-street-brandon-ms-39042"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Gate 6:00 AM-9:00 PM daily."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor boat and RV parking at 1140 Oak St, Brandon, behind a gated entrance. A second month free is a promotion, not a monthly rate. No size rate is printed.
+    sources:
+      - url: https://www.stomax.com/locations/oak-street-brandon-ms-39042
+        title: "StorageMax on Oak Street"
+    last_verified: "2026-12-01"
+
+  - slug: stomax-grants-crossing
+    name: "StorageMax"
+    street: "551 Grants Crossing Drive"
+    city: "Brandon"
+    state_code: MS
+    postal_code: "39047"
+    lat: null
+    lng: null
+    phone: "(601) 919-8006"
+    website: "https://www.stomax.com/locations/grants-crossing-dr-brandon-ms-39047"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Gate 6:00 AM-9:00 PM daily."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor RV and boat parking at 551 Grants Crossing Drive, Brandon. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.stomax.com/locations/grants-crossing-dr-brandon-ms-39047
+        title: "StorageMax Grants Crossing"
+    last_verified: "2026-12-01"
+
+  - slug: stomax-luckney
+    name: "StorageMax"
+    street: "842 Luckney Rd"
+    city: "Brandon"
+    state_code: MS
+    postal_code: "39047"
+    lat: null
+    lng: null
+    phone: "(601) 800-5022"
+    website: "https://www.stomax.com/locations/luckney-rd-brandon-ms-39047"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Gate 6:00 AM-9:00 PM daily."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat and RV parking at 842 Luckney Rd, Brandon. The page says the entrance is gated and that large RVs can maneuver on the lot. No rate is printed.
+    sources:
+      - url: https://www.stomax.com/locations/luckney-rd-brandon-ms-39047
+        title: "StorageMax Luckney"
+    last_verified: "2026-12-01"
+
+  - slug: stomax-tupelo
+    name: "StorageMax"
+    street: "2120 McCullough Blvd"
+    city: "Tupelo"
+    state_code: MS
+    postal_code: "38801"
+    lat: null
+    lng: null
+    phone: "(662) 664-5143"
+    website: "https://www.stomax.com/locations/mccullough-blvd-tupelo-ms-38801"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Gate 6:00 AM-9:00 PM daily."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The location page is titled as boat and RV storage at 2120 McCullough Blvd, Tupelo. It does not say whether the spaces are covered. No rate is printed.
+    sources:
+      - url: https://www.stomax.com/locations/mccullough-blvd-tupelo-ms-38801
+        title: "StorageMax Tupelo"
     last_verified: "2026-12-01"

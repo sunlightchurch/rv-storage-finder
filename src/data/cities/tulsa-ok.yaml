@@ -283,3 +283,32 @@ listings:
       - url: https://www.tallchiefboatrvstorage.com/pages/rent
         title: Tallchief Boat and RV Storage rent page
     last_verified: "2026-12-01"
+
+  - slug: lake-road-ponca
+    name: "Lake Road RV & Boat Storage"
+    street: "5159 Lake Road"
+    city: "Ponca City"
+    state_code: OK
+    postal_code: "74602"
+    lat: null
+    lng: null
+    phone: "(580) 761-5863"
+    website: "https://www.lakeroadrvandboatstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: "A 10 by 20 foot unit is $50 a month. A 10 by 25 is $55 a month. A 10 by 30 is $60 a month. A 10 by 50 drive-through is $110 a month. An 11 by 30 is $65 a month. An 11 by 36 is $70 a month. A 12 by 40 is $90 a month."
+    waitlist: null
+    notes: >-
+      Individual locking units for RVs, boats, and cars at 5159 Lake Road, Ponca City, with 24/7 access. The page also prints a quarterly price for each size. The quarterly figure is not the monthly rate.
+    sources:
+      - url: https://www.lakeroadrvandboatstorage.com/
+        title: "Lake Road RV and Boat Storage"
+    last_verified: "2026-12-01"
