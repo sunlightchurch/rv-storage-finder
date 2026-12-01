@@ -6,9 +6,8 @@ state: Louisiana
 state_code: LA
 metro: Lafayette
 summary: >-
-  These facilities publish RV or boat storage in Lafayette or Scott. None of
-  the pages printed a regular monthly vehicle rate in a way that names a
-  single space price.
+  These facilities publish RV or boat storage in Lafayette, Scott, or Lake
+  Charles. Each card uses only what that page states.
 sparefoot_slug: Lafayette-LA
 neighbor_path: louisiana/lafayette
 sparefoot_note: null
@@ -144,3 +143,33 @@ listings:
       - url: https://www.gardwellselfstorage.com/pages/boat-rv
         title: Gardwell boat and RV parking
     last_verified: "2026-11-30"
+
+  - slug: toy-shed-lake-charles
+    name: The Toy Shed
+    street: 6515 Lake St.
+    city: Lake Charles
+    state_code: LA
+    postal_code: "70605"
+    lat: null
+    lng: null
+    phone: "(337) 478-1626"
+    website: https://www.toyshedllc.com/
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The page lists boat and RV storage at 6515 Lake St., with 24-hour access, onsite security, and digital video surveillance. It shows boat and RV storage at $57.75 and does not state the billing period. Climate-controlled units on the same page are not for boats or RVs. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.toyshedllc.com/
+        title: The Toy Shed
+    last_verified: "2026-12-01"

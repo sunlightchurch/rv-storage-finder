@@ -5,7 +5,7 @@ state: Michigan
 state_code: MI
 metro: Detroit
 summary: >-
-  These facilities publish RV or boat storage in Detroit, Warren, Livonia, and Dearborn. Warren RV Storage and Store Space print monthly vehicle rates. The others do not.
+  These facilities publish RV or boat storage in Detroit, Warren, Livonia, Dearborn, and other Michigan lake towns. Each card uses only what that page states.
 sparefoot_slug: Detroit-MI
 neighbor_path: michigan/detroit
 sparefoot_note: null
@@ -192,4 +192,215 @@ listings:
     sources:
       - url: https://www.storespace.com/storage-locations/michigan/storage-units-in-dearborn/store-space-6470-wyoming-avenue-dearborn-48126
         title: "Store Space on Wyoming Avenue"
+    last_verified: "2026-12-01"
+
+  - slug: safe-harbor-great-lakes
+    name: Safe Harbor Great Lakes
+    street: 1920 Lakeshore Dr
+    city: Muskegon
+    state_code: MI
+    postal_code: "49441"
+    lat: null
+    lng: null
+    phone: "(231) 759-8230"
+    website: https://safeharbor.com/locations/safe-harbor-great-lakes/
+    vehicles: [boat]
+    storage_types: [open, enclosed]
+    max_length_ft: 65
+    clearance_ft: 29
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    access_hours: "Office Monday-Friday 8:30 am - 4:30 pm. Saturday and Sunday closed."
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The marina page lists dry storage for boats 20 to 65 feet, including outdoor open and in-and-out rack space, plus winter storage indoors heated or outdoors for boats 20 to 60 feet. Dry storage includes trailer storage. No monthly rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://safeharbor.com/locations/safe-harbor-great-lakes/
+        title: Safe Harbor Great Lakes
+    last_verified: "2026-12-01"
+
+  - slug: yacht-basin-holland
+    name: Yacht Basin Marina
+    street: 1866 Ottawa Beach Rd.
+    city: Holland
+    state_code: MI
+    postal_code: "49424"
+    lat: null
+    lng: null
+    phone: "(616) 786-2205"
+    website: https://www.yachtbasinmarina.com/marina/storage
+    vehicles: [boat]
+    storage_types: [open, enclosed]
+    max_length_ft: 80
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The storage page lists heated buildings and outside boat storage at 1866 Ottawa Beach Rd. In-and-out service runs 7 days a week from May 15 to September 30, and the page says to contact the marina to join the waiting list for pricing. A 70-ton travelift can haul boats up to 80 feet. No dollar rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.yachtbasinmarina.com/marina/storage
+        title: Yacht Basin Marina storage
+    last_verified: "2026-12-01"
+
+  - slug: fortress-middleville
+    name: Fortress Storage
+    street: 39 State Street
+    city: Middleville
+    state_code: MI
+    postal_code: "49333"
+    lat: null
+    lng: null
+    phone: "(616) 820-0200"
+    website: https://www.fortress39.com/
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: "A 30-foot motorhome would be $270 per month."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The page lists indoor heated RV and boat storage at 39 State Street. Pricing is $9.00 per linear foot, and the page says a 30-foot motorhome would be $270 per month. It lists 24/7 video surveillance. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.fortress39.com/
+        title: Fortress Storage
+    last_verified: "2026-12-01"
+
+  - slug: leelanau-storage-traverse
+    name: Leelanau Storage Space
+    street: 8700 East Bingham Rd
+    city: Traverse City
+    state_code: MI
+    postal_code: "49684"
+    lat: null
+    lng: null
+    phone: "(231) 486-5437"
+    website: https://www.leelanaustoragespace.com/pages/boat-and-rv-storage
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Outdoor storage is $100 per month. A 12 by 30 space with power is $300 per month. A 12 by 40 space with power is $330 per month."
+    billing_term: null
+    waitlist: "The outdoor 30 by 12 space is marked Waiting List."
+    notes: >-
+      The boat and RV page lists outdoor parking and powered 12 by 30 and 12 by 40 spaces at 8700 East Bingham Rd. The powered spaces have a light and one 110-volt outlet, and a door opening of 10 by 11 feet 6 inches. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.leelanaustoragespace.com/pages/boat-and-rv-storage
+        title: Leelanau Storage Space boat and RV page
+    last_verified: "2026-12-01"
+
+  - slug: grand-pointe-dimondale
+    name: Grand Pointe Marina
+    street: 7086 Creyts Rd
+    city: Dimondale
+    state_code: MI
+    postal_code: "48821"
+    lat: null
+    lng: null
+    phone: "(517) 646-6733"
+    website: https://grandpointemarina.com/services/storage/
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The storage page lists indoor and outdoor boat and RV storage and prints this Lansing-area address. Indoor space is described as enclosed and climate-controlled. Outdoor space is described with 24/7 surveillance and a fenced perimeter. No monthly rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://grandpointemarina.com/services/storage/
+        title: Grand Pointe Marina storage
+    last_verified: "2026-12-01"
+
+  - slug: grand-pointe-harrison
+    name: Grand Pointe Marina
+    street: 31785 South River Rd
+    city: Harrison Township
+    state_code: MI
+    postal_code: "48045"
+    lat: null
+    lng: null
+    phone: "(586) 267-5090"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The storage page lists this Harrison Township address with the indoor and outdoor boat and RV storage. Indoor space is described as enclosed and climate-controlled. Outdoor space is described with 24/7 surveillance and a fenced perimeter. No monthly rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://grandpointemarina.com/services/storage/
+        title: Grand Pointe Marina storage
+    last_verified: "2026-12-01"
+
+  - slug: grand-pointe-sterling
+    name: Grand Pointe Marina
+    street: 33631 Van Dyke Ave.
+    city: Sterling Heights
+    state_code: MI
+    postal_code: "48312"
+    lat: null
+    lng: null
+    phone: "(586) 331-3155"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The storage page lists this Sterling Heights address with the indoor and outdoor boat and RV storage. Indoor space is described as enclosed and climate-controlled. Outdoor space is described with 24/7 surveillance and a fenced perimeter. No monthly rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://grandpointemarina.com/services/storage/
+        title: Grand Pointe Marina storage
     last_verified: "2026-12-01"

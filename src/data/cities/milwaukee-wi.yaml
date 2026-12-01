@@ -5,7 +5,7 @@ state: Wisconsin
 state_code: WI
 metro: Milwaukee
 summary: >-
-  These facilities publish RV or boat storage in Milwaukee, South Milwaukee, Pewaukee, and Kenosha. Hansen prints a starting monthly rate.
+  These facilities publish RV or boat storage in Milwaukee, South Milwaukee, Pewaukee, Kenosha, Green Bay, Sturgeon Bay, and Oshkosh. Each card uses only what that page states.
 sparefoot_slug: Milwaukee-WI
 neighbor_path: wisconsin/milwaukee
 sparefoot_note: null
@@ -189,4 +189,97 @@ listings:
     sources:
       - url: https://www.centerpointemarine.com/contact-us-boat-dealer-sales-service-parts-storage-slips-milwaukee-pewaukee-kenosha-door-county-wi
         title: "CenterPointe locations"
+    last_verified: "2026-12-01"
+
+  - slug: boat-yard-green-bay
+    name: The Boat Yard GB
+    street: 1028 McDonald St
+    city: Green Bay
+    state_code: WI
+    postal_code: "54303"
+    lat: null
+    lng: null
+    phone: "(920) 621-5960"
+    website: https://www.theboatyardgb.com/
+    vehicles: [boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    access_hours: "9am - 5pm, 7 days a week"
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The page lists indoor dry storage on the Fox River at 1028 McDonald St and says the building has over 180 dry dock slips. Hours are 9am to 5pm, seven days a week. No monthly rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.theboatyardgb.com/
+        title: The Boat Yard Green Bay
+    last_verified: "2026-12-01"
+
+  - slug: bay-marine-sturgeon-bay
+    name: Bay Marine Sturgeon Bay
+    street: 155 E Redwood Street
+    city: Sturgeon Bay
+    state_code: WI
+    postal_code: "54235"
+    lat: null
+    lng: null
+    phone: "(920) 743-6526"
+    website: https://www.baymarinesturgeonbay.com/storage/
+    vehicles: [boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    access_hours: "Marina daily 9:00am-5:00pm."
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The storage page lists heated winter storage, outdoor storage, and summer inside or outside parking for boats and trailers at 155 E Redwood Street. The summer rate table says to call for the monthly rate. No dollar amount is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.baymarinesturgeonbay.com/storage/
+        title: Bay Marine Sturgeon Bay storage
+    last_verified: "2026-12-01"
+
+  - slug: toy-box-oshkosh
+    name: Toy Box Boat and RV Storage
+    street: 405 W 33rd Ave
+    city: Oshkosh
+    state_code: WI
+    postal_code: "54902"
+    lat: null
+    lng: null
+    phone: "(920) 268-1059"
+    website: https://www.toyboxboatandrvstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: true
+    dump_station: true
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: false
+    access_hours: "Access 6am-10pm. Office Monday-Friday 9am-5:30pm, Saturday 9am-2pm."
+    price_notes: null
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      The page lists heated boat and RV storage up to 50 feet at 405 W 33rd Ave, with 20-amp power, an on-site dump station, and 24/7 recording cameras. Access hours are 6am to 10pm. Leases are month-to-month. No monthly rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.toyboxboatandrvstorage.com/
+        title: Toy Box Boat and RV Storage
     last_verified: "2026-12-01"
