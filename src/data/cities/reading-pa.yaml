@@ -1,0 +1,100 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: reading-pa
+city: Reading
+state: Pennsylvania
+state_code: PA
+metro: Reading
+summary: >-
+  Heritage RV Storage prints monthly indoor rates that apply at its Leesport
+  and Lenhartsville buildings. Each card uses the street printed for that lot.
+sparefoot_slug: Reading-PA
+neighbor_path: pennsylvania/reading
+sparefoot_note: null
+photo: reading
+listings:
+  - slug: heritage-rv-leesport
+    name: Heritage RV Storage - Leesport
+    street: 121 Redners Way
+    city: Leesport
+    state_code: PA
+    postal_code: "19533"
+    lat: null
+    lng: null
+    phone: "(610) 298-5105"
+    website: https://heritagervstorage.com/
+    vehicles: [rv]
+    storage_types: [enclosed]
+    max_length_ft: 90
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: true
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: >-
+      Managed storage for a motorhome up to 24 feet is $415 per month with
+      limited access and $465 per month with full access. Shared indoor units
+      are $495 per month for 30 feet, $545 per month for 40 feet, $575 per
+      month for 46 feet, and $615 per month for 56 feet. Private bays are
+      $535 per month for 32 feet, $595 per month for 40 feet, $625 per month
+      for 45 feet, $675 per month for 50 feet, $750 per month for 58 feet,
+      and $1,250 per month for a 90-foot pull-through.
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      The homepage lists this Leesport street for heated indoor RV storage.
+      The pricing page publishes the monthly figures for the Leesport and
+      Lenhartsville facilities and does not split them by street. Managed
+      storage is for motorhomes only. Shared and private plans include heat,
+      humidity control, and 20-amp power. The page says 24/7 keypad access
+      depends on the plan, and that the facility has video surveillance, an
+      RV dump, and fresh water.
+    sources:
+      - url: https://heritagervstorage.com/
+        title: Heritage RV Storage homepage
+      - url: https://heritagervstorage.com/pricing
+        title: Pricing page
+    last_verified: "2026-12-01"
+
+  - slug: heritage-rv-lenhartsville
+    name: Heritage RV Storage - Lenhartsville
+    street: 1583 Krumsville Road
+    city: Lenhartsville
+    state_code: PA
+    postal_code: "19534"
+    lat: null
+    lng: null
+    phone: "(610) 298-5105"
+    website: null
+    vehicles: [rv]
+    storage_types: [enclosed]
+    max_length_ft: 90
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: true
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: >-
+      Managed storage for a motorhome up to 24 feet is $415 per month with
+      limited access and $465 per month with full access. Shared indoor units
+      are $495 per month for 30 feet, $545 per month for 40 feet, $575 per
+      month for 46 feet, and $615 per month for 56 feet. Private bays are
+      $535 per month for 32 feet, $595 per month for 40 feet, $625 per month
+      for 45 feet, $675 per month for 50 feet, $750 per month for 58 feet,
+      and $1,250 per month for a 90-foot pull-through.
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      The homepage lists this Lenhartsville street for the same heated indoor
+      RV storage. The pricing page publishes the monthly figures for both
+      facilities and does not split them by street. Managed storage is for
+      motorhomes only. Access depends on the plan.
+    sources:
+      - url: https://heritagervstorage.com/
+        title: Heritage RV Storage homepage
+      - url: https://heritagervstorage.com/pricing
+        title: Pricing page
+    last_verified: "2026-12-01"

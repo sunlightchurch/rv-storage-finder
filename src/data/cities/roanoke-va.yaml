@@ -1,0 +1,45 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: roanoke-va
+city: Roanoke
+state: Virginia
+state_code: VA
+metro: Roanoke
+summary: >-
+  Affordable Mini Storage publishes RV, boat, and vehicle parking at 1250
+  Lee Highway. The page does not print a parking rate.
+sparefoot_slug: Roanoke-VA
+neighbor_path: virginia/roanoke
+sparefoot_note: null
+photo: roanoke
+listings:
+  - slug: affordable-mini-roanoke
+    name: Affordable Mini Storage
+    street: 1250 Lee Highway
+    city: Roanoke
+    state_code: VA
+    postal_code: "24019"
+    lat: null
+    lng: null
+    phone: "(540) 966-1295"
+    website: https://www.affordableministorage.com/1250-lee-highway-roanoke-va-24019
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The location page lists RV, boat, and vehicle parking at 1250 Lee
+      Highway, with 24/7 electronic gate access and HD security cameras. Unit
+      inventory on the page is loaded separately and no parking rate is
+      printed in the page text.
+    sources:
+      - url: https://www.affordableministorage.com/1250-lee-highway-roanoke-va-24019
+        title: Location page
+    last_verified: "2026-12-01"

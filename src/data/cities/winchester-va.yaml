@@ -1,0 +1,47 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: winchester-va
+city: Winchester
+state: Virginia
+state_code: VA
+metro: Winchester
+summary: >-
+  Shenandoah Storage Connection publishes a gated parking area for boats and
+  RVs at 140 Jireh Lane. The page does not print a parking rate.
+sparefoot_slug: Winchester-VA
+neighbor_path: virginia/winchester
+sparefoot_note: null
+photo: winchester
+listings:
+  - slug: shenandoah-storage-winchester
+    name: Shenandoah Storage Connection
+    street: 140 Jireh Lane
+    city: Winchester
+    state_code: VA
+    postal_code: "22603"
+    lat: null
+    lng: null
+    phone: "(540) 662-6100"
+    website: https://www.shenandoahstorageconnection.com/rv-boat-vehicle-storage
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "6:00 am - 10:00 pm"
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The RV and boat page lists a gated parking area at 140 Jireh Lane for
+      boats, RVs, and ATVs, with security cameras and a fence. Access hours
+      are 6:00 am to 10:00 pm. The page says the site is monitored 24 hours a
+      day, which describes the cameras rather than customer access. No rate
+      is printed.
+    sources:
+      - url: https://www.shenandoahstorageconnection.com/rv-boat-vehicle-storage
+        title: RV and boat storage page
+    last_verified: "2026-12-01"

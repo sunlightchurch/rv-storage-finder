@@ -216,3 +216,36 @@ listings:
       - url: "https://parkplaceboatrvstorage.com/home/"
         title: Park Place Boat and RV Storage
     last_verified: "2026-11-20"
+
+  - slug: arizona-68-bullhead
+    name: Arizona 68 Boat and RV Storage
+    street: 826 Landon Dr
+    city: Bullhead City
+    state_code: AZ
+    postal_code: "86429"
+    lat: null
+    lng: null
+    phone: "(928) 234-2730"
+    website: https://www.arizona68boatandrv.com/
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Daily: 6 AM to 10 PM"
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The homepage lists indoor boat and RV storage in an insulated building
+      at 826 Landon Dr, with units from 5 to 40 feet. Daily access is 6 AM to
+      10 PM. A first-month deal is a promotion, and weekly or monthly rates
+      for units delivered to a house are not the lot rate.
+    sources:
+      - url: https://www.arizona68boatandrv.com/
+        title: Arizona 68 Boat and RV Storage
+    last_verified: "2026-12-01"

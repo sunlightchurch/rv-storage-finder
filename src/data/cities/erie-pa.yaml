@@ -1,0 +1,49 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: erie-pa
+city: Erie
+state: Pennsylvania
+state_code: PA
+metro: Erie
+summary: >-
+  Grove Drive Storage prints indoor and outdoor boat, trailer, and RV rates
+  by the foot at 1945 Grove Drive. Those per-foot figures are not a flat
+  monthly price.
+sparefoot_slug: Erie-PA
+neighbor_path: pennsylvania/erie
+sparefoot_note: null
+photo: erie
+listings:
+  - slug: grove-drive-storage
+    name: Grove Drive Storage
+    street: 1945 Grove Drive
+    city: Erie
+    state_code: PA
+    postal_code: "16505"
+    lat: null
+    lng: null
+    phone: "(814) 453-3271"
+    website: https://grovedrivestorage.com/pricing.php
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    billing_term: null
+    billing_detail: All storage is billed quarterly.
+    waitlist: null
+    notes: >-
+      The pricing page lists indoor and outdoor trailer, boat, and RV storage
+      at 1945 Grove Drive. Indoor storage is $3.25 per foot per month and
+      outdoor storage is $2.50 per foot per month, so those figures are not
+      used as a flat monthly rate. The page says all storage is billed
+      quarterly.
+    sources:
+      - url: https://grovedrivestorage.com/pricing.php
+        title: Pricing page
+    last_verified: "2026-12-01"

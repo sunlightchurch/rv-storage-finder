@@ -1,0 +1,47 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: minot-nd
+city: Minot
+state: North Dakota
+state_code: ND
+metro: Minot
+summary: >-
+  Souris River Storage publishes outdoor and indoor boat and RV storage at
+  3000 County Road 19 South. The page does not print a monthly rate.
+sparefoot_slug: Minot-ND
+neighbor_path: north-dakota/minot
+sparefoot_note: null
+photo: minot
+listings:
+  - slug: souris-river-storage
+    name: Souris River Storage
+    street: 3000 County Road 19 S
+    city: Minot
+    state_code: ND
+    postal_code: "58701"
+    lat: null
+    lng: null
+    phone: "(701) 833-5362"
+    website: https://sourisriverstorage.com/boat-and-rv-storage/
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: 45
+    clearance_ft: 10
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The boat and RV page lists outdoor gated parking up to 14 by 45, indoor
+      seasonal storage, and individual 12 by 30 units with an outlet at 3000
+      County Road 19 S. It says the lot has 24/7 gated access and security
+      cameras. Seasonal indoor storage is a flat fee without access while the
+      item is stored, so that fee is not used as a monthly rate. A separate
+      mini-storage street on the same site is not listed here.
+    sources:
+      - url: https://sourisriverstorage.com/boat-and-rv-storage/
+        title: Boat and RV storage page
+    last_verified: "2026-12-01"

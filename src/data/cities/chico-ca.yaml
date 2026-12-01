@@ -1,0 +1,46 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: chico-ca
+city: Chico
+state: California
+state_code: CA
+metro: Chico
+summary: >-
+  C&C Storage prints a monthly price for uncovered RV, boat, and trailer
+  parking at 41 Sandhill Court.
+sparefoot_slug: Chico-CA
+neighbor_path: california/chico
+sparefoot_note: null
+photo: chico
+listings:
+  - slug: cc-storage-chico
+    name: C&C Storage
+    street: 41 Sandhill Ct
+    city: Chico
+    state_code: CA
+    postal_code: "95928"
+    lat: null
+    lng: null
+    phone: "(530) 898-8464"
+    website: https://ccstorage.net/rv-boat.php/
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "6:00 AM to 11:00 PM"
+    price_notes: Uncovered RV, boat, and trailer parking is $80 per month.
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      The RV and boat page lists uncovered parking behind a gated fence at
+      41 Sandhill Ct. Gate hours are 6:00 AM to 11:00 PM. The page says RVs
+      and boats must be 10 years or newer, and that insurance is required.
+    sources:
+      - url: https://ccstorage.net/rv-boat.php/
+        title: RV and boat storage page
+    last_verified: "2026-12-01"

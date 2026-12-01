@@ -1,0 +1,45 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: harrisonburg-va
+city: Harrisonburg
+state: Virginia
+state_code: VA
+metro: Harrisonburg
+summary: >-
+  Harrisonburg Self Storage publishes RV, boat, and auto parking at 2557 East
+  Market Street. Move-in discounts on the page are not a regular rate.
+sparefoot_slug: Harrisonburg-VA
+neighbor_path: virginia/harrisonburg
+sparefoot_note: null
+photo: harrisonburg
+listings:
+  - slug: harrisonburg-self-storage
+    name: Harrisonburg Self Storage
+    street: 2557 E Market St
+    city: Harrisonburg
+    state_code: VA
+    postal_code: "22801"
+    lat: null
+    lng: null
+    phone: "(540) 217-6133"
+    website: https://www.neighborhoodselfstorage.net/self-storage/va/harrisonburg/east-market-street/rv-boat-auto-storage
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Mon-Sun: 7:00am - 9:00pm"
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The RV, boat, and auto page lists parking at 2557 E Market St with gated
+      access, security cameras, and access from 7:00am to 9:00pm. Percentage
+      move-in specials are discounts, not a regular monthly rate.
+    sources:
+      - url: https://www.neighborhoodselfstorage.net/self-storage/va/harrisonburg/east-market-street/rv-boat-auto-storage
+        title: RV, boat, and auto storage page
+    last_verified: "2026-12-01"

@@ -5,7 +5,7 @@ state: Michigan
 state_code: MI
 metro: Detroit
 summary: >-
-  These facilities publish RV or boat storage in Detroit, Warren, Livonia, Dearborn, and other Michigan lake towns. Each card uses only what that page states.
+  These facilities publish RV or boat storage in Detroit, Warren, Livonia, Dearborn, Traverse City, Muskegon Heights, and other Michigan towns. Each card uses only what that page states.
 sparefoot_slug: Detroit-MI
 neighbor_path: michigan/detroit
 sparefoot_note: null
@@ -373,6 +373,73 @@ listings:
     sources:
       - url: https://grandpointemarina.com/services/storage/
         title: Grand Pointe Marina storage
+    last_verified: "2026-12-01"
+
+  - slug: ashland-storage-traverse
+    name: Ashland Storage
+    street: 1067 North Rusch Road
+    city: Traverse City
+    state_code: MI
+    postal_code: "49696"
+    lat: null
+    lng: null
+    phone: "(231) 239-6294"
+    website: https://ashland-storage.com/
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 30
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: A 12 by 30 unit for boats and trailers is $229 per month.
+    billing_term: month-to-month
+    fees:
+      admin: "$25 one-time"
+    waitlist: null
+    notes: >-
+      The homepage lists a 12 by 30 unit at 1067 North Rusch Road for boats
+      and trailers at $229 per month, with 24-hour access and security cameras.
+      A $25 one-time admin fee includes a lock. Smaller unit prices on the
+      same page are household sizes and are not listed here.
+    sources:
+      - url: https://ashland-storage.com/
+        title: Ashland Storage homepage
+    last_verified: "2026-12-01"
+
+  - slug: brightwork-storage-muskegon
+    name: Brightwork Storage
+    street: 476 W. Sherman Blvd.
+    city: Muskegon Heights
+    state_code: MI
+    postal_code: "49444"
+    lat: null
+    lng: null
+    phone: "(616) 419-8450"
+    website: https://www.brightworkstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 35
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The homepage lists indoor heated and cold storage for boats, personal
+      watercraft, and RVs at 476 W. Sherman Blvd. It says most boats up to 35
+      feet can be handled with the facility's hydraulic trailer. It describes
+      flat-rate pricing and does not print a figure.
+    sources:
+      - url: https://www.brightworkstorage.com/
+        title: Brightwork Storage homepage
     last_verified: "2026-12-01"
 
   - slug: grand-pointe-sterling

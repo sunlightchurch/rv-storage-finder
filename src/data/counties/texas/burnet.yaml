@@ -5,7 +5,7 @@ state_code: TX
 photo: county-texas-burnet
 summary: >-
   RV and boat storage in Burnet County with a street address from each
-  facility page. Towns on this page: Burnet.
+  facility page. Towns on this page: Burnet and Marble Falls.
 listings:
   - slug: uhaul-1030245
     name: Blue Sky Storage TX
@@ -36,3 +36,101 @@ listings:
       - url: "https://www.uhaul.com/Locations/Self-Storage-near-Burnet-TX-78611/1030245"
         title: Blue Sky Storage TX location page
     last_verified: "2026-11-20"
+
+  - slug: howdy-boat-rv-marble-falls
+    name: Howdy Boat & RV Storage
+    street: 2120 E FM 1431
+    city: Marble Falls
+    state_code: TX
+    postal_code: "78654"
+    lat: null
+    lng: null
+    phone: "(512) 277-3300"
+    website: https://www.howdyboatandrvstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The homepage lists boat and RV parking at 2120 E FM 1431, with 24 hour
+      access, personal gate codes, digital video surveillance, and 120-volt
+      power available. The pricing guide shows uncovered parking at $80 to
+      $90, three-sided covered parking at $135 to $190, and covered
+      pull-through parking at $158 to $200. The page does not say those
+      figures are monthly.
+    sources:
+      - url: https://www.howdyboatandrvstorage.com/
+        title: Howdy Boat and RV Storage
+    last_verified: "2026-12-01"
+
+  - slug: lake-hills-rv-boat
+    name: Lake Hills RV & Boat Storage
+    street: 4011 U.S. 281 South
+    city: Marble Falls
+    state_code: TX
+    postal_code: "78654"
+    lat: null
+    lng: null
+    phone: "(512) 261-0144"
+    website: https://www.lakehillsstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [covered, enclosed, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The homepage lists outside, covered, and enclosed storage for boats and
+      RVs at 4011 U.S. 281 South. No rate is printed.
+    sources:
+      - url: https://www.lakehillsstorage.com/
+        title: Lake Hills RV and Boat Storage
+    last_verified: "2026-12-01"
+
+  - slug: hwy-281-storage-marble-falls
+    name: Hwy 281 Storage
+    street: 101 N Ridge Rd
+    city: Marble Falls
+    state_code: TX
+    postal_code: "78654"
+    lat: null
+    lng: null
+    phone: "(737) 252-1293"
+    website: https://www.highway281storage.com/
+    vehicles: [rv, boat]
+    storage_types: [covered, enclosed, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    access_hours: "Gate access 5 AM to 10 PM daily"
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The homepage lists indoor and outdoor RV and boat storage, including
+      covered and uncovered parking, at 101 N Ridge Rd. It says the facility
+      is fenced and gated, with security cameras. Gate access is 5 AM to 10
+      PM daily, and 24-hour access is described as an option. No rate is
+      printed.
+    sources:
+      - url: https://www.highway281storage.com/
+        title: Hwy 281 Storage
+    last_verified: "2026-12-01"

@@ -1,0 +1,77 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: binghamton-ny
+city: Binghamton
+state: New York
+state_code: NY
+metro: Binghamton
+summary: >-
+  CP Storage West and VIP Storage of Vestal publish outdoor space for boats
+  and RVs in the Binghamton area. Neither page prints a rate for that parking.
+sparefoot_slug: Binghamton-NY
+neighbor_path: new-york/binghamton
+sparefoot_note: null
+photo: binghamton
+listings:
+  - slug: cp-storage-west
+    name: CP Storage West
+    street: 50 Commercial Drive
+    city: Johnson City
+    state_code: NY
+    postal_code: "13790"
+    lat: null
+    lng: null
+    phone: "(607) 237-8961"
+    website: https://cpstorageunits.com/
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The homepage says CP Storage West at 50 Commercial Drive has 10 by 40
+      outdoor spaces for boats, campers, RVs, and trailers. It says to call
+      for outdoor pricing. Customers have 24/7 access once a rental is
+      established. Indoor unit prices on the same page are for smaller
+      household units and are not listed here.
+    sources:
+      - url: https://cpstorageunits.com/
+        title: CP Storage homepage
+    last_verified: "2026-12-01"
+
+  - slug: vip-storage-vestal
+    name: VIP Storage of Vestal
+    street: 3201 Stewart Road
+    city: Vestal
+    state_code: NY
+    postal_code: "13850"
+    lat: null
+    lng: null
+    phone: "(607) 214-9200"
+    website: https://www.vipstorage.com/storage-types/rv-boat-vehicle/
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The vehicle page says 3201 Stewart Road has outdoor parking for RVs,
+      boats, campers, and trailers, plus large drive-up units that can hold
+      a vehicle. No rate is printed for this street.
+    sources:
+      - url: https://www.vipstorage.com/storage-types/rv-boat-vehicle/
+        title: RV, boat, and vehicle storage page
+    last_verified: "2026-12-01"

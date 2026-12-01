@@ -1,0 +1,75 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: marianna-fl
+city: Marianna
+state: Florida
+state_code: FL
+metro: Marianna
+summary: >-
+  Alternative Storage and Storage Town each publish RV or boat storage on
+  US-90 in Marianna. Neither page prints a regular monthly rate.
+sparefoot_slug: Marianna-FL
+neighbor_path: florida/marianna
+sparefoot_note: null
+photo: marianna
+listings:
+  - slug: alternative-storage-marianna
+    name: Alternative Storage
+    street: 3801 US-90
+    city: Marianna
+    state_code: FL
+    postal_code: "32446"
+    lat: null
+    lng: null
+    phone: "(850) 526-1233"
+    website: https://myalternativestorage.com/rv-boat-parking/
+    vehicles: [rv, boat]
+    storage_types: [covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The RV and boat page lists covered parking for RVs, motorhomes, boats,
+      and jet skis at 3801 US-90, with gated access and surveillance. Office
+      hours are Monday through Friday 8 AM to 5 PM. No rate is printed.
+    sources:
+      - url: https://myalternativestorage.com/rv-boat-parking/
+        title: RV and boat parking page
+    last_verified: "2026-12-01"
+
+  - slug: storage-town-marianna
+    name: Storage Town
+    street: 3921 US-90
+    city: Marianna
+    state_code: FL
+    postal_code: "32446"
+    lat: null
+    lng: null
+    phone: "(850) 409-2567"
+    website: https://www.selfstoragefacilitymarianna.com/
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Daily: 5 AM-11 PM"
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The homepage lists boat storage and RV storage at 3921 US-90. Gate
+      access is 5 AM to 11 PM daily. No rate is printed.
+    sources:
+      - url: https://www.selfstoragefacilitymarianna.com/
+        title: Storage Town homepage
+    last_verified: "2026-12-01"

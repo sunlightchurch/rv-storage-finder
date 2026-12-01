@@ -1,0 +1,50 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: lancaster-pa
+city: Lancaster
+state: Pennsylvania
+state_code: PA
+metro: Lancaster
+summary: >-
+  Elite RV Storage prints month-to-month rates for indoor coach space at
+  1912 McFarland Drive in Landisville. A one-year lease is a lower figure
+  and is not the month-to-month rate.
+sparefoot_slug: Lancaster-PA
+neighbor_path: pennsylvania/lancaster
+sparefoot_note: null
+photo: lancaster
+listings:
+  - slug: elite-rv-storage-landisville
+    name: Elite RV Storage
+    street: 1912 McFarland Drive
+    city: Landisville
+    state_code: PA
+    postal_code: "17538"
+    lat: null
+    lng: null
+    phone: "(717) 314-8624"
+    website: https://www.ervstorage.com/units-pricing/
+    vehicles: [rv]
+    storage_types: []
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: >-
+      A 16 by 30 unit is $500 per month. A 16 by 40 unit is $550 per month.
+      A 16 by 50 unit is $600 per month.
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      The units page lists month-to-month prices at 1912 McFarland Drive.
+      A 12-month lease is a lower price and is not used here. The page says
+      the prices do not include 6 percent Pennsylvania sales tax. Full-time
+      20-amp power is an extra $35 per month, and climate control is an extra
+      $125 per month.
+    sources:
+      - url: https://www.ervstorage.com/units-pricing/
+        title: Units and pricing page
+    last_verified: "2026-12-01"

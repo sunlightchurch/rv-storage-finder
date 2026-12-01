@@ -43427,6 +43427,19 @@
   ],
   "secure-rv-boat-storage-biloxi": [
     {
+      "creator": "Secure RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://biloxisecurervandboatstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 599,
+      "files": {
+        "640": "facility-photos/secure-rv-boat-storage-biloxi-1-640.webp",
+        "1024": "facility-photos/secure-rv-boat-storage-biloxi-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -45326,6 +45339,19 @@
     }
   ],
   "superstorage-macon": [
+    {
+      "creator": "SuperStorage Macon",
+      "captured_at": "2026-12-01",
+      "source_url": "https://superstoragemacon.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 645,
+      "height": 304,
+      "files": {
+        "640": "facility-photos/superstorage-macon-1-640.webp",
+        "1024": "facility-photos/superstorage-macon-1-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -52100,6 +52126,19 @@
   ],
   "toy-house-rv-storage": [
     {
+      "creator": "Toy House RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.toyhousestorage.com/20420-robal-lane-bend-or-97701",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 618,
+      "height": 340,
+      "files": {
+        "640": "facility-photos/toy-house-rv-storage-1-640.webp",
+        "1024": "facility-photos/toy-house-rv-storage-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -52175,6 +52214,19 @@
   ],
   "south-medford-self-storage": [
     {
+      "creator": "South Medford Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.westcoastselfstorage.com/self-storage/oregon/medford/3071-samike-dr-97501",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 449,
+      "files": {
+        "640": "facility-photos/south-medford-self-storage-1-640.webp",
+        "1024": "facility-photos/south-medford-self-storage-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -52249,6 +52301,19 @@
     }
   ],
   "lake-cumberland-boat-storage": [
+    {
+      "creator": "Lake Cumberland RV Rentals",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.lakecumberlandrvrentals.com/boatstorage.html",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 400,
+      "height": 314,
+      "files": {
+        "640": "facility-photos/lake-cumberland-boat-storage-1-640.webp",
+        "1024": "facility-photos/lake-cumberland-boat-storage-1-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -52339,6 +52404,19 @@
     }
   ],
   "big-oak-storage-camdenton": [
+    {
+      "creator": "Big Oak Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.bigoakstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 770,
+      "height": 370,
+      "files": {
+        "640": "facility-photos/big-oak-storage-camdenton-1-640.webp",
+        "1024": "facility-photos/big-oak-storage-camdenton-1-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -52665,6 +52743,763 @@
       "files": {
         "640": "facility-photos/canyon-lake-north-storage-sat-640.webp",
         "1024": "facility-photos/canyon-lake-north-storage-sat-800.webp"
+      }
+    }
+  ],
+  "cp-storage-west": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/cp-storage-west-sat-640.webp",
+        "1024": "facility-photos/cp-storage-west-sat-800.webp"
+      }
+    }
+  ],
+  "vip-storage-vestal": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/vip-storage-vestal-sat-640.webp",
+        "1024": "facility-photos/vip-storage-vestal-sat-800.webp"
+      }
+    }
+  ],
+  "browns-auto-elmwood": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/browns-auto-elmwood-sat-640.webp",
+        "1024": "facility-photos/browns-auto-elmwood-sat-800.webp"
+      }
+    }
+  ],
+  "browns-auto-military": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/browns-auto-military-sat-640.webp",
+        "1024": "facility-photos/browns-auto-military-sat-800.webp"
+      }
+    }
+  ],
+  "browns-auto-vulcan": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/browns-auto-vulcan-sat-640.webp",
+        "1024": "facility-photos/browns-auto-vulcan-sat-800.webp"
+      }
+    }
+  ],
+  "lck-boat-storage": [
+    {
+      "creator": "LCK Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.lckboatstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/lck-boat-storage-1-640.webp",
+        "1024": "facility-photos/lck-boat-storage-1-800.webp"
+      }
+    }
+  ],
+  "boat-storage-cumberland": [
+    {
+      "creator": "Boat Storage at Lake Cumberland",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.boatstoragecumberland.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 1067,
+      "files": {
+        "640": "facility-photos/boat-storage-cumberland-2-640.webp",
+        "1024": "facility-photos/boat-storage-cumberland-2-800.webp"
+      }
+    }
+  ],
+  "2b-jamestown": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/2b-jamestown-sat-640.webp",
+        "1024": "facility-photos/2b-jamestown-sat-800.webp"
+      }
+    }
+  ],
+  "2b-somerset": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/2b-somerset-sat-640.webp",
+        "1024": "facility-photos/2b-somerset-sat-800.webp"
+      }
+    }
+  ],
+  "cc-storage-chico": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/cc-storage-chico-sat-640.webp",
+        "1024": "facility-photos/cc-storage-chico-sat-800.webp"
+      }
+    }
+  ],
+  "ashland-storage-traverse": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/ashland-storage-traverse-sat-640.webp",
+        "1024": "facility-photos/ashland-storage-traverse-sat-800.webp"
+      }
+    }
+  ],
+  "brightwork-storage-muskegon": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/brightwork-storage-muskegon-sat-640.webp",
+        "1024": "facility-photos/brightwork-storage-muskegon-sat-800.webp"
+      }
+    }
+  ],
+  "grove-drive-storage": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/grove-drive-storage-sat-640.webp",
+        "1024": "facility-photos/grove-drive-storage-sat-800.webp"
+      }
+    }
+  ],
+  "harrisonburg-self-storage": [
+    {
+      "creator": "Harrisonburg Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.neighborhoodselfstorage.net/self-storage/va/harrisonburg/east-market-street/rv-boat-auto-storage",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 600,
+      "height": 400,
+      "files": {
+        "640": "facility-photos/harrisonburg-self-storage-1-640.webp",
+        "1024": "facility-photos/harrisonburg-self-storage-1-800.webp"
+      }
+    }
+  ],
+  "elite-rv-storage-landisville": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/elite-rv-storage-landisville-sat-640.webp",
+        "1024": "facility-photos/elite-rv-storage-landisville-sat-800.webp"
+      }
+    }
+  ],
+  "green-turtle-dry-stack": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/green-turtle-dry-stack-sat-640.webp",
+        "1024": "facility-photos/green-turtle-dry-stack-sat-800.webp"
+      }
+    }
+  ],
+  "2b-port-oliver": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/2b-port-oliver-sat-640.webp",
+        "1024": "facility-photos/2b-port-oliver-sat-800.webp"
+      }
+    }
+  ],
+  "2b-mammoth-cave": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/2b-mammoth-cave-sat-640.webp",
+        "1024": "facility-photos/2b-mammoth-cave-sat-800.webp"
+      }
+    }
+  ],
+  "2b-jock-road": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/2b-jock-road-sat-640.webp",
+        "1024": "facility-photos/2b-jock-road-sat-800.webp"
+      }
+    }
+  ],
+  "hometown-storage-lynchburg": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/hometown-storage-lynchburg-sat-640.webp",
+        "1024": "facility-photos/hometown-storage-lynchburg-sat-800.webp"
+      }
+    }
+  ],
+  "alternative-storage-marianna": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/alternative-storage-marianna-sat-640.webp",
+        "1024": "facility-photos/alternative-storage-marianna-sat-800.webp"
+      }
+    }
+  ],
+  "storage-town-marianna": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/storage-town-marianna-sat-640.webp",
+        "1024": "facility-photos/storage-town-marianna-sat-800.webp"
+      }
+    }
+  ],
+  "due-north-storage-rice": [
+    {
+      "creator": "Due North Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://duenorthstorage.com/saint-cloud-premium-storage/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 447,
+      "files": {
+        "640": "facility-photos/due-north-storage-rice-1-640.webp",
+        "1024": "facility-photos/due-north-storage-rice-1-800.webp"
+      }
+    },
+    {
+      "creator": "Due North Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://duenorthstorage.com/saint-cloud-premium-storage/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 447,
+      "files": {
+        "640": "facility-photos/due-north-storage-rice-2-640.webp",
+        "1024": "facility-photos/due-north-storage-rice-2-800.webp"
+      }
+    },
+    {
+      "creator": "Due North Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://duenorthstorage.com/saint-cloud-premium-storage/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 447,
+      "files": {
+        "640": "facility-photos/due-north-storage-rice-3-640.webp",
+        "1024": "facility-photos/due-north-storage-rice-3-800.webp"
+      }
+    }
+  ],
+  "fish-lake-storage-duluth": [
+    {
+      "creator": "Fish Lake Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.fishlakestorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 640,
+      "height": 853,
+      "files": {
+        "640": "facility-photos/fish-lake-storage-duluth-1-640.webp",
+        "1024": "facility-photos/fish-lake-storage-duluth-1-800.webp"
+      }
+    },
+    {
+      "creator": "Fish Lake Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.fishlakestorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 640,
+      "height": 428,
+      "files": {
+        "640": "facility-photos/fish-lake-storage-duluth-2-640.webp",
+        "1024": "facility-photos/fish-lake-storage-duluth-2-800.webp"
+      }
+    },
+    {
+      "creator": "Fish Lake Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.fishlakestorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 640,
+      "height": 428,
+      "files": {
+        "640": "facility-photos/fish-lake-storage-duluth-3-640.webp",
+        "1024": "facility-photos/fish-lake-storage-duluth-3-800.webp"
+      }
+    },
+    {
+      "creator": "Fish Lake Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.fishlakestorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 640,
+      "height": 360,
+      "files": {
+        "640": "facility-photos/fish-lake-storage-duluth-4-640.webp",
+        "1024": "facility-photos/fish-lake-storage-duluth-4-800.webp"
+      }
+    }
+  ],
+  "souris-river-storage": [
+    {
+      "creator": "Souris River Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://sourisriverstorage.com/boat-and-rv-storage/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 259,
+      "files": {
+        "640": "facility-photos/souris-river-storage-1-640.webp",
+        "1024": "facility-photos/souris-river-storage-1-800.webp"
+      }
+    },
+    {
+      "creator": "Souris River Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://sourisriverstorage.com/boat-and-rv-storage/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 372,
+      "files": {
+        "640": "facility-photos/souris-river-storage-2-640.webp",
+        "1024": "facility-photos/souris-river-storage-2-800.webp"
+      }
+    },
+    {
+      "creator": "Souris River Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://sourisriverstorage.com/boat-and-rv-storage/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 279,
+      "files": {
+        "640": "facility-photos/souris-river-storage-3-640.webp",
+        "1024": "facility-photos/souris-river-storage-3-800.webp"
+      }
+    },
+    {
+      "creator": "Souris River Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://sourisriverstorage.com/boat-and-rv-storage/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/souris-river-storage-4-640.webp",
+        "1024": "facility-photos/souris-river-storage-4-800.webp"
+      }
+    }
+  ],
+  "heritage-rv-leesport": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/heritage-rv-leesport-sat-640.webp",
+        "1024": "facility-photos/heritage-rv-leesport-sat-800.webp"
+      }
+    }
+  ],
+  "heritage-rv-lenhartsville": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/heritage-rv-lenhartsville-sat-640.webp",
+        "1024": "facility-photos/heritage-rv-lenhartsville-sat-800.webp"
+      }
+    }
+  ],
+  "affordable-mini-roanoke": [
+    {
+      "creator": "Affordable Mini Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.affordableministorage.com/1250-lee-highway-roanoke-va-24019",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/affordable-mini-roanoke-1-640.webp",
+        "1024": "facility-photos/affordable-mini-roanoke-1-800.webp"
+      }
+    },
+    {
+      "creator": "Affordable Mini Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.affordableministorage.com/1250-lee-highway-roanoke-va-24019",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 640,
+      "height": 481,
+      "files": {
+        "640": "facility-photos/affordable-mini-roanoke-2-640.webp",
+        "1024": "facility-photos/affordable-mini-roanoke-2-800.webp"
+      }
+    },
+    {
+      "creator": "Affordable Mini Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.affordableministorage.com/1250-lee-highway-roanoke-va-24019",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/affordable-mini-roanoke-3-640.webp",
+        "1024": "facility-photos/affordable-mini-roanoke-3-800.webp"
+      }
+    },
+    {
+      "creator": "Affordable Mini Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.affordableministorage.com/1250-lee-highway-roanoke-va-24019",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 640,
+      "height": 481,
+      "files": {
+        "640": "facility-photos/affordable-mini-roanoke-4-640.webp",
+        "1024": "facility-photos/affordable-mini-roanoke-4-800.webp"
+      }
+    }
+  ],
+  "walker-marine-tahoe": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/walker-marine-tahoe-sat-640.webp",
+        "1024": "facility-photos/walker-marine-tahoe-sat-800.webp"
+      }
+    }
+  ],
+  "shenandoah-storage-winchester": [
+    {
+      "creator": "Shenandoah Storage Connection",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.shenandoahstorageconnection.com/rv-boat-vehicle-storage",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 369,
+      "height": 492,
+      "files": {
+        "640": "facility-photos/shenandoah-storage-winchester-1-640.webp",
+        "1024": "facility-photos/shenandoah-storage-winchester-1-800.webp"
+      }
+    },
+    {
+      "creator": "Shenandoah Storage Connection",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.shenandoahstorageconnection.com/rv-boat-vehicle-storage",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 408,
+      "height": 290,
+      "files": {
+        "640": "facility-photos/shenandoah-storage-winchester-2-640.webp",
+        "1024": "facility-photos/shenandoah-storage-winchester-2-800.webp"
+      }
+    },
+    {
+      "creator": "Shenandoah Storage Connection",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.shenandoahstorageconnection.com/rv-boat-vehicle-storage",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 576,
+      "height": 418,
+      "files": {
+        "640": "facility-photos/shenandoah-storage-winchester-3-640.webp",
+        "1024": "facility-photos/shenandoah-storage-winchester-3-800.webp"
+      }
+    }
+  ],
+  "arizona-68-bullhead": [
+    {
+      "creator": "Arizona 68 Boat and RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arizona68boatandrv.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 800,
+      "files": {
+        "640": "facility-photos/arizona-68-bullhead-1-640.webp",
+        "1024": "facility-photos/arizona-68-bullhead-1-800.webp"
+      }
+    },
+    {
+      "creator": "Arizona 68 Boat and RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arizona68boatandrv.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/arizona-68-bullhead-2-640.webp",
+        "1024": "facility-photos/arizona-68-bullhead-2-800.webp"
+      }
+    },
+    {
+      "creator": "Arizona 68 Boat and RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arizona68boatandrv.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 407,
+      "files": {
+        "640": "facility-photos/arizona-68-bullhead-3-640.webp",
+        "1024": "facility-photos/arizona-68-bullhead-3-800.webp"
+      }
+    },
+    {
+      "creator": "Arizona 68 Boat and RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arizona68boatandrv.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 418,
+      "files": {
+        "640": "facility-photos/arizona-68-bullhead-4-640.webp",
+        "1024": "facility-photos/arizona-68-bullhead-4-800.webp"
+      }
+    }
+  ],
+  "howdy-boat-rv-marble-falls": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/howdy-boat-rv-marble-falls-sat-640.webp",
+        "1024": "facility-photos/howdy-boat-rv-marble-falls-sat-800.webp"
+      }
+    }
+  ],
+  "lake-hills-rv-boat": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/lake-hills-rv-boat-sat-640.webp",
+        "1024": "facility-photos/lake-hills-rv-boat-sat-800.webp"
+      }
+    }
+  ],
+  "hwy-281-storage-marble-falls": [
+    {
+      "creator": "Hwy 281 Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.highway281storage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 534,
+      "files": {
+        "640": "facility-photos/hwy-281-storage-marble-falls-2-640.webp",
+        "1024": "facility-photos/hwy-281-storage-marble-falls-2-800.webp"
+      }
+    },
+    {
+      "creator": "Hwy 281 Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.highway281storage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/hwy-281-storage-marble-falls-1-640.webp",
+        "1024": "facility-photos/hwy-281-storage-marble-falls-1-800.webp"
+      }
+    },
+    {
+      "creator": "Hwy 281 Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.highway281storage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 534,
+      "files": {
+        "640": "facility-photos/hwy-281-storage-marble-falls-3-640.webp",
+        "1024": "facility-photos/hwy-281-storage-marble-falls-3-800.webp"
+      }
+    },
+    {
+      "creator": "Hwy 281 Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.highway281storage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 534,
+      "files": {
+        "640": "facility-photos/hwy-281-storage-marble-falls-4-640.webp",
+        "1024": "facility-photos/hwy-281-storage-marble-falls-4-800.webp"
       }
     }
   ]

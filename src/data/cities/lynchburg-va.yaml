@@ -1,0 +1,47 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: lynchburg-va
+city: Lynchburg
+state: Virginia
+state_code: VA
+metro: Lynchburg
+summary: >-
+  Hometown Storage says its Lynchburg facility includes RV, boat, and vehicle
+  storage at 21330 Timberlake Road. The printed unit prices are for small,
+  medium, and large units, not a named RV space.
+sparefoot_slug: Lynchburg-VA
+neighbor_path: virginia/lynchburg
+sparefoot_note: null
+photo: lynchburg
+listings:
+  - slug: hometown-storage-lynchburg
+    name: Hometown Storage
+    street: 21330 Timberlake Rd
+    city: Lynchburg
+    state_code: VA
+    postal_code: "24502"
+    lat: null
+    lng: null
+    phone: "(434) 237-9417"
+    website: https://www.hometownstorageva.com/
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      The homepage says the facility at 21330 Timberlake Rd includes RV, boat,
+      and vehicle storage, with 24-hour access and digital video surveillance.
+      The small, medium, and large prices are not labeled as RV or boat spaces,
+      so they are not used as a vehicle rate.
+    sources:
+      - url: https://www.hometownstorageva.com/
+        title: Hometown Storage homepage
+    last_verified: "2026-12-01"
