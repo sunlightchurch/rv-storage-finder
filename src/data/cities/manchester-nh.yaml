@@ -166,3 +166,63 @@ listings:
       - url: https://nashuamarine.com/storage.html
         title: "Boat, RV, and automobile storage"
     last_verified: "2026-12-01"
+
+  - slug: boxcar-hampton
+    name: "Boxcar Storage"
+    street: "15 Exeter Road"
+    city: "Hampton"
+    state_code: NH
+    postal_code: "03842"
+    lat: null
+    lng: null
+    phone: "(603) 929-1440"
+    website: "https://boxcarstorage.net/rv-boat-parking-hampton/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 35
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: "A 14 by 35 foot outdoor space is $125 a month."
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      Paved outdoor parking for registered RVs and trailerable boats at 15 Exeter Road, Hampton. The page says the spaces are striped, gated, and covered by video surveillance.
+    sources:
+      - url: https://boxcarstorage.net/rv-boat-parking-hampton/
+        title: "Boxcar outdoor RV and boat parking"
+    last_verified: "2026-12-01"
+
+  - slug: sense-londonderry
+    name: "Storage Sense"
+    street: "20 Auburn Rd"
+    city: "Londonderry"
+    state_code: NH
+    postal_code: "03053"
+    lat: null
+    lng: null
+    phone: "(603) 432-9600"
+    website: "https://www.storagesense.com/location/USA/NH/Londonderry/sense-londonderry/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access Monday-Sunday 6:00 AM-10:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor parking for RVs, boats, trailers, and vehicles at 20 Auburn Rd, Londonderry. The page says the lot is gated, with cameras and keypad access. No vehicle rate is printed.
+    sources:
+      - url: https://www.storagesense.com/location/USA/NH/Londonderry/sense-londonderry/
+        title: "Storage Sense Londonderry"
+    last_verified: "2026-12-01"

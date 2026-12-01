@@ -148,3 +148,32 @@ listings:
       - url: https://www.yourstoresafe.com/9242-baringer-foreman-rd-baton-rouge-la-70817
         title: Store Safe Baton Rouge
     last_verified: "2026-11-30"
+
+  - slug: walker-south-denham
+    name: "Walker South Storage"
+    street: "13880 Valley Creek RD"
+    city: "Denham Springs"
+    state_code: LA
+    postal_code: "70726"
+    lat: null
+    lng: null
+    phone: "(225) 667-8544"
+    website: "https://www.walkersouthstorage.org/rv-boat-storage"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      RV and boat storage at 13880 Valley Creek RD, Denham Springs. The page says monthly rates range from $55 to $125 depending on size, which is not one space's rate. The mailing address on the page is 22891 Walker South Rd. The lot is partially fenced and has surveillance cameras.
+    sources:
+      - url: https://www.walkersouthstorage.org/rv-boat-storage
+        title: "Walker South RV and boat storage"
+    last_verified: "2026-12-01"

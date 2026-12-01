@@ -275,3 +275,33 @@ listings:
     - url: "https://www.uhaul.com/Locations/Self-Storage-near-Warner-Robins-GA-31093/1037833"
       title: North Davis Storage location page
   last_verified: "2026-11-20"
+
+- slug: sense-bonaire
+  name: "Storage Sense"
+  street: "128 Old Highway 96"
+  city: "Bonaire"
+  state_code: GA
+  postal_code: "31005"
+  lat: null
+  lng: null
+  phone: "(478) 236-1423"
+  website: "https://www.storagesense.com/location/USA/GA/Bonaire/sense-bonaire/"
+  vehicles: [rv, boat]
+  storage_types: [open]
+  max_length_ft: null
+  clearance_ft: null
+  power_hookups: null
+  dump_station: null
+  wash_station: null
+  gated: true
+  cameras: null
+  access_24h: false
+  access_hours: "Access Monday-Sunday 6:00 AM-10:00 PM."
+  price_notes: null
+  waitlist: null
+  notes: >-
+    Uncovered parking for RVs, boats, and vehicles at 128 Old Highway 96, Bonaire. The page says the lot is gated and fenced. No vehicle rate is printed.
+  sources:
+    - url: https://www.storagesense.com/location/USA/GA/Bonaire/sense-bonaire/
+      title: "Storage Sense Bonaire"
+  last_verified: "2026-12-01"

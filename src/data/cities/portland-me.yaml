@@ -5,7 +5,7 @@ state: Maine
 state_code: ME
 metro: Portland
 summary: >-
-  Portland Motor Club publishes heated indoor storage for boats and RVs. The rate is per foot and also says per month.
+  Portland Motor Club publishes heated indoor storage for boats and RVs. The rate is per foot and also says per month. Storage Star publishes covered parking for RVs and boats in York, Maine.
 sparefoot_slug: Portland-ME
 neighbor_path: maine/portland-me
 sparefoot_note: null
@@ -39,4 +39,35 @@ listings:
     sources:
       - url: https://portlandmotorclub.com/portland-maine-motor-vehicle-club-for-safe-and-secure-storage/portland-indoor-boat-rv-storage/
         title: "Indoor boat and RV storage"
+    last_verified: "2026-12-01"
+
+  - slug: storage-star-york
+    name: "Storage Star"
+    street: "326 US-1"
+    city: "York"
+    state_code: ME
+    postal_code: "03909"
+    lat: null
+    lng: null
+    phone: "(207) 910-6950"
+    website: "https://www.storagestar.com/storage-units/maine/york/us-1"
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access daily 6:00 AM-10:00 PM. Office Monday-Friday 8:30 AM-5:00 PM and Saturday 9:00 AM-4:00 PM. Sunday office closed."
+    price_notes: "A covered 10 by 20 foot parking space is $80 a month."
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      Covered and outdoor parking for cars, RVs, boats, and trailers at 326 US-1, York, Maine. The covered space also prints a web rate of $48 and a $1 move-in. Those are not the standard monthly rate. Some other units are at an annex lot that this page does not give a street for. This is York, Maine.
+    sources:
+      - url: https://www.storagestar.com/storage-units/maine/york/us-1
+        title: "Storage Star on US-1 in York"
     last_verified: "2026-12-01"
