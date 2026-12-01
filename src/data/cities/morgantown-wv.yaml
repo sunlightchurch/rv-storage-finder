@@ -1,0 +1,70 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: morgantown-wv
+city: Morgantown
+state: West Virginia
+state_code: WV
+metro: Morgantown
+summary: >-
+  Exit 1 Storage and Strongbox Storage publish boat and RV parking in Morgantown. Strongbox prints monthly rates. Exit 1 does not print a rate.
+sparefoot_slug: Morgantown-WV
+neighbor_path: west-virginia/morgantown
+sparefoot_note: null
+photo: morgantown
+listings:
+  - slug: exit-1-storage
+    name: "Exit 1 Storage"
+    street: "445 Hornbeck Rd"
+    city: "Morgantown"
+    state_code: WV
+    postal_code: "26508"
+    lat: null
+    lng: null
+    phone: "(304) 292-8500"
+    website: "https://www.exit1storage.com/vehicle-storage/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat and RV parking near I-79 and I-68. The page says surveillance is recorded on 48 cameras. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.exit1storage.com/vehicle-storage/
+        title: "Boat and RV parking"
+    last_verified: "2026-12-01"
+
+  - slug: strongbox-brookhaven
+    name: "Strongbox Storage"
+    street: "685 Brookhaven Rd"
+    city: "Morgantown"
+    state_code: WV
+    postal_code: "26508"
+    lat: null
+    lng: null
+    phone: "(304) 244-0525"
+    website: "https://www.strongboxstoragewv.com/pages/parking"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: 14
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "A 12 by 30 foot gravel space for a boat or an RV is $84.00 / month. Heated indoor bays are $349 / month and $399 / month."
+    waitlist: null
+    notes: >-
+      All parking is at this Brookhaven Road lot. The office address printed on the page is 88 Old Cheat Road, Morgantown. Heated bays have 12 by 14 foot overhead doors. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.strongboxstoragewv.com/pages/parking
+        title: "Boat, trailer, and RV parking"
+    last_verified: "2026-12-01"

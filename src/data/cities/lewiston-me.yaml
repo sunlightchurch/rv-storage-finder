@@ -1,0 +1,42 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: lewiston-me
+city: Lewiston
+state: Maine
+state_code: ME
+metro: Lewiston
+summary: >-
+  Easy Self Storage publishes RV and boat storage on Lisbon Street in Lewiston. The page does not print a rate.
+sparefoot_slug: Lewiston-ME
+neighbor_path: maine/lewiston
+sparefoot_note: null
+photo: lewiston
+listings:
+  - slug: easy-self-storage-lewiston
+    name: "Easy Self Storage"
+    street: "1035 Lisbon Street"
+    city: "Lewiston"
+    state_code: ME
+    postal_code: "04240"
+    lat: null
+    lng: null
+    phone: "(207) 777-5700"
+    website: "https://www.easyselfstorageme.com/rv-vehicle-storage-maine"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Drive-up units accessible 6:00 AM-9:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Vehicle storage for RVs, boats, snowmobiles, and ATVs. The page says there are four Lewiston locations, and this is the street it prints. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.easyselfstorageme.com/rv-vehicle-storage-maine
+        title: "RV and vehicle storage"
+    last_verified: "2026-12-01"

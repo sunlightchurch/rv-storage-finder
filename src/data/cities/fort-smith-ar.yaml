@@ -1,0 +1,41 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: fort-smith-ar
+city: Fort Smith
+state: Arkansas
+state_code: AR
+metro: Fort Smith
+summary: >-
+  Copher's Boat Center publishes RV and boat storage on Highway 271 in Fort Smith. The page does not print a rate.
+sparefoot_slug: Fort-Smith-AR
+neighbor_path: arkansas/fort-smith
+sparefoot_note: null
+photo: fort-smith
+listings:
+  - slug: cophers-fort-smith
+    name: "Copher's Boat Center"
+    street: "8111 Hwy. 271 S."
+    city: "Fort Smith"
+    state_code: AR
+    postal_code: "72908"
+    lat: null
+    lng: null
+    phone: "(479) 646-5672"
+    website: "https://www.cophers.com/--cophers-storage"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 80
+    clearance_ft: 14
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      RV, boat, and self storage, including pull-through units with 14-foot roll doors up to 14 by 80 feet. A text number, (479) 322-3988, is also printed. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.cophers.com/--cophers-storage
+        title: "Copher's storage"
+    last_verified: "2026-12-01"

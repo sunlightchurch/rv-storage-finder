@@ -1,0 +1,43 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: martinsburg-wv
+city: Martinsburg
+state: West Virginia
+state_code: WV
+metro: Martinsburg
+summary: >-
+  Rental Properties publishes outdoor RV and boat spaces on Lynn Haven Drive in Martinsburg, with monthly prices.
+sparefoot_slug: Martinsburg-WV
+neighbor_path: west-virginia/martinsburg
+sparefoot_note: null
+photo: martinsburg
+listings:
+  - slug: rpi-lynn-haven
+    name: "RPI RV/Boat Storage"
+    street: "217 Lynn Haven Drive"
+    city: "Martinsburg"
+    state_code: WV
+    postal_code: "25404"
+    lat: null
+    lng: null
+    phone: "(304) 274-5158"
+    website: "https://www.rpistoragewv.com/rv-boat-storage/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    fees:
+      access_24h: "One-time $10.00 fee for 24-hour access."
+    price_notes: "Outdoor spaces are $75.00 for 10 by 40 feet, $80.00 for 11 by 40, $85.00 for 12 by 40, and $90.00 for 12 by 60, and the page calls these monthly rentals."
+    waitlist: null
+    notes: >-
+      Fenced outdoor spaces for RVs, boats, and campers. The main office is at 1176 T.J. Jackson Drive, Suite C, Falling Waters, WV 25419, Monday-Friday 9:00 AM-5:00 PM. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.rpistoragewv.com/rv-boat-storage/
+        title: "RV and boat storage"
+    last_verified: "2026-12-01"

@@ -1,0 +1,41 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: newport-ri
+city: Newport
+state: Rhode Island
+state_code: RI
+metro: Newport
+summary: >-
+  Sail Newport publishes winter boat storage at Fort Adams. The printed prices cover the winter season, not a month.
+sparefoot_slug: Newport-RI
+neighbor_path: rhode-island/newport
+sparefoot_note: null
+photo: newport-ri
+listings:
+  - slug: sail-newport
+    name: "Sail Newport"
+    street: "72 Fort Adams Drive"
+    city: "Newport"
+    state_code: RI
+    postal_code: "02840"
+    lat: null
+    lng: null
+    phone: "(401) 849-8385"
+    website: "https://sailnewport.org/facility/storage/winter-storage-registration/"
+    vehicles: [boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Winter storage from October 15 until May 1 is $915 for a Shields, Etchells, or J/80, and $840 for a J/24, M/24, or Sonar. Boats not listed are priced from length times width."
+    waitlist: null
+    notes: >-
+      Storage for power and sail boats on dollies, trailers, or poppets. The main office phone on the same page is (401) 846-1983. No reusable photo of this lot was found.
+    sources:
+      - url: https://sailnewport.org/facility/storage/winter-storage-registration/
+        title: "Winter storage"
+    last_verified: "2026-12-01"

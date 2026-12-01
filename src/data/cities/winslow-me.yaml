@@ -1,0 +1,43 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: winslow-me
+city: Winslow
+state: Maine
+state_code: ME
+metro: Waterville
+summary: >-
+  Maine Boat RV Storage publishes RV and boat storage on China Road in Winslow. The page does not print a rate.
+sparefoot_slug: Winslow-ME
+neighbor_path: maine/winslow
+sparefoot_note: null
+photo: winslow
+listings:
+  - slug: maine-boat-rv-storage
+    name: "Maine Boat RV Storage"
+    street: "1117 China Rd"
+    city: "Winslow"
+    state_code: ME
+    postal_code: "04901"
+    lat: null
+    lng: null
+    phone: "(207) 313-3224"
+    website: "https://www.maineboatrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Monday-Sunday 8:00 AM-5:00 PM."
+    billing_detail: "The page offers four-month, eight-month, and one-year plans."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Storage for RVs, boats, motorcycles, snowmobiles, and jet skis. Mail goes to P.O. Box 6323, China Village, ME 04926. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.maineboatrvstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"

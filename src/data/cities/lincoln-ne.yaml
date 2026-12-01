@@ -1,0 +1,268 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: lincoln-ne
+city: Lincoln
+state: Nebraska
+state_code: NE
+metro: Lincoln
+summary: >-
+  Big Red Self Storage says all eight Lincoln locations can store boats and RVs. The pages do not print a vehicle rate or a phone number for each lot.
+sparefoot_slug: Lincoln-NE
+neighbor_path: nebraska/lincoln
+sparefoot_note: null
+photo: lincoln
+listings:
+  - slug: big-red-van-dorn
+    name: "Big Red Self Storage"
+    street: "609 Van Dorn Street"
+    city: "Lincoln"
+    state_code: NE
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: "https://www.bigredselfstorage.com/boat-rv-storage"
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The boat and RV page says every Lincoln location has uncovered, covered, and indoor vehicle storage for boats, RVs, and campers, with gated entrances and video surveillance. Access is every day, from early morning until late at night. This street is printed on the company homepage. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.bigredselfstorage.com/boat-rv-storage
+        title: "Boat and RV storage"
+      - url: https://www.bigredselfstorage.com/
+        title: "Locations"
+    last_verified: "2026-12-01"
+
+  - slug: big-red-46th
+    name: "Big Red Self Storage"
+    street: "540 N 46th Street"
+    city: "Lincoln"
+    state_code: NE
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The boat and RV page says every Lincoln location has uncovered, covered, and indoor vehicle storage for boats, RVs, and campers, with gated entrances and video surveillance. Access is every day, from early morning until late at night. This street is printed on the company homepage. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.bigredselfstorage.com/boat-rv-storage
+        title: "Boat and RV storage"
+      - url: https://www.bigredselfstorage.com/
+        title: "Locations"
+    last_verified: "2026-12-01"
+
+  - slug: big-red-karl-ridge
+    name: "Big Red Self Storage"
+    street: "8270 Karl Ridge Road"
+    city: "Lincoln"
+    state_code: NE
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The boat and RV page says every Lincoln location has uncovered, covered, and indoor vehicle storage for boats, RVs, and campers, with gated entrances and video surveillance. Access is every day, from early morning until late at night. This street is printed on the company homepage. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.bigredselfstorage.com/boat-rv-storage
+        title: "Boat and RV storage"
+      - url: https://www.bigredselfstorage.com/
+        title: "Locations"
+    last_verified: "2026-12-01"
+
+  - slug: big-red-custer
+    name: "Big Red Self Storage"
+    street: "7001 Custer Street"
+    city: "Lincoln"
+    state_code: NE
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The boat and RV page says every Lincoln location has uncovered, covered, and indoor vehicle storage for boats, RVs, and campers, with gated entrances and video surveillance. Access is every day, from early morning until late at night. This street is printed on the company homepage. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.bigredselfstorage.com/boat-rv-storage
+        title: "Boat and RV storage"
+      - url: https://www.bigredselfstorage.com/
+        title: "Locations"
+    last_verified: "2026-12-01"
+
+  - slug: big-red-helen-witt
+    name: "Big Red Self Storage"
+    street: "7080 Helen Witt Drive"
+    city: "Lincoln"
+    state_code: NE
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The boat and RV page says every Lincoln location has uncovered, covered, and indoor vehicle storage for boats, RVs, and campers, with gated entrances and video surveillance. Access is every day, from early morning until late at night. This street is printed on the company homepage. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.bigredselfstorage.com/boat-rv-storage
+        title: "Boat and RV storage"
+      - url: https://www.bigredselfstorage.com/
+        title: "Locations"
+    last_verified: "2026-12-01"
+
+  - slug: big-red-27th
+    name: "Big Red Self Storage"
+    street: "4010 N 27th Street"
+    city: "Lincoln"
+    state_code: NE
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The boat and RV page says every Lincoln location has uncovered, covered, and indoor vehicle storage for boats, RVs, and campers, with gated entrances and video surveillance. Access is every day, from early morning until late at night. This street is printed on the company homepage. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.bigredselfstorage.com/boat-rv-storage
+        title: "Boat and RV storage"
+      - url: https://www.bigredselfstorage.com/
+        title: "Locations"
+    last_verified: "2026-12-01"
+
+  - slug: big-red-yankee-woods
+    name: "Big Red Self Storage"
+    street: "8233 Yankee Woods Drive"
+    city: "Lincoln"
+    state_code: NE
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The boat and RV page says every Lincoln location has uncovered, covered, and indoor vehicle storage for boats, RVs, and campers, with gated entrances and video surveillance. Access is every day, from early morning until late at night. This street is printed on the company homepage. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.bigredselfstorage.com/boat-rv-storage
+        title: "Boat and RV storage"
+      - url: https://www.bigredselfstorage.com/
+        title: "Locations"
+    last_verified: "2026-12-01"
+
+  - slug: big-red-14th
+    name: "Big Red Self Storage"
+    street: "4911 S 14th Street"
+    city: "Lincoln"
+    state_code: NE
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The boat and RV page says every Lincoln location has uncovered, covered, and indoor vehicle storage for boats, RVs, and campers, with gated entrances and video surveillance. Access is every day, from early morning until late at night. This street is printed on the company homepage. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.bigredselfstorage.com/boat-rv-storage
+        title: "Boat and RV storage"
+      - url: https://www.bigredselfstorage.com/
+        title: "Locations"
+    last_verified: "2026-12-01"

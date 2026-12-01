@@ -1,0 +1,42 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: dover-de
+city: Dover
+state: Delaware
+state_code: DE
+metro: Dover
+summary: >-
+  Air Base Mini Storage publishes RV and boat storage on South State Street in Dover. The page does not print a vehicle rate.
+sparefoot_slug: Dover-DE
+neighbor_path: delaware/dover
+sparefoot_note: null
+photo: dover-de
+listings:
+  - slug: air-base-mini-storage
+    name: "Air Base Mini Storage"
+    street: "2453 S State St"
+    city: "Dover"
+    state_code: DE
+    postal_code: "19901"
+    lat: null
+    lng: null
+    phone: "(302) 697-2054"
+    website: "https://www.airbaseministorage.com/faq/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Storage access 24 hours. Office Monday-Friday 9:00 AM-5:00 PM, Saturday 8:00 AM-2:00 PM, Sunday 9:00 AM-12:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The FAQ says this location offers vehicle, RV, and boat storage, with electronic gate access and video surveillance. Camden Mini Storage is a separate address and is not described as an RV lot. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.airbaseministorage.com/faq/
+        title: "FAQ"
+    last_verified: "2026-12-01"

@@ -1,0 +1,43 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: jonesboro-ar
+city: Jonesboro
+state: Arkansas
+state_code: AR
+metro: Jonesboro
+summary: >-
+  Storage Depot of Jonesboro publishes outdoor RV and boat storage on Highway 351. The page does not print a rate.
+sparefoot_slug: Jonesboro-AR
+neighbor_path: arkansas/jonesboro
+sparefoot_note: null
+photo: jonesboro
+listings:
+  - slug: storage-depot-jonesboro
+    name: "Storage Depot of Jonesboro"
+    street: "1737 Hwy 351"
+    city: "Jonesboro"
+    state_code: AR
+    postal_code: "72405"
+    lat: null
+    lng: null
+    phone: "(870) 206-7920"
+    website: "https://www.storagedepotjonesboro.com/rv-storage"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access 6:00 AM-9:00 PM daily. Office hours vary by weekday and are closed Sunday."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor parking for motorhomes, travel trailers, campers, and boats. The lot is fenced and lighted, with keypad access and video surveillance. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.storagedepotjonesboro.com/rv-storage
+        title: "RV and camper storage"
+    last_verified: "2026-12-01"
