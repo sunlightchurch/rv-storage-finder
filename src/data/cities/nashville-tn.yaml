@@ -229,3 +229,151 @@ listings:
       - url: https://www.storplaceselfstorage.com/storage-units/tennessee/mt-juliet/storplace-of-mt-juliet-347047/
         title: Official location page
     last_verified: "2026-11-20"
+
+  - slug: bluegate-percy-priest
+    name: "BlueGate Boat & RV Storage"
+    street: "3411 Percy Priest Drive"
+    city: "Nashville"
+    state_code: TN
+    postal_code: "37214"
+    lat: null
+    lng: null
+    phone: "(615) 558-8239"
+    website: "https://bluegateboatrv.com/locations/tennessee/nashville/bluegate-boat-rv-storage-nashville/"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: true
+    wash_station: true
+    gated: true
+    cameras: true
+    access_24h: null
+    access_hours: "The hours table says access is 6:00 AM-10:00 PM daily. A parking description also says 24/7 access."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor parking and enclosed garages for boats and RVs near Percy Priest Lake. The page lists a dump station, a wash bay, and video surveillance. Power in the garages is described as optional. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://bluegateboatrv.com/locations/tennessee/nashville/bluegate-boat-rv-storage-nashville/
+        title: "BlueGate Nashville"
+    last_verified: "2026-12-01"
+
+  - slug: recnation-pleasant-hill
+    name: "RecNation RV & Boat Storage"
+    street: "1360 Pleasant Hill Rd"
+    city: "Nashville"
+    state_code: TN
+    postal_code: "37214"
+    lat: null
+    lng: null
+    phone: null
+    website: "https://www.recnationstorage.com/rv-storage/tn/murfreesboro/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $137/month."
+    waitlist: null
+    notes: >-
+      The Murfreesboro page lists this Nashville address for outdoor, covered, and indoor RV and boat storage. 24-hour gate access is available on request. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/tn/murfreesboro/
+        title: "RecNation Murfreesboro"
+    last_verified: "2026-12-01"
+
+  - slug: fairground-franklin
+    name: "Fairground Street Mini Storage"
+    street: "110 Fairground Street"
+    city: "Franklin"
+    state_code: TN
+    postal_code: "37064"
+    lat: null
+    lng: null
+    phone: "(615) 790-4751"
+    website: "https://fairgroundstreetministorage.com/parking/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    access_hours: "Parking access 24 hours. Office Monday-Friday 8:00 AM-4:00 PM, Saturday 9:00 AM-3:00 PM. Sunday office closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Parking for boats and RVs, up to 25 feet on gravel and up to 40 feet on asphalt. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://fairgroundstreetministorage.com/parking/
+        title: "RV and boat parking"
+    last_verified: "2026-12-01"
+
+  - slug: cool-springs-franklin
+    name: "Secure Storage of Cool Springs"
+    street: "1830 General George Patton Dr."
+    city: "Franklin"
+    state_code: TN
+    postal_code: "37067"
+    lat: null
+    lng: null
+    phone: "(615) 376-8999"
+    website: "https://securestoragecoolsprings.com/rv-auto-boat-storage/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Uncovered parking for boats and RVs, including 11 by 30 and 12 by 40 spaces. Access is 24 hours. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://securestoragecoolsprings.com/rv-auto-boat-storage/
+        title: "RV, auto, and boat parking"
+    last_verified: "2026-12-01"
+
+  - slug: gallatin-marina
+    name: "Gallatin Marina"
+    street: "727 Marina Private Rd"
+    city: "Gallatin"
+    state_code: TN
+    postal_code: "37066"
+    lat: null
+    lng: null
+    phone: "(615) 452-9876"
+    website: "https://gallatinmarina.com/"
+    vehicles: [boat]
+    storage_types: [covered]
+    max_length_ft: 30
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered dry storage for 120 boats up to 30 feet on Old Hickory Lake, plus jet ports. Covered wet slips are separate. The crew launches rack boats through SpeedyDock. No dry-storage rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://gallatinmarina.com/
+        title: "Official website"
+    last_verified: "2026-12-01"

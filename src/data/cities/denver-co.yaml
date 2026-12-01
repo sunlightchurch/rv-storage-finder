@@ -176,3 +176,268 @@ listings:
       - url: http://www.rvvault.com/
         title: RVVault locations
     last_verified: "2026-11-30"
+
+  - slug: outdoor-storage-parker
+    name: "Outdoor Storage"
+    street: "9575 N Motsenbocker Rd"
+    city: "Parker"
+    state_code: CO
+    postal_code: "80134"
+    lat: null
+    lng: null
+    phone: "(303) 905-6666"
+    website: "https://www.outdoorstorage.net/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor parking for trailers, boats, and RVs up to 50 feet, including drive-through spaces. The lot is fenced. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.outdoorstorage.net/
+        title: "Outdoor Storage"
+    last_verified: "2026-12-01"
+
+  - slug: outdoor-storage-littleton
+    name: "Outdoor Storage"
+    street: "5440 Kelly Ct"
+    city: "Littleton"
+    state_code: CO
+    postal_code: "80125"
+    lat: null
+    lng: null
+    phone: "(303) 905-6666"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The same page lists this Highlands Ranch lot for trailers, boats, and RVs. The lot is fenced. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.outdoorstorage.net/
+        title: "Outdoor Storage"
+    last_verified: "2026-12-01"
+
+  - slug: storage-yard-castle-rock
+    name: "Storage Yard"
+    street: "2096 S. I-25"
+    city: "Castle Rock"
+    state_code: CO
+    postal_code: "80104"
+    lat: null
+    lng: null
+    phone: "(720) 501-3440"
+    website: "https://storageyardllc.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: 75
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate daily 5:00 AM-11:00 PM. Customer service Monday-Friday 8:00 AM-5:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      RV, boat, and trailer storage on more than 10 acres. Spots run from 20 to 75 feet. The page says the yard is gated and under surveillance. No dollar rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://storageyardllc.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: main-street-brighton
+    name: "Main Street RV Storage"
+    street: "728 S Main St"
+    city: "Brighton"
+    state_code: CO
+    postal_code: "80601"
+    lat: null
+    lng: null
+    phone: "(720) 980-1444"
+    website: "https://www.mainstreetrvstorage.com/"
+    vehicles: [rv]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    billing_term: month-to-month
+    price_notes: "A 12 by 25 back-in is $60/mo. A 12 by 30 is $65/mo. A 12 by 35 is $75/mo. A 12 by 40 back-in is $80/mo. A 12 by 45 pull-through is $85/mo. A 12 by 50 is $95/mo."
+    waitlist: null
+    notes: >-
+      RV parking in Brighton since 1998. Mail goes to 12500 W 58th Ave, Suite 240, Arvada, CO 80002. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.mainstreetrvstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: outrig-longmont
+    name: "Outrig Storage"
+    street: "451 S Andersen St"
+    city: "Longmont"
+    state_code: CO
+    postal_code: "80503"
+    lat: null
+    lng: null
+    phone: "(720) 513-1035"
+    website: "https://outrig.com/locations/boulder-county/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: 50
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: true
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: "Outdoor spaces are from $74/mo. Covered spaces are from $249/mo. Enclosed spaces are from $319/mo."
+    waitlist: null
+    notes: >-
+      RV and boat storage. Covered and enclosed spaces include a trickle charger and 14-foot clearance. A limited-time discount of up to $60 a month is a promotion, not the regular rate. No reusable photo of this lot was found.
+    sources:
+      - url: https://outrig.com/locations/boulder-county/
+        title: "Outrig Boulder County"
+    last_verified: "2026-12-01"
+
+  - slug: airport-loveland
+    name: "Airport Boat & RV Storage"
+    street: "3401 E 71st St."
+    city: "Loveland"
+    state_code: CO
+    postal_code: "80538"
+    lat: null
+    lng: null
+    phone: "(970) 364-6877"
+    website: "https://www.rvstorageloveland.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: true
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "A 25 foot space is $65 Month. A 30 foot space is $75 Month. The next listed space is $85 Month."
+    waitlist: null
+    notes: >-
+      Boat and RV storage with a dump station. The page also prints 3401 E County Road 30 as a maps address for the same lot. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.rvstorageloveland.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: fort-collins-blue-spruce
+    name: "Fort Collins Boat & RV Storage"
+    street: "1319 Blue Spruce Dr."
+    city: "Fort Collins"
+    state_code: CO
+    postal_code: "80524"
+    lat: null
+    lng: null
+    phone: "(970) 278-7106"
+    website: "https://fortcollinsboatrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Short- and long-term storage for boats, RVs, and trailers, north of Old Town. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://fortcollinsboatrvstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: academy-fort-collins
+    name: "Academy Boat & RV Storage"
+    street: "1101 Academy Ct."
+    city: "Fort Collins"
+    state_code: CO
+    postal_code: "80524"
+    lat: null
+    lng: null
+    phone: "(970) 978-6165"
+    website: "https://www.rvstoragefortcollins.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: true
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor storage for cars, boats, campers, trailers, and RVs, with an electronic gate, cameras, and a dump station. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.rvstoragefortcollins.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: fourth-street-greeley
+    name: "4th Street RV & Boat Storage"
+    street: "3535 W Fourth St"
+    city: "Greeley"
+    state_code: CO
+    postal_code: "80634"
+    lat: null
+    lng: null
+    phone: "(970) 909-4052"
+    website: "https://4thstreetrv.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: true
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Back-in spaces are $55.00 per month for 15 feet, $60.00 per month for 20, $68.00 per month for 25, $78.00 per month for 30, $88.00 per month for 35, $98.00 per month for 40, $105.00 per month for 45, and $112.00 per month for 50. A 20-foot storage container is $115 per month."
+    waitlist: null
+    notes: >-
+      RV and boat storage with a dump station and drinking water. Length is measured tip to tip. No reusable photo of this lot was found.
+    sources:
+      - url: https://4thstreetrv.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
