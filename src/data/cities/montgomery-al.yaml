@@ -5,8 +5,8 @@ state: Alabama
 state_code: AL
 metro: Montgomery
 summary: >-
-  These facilities publish RV or boat storage in Montgomery. Maxwell lists
-  three addresses. None of the pages printed a regular monthly vehicle rate.
+  These facilities publish RV or boat storage in Montgomery or Dothan. Each
+  card uses only what that page states.
 sparefoot_slug: Montgomery-AL
 neighbor_path: alabama/montgomery
 sparefoot_note: null
@@ -235,4 +235,34 @@ listings:
     sources:
       - url: https://www.montgomery-storage.com/
         title: Fort Knox Self Storage
+    last_verified: "2026-12-01"
+
+  - slug: dothan-boat-rv
+    name: Dothan Boat & RV Storage
+    street: 373 Nypro Lane
+    city: Dothan
+    state_code: AL
+    postal_code: "36305"
+    lat: null
+    lng: null
+    phone: "(334) 304-3434"
+    website: https://www.dothanboatrvstorage.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 44
+    clearance_ft: 14
+    power_hookups: null
+    dump_station: null
+    wash_station: true
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: "A 12 by 32 privacy-gated unit is $240 per month. A 12 by 37 enclosed unit is $299 per month. A 14 by 44 enclosed unit is $365 per month."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page lists enclosed boat and RV units at 373 Nypro Lane and a wash station with an automatic pressure washer. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.dothanboatrvstorage.com/pages/rent
+        title: Dothan Boat and RV Storage rent page
     last_verified: "2026-12-01"

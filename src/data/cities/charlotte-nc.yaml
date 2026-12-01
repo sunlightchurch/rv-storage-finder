@@ -6,7 +6,7 @@ state_code: NC
 metro: Charlotte
 summary: >-
   These facilities publish an RV or boat storage page in Charlotte or nearby
-  Concord, Huntersville, Matthews, Gastonia, Denver, or Cornelius. Each card
+  Concord, Huntersville, Matthews, Gastonia, Denver, Cornelius, or Belmont. Each card
   uses only what that page states.
 sparefoot_slug: Charlotte-NC
 neighbor_path: north-carolina/charlotte
@@ -767,4 +767,34 @@ listings:
     sources:
       - url: https://safeharbor.com/locations/safe-harbor-kings-point/
         title: Safe Harbor Kings Point
+    last_verified: "2026-12-01"
+
+  - slug: barkers-belmont
+    name: Barkers Boat & RV Storage
+    street: 4801 South New Hope Rd
+    city: Belmont
+    state_code: NC
+    postal_code: "28012"
+    lat: null
+    lng: null
+    phone: "(704) 461-8022"
+    website: https://www.barkerboatandrv.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 55
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Outside boat, RV, and car parking is $60 per month for 18 by 10, $70 per month for 22 by 10, $80 per month for 25 by 10, $100 per month for 35 by 10, $115 per month for 39 by 10, $140 per month for 50 by 12, and $150 per month for 55 by 12. Corner spaces are $150, $220, $240, and $400 per month."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page lists outside parking for boats, RVs, and cars at 4801 South New Hope Rd. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.barkerboatandrv.com/pages/rent
+        title: Barkers Boat and RV Storage rent page
     last_verified: "2026-12-01"

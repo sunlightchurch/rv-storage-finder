@@ -6,9 +6,8 @@ state: Washington
 state_code: WA
 metro: Seattle
 summary: >-
-  These yards are the street addresses Bridge Storage prints for outside RV
-  and camper parking. The company page prints sample rates that vary by lot,
-  so no single lot rate is shown.
+  These facilities publish RV or boat storage in the Seattle area, including
+  Bellingham and Lake Stevens. Each card uses only what that page states.
 sparefoot_slug: Seattle-WA
 neighbor_path: washington/seattle
 sparefoot_note: null
@@ -263,4 +262,64 @@ listings:
     sources:
       - url: https://www.bridgestoragewa.com/rv-camper-storage
         title: Bridge Storage RV and camper yards
+    last_verified: "2026-12-01"
+
+  - slug: gotcha-covered-bellingham
+    name: Gotcha Covered RV & Boat Storage
+    street: 4212 Curtis Rd
+    city: Bellingham
+    state_code: WA
+    postal_code: "98225"
+    lat: null
+    lng: null
+    phone: "(360) 676-7111"
+    website: https://www.gotchacoverednw.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: 60
+    clearance_ft: 14
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Partially covered 15 by 8 is $100 per month. Non-covered 17 by 10 and 27 by 10 are $100 per month. Covered spaces are $135 per month for 15 feet, $174 for 20 feet, $191 for 25 feet, $220 for 30 feet, $258 for 35 feet, $295 for 40 feet, $332 for 45 feet, and $440 for 60 feet."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page lists covered and non-covered boat, RV, and automobile spaces at 4212 Curtis Rd. Covered spaces are 11 feet wide and 14 feet high. Electricity on covered spaces is an extra charge. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.gotchacoverednw.com/pages/rent
+        title: Gotcha Covered rent page
+    last_verified: "2026-12-01"
+
+  - slug: everything-rv-lake-stevens
+    name: Everything RV Storage
+    street: 11008 84th St NE
+    city: Lake Stevens
+    state_code: WA
+    postal_code: "98258"
+    lat: null
+    lng: null
+    phone: "(360) 863-8888"
+    website: https://www.everythingrvstorage.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: 45
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "A 28-foot space and a 30-foot space are $121.00 per month. Spaces of 40, 43, and 45 feet are $192.00 per month."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page says the spaces fit RVs, boats, or trailers at 11008 84th St NE. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.everythingrvstorage.com/pages/rent
+        title: Everything RV Storage rent page
     last_verified: "2026-12-01"

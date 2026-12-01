@@ -1344,3 +1344,33 @@ listings:
       - url: https://www.remstorage.com/1945-fm157-mansfield-tx-76063
         title: "Mansfield I"
     last_verified: "2026-12-01"
+
+  - slug: lake-lewisville-rv-boat
+    name: Lake Lewisville RV & Boat Storage
+    street: 1596 N Mill St
+    city: Lewisville
+    state_code: TX
+    postal_code: "75057"
+    lat: null
+    lng: null
+    phone: "(972) 436-9099"
+    website: https://www.lakelewisvillervboatstorage.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Uncovered parking is $170 per month for 12 by 45 and $190 per month for 12 by 50. Covered parking is $210 per month for 12 by 25, $225 per month for 12 by 30, $265 per month for 12 by 40, and $275 per month for 12 by 45."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page lists uncovered and canopy-covered RV and boat spaces at 1596 N Mill St. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.lakelewisvillervboatstorage.com/pages/rent
+        title: Lake Lewisville RV and Boat Storage rent page
+    last_verified: "2026-12-01"

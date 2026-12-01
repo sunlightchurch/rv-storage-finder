@@ -7,8 +7,8 @@ state_code: TN
 metro: Nashville
 summary: >-
   These facilities publish an RV or boat storage page and are in Nashville or
-  nearby, including Antioch, Hendersonville near Old Hickory Lake, and Mount
-  Juliet. Each card uses only what that page states.
+  nearby, including Antioch, Hendersonville near Old Hickory Lake, Mount
+  Juliet, and Crump. Each card uses only what that page states.
 sparefoot_slug: Nashville-TN
 neighbor_path: tennessee/nashville
 sparefoot_note: null
@@ -376,4 +376,34 @@ listings:
     sources:
       - url: https://gallatinmarina.com/
         title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: rivercrest-crump
+    name: RiverCrest Boat and RV Storage
+    street: 105 O C Way
+    city: Crump
+    state_code: TN
+    postal_code: "38327"
+    lat: null
+    lng: null
+    phone: "(731) 632-3800"
+    website: https://www.rivercreststorage.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: 14
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Outside parking of 11 by 40 is $50.00 per month. Covered parking is $70.00 per month for about 28 feet, $85.00 per month for about 30 feet, and $110 per month for about 42 feet."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page lists outside and covered boat and RV parking at 105 O C Way. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.rivercreststorage.com/pages/rent
+        title: RiverCrest Boat and RV Storage rent page
     last_verified: "2026-12-01"

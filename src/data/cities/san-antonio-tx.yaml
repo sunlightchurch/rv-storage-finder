@@ -6,7 +6,7 @@ state_code: TX
 metro: San Antonio
 summary: >-
   These facilities publish an RV or boat storage page in San Antonio or nearby
-  Selma, Schertz, New Braunfels, Boerne, Converse, Helotes, or Canyon Lake.
+  Selma, Schertz, New Braunfels, Boerne, Converse, Helotes, Canyon Lake, or Marion.
   Each card uses only what that page states.
 sparefoot_slug: San-Antonio-TX
 neighbor_path: texas/san-antonio
@@ -938,4 +938,34 @@ listings:
     sources:
       - url: https://www.parkingbytimshel.com/pages/rent
         title: Timshel Properties rent page
+    last_verified: "2026-12-01"
+
+  - slug: trust-marion
+    name: Trust Boat & RV Storage
+    street: 1489 Marion Road
+    city: Marion
+    state_code: TX
+    postal_code: "78124"
+    lat: null
+    lng: null
+    phone: "(210) 260-4433"
+    website: https://www.trustboatandrv.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: 45
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Open-air 40-foot spacing is $60.00 per month. A shorter covered 40-foot space is $120.00 per month. Pull-through covered 45-foot spacing is $145.00 per month."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page also shows lower prices for paying 6 or 12 months ahead, including $54.00 per month for the open-air space. The rates above are the one-month prices. Covered spaces include a 110-volt outlet. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.trustboatandrv.com/pages/rent
+        title: Trust Boat and RV Storage rent page
     last_verified: "2026-12-01"

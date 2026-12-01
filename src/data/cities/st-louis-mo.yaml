@@ -6,9 +6,9 @@ state: Missouri
 state_code: MO
 metro: St. Louis
 summary: >-
-  These facilities publish RV or boat storage in the St. Louis area. St. Louis
-  RV & Boat Storage is in Old Monroe. Big River's three lots are in Eureka,
-  High Ridge, and Valley Park. None printed a monthly rate.
+  These facilities publish RV or boat storage in the St. Louis area, including
+  Old Monroe, Eureka, High Ridge, Valley Park, and Wentzville. Each card uses
+  only what that page states.
 sparefoot_slug: St-Louis-MO
 neighbor_path: missouri/st-louis
 sparefoot_note: null
@@ -143,4 +143,34 @@ listings:
     sources:
       - url: https://www.bigriverboatandrv.com/
         title: Big River Boat and RV Storage
+    last_verified: "2026-12-01"
+
+  - slug: stl-boat-rv-wentzville
+    name: StL Boat & RV Storage
+    street: 1042 S Point Prairie Rd
+    city: Wentzville
+    state_code: MO
+    postal_code: "63385"
+    lat: null
+    lng: null
+    phone: "(636) 529-1541"
+    website: https://www.stlboatrv.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Parking is $45 per month for 20 by 10, $50 per month for 25 by 12, $55 per month for 30 by 12, $60 per month for 35 by 12, and $65 per month for 40 by 12."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page lists outdoor parking for boats, motorhomes, trailers, campers, and RVs at 1042 S Point Prairie Rd. A reservation deposit is credited on the first invoice. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.stlboatrv.com/pages/rent
+        title: StL Boat and RV Storage rent page
     last_verified: "2026-12-01"

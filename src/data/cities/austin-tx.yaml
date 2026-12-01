@@ -6,7 +6,8 @@ state_code: TX
 metro: Austin
 summary: >-
   These facilities publish an RV or boat storage page in Austin or nearby
-  Round Rock, Georgetown, Leander, Cedar Park, Kyle, Pflugerville, or Volente.
+  Round Rock, Georgetown, Leander, Cedar Park, Kyle, Pflugerville, Volente,
+  Manor, or Spicewood.
   Each card uses only what that page states. Coordinates are included only
   when the opened page prints them.
 sparefoot_slug: Austin-TX
@@ -957,4 +958,94 @@ listings:
     sources:
       - url: https://atx-marina.com/services-pricing/
         title: Highland Lakes Marina services and pricing
+    last_verified: "2026-12-01"
+
+  - slug: krantz-manor
+    name: Krantz Boat & RV Storage
+    street: 14807 Hwy. 290 E
+    city: Manor
+    state_code: TX
+    postal_code: "78653"
+    lat: null
+    lng: null
+    phone: "(512) 278-9998"
+    website: https://www.krantzboatrvstorage.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 58
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Uncovered parking is $60.00 per month for 12 by 30, $85.00 per month for 12 by 44, and $110.00 per month for 12 by 60."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page lists outdoor boat and RV parking at 14807 Hwy. 290 E. Maximum vehicle lengths printed with those spaces are 28, 42, and 58 feet. A reservation charge is credited to rent. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.krantzboatrvstorage.com/pages/rent
+        title: Krantz Boat and RV Storage rent page
+    last_verified: "2026-12-01"
+
+  - slug: spicewood-boat-rv
+    name: Spicewood Boat & RV Storage
+    street: 110 County Road 406
+    city: Spicewood
+    state_code: TX
+    postal_code: "78669"
+    lat: null
+    lng: null
+    phone: null
+    website: https://www.spicewoodstorage.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: 50
+    clearance_ft: 15
+    power_hookups: true
+    dump_station: true
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: "Open parking is $60 per month for 25 feet, $75 per month for 30 by 12, and $85 per month for an extra-wide 30 by 15. Covered back-in parking is $115 per month for 25 feet and $135 per month for 30 feet. Covered three-sided parking is $175 per month for 30 feet and $225 per month for 50 feet. Empty-trailer dry-stack storage is $30.00 per month."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page lists open and covered boat and RV parking at 110 County Road 406, with 120-volt power on covered spaces, a dump station, air, and a gate. Dry-stack storage is for empty boat, jet-ski, or small flatbed trailers. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.spicewoodstorage.com/pages/rent
+        title: Spicewood Boat and RV Storage rent page
+    last_verified: "2026-12-01"
+
+  - slug: american-boat-rv-round-rock
+    name: American Boat & RV Storage
+    street: 3900 Gattis School Road
+    city: Round Rock
+    state_code: TX
+    postal_code: "78664"
+    lat: null
+    lng: null
+    phone: "(512) 990-3353"
+    website: https://www.americanboatrv.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: 60
+    clearance_ft: null
+    power_hookups: true
+    dump_station: true
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Uncovered parking up to 35 feet is $84 per month. Covered 30-foot spaces are $135.45 per month without electricity and $151.20 per month with electricity. Covered 60-foot pull-through spaces are $204.75 per month without electricity and $219.45 per month with electricity."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page lists covered and uncovered boat and RV spaces at 3900 Gattis School Road, with a dump station, water, and air. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.americanboatrv.com/pages/rent
+        title: American Boat and RV Storage rent page
     last_verified: "2026-12-01"

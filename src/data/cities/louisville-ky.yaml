@@ -5,7 +5,7 @@ state: Kentucky
 state_code: KY
 metro: Louisville
 summary: >-
-  These facilities publish RV or boat storage in Louisville. Louisville Underground prints monthly length rates. The others do not print a regular vehicle rate.
+  These facilities publish RV or boat storage in Louisville or La Grange. Each card uses only what that page states.
 sparefoot_slug: Louisville-KY
 neighbor_path: kentucky/louisville
 sparefoot_note: null
@@ -128,4 +128,34 @@ listings:
     sources:
       - url: https://247selfstoragelouisville.com/
         title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: tgif-la-grange
+    name: TGIF Boat & RV Storage
+    street: 1500 Ft. Pickens Rd
+    city: La Grange
+    state_code: KY
+    postal_code: "40031"
+    lat: null
+    lng: null
+    phone: "(502) 376-6501"
+    website: https://www.tgifboatandrvstorage.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: 45
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Open parking is $100 per month for 40 by 12, $85 per month for 30 by 12, $85 per month for 20 by 40, and $125 per month for 45 by 14. Covered parking is $175 per month. A covered space with a roll-up door and 15-amp power is $275 per month. A covered space with a roll-up door and no power is $225 per month."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page lists open and covered boat and RV spaces at 1500 Ft. Pickens Rd. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.tgifboatandrvstorage.com/pages/rent
+        title: TGIF Boat and RV Storage rent page
     last_verified: "2026-12-01"
