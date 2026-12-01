@@ -1,0 +1,45 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: south-lake-tahoe-ca
+city: South Lake Tahoe
+state: California
+state_code: CA
+metro: South Lake Tahoe
+summary: >-
+  Walker Marine publishes indoor and outdoor boat storage at 2118 Eloise
+  Avenue. The page does not print a storage rate.
+sparefoot_slug: South-Lake-Tahoe-CA
+neighbor_path: california/south-lake-tahoe
+sparefoot_note: null
+photo: south-lake-tahoe
+listings:
+  - slug: walker-marine-tahoe
+    name: Walker Marine
+    street: 2118 Eloise Ave
+    city: South Lake Tahoe
+    state_code: CA
+    postal_code: "96150"
+    lat: null
+    lng: null
+    phone: "(530) 541-8514"
+    website: https://www.walkermarinetahoe.com/
+    vehicles: [boat]
+    storage_types: [enclosed, open]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The homepage says Walker Marine at 2118 Eloise Ave offers indoor and
+      outdoor boat storage and shrink wrap, and that it works on boats from
+      15 to 50 feet. It says rates are comparable and does not print a
+      figure. Office hours are Monday through Friday 9 am to 5 pm.
+    sources:
+      - url: https://www.walkermarinetahoe.com/
+        title: Walker Marine homepage
+    last_verified: "2026-12-01"

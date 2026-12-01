@@ -5,8 +5,8 @@ state: Kentucky
 state_code: KY
 metro: Somerset
 summary: >-
-  Lake Cumberland RV Rentals prints an outdoor boat storage rate at 156 White
-  Lane, south of General Burnside Island.
+  These facilities publish boat or RV storage around Lake Cumberland in
+  Burnside, Jamestown, and Somerset. Yearly prices are not used as a monthly rate.
 sparefoot_slug: Burnside-KY
 neighbor_path: kentucky/burnside
 sparefoot_note: null
@@ -43,4 +43,130 @@ listings:
     sources:
       - url: https://www.lakecumberlandrvrentals.com/boatstorage.html
         title: Boat storage page
+    last_verified: "2026-12-01"
+
+  - slug: lck-boat-storage
+    name: LCK Boat Storage
+    street: 775 S Main St
+    city: Jamestown
+    state_code: KY
+    postal_code: "42629"
+    lat: null
+    lng: null
+    phone: "(270) 599-0130"
+    website: https://www.lckboatstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The homepage lists fully enclosed units for boats and RVs at 775 S Main
+      St, from 12 by 35 to 14 by 50, with 24/7 access, remote garage doors,
+      and concrete floors. No rate is printed.
+    sources:
+      - url: https://www.lckboatstorage.com/
+        title: LCK Boat Storage homepage
+    last_verified: "2026-12-01"
+
+  - slug: boat-storage-cumberland
+    name: Boat Storage at Lake Cumberland
+    street: 45 Jump Off Road
+    city: Jamestown
+    state_code: KY
+    postal_code: "42629"
+    lat: null
+    lng: null
+    phone: "(270) 633-8439"
+    website: https://www.boatstoragecumberland.com/
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: 45
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: true
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The homepage lists 10 by 30, 14 by 40, and 14 by 45 units for boats and
+      RVs at 45 Jump Off Road, with 24/7 access and an on-site wash station.
+      It says to call for pricing. A move-in special is mentioned without a
+      regular rate.
+    sources:
+      - url: https://www.boatstoragecumberland.com/
+        title: Boat Storage at Lake Cumberland
+    last_verified: "2026-12-01"
+
+  - slug: 2b-jamestown
+    name: 2B Property - Lake Cumberland Jamestown
+    street: 1451 N. Main Street
+    city: Jamestown
+    state_code: KY
+    postal_code: "42629"
+    lat: null
+    lng: null
+    phone: "(270) 590-6521"
+    website: https://www.2bproperty.com/kentucky
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 50
+    clearance_ft: 14
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Kentucky page lists enclosed units at 1451 N. Main Street with a
+      12 by 14 door. A 15 by 38 unit is $1,500 for 12 months, a 15 by 40 is
+      $1,560 for 12 months, and a 15 by 50 is $1,680 for 12 months. Those
+      yearly prices are not a monthly rate.
+    sources:
+      - url: https://www.2bproperty.com/kentucky
+        title: 2B Property Kentucky locations
+    last_verified: "2026-12-01"
+
+  - slug: 2b-somerset
+    name: 2B Property - Lake Cumberland Somerset
+    street: 62 Foster Lane
+    city: Somerset
+    state_code: KY
+    postal_code: "42503"
+    lat: null
+    lng: null
+    phone: "(270) 590-6521"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 60
+    clearance_ft: 14
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The same Kentucky page lists enclosed units at 62 Foster Lane. The
+      printed prices are for 12 months, from $1,920 for a 12 by 50 to $2,640
+      for the largest units, so they are not used as a monthly rate.
+    sources:
+      - url: https://www.2bproperty.com/kentucky
+        title: 2B Property Kentucky locations
     last_verified: "2026-12-01"

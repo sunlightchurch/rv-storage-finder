@@ -1,0 +1,104 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: buffalo-ny
+city: Buffalo
+state: New York
+state_code: NY
+metro: Buffalo
+summary: >-
+  Browns Auto Storage lists indoor, outdoor, and climate-controlled streets
+  for boat and RV storage in Buffalo. The page does not print a rate.
+sparefoot_slug: Buffalo-NY
+neighbor_path: new-york/buffalo
+sparefoot_note: null
+photo: buffalo
+listings:
+  - slug: browns-auto-elmwood
+    name: Browns Auto Storage - Elmwood
+    street: 2208 Elmwood Ave
+    city: Buffalo
+    state_code: NY
+    postal_code: "14216"
+    lat: null
+    lng: null
+    phone: "(716) 873-2800"
+    website: https://brownsautostorage.com/home/boat-rv-storage/
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The boat and RV page lists 2208 Elmwood Ave for climate-controlled
+      storage. Hours are by appointment, Monday through Friday 8am to 4:30pm
+      and Saturday 8am to 12pm. No rate is printed.
+    sources:
+      - url: https://brownsautostorage.com/home/boat-rv-storage/
+        title: Boat and RV storage page
+    last_verified: "2026-12-01"
+
+  - slug: browns-auto-military
+    name: Browns Auto Storage - Military Road
+    street: 1460 Military Road
+    city: Buffalo
+    state_code: NY
+    postal_code: "14217"
+    lat: null
+    lng: null
+    phone: "(716) 873-2800"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The same page lists 1460 Military Road for outdoor boat and RV storage.
+      No rate is printed for this street.
+    sources:
+      - url: https://brownsautostorage.com/home/boat-rv-storage/
+        title: Boat and RV storage page
+    last_verified: "2026-12-01"
+
+  - slug: browns-auto-vulcan
+    name: Browns Auto Storage - Vulcan Street
+    street: 380 Vulcan Street
+    city: Buffalo
+    state_code: NY
+    postal_code: "14207"
+    lat: null
+    lng: null
+    phone: "(716) 873-2800"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The same page lists 380 Vulcan Street for indoor boat and RV storage.
+      No rate is printed for this street.
+    sources:
+      - url: https://brownsautostorage.com/home/boat-rv-storage/
+        title: Boat and RV storage page
+    last_verified: "2026-12-01"

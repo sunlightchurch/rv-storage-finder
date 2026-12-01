@@ -1,0 +1,46 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: pierre-sd
+city: Pierre
+state: South Dakota
+state_code: SD
+metro: Pierre
+summary: >-
+  Capital Storage publishes boat and personal-watercraft storage at its
+  Pierre office on Karrie Place. The page does not print a rate.
+sparefoot_slug: Pierre-SD
+neighbor_path: south-dakota/pierre
+sparefoot_note: null
+photo: pierre
+listings:
+  - slug: capital-storage-pierre
+    name: Capital Storage
+    street: 29300 Karrie Pl
+    city: Pierre
+    state_code: SD
+    postal_code: "57501"
+    lat: null
+    lng: null
+    phone: "(605) 224-4204"
+    website: https://capitalstoragellc.com/
+    vehicles: [boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The homepage gives 29300 Karrie Pl as the mailing address and the
+      onsite office, east of Pierre on Highway 34. It says the location is
+      for boat, jet ski, and other personal watercraft storage, and that
+      customers have 24 hour access to their unit. It does not mention RVs.
+      No rate is printed.
+    sources:
+      - url: https://capitalstoragellc.com/
+        title: Capital Storage homepage
+    last_verified: "2026-12-01"

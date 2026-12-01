@@ -6150,3 +6150,212 @@
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0
   credit_required: true
+- id: erie
+  role: city
+  alt: "Bicentennial Tower in Erie, Pennsylvania"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/erie-640.webp
+    "960": photos/erie-960.webp
+    "1280": photos/erie-1280.webp
+  author: "Nolabob"
+  source_url: https://commons.wikimedia.org/wiki/File:Bicentennial_Tower_on_the_Waterfront_in_Erie.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: lancaster
+  role: city
+  alt: "Central Market in Lancaster, Pennsylvania"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/lancaster-640.webp
+    "960": photos/lancaster-960.webp
+    "1280": photos/lancaster-1280.webp
+  author: "Daderot"
+  source_url: https://commons.wikimedia.org/wiki/File:Central_Market,_Lancaster,_PA_-_IMG_7734.JPG
+  license: Public domain
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  credit_required: false
+
+- id: reading
+  role: city
+  alt: "The Pagoda in Reading, Pennsylvania"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/reading-640.webp
+    "960": photos/reading-960.webp
+    "1280": photos/reading-1280.webp
+  author: "Wikimedia Commons contributor"
+  source_url: https://commons.wikimedia.org/wiki/File:Pagoda_Reading_PA_USA.jpg
+  license: Public domain
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  credit_required: false
+
+- id: binghamton
+  role: city
+  alt: "Downtown Binghamton, New York"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/binghamton-640.webp
+    "960": photos/binghamton-960.webp
+    "1280": photos/binghamton-1280.webp
+  author: "Dillan Payne"
+  source_url: https://commons.wikimedia.org/wiki/File:Downtown_Binghamton,_NY,_June_11_2026_(06).jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: buffalo
+  role: city
+  alt: "Buffalo City Hall in Buffalo, New York"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/buffalo-640.webp
+    "960": photos/buffalo-960.webp
+    "1280": photos/buffalo-1280.webp
+  author: "xiquinhosilva"
+  source_url: https://commons.wikimedia.org/wiki/File:View_of_Buffalo_City_Hall_(cropped).jpg
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  credit_required: true
+
+- id: roanoke
+  role: city
+  alt: "The Roanoke Star in Roanoke, Virginia"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/roanoke-640.webp
+    "960": photos/roanoke-960.webp
+    "1280": photos/roanoke-1280.webp
+  author: "Joe Ravi"
+  source_url: https://commons.wikimedia.org/wiki/File:Roanoke_City_(Virginia)_from_Mill_Mountain_Star_at_Dusk.jpg
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+
+- id: lynchburg
+  role: city
+  alt: "Monument Terrace in Lynchburg, Virginia"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/lynchburg-640.webp
+    "960": photos/lynchburg-960.webp
+    "1280": photos/lynchburg-1280.webp
+  author: "Pubdog"
+  source_url: https://commons.wikimedia.org/wiki/File:Monument_Terrace_Lynchburg_Nov_08.JPG
+  license: Public domain
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  credit_required: false
+
+- id: harrisonburg
+  role: city
+  alt: "Courthouse in Harrisonburg, Virginia"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/harrisonburg-640.webp
+    "960": photos/harrisonburg-960.webp
+    "1280": photos/harrisonburg-1280.webp
+  author: "Famartin"
+  source_url: https://commons.wikimedia.org/wiki/File:2016-06-26_10_17_24_Rockingham_County_Courthouse_in_Harrisonburg,_Virginia.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: winchester
+  role: city
+  alt: "Handley Library in Winchester, Virginia"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/winchester-640.webp
+    "960": photos/winchester-960.webp
+    "1280": photos/winchester-1280.webp
+  author: "Acroterion"
+  source_url: https://commons.wikimedia.org/wiki/File:Handley_Library_exterior_VA1.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: chico
+  role: city
+  alt: "City plaza in Chico, California"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/chico-640.webp
+    "960": photos/chico-960.webp
+    "1280": photos/chico-1280.webp
+  author: "Daderot"
+  source_url: https://commons.wikimedia.org/wiki/File:Chico_City_Plaza_-_Chico,_California_-_DSC03021.JPG
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit_required: false
+
+- id: south-lake-tahoe
+  role: city
+  alt: "Emerald Bay at Lake Tahoe, California"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/south-lake-tahoe-640.webp
+    "960": photos/south-lake-tahoe-960.webp
+    "1280": photos/south-lake-tahoe-1280.webp
+  author: "Frank Schulenburg"
+  source_url: https://commons.wikimedia.org/wiki/File:Golden_Hour_at_Emerald_Bay.jpg
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+
+- id: marianna
+  role: city
+  alt: "Courthouse in Marianna, Florida"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/marianna-640.webp
+    "960": photos/marianna-960.webp
+    "1280": photos/marianna-1280.webp
+  author: "Ebyabe"
+  source_url: https://commons.wikimedia.org/wiki/File:Jackson_County_Courthouse,_Marianna_Florida.jpg
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+
+- id: pierre
+  role: city
+  alt: "South Dakota State Capitol in Pierre"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/pierre-640.webp
+    "960": photos/pierre-960.webp
+    "1280": photos/pierre-1280.webp
+  author: "Jake DeGroot"
+  source_url: https://commons.wikimedia.org/wiki/File:SD_Capitol.jpg
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+
+- id: minot
+  role: city
+  alt: "Downtown Minot, North Dakota"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/minot-640.webp
+    "960": photos/minot-960.webp
+    "1280": photos/minot-1280.webp
+  author: "WeaponizingArchitecture"
+  source_url: https://commons.wikimedia.org/wiki/File:Minot,_North_Dakota_(2022).jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true

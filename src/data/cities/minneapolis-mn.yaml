@@ -5,7 +5,7 @@ state: Minnesota
 state_code: MN
 metro: Minneapolis-St. Paul
 summary: >-
-  These facilities publish RV or boat storage in Minneapolis, St. Paul, nearby suburbs, Spring Park, Rochester, Laporte, and Bemidji. Each card uses only what that page states.
+  These facilities publish RV or boat storage in Minneapolis, St. Paul, nearby suburbs, Spring Park, Rochester, Laporte, Bemidji, Rice, and Duluth. Each card uses only what that page states.
 sparefoot_slug: Minneapolis-MN
 neighbor_path: minnesota/minneapolis
 sparefoot_note: null
@@ -457,4 +457,74 @@ listings:
     sources:
       - url: https://www.hidenseekmegastorage.com/pages/rent
         title: Hide-N-Seek Mega Storage rent page
+    last_verified: "2026-12-01"
+
+  - slug: due-north-storage-rice
+    name: Due North Storage
+    street: 1205 6th Ave NW
+    city: Rice
+    state_code: MN
+    postal_code: "56367"
+    lat: null
+    lng: null
+    phone: "(320) 290-2193"
+    website: https://duenorthstorage.com/saint-cloud-premium-storage/
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 40
+    clearance_ft: 12
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: >-
+      An 11 by 22 unit is $125 per month. A 13 by 25 unit is $165 per month.
+      A 14 by 25 unit is $175 per month. A 14 by 30 unit is $200 per month
+      with a standard door and $210 per month with a wide door. A 14 by 40
+      unit is $280 per month.
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      The page lists indoor units at 1205 6th Ave NW in Rice for boats,
+      pontoons, and RVs, with electricity in every unit and 24/7 video
+      monitoring. Tenant access is 24 hours. It says long-term rates are
+      available and does not print those figures. Heated units are described
+      as an optional upgrade.
+    sources:
+      - url: https://duenorthstorage.com/saint-cloud-premium-storage/
+        title: Due North Storage page
+    last_verified: "2026-12-01"
+
+  - slug: fish-lake-storage-duluth
+    name: Fish Lake Storage
+    street: 5290 Fish Lake Road
+    city: Duluth
+    state_code: MN
+    postal_code: "55803"
+    lat: null
+    lng: null
+    phone: "(218) 721-4243"
+    website: https://www.fishlakestorage.com/
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The homepage says Fish Lake Storage at 5290 Fish Lake Road offers RV,
+      boat, and vehicle storage, with 24-hour access and digital video
+      surveillance. The small, medium, and large prices are not labeled as
+      RV or boat spaces, so they are not used as a vehicle rate.
+    sources:
+      - url: https://www.fishlakestorage.com/
+        title: Fish Lake Storage homepage
     last_verified: "2026-12-01"

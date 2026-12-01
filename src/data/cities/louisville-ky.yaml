@@ -5,7 +5,7 @@ state: Kentucky
 state_code: KY
 metro: Louisville
 summary: >-
-  These facilities publish RV or boat storage in Louisville, La Grange, Eddyville, or New Concord. Each card uses only what that page states.
+  These facilities publish RV or boat storage in Louisville, La Grange, Eddyville, New Concord, Grand Rivers, Scottsville, Mammoth Cave, Bee Spring, and Leitchfield. Each card uses only what that page states.
 sparefoot_slug: Louisville-KY
 neighbor_path: kentucky/louisville
 sparefoot_note: null
@@ -248,4 +248,160 @@ listings:
     sources:
       - url: https://www.statelineboatstorage.com/pages/rent
         title: State Line RV and Boat Storage rent page
+    last_verified: "2026-12-01"
+
+  - slug: green-turtle-dry-stack
+    name: Green Turtle Bay Resort & Marina
+    street: 239 Jetty Drive
+    city: Grand Rivers
+    state_code: KY
+    postal_code: "42045"
+    lat: null
+    lng: null
+    phone: "(270) 362-8364"
+    website: https://www.greenturtlebay.com/marina-services
+    vehicles: [boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The marina services page says dry-stack storage at 239 Jetty Drive keeps
+      a boat in its own bay and the marina launches it. No dry-stack rate is
+      printed. Wet-slip rates are not listed here.
+    sources:
+      - url: https://www.greenturtlebay.com/marina-services
+        title: Marina services page
+    last_verified: "2026-12-01"
+
+  - slug: 2b-port-oliver
+    name: 2B Property - Barren River Lake
+    street: 416 Meador Port Oliver Road
+    city: Scottsville
+    state_code: KY
+    postal_code: "42164"
+    lat: null
+    lng: null
+    phone: "(270) 590-6521"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 80
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Kentucky page lists boat and RV units at 416 Meador Port Oliver
+      Road. A 14 by 40 and a 15 by 40 are $1,500 for 12 months, and the
+      pull-through 14 by 80 and 15 by 80 units are $3,000 for 12 months.
+      Those yearly prices are not a monthly rate.
+    sources:
+      - url: https://www.2bproperty.com/kentucky
+        title: 2B Property Kentucky locations
+    last_verified: "2026-12-01"
+
+  - slug: 2b-mammoth-cave
+    name: 2B Property - Nolin Lake Mammoth Cave
+    street: 4499 Nolin Dam Road
+    city: Mammoth Cave
+    state_code: KY
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(270) 590-6521"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Kentucky page lists a 14 by 40 unit at 4499 Nolin Dam Road for
+      $1,320 for 12 months. That yearly price is not a monthly rate. The page
+      prints a postal code that is not a Kentucky code, so none is shown here.
+    sources:
+      - url: https://www.2bproperty.com/kentucky
+        title: 2B Property Kentucky locations
+    last_verified: "2026-12-01"
+
+  - slug: 2b-jock-road
+    name: 2B Property - Nolin Lake Jock Road
+    street: 2152 Jock Road
+    city: Bee Spring
+    state_code: KY
+    postal_code: "42207"
+    lat: null
+    lng: null
+    phone: "(270) 590-6521"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 40
+    clearance_ft: 12
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Kentucky page lists enclosed units at 2152 Jock Road. Printed prices
+      are for 12 months, including $1,320 for a 13 by 40. Those yearly prices
+      are not a monthly rate.
+    sources:
+      - url: https://www.2bproperty.com/kentucky
+        title: 2B Property Kentucky locations
+    last_verified: "2026-12-01"
+
+  - slug: 2b-moutardier
+    name: 2B Property - Nolin Lake Moutardier
+    street: 843 Moutardier Road
+    city: Leitchfield
+    state_code: KY
+    postal_code: "42754"
+    lat: null
+    lng: null
+    phone: "(270) 590-6521"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 40
+    clearance_ft: 14
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Kentucky page lists a 14 by 40 unit with a 12 by 14 door at 843
+      Moutardier Road for $1,500 for 12 months. That yearly price is not a
+      monthly rate.
+    sources:
+      - url: https://www.2bproperty.com/kentucky
+        title: 2B Property Kentucky locations
     last_verified: "2026-12-01"
