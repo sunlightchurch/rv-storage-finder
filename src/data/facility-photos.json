@@ -33087,6 +33087,58 @@
   ],
   "alum-creek-storage-delaware": [
     {
+      "creator": "Alum Creek Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://alumcreekboatandrvstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 679,
+      "height": 548,
+      "files": {
+        "640": "facility-photos/alum-creek-storage-delaware-1-640.webp",
+        "1024": "facility-photos/alum-creek-storage-delaware-1-800.webp"
+      }
+    },
+    {
+      "creator": "Alum Creek Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://alumcreekboatandrvstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 600,
+      "height": 299,
+      "files": {
+        "640": "facility-photos/alum-creek-storage-delaware-2-640.webp",
+        "1024": "facility-photos/alum-creek-storage-delaware-2-800.webp"
+      }
+    },
+    {
+      "creator": "Alum Creek Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://alumcreekboatandrvstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 600,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/alum-creek-storage-delaware-3-640.webp",
+        "1024": "facility-photos/alum-creek-storage-delaware-3-800.webp"
+      }
+    },
+    {
+      "creator": "Alum Creek Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://alumcreekboatandrvstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 450,
+      "height": 363,
+      "files": {
+        "640": "facility-photos/alum-creek-storage-delaware-4-640.webp",
+        "1024": "facility-photos/alum-creek-storage-delaware-4-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -37375,6 +37427,71 @@
   ],
   "grand-pointe-dimondale": [
     {
+      "creator": "Grand Pointe Marina",
+      "captured_at": "2026-12-01",
+      "source_url": "https://grandpointemarina.com/services/storage/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 509,
+      "files": {
+        "640": "facility-photos/grand-pointe-dimondale-1-640.webp",
+        "1024": "facility-photos/grand-pointe-dimondale-1-800.webp"
+      }
+    },
+    {
+      "creator": "Grand Pointe Marina",
+      "captured_at": "2026-12-01",
+      "source_url": "https://grandpointemarina.com/about/lansing/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 369,
+      "files": {
+        "640": "facility-photos/grand-pointe-dimondale-2-640.webp",
+        "1024": "facility-photos/grand-pointe-dimondale-2-800.webp"
+      }
+    },
+    {
+      "creator": "Grand Pointe Marina",
+      "captured_at": "2026-12-01",
+      "source_url": "https://grandpointemarina.com/about/harrison-township/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 363,
+      "files": {
+        "640": "facility-photos/grand-pointe-dimondale-3-640.webp",
+        "1024": "facility-photos/grand-pointe-dimondale-3-800.webp"
+      }
+    },
+    {
+      "creator": "Grand Pointe Marina",
+      "captured_at": "2026-12-01",
+      "source_url": "https://grandpointemarina.com/about/sterling-heights/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/grand-pointe-dimondale-4-640.webp",
+        "1024": "facility-photos/grand-pointe-dimondale-4-800.webp"
+      }
+    },
+    {
+      "creator": "Grand Pointe Marina",
+      "captured_at": "2026-12-01",
+      "source_url": "https://grandpointemarina.com/boats/?_location=lansing-mi",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 420,
+      "files": {
+        "640": "facility-photos/grand-pointe-dimondale-5-640.webp",
+        "1024": "facility-photos/grand-pointe-dimondale-5-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -38229,21 +38346,19 @@
       }
     }
   ],
-  "joliet-storage-washington": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/joliet-storage-washington-sat-640.webp",
-        "1024": "facility-photos/joliet-storage-washington-sat-800.webp"
-      }
+  "joliet-storage-washington": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/joliet-storage-washington-sat-640.webp",
+      "1024": "facility-photos/joliet-storage-washington-sat-800.webp"
     }
-  ],
+  },
   "instore-rv-storage-birmingham": [
     {
       "creator": "Instore RV Storage",
@@ -39092,21 +39207,19 @@
       }
     }
   ],
-  "mac-yard-livonia": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/mac-yard-livonia-sat-640.webp",
-        "1024": "facility-photos/mac-yard-livonia-sat-800.webp"
-      }
+  "mac-yard-livonia": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/mac-yard-livonia-sat-640.webp",
+      "1024": "facility-photos/mac-yard-livonia-sat-800.webp"
     }
-  ],
+  },
   "main-road-storage-johns-island": [
     {
       "creator": "Main Road Self Storage",
@@ -54136,6 +54249,19 @@
   ],
   "ashland-storage-traverse": [
     {
+      "creator": "Ashland Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://ashland-storage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/ashland-storage-traverse-1-640.webp",
+        "1024": "facility-photos/ashland-storage-traverse-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -54149,21 +54275,19 @@
       }
     }
   ],
-  "brightwork-storage-muskegon": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/brightwork-storage-muskegon-sat-640.webp",
-        "1024": "facility-photos/brightwork-storage-muskegon-sat-800.webp"
-      }
+  "brightwork-storage-muskegon": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/brightwork-storage-muskegon-sat-640.webp",
+      "1024": "facility-photos/brightwork-storage-muskegon-sat-800.webp"
     }
-  ],
+  },
   "grove-drive-storage": [
     {
       "creator": "Esri",
@@ -55040,21 +55164,19 @@
       }
     }
   ],
-  "access-outdoor-hinckley": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/access-outdoor-hinckley-sat-640.webp",
-        "1024": "facility-photos/access-outdoor-hinckley-sat-800.webp"
-      }
+  "access-outdoor-hinckley": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/access-outdoor-hinckley-sat-640.webp",
+      "1024": "facility-photos/access-outdoor-hinckley-sat-800.webp"
     }
-  ],
+  },
   "lock-it-up-adrian": [
     {
       "creator": "Esri",
@@ -55205,21 +55327,19 @@
       }
     }
   ],
-  "lock-it-up-fremont": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/lock-it-up-fremont-sat-640.webp",
-        "1024": "facility-photos/lock-it-up-fremont-sat-800.webp"
-      }
+  "lock-it-up-fremont": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/lock-it-up-fremont-sat-640.webp",
+      "1024": "facility-photos/lock-it-up-fremont-sat-800.webp"
     }
-  ],
+  },
   "lock-it-up-oregon": [
     {
       "creator": "Esri",
@@ -55236,6 +55356,58 @@
     }
   ],
   "lock-it-up-helen": [
+    {
+      "creator": "Lock It Up - Perrysburg",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.lock-it-up.com/27533-helen-dr-perrysburg-oh-43551",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 400,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/lock-it-up-helen-1-640.webp",
+        "1024": "facility-photos/lock-it-up-helen-1-800.webp"
+      }
+    },
+    {
+      "creator": "Lock It Up - Perrysburg",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.lock-it-up.com/27533-helen-dr-perrysburg-oh-43551",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 400,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/lock-it-up-helen-2-640.webp",
+        "1024": "facility-photos/lock-it-up-helen-2-800.webp"
+      }
+    },
+    {
+      "creator": "Lock It Up - Perrysburg",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.lock-it-up.com/27533-helen-dr-perrysburg-oh-43551",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 400,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/lock-it-up-helen-3-640.webp",
+        "1024": "facility-photos/lock-it-up-helen-3-800.webp"
+      }
+    },
+    {
+      "creator": "Lock It Up - Perrysburg",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.lock-it-up.com/27533-helen-dr-perrysburg-oh-43551",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 400,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/lock-it-up-helen-4-640.webp",
+        "1024": "facility-photos/lock-it-up-helen-4-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
