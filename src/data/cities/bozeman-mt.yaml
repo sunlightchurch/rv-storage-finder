@@ -39,3 +39,33 @@ listings:
       - url: https://tesrvstorage.com/
         title: "Official website"
     last_verified: "2026-12-01"
+
+  - slug: best-rate-hulbert
+    name: "Best Rate Storage"
+    street: "721 E Hulbert Road"
+    city: "Bozeman"
+    state_code: MT
+    postal_code: "59718"
+    lat: null
+    lng: null
+    phone: "(406) 404-6146"
+    website: "https://www.bestratestorage.com/pages/rv-storage-bozeman-mt"
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Office 9:00 AM-5:00 PM, seven days."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor and outdoor storage for RVs and boats at 721 E Hulbert Road, Bozeman. The page says outdoor parking starts at $30 per month and enclosed RV units start at $150 per month. Those are starting prices, not a size rate. The page says access is 24 hours, with video surveillance and a coded gate.
+    sources:
+      - url: https://www.bestratestorage.com/pages/rv-storage-bozeman-mt
+        title: "Best Rate Storage RV storage"
+    last_verified: "2026-12-01"

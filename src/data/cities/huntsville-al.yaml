@@ -211,3 +211,32 @@ listings:
       - url: https://www.mmboatandrvstorage.com/locations/best-boat-and-rv-storage-huntsville-al
         title: "M & M Boat and RV Storage"
     last_verified: "2026-12-01"
+
+  - slug: lake-guntersville-grant
+    name: "Lake Guntersville Boat Storage"
+    street: "951 New Hope Hwy. S"
+    city: "Grant"
+    state_code: AL
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(256) 508-5672"
+    website: "https://www.lakeguntersvilleboatstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "A 40-foot covered unit is $125 per month. A 30-foot covered unit is $110 per month. An open spot is $60 per month. Trailer parking is $40 per month."
+    waitlist: null
+    notes: >-
+      Dry storage for boats, RVs, and campers at 951 New Hope Hwy. S, Grant, Alabama. Covered units are 12 feet wide. The 40-foot units are 15 feet high and the 30-foot units are 13.5 feet high. The page says prices are plus tax. It does not print a ZIP code. This is Grant, not Guntersville.
+    sources:
+      - url: https://www.lakeguntersvilleboatstorage.com/
+        title: "Lake Guntersville Boat Storage"
+    last_verified: "2026-12-01"

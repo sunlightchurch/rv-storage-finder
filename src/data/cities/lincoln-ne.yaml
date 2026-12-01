@@ -266,3 +266,32 @@ listings:
       - url: https://www.bigredselfstorage.com/
         title: "Locations"
     last_verified: "2026-12-01"
+
+  - slug: ash-hollow-lewellen
+    name: "Ash Hollow Storage"
+    street: "20105 US Hwy 26"
+    city: "Lewellen"
+    state_code: NE
+    postal_code: "69147"
+    lat: null
+    lng: null
+    phone: "(303) 917-0682"
+    website: "https://ashhollowstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    price_notes: "Open-air boat and RV parking is $50 per month. Covered parking for a 25-foot boat or smaller camper is $65 per month. Covered parking under a 45-foot canopy is $100 per month."
+    waitlist: null
+    notes: >-
+      Covered and open boat and RV storage at 20105 US Hwy 26, Lewellen, at Highway 26 and Highway 92. The page says the lot is fenced, gated, lighted, and open 24/7. A long-term discount is not the monthly rate. No reusable photo of this lot was found.
+    sources:
+      - url: https://ashhollowstorage.com/
+        title: "Ash Hollow Storage"
+    last_verified: "2026-12-01"

@@ -54846,5 +54846,215 @@
         "1024": "facility-photos/walker-south-denham-sat-800.webp"
       }
     }
+  ],
+  "midwest-rv-ottawa": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/midwest-rv-ottawa-sat-640.webp",
+        "1024": "facility-photos/midwest-rv-ottawa-sat-800.webp"
+      }
+    }
+  ],
+  "access-amity-boise": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/access-amity-boise-sat-640.webp",
+        "1024": "facility-photos/access-amity-boise-sat-800.webp"
+      }
+    }
+  ],
+  "peaco-big-arm": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/peaco-big-arm-sat-640.webp",
+        "1024": "facility-photos/peaco-big-arm-sat-800.webp"
+      }
+    }
+  ],
+  "best-rate-hulbert": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/best-rate-hulbert-sat-640.webp",
+        "1024": "facility-photos/best-rate-hulbert-sat-800.webp"
+      }
+    }
+  ],
+  "lake-road-ponca": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/lake-road-ponca-sat-640.webp",
+        "1024": "facility-photos/lake-road-ponca-sat-800.webp"
+      }
+    }
+  ],
+  "lake-guntersville-grant": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/lake-guntersville-grant-sat-640.webp",
+        "1024": "facility-photos/lake-guntersville-grant-sat-800.webp"
+      }
+    }
+  ],
+  "wrangler-platte": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/wrangler-platte-sat-640.webp",
+        "1024": "facility-photos/wrangler-platte-sat-800.webp"
+      }
+    }
+  ],
+  "sense-denver-pecos": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/sense-denver-pecos-sat-640.webp",
+        "1024": "facility-photos/sense-denver-pecos-sat-800.webp"
+      }
+    }
+  ],
+  "sense-magna": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/sense-magna-sat-640.webp",
+        "1024": "facility-photos/sense-magna-sat-800.webp"
+      }
+    }
+  ],
+  "red-rocks-pueblo-west": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/red-rocks-pueblo-west-sat-640.webp",
+        "1024": "facility-photos/red-rocks-pueblo-west-sat-800.webp"
+      }
+    }
+  ],
+  "stomax-flora": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/stomax-flora-sat-640.webp",
+        "1024": "facility-photos/stomax-flora-sat-800.webp"
+      }
+    }
+  ],
+  "stomax-brandon-oak": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/stomax-brandon-oak-sat-640.webp",
+        "1024": "facility-photos/stomax-brandon-oak-sat-800.webp"
+      }
+    }
+  ],
+  "stomax-luckney": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/stomax-luckney-sat-640.webp",
+        "1024": "facility-photos/stomax-luckney-sat-800.webp"
+      }
+    }
+  ],
+  "stomax-tupelo": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/stomax-tupelo-sat-640.webp",
+        "1024": "facility-photos/stomax-tupelo-sat-800.webp"
+      }
+    }
   ]
 }
