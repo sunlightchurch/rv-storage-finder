@@ -1,0 +1,42 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: cleveland-oh
+city: Cleveland
+state: Ohio
+state_code: OH
+metro: Cleveland
+summary: >-
+  Access Outdoor Storage offers outdoor parking for RVs and boats at 1545
+  West 130th Street in Hinckley, between Cleveland and Akron.
+sparefoot_slug: Cleveland-OH
+neighbor_path: ohio/cleveland
+sparefoot_note: null
+photo: cleveland
+listings:
+  - slug: access-outdoor-hinckley
+    name: Access Outdoor Storage
+    street: 1545 W. 130th St
+    city: Hinckley
+    state_code: OH
+    postal_code: '44233'
+    lat: null
+    lng: null
+    phone: "(330) 220-4499"
+    website: https://www.accessoutdoorstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The homepage lists outdoor storage for RVs, campers, motorhomes, and boats at 1545 W. 130th St. It says the lot is lighted, gated, and fenced, with 24-hour surveillance and 24-hour access. No monthly rate is printed.
+    sources:
+      - url: https://www.accessoutdoorstorage.com/
+        title: Access Outdoor Storage homepage
+    last_verified: "2026-12-01"

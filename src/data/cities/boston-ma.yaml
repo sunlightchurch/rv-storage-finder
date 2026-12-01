@@ -5,7 +5,7 @@ state: Massachusetts
 state_code: MA
 metro: Boston
 summary: >-
-  Boston Harbor Shipyard publishes winter land storage for boats in East Boston. The prices are per linear foot for the winter contract, not a monthly rate.
+  Boston Harbor Shipyard publishes winter land storage in East Boston. Collins Rentals publishes boat and RV parking in Salisbury. Neither page prints a flat monthly rate for a specific space.
 sparefoot_slug: Boston-MA
 neighbor_path: massachusetts/boston
 sparefoot_note: null
@@ -40,4 +40,36 @@ listings:
     sources:
       - url: https://www.bhsmarina.com/the-shipyard/boatyard-storage
         title: "Boatyard storage"
+    last_verified: "2026-12-01"
+
+  - slug: collins-rentals-salisbury
+    name: Collins Rentals
+    street: 8 Collins St
+    city: Salisbury
+    state_code: MA
+    postal_code: "01952"
+    lat: null
+    lng: null
+    phone: "(978) 473-2487"
+    website: https://www.collinsrental.net/
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The homepage lists outdoor and covered parking for boats, RVs, and
+      trailers at 8 Collins St. It says outdoor storage starts at $35 a month
+      and covered storage starts at $69 a month, so those figures are not a
+      rate for a specific space.
+    sources:
+      - url: https://www.collinsrental.net/
+        title: Collins Rentals homepage
     last_verified: "2026-12-01"

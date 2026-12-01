@@ -1,0 +1,199 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: toledo-oh
+city: Toledo
+state: Ohio
+state_code: OH
+metro: Toledo
+summary: >-
+  Lock It Up names these Toledo-area streets for RV and boat parking. The
+  pages do not print a monthly rate for that parking.
+sparefoot_slug: Toledo-OH
+neighbor_path: ohio/toledo
+sparefoot_note: null
+photo: toledo
+listings:
+  - slug: lock-it-up-fremont
+    name: Lock It Up - Fremont
+    street: 2780 Hayes Ave
+    city: Fremont
+    state_code: OH
+    postal_code: '43420'
+    lat: null
+    lng: null
+    phone: "(419) 333-8254"
+    website: https://www.lock-it-up.com/rv-boat-storage
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The RV and boat page names this location, and the location index prints this street. No monthly rate is printed for the RV or boat spaces.
+    sources:
+      - url: https://www.lock-it-up.com/rv-boat-storage
+        title: RV and boat storage page
+      - url: https://www.lock-it-up.com/self-storage
+        title: Location index
+    last_verified: "2026-12-01"
+
+  - slug: lock-it-up-oregon
+    name: Lock It Up - Oregon
+    street: 3306 Dustin Rd
+    city: Oregon
+    state_code: OH
+    postal_code: '43616'
+    lat: null
+    lng: null
+    phone: "(419) 664-4219"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The RV and boat page names this location, and the location index prints this street. No monthly rate is printed for the RV or boat spaces.
+    sources:
+      - url: https://www.lock-it-up.com/rv-boat-storage
+        title: RV and boat storage page
+      - url: https://www.lock-it-up.com/self-storage
+        title: Location index
+    last_verified: "2026-12-01"
+
+  - slug: lock-it-up-helen
+    name: Lock It Up - Perrysburg
+    street: 27533 Helen Dr
+    city: Perrysburg
+    state_code: OH
+    postal_code: '43551'
+    lat: null
+    lng: null
+    phone: "(419) 863-3322"
+    website: https://www.lock-it-up.com/27533-helen-dr-perrysburg-oh-43551
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Perrysburg location page lists RV, car, and boat parking at 27533 Helen Dr, and the RV page names Perrysburg on Route 20. No monthly rate is printed for that parking.
+    sources:
+      - url: https://www.lock-it-up.com/27533-helen-dr-perrysburg-oh-43551
+        title: Helen Drive location page
+      - url: https://www.lock-it-up.com/rv-boat-storage
+        title: RV and boat storage page
+    last_verified: "2026-12-01"
+
+  - slug: lock-it-up-swanton
+    name: Lock It Up - Swanton
+    street: 10740 Airport Hwy
+    city: Swanton
+    state_code: OH
+    postal_code: '43558'
+    lat: null
+    lng: null
+    phone: "(419) 740-4969"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The RV and boat page names this location, and the location index prints this street. No monthly rate is printed for the RV or boat spaces.
+    sources:
+      - url: https://www.lock-it-up.com/rv-boat-storage
+        title: RV and boat storage page
+      - url: https://www.lock-it-up.com/self-storage
+        title: Location index
+    last_verified: "2026-12-01"
+
+  - slug: lock-it-up-reynolds
+    name: Lock It Up - Reynolds
+    street: 802 S Reynolds Rd
+    city: Toledo
+    state_code: OH
+    postal_code: '43615'
+    lat: null
+    lng: null
+    phone: "(419) 910-3567"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The RV and boat page names this location, and the location index prints this street. No monthly rate is printed for the RV or boat spaces.
+    sources:
+      - url: https://www.lock-it-up.com/rv-boat-storage
+        title: RV and boat storage page
+      - url: https://www.lock-it-up.com/self-storage
+        title: Location index
+    last_verified: "2026-12-01"
+
+  - slug: lock-it-up-sylvania
+    name: Lock It Up - Sylvania
+    street: 7840 W Sylvania Ave
+    city: Sylvania
+    state_code: OH
+    postal_code: '43560'
+    lat: null
+    lng: null
+    phone: "(419) 827-5523"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The RV and boat page names this location, and the location index prints this street. No monthly rate is printed for the RV or boat spaces.
+    sources:
+      - url: https://www.lock-it-up.com/rv-boat-storage
+        title: RV and boat storage page
+      - url: https://www.lock-it-up.com/self-storage
+        title: Location index
+    last_verified: "2026-12-01"

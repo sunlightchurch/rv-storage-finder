@@ -5,7 +5,7 @@ state: Connecticut
 state_code: CT
 metro: Hartford
 summary: >-
-  Z Airport Parking publishes outdoor storage for boats, RVs, and trailers in East Granby, near Hartford. The page prints a weekly rate and a monthly rate.
+  These facilities publish boat or RV storage in East Granby, Bethel, Canaan, and Waterford. Only the East Granby page prints a monthly rate.
 sparefoot_slug: East-Granby-CT
 neighbor_path: connecticut/east-granby
 sparefoot_note: null
@@ -38,4 +38,103 @@ listings:
     sources:
       - url: https://www.zairportparking.com/large-vehicle-storage/
         title: "Large vehicle storage"
+    last_verified: "2026-12-01"
+
+  - slug: stor-it-all-bethel
+    name: Stor-It-All - Bethel
+    street: 27 Henry Street
+    city: Bethel
+    state_code: CT
+    postal_code: "06801"
+    lat: null
+    lng: null
+    phone: "(203) 794-1527"
+    website: https://www.allstarstorage.net/boat-rv-storage.html
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The boat and RV page says the Western Connecticut facilities, including
+      this Bethel location at 27 Henry Street, offer indoor storage for
+      smaller boats and campers and a gated lot for a large boat or
+      motorhome, with 24 hour keypad access. A 50 percent discount is a
+      promotion, and the printed unit prices are household sizes.
+    sources:
+      - url: https://www.allstarstorage.net/boat-rv-storage.html
+        title: Boat and RV storage page
+      - url: https://www.allstarstorage.net/bethel-ct-self-storage.html
+        title: Bethel location page
+    last_verified: "2026-12-01"
+
+  - slug: stor-it-all-canaan
+    name: Stor-It-All - Canaan
+    street: 13 Clayton Road
+    city: Canaan
+    state_code: CT
+    postal_code: "06018"
+    lat: null
+    lng: null
+    phone: "(860) 824-0604"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The boat and RV page says these Western Connecticut facilities offer
+      indoor and outdoor boat and RV storage. The Canaan location page lists
+      13 Clayton Road and 24 hour access. No monthly rate is printed for the
+      boat or RV spaces.
+    sources:
+      - url: https://www.allstarstorage.net/boat-rv-storage.html
+        title: Boat and RV storage page
+      - url: https://www.allstarstorage.net/canaan-ct-self-storage.html
+        title: Canaan location page
+    last_verified: "2026-12-01"
+
+  - slug: niantic-bay-boathouse
+    name: Niantic Bay Boathouse
+    street: 8 River Street
+    city: Waterford
+    state_code: CT
+    postal_code: "06385"
+    lat: null
+    lng: null
+    phone: "(860) 574-9048"
+    website: https://www.nianticbayboathouse.com/
+    vehicles: [boat]
+    storage_types: [enclosed, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The homepage lists indoor dry boat storage, trailer storage, and yard
+      boat storage at 8 River Street. No monthly rate is printed.
+    sources:
+      - url: https://www.nianticbayboathouse.com/
+        title: Niantic Bay Boathouse homepage
     last_verified: "2026-12-01"

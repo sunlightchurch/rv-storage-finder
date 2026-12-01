@@ -1,0 +1,71 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: rockford-il
+city: Rockford
+state: Illinois
+state_code: IL
+metro: Rockford
+summary: >-
+  DLX RV and Boat Storage lists two streets, in Rockford and Machesney Park.
+  Neither page prints a monthly rate.
+sparefoot_slug: Rockford-IL
+neighbor_path: illinois/rockford
+sparefoot_note: null
+photo: rockford
+listings:
+  - slug: dlx-grable
+    name: DLX RV and Boat Storage - Grable
+    street: 632 Grable St
+    city: Rockford
+    state_code: IL
+    postal_code: '61109'
+    lat: null
+    lng: null
+    phone: "(815) 519-3552"
+    website: https://dlxstorage.storageunitsoftware.com/pages/contact
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The contact page lists this Rockford street for RV and boat storage. The homepage says customers have 24-hour access and digital video surveillance. No monthly rate is printed.
+    sources:
+      - url: https://dlxstorage.storageunitsoftware.com/pages/contact
+        title: Contact page
+    last_verified: "2026-12-01"
+
+  - slug: dlx-forest-hills
+    name: DLX RV and Boat Storage - Forest Hills
+    street: 10012 Forest Hills Rd
+    city: Machesney Park
+    state_code: IL
+    postal_code: '61115'
+    lat: null
+    lng: null
+    phone: "(815) 519-3552"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The same contact page lists this Machesney Park street for RV and boat storage. No monthly rate is printed.
+    sources:
+      - url: https://dlxstorage.storageunitsoftware.com/pages/contact
+        title: Contact page
+    last_verified: "2026-12-01"

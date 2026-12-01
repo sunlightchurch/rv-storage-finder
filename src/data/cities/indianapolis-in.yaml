@@ -5,7 +5,7 @@ state: Indiana
 state_code: IN
 metro: Indianapolis
 summary: >-
-  These facilities publish RV or boat storage in Indianapolis, Noblesville, or Elwood. Each card uses only what that page states.
+  These facilities publish RV or boat storage in Indianapolis, Noblesville, Elwood, Fort Wayne, and South Bend. Each card uses only what that page states.
 sparefoot_slug: Indianapolis-IN
 neighbor_path: indiana/indianapolis
 sparefoot_note: null
@@ -187,4 +187,68 @@ listings:
     sources:
       - url: https://www.noblesvilleboatrv.com/pages/rent
         title: Fishers and Noblesville Boat and RV Storage rent page
+    last_verified: "2026-12-01"
+
+  - slug: allen-county-fairgrounds-storage
+    name: Allen County Fairgrounds Storage
+    street: 2726 Carroll Road
+    city: Fort Wayne
+    state_code: IN
+    postal_code: "46818"
+    lat: null
+    lng: null
+    phone: "(260) 449-4444"
+    website: https://www.allencountyfairgroundsin.com/acfstorage
+    vehicles: [rv, boat]
+    storage_types: [covered, enclosed, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: false
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The fairgrounds page lists outdoor RV, boat, camper, and trailer
+      storage at 2726 Carroll Road, plus unheated indoor and pavilion storage
+      in winter. It says monthly rates are $2.25 to $2.75 a foot and vary by
+      location, so that is not a flat monthly price. There are no electrical
+      hookups, and access is by appointment.
+    sources:
+      - url: https://www.allencountyfairgroundsin.com/acfstorage
+        title: Fairgrounds storage page
+    last_verified: "2026-12-01"
+
+  - slug: abc-storage-south-bend
+    name: ABC Storage
+    street: 62888 Old US 31 S
+    city: South Bend
+    state_code: IN
+    postal_code: "46614"
+    lat: null
+    lng: null
+    phone: "(574) 291-0000"
+    website: https://abcstorage.net/
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The homepage lists outside storage for a boat, car, truck, or RV, up to
+      40 feet, at 62888 Old US 31 S. It says the lot has 24-hour digital gate
+      access and video surveillance. No monthly rate is printed.
+    sources:
+      - url: https://abcstorage.net/
+        title: ABC Storage homepage
     last_verified: "2026-12-01"

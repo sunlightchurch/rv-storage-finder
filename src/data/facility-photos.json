@@ -53766,5 +53766,290 @@
         "1024": "facility-photos/switch-storage-chelan-sat-800.webp"
       }
     }
+  ],
+  "collins-rentals-salisbury": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/collins-rentals-salisbury-sat-640.webp",
+        "1024": "facility-photos/collins-rentals-salisbury-sat-800.webp"
+      }
+    }
+  ],
+  "access-outdoor-hinckley": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/access-outdoor-hinckley-sat-640.webp",
+        "1024": "facility-photos/access-outdoor-hinckley-sat-800.webp"
+      }
+    }
+  ],
+  "lock-it-up-adrian": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/lock-it-up-adrian-sat-640.webp",
+        "1024": "facility-photos/lock-it-up-adrian-sat-800.webp"
+      }
+    }
+  ],
+  "lock-it-up-ottawa-lake": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/lock-it-up-ottawa-lake-sat-640.webp",
+        "1024": "facility-photos/lock-it-up-ottawa-lake-sat-800.webp"
+      }
+    }
+  ],
+  "stor-it-all-bethel": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/stor-it-all-bethel-sat-640.webp",
+        "1024": "facility-photos/stor-it-all-bethel-sat-800.webp"
+      }
+    }
+  ],
+  "stor-it-all-canaan": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/stor-it-all-canaan-sat-640.webp",
+        "1024": "facility-photos/stor-it-all-canaan-sat-800.webp"
+      }
+    }
+  ],
+  "niantic-bay-boathouse": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/niantic-bay-boathouse-sat-640.webp",
+        "1024": "facility-photos/niantic-bay-boathouse-sat-800.webp"
+      }
+    }
+  ],
+  "allen-county-fairgrounds-storage": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/allen-county-fairgrounds-storage-sat-640.webp",
+        "1024": "facility-photos/allen-county-fairgrounds-storage-sat-800.webp"
+      }
+    }
+  ],
+  "abc-storage-south-bend": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/abc-storage-south-bend-sat-640.webp",
+        "1024": "facility-photos/abc-storage-south-bend-sat-800.webp"
+      }
+    }
+  ],
+  "dlx-grable": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/dlx-grable-sat-640.webp",
+        "1024": "facility-photos/dlx-grable-sat-800.webp"
+      }
+    }
+  ],
+  "storage-station-salisbury": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/storage-station-salisbury-sat-640.webp",
+        "1024": "facility-photos/storage-station-salisbury-sat-800.webp"
+      }
+    }
+  ],
+  "stor-it-all-sheffield": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/stor-it-all-sheffield-sat-640.webp",
+        "1024": "facility-photos/stor-it-all-sheffield-sat-800.webp"
+      }
+    }
+  ],
+  "lock-it-up-fremont": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/lock-it-up-fremont-sat-640.webp",
+        "1024": "facility-photos/lock-it-up-fremont-sat-800.webp"
+      }
+    }
+  ],
+  "lock-it-up-oregon": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/lock-it-up-oregon-sat-640.webp",
+        "1024": "facility-photos/lock-it-up-oregon-sat-800.webp"
+      }
+    }
+  ],
+  "lock-it-up-helen": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/lock-it-up-helen-sat-640.webp",
+        "1024": "facility-photos/lock-it-up-helen-sat-800.webp"
+      }
+    }
+  ],
+  "lock-it-up-swanton": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/lock-it-up-swanton-sat-640.webp",
+        "1024": "facility-photos/lock-it-up-swanton-sat-800.webp"
+      }
+    }
+  ],
+  "lock-it-up-reynolds": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/lock-it-up-reynolds-sat-640.webp",
+        "1024": "facility-photos/lock-it-up-reynolds-sat-800.webp"
+      }
+    }
+  ],
+  "lock-it-up-sylvania": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/lock-it-up-sylvania-sat-640.webp",
+        "1024": "facility-photos/lock-it-up-sylvania-sat-800.webp"
+      }
+    }
+  ],
+  "dlx-forest-hills": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/dlx-forest-hills-sat-640.webp",
+        "1024": "facility-photos/dlx-forest-hills-sat-800.webp"
+      }
+    }
   ]
 }
