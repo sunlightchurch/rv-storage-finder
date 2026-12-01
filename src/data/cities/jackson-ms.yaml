@@ -6,8 +6,8 @@ state: Mississippi
 state_code: MS
 metro: Jackson
 summary: >-
-  These facilities publish RV or boat storage in Jackson, Olive Branch, Flora, Brandon, or Tupelo.
-  Each card uses only what that page states.
+  These facilities publish RV or boat storage in Jackson, Olive Branch, Flora, Brandon, Tupelo, or Horn Lake.
+  Each card uses only what that page states. Snapbox's displayed parking amounts are starting prices.
 sparefoot_slug: Jackson-MS
 neighbor_path: mississippi/jackson
 sparefoot_note: null
@@ -296,4 +296,34 @@ listings:
     sources:
       - url: https://www.stomax.com/locations/mccullough-blvd-tupelo-ms-38801
         title: "StorageMax Tupelo"
+    last_verified: "2026-12-01"
+
+  - slug: snapbox-goodman
+    name: "Snapbox Self Storage"
+    street: "1634 Goodman Rd W"
+    city: "Horn Lake"
+    state_code: MS
+    postal_code: "38637"
+    lat: null
+    lng: null
+    phone: "(662) 342-1179"
+    website: "https://snapboxselfstorage.com/facility/Horn-Lake-MS/Snapbox-Goodman-Rd-29758.html"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 70
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor parking for vehicles, boats, and RVs at 1634 Goodman Rd W, Horn Lake. The page shows a 40-foot space at $150 starting at $185, a 70-foot space at $256 starting at $316, and a 20-foot vehicle and trailer space at $83 starting at $102, with the first month at $0. Those are starting prices, so no regular rate is posted. The lot is gated, fenced, and under video surveillance. A linked address at 1411 Audubon Point Drive is a different location. This is Horn Lake.
+    sources:
+      - url: https://snapboxselfstorage.com/facility/Horn-Lake-MS/Snapbox-Goodman-Rd-29758.html
+        title: "Snapbox at Goodman Road"
     last_verified: "2026-12-01"

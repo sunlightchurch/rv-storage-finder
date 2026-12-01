@@ -5,7 +5,7 @@ state: Georgia
 state_code: GA
 metro: Atlanta
 summary: These facilities publish an RV or boat storage page in the Atlanta area, including Marietta,
-  Kennesaw, Buford, Peachtree City, McDonough, Lawrenceville, Oakwood, Acworth, Rossville, and Atlanta.
+  Kennesaw, Buford, Peachtree City, McDonough, Lawrenceville, Oakwood, Acworth, Rossville, Carrollton, Social Circle, and Atlanta.
   Each card uses only what that page states.
 sparefoot_slug: Atlanta-GA
 neighbor_path: georgia/atlanta
@@ -1099,4 +1099,65 @@ listings:
       title: "Kellogg Creek Boat and RV Storage"
     - url: https://www.kelloggcreekboatandrvstorage.com/self-storage/acworth-ga-30102
       title: "Kellogg Creek rates"
+  last_verified: "2026-12-01"
+
+- slug: apple-bankhead
+  name: "Apple Self Storage"
+  street: "1418 Bankhead Hwy"
+  city: "Carrollton"
+  state_code: GA
+  postal_code: "30116"
+  lat: null
+  lng: null
+  phone: "(770) 836-2995"
+  website: "https://appleselfstoragecarrollton.net"
+  vehicles: [rv, boat]
+  storage_types: []
+  max_length_ft: null
+  clearance_ft: null
+  power_hookups: null
+  dump_station: null
+  wash_station: null
+  gated: null
+  cameras: null
+  access_24h: null
+  access_hours: "Office Monday-Friday 10:00 AM-5:00 PM and Saturday 9:00 AM-12:00 PM. Closed Sunday."
+  price_notes: null
+  billing_term: null
+  waitlist: null
+  notes: >-
+    The Carrollton page lists RV storage, boat storage, auto storage, and jet ski storage at 1418 Bankhead Hwy. The facility is described as fenced. No rate is printed. This is Carrollton.
+  sources:
+    - url: https://appleselfstoragecarrollton.net
+      title: "Apple Self Storage"
+  last_verified: "2026-12-01"
+
+- slug: smart-hwy11-social-circle
+  name: "Smart Storage"
+  street: "179 Hwy 11"
+  city: "Social Circle"
+  state_code: GA
+  postal_code: "30025"
+  lat: null
+  lng: null
+  phone: "(770) 824-8851"
+  website: "https://www.smartstorage11.com"
+  vehicles: [rv, boat]
+  storage_types: []
+  max_length_ft: null
+  clearance_ft: null
+  power_hookups: null
+  dump_station: null
+  wash_station: null
+  gated: true
+  cameras: true
+  access_24h: true
+  price_notes: null
+  billing_term: null
+  waitlist: null
+  notes: >-
+    Boat and RV storage at 179 Hwy 11, Social Circle, with 24-hour access, cameras, and a secure gate. Parking storage is shown at $100 beside unit prices labeled starting at, so that figure is not used as a confirmed space rate. This is Social Circle.
+  sources:
+    - url: https://www.smartstorage11.com
+      title: "Smart Storage in Social Circle"
   last_verified: "2026-12-01"
