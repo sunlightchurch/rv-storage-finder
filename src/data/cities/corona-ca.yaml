@@ -1,0 +1,43 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: corona-ca
+city: Corona
+state: California
+state_code: CA
+metro: Inland Empire
+summary: >-
+  RCMC publishes outdoor RV and boat storage on Temescal Canyon Road in Corona. The page does not print a rate.
+sparefoot_slug: Corona-CA
+neighbor_path: california/corona
+sparefoot_note: null
+photo: corona
+listings:
+  - slug: rcmc-corona
+    name: "RCMC RV & Boat Storage"
+    street: "23125 Temescal Canyon Rd., Suite B"
+    city: "Corona"
+    state_code: CA
+    postal_code: "92883"
+    lat: null
+    lng: null
+    phone: "(714) 292-1653"
+    website: "https://rcmcrvboatstorage.com/corona-temescal-cyn-rd"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 60
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The company page says this Corona lot opened in July 2022, with outdoor self-parking and pull-through spaces from 15 to 60 feet. The location page lists gated entry, fencing, and video surveillance. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://rcmcrvboatstorage.com/corona-temescal-cyn-rd
+        title: "Corona location"
+      - url: https://rcmcrvboatstorage.com/
+        title: "RCMC home"
+    last_verified: "2026-12-01"

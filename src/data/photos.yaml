@@ -5760,6 +5760,141 @@
   license_url: https://creativecommons.org/licenses/by/2.0
   credit_required: true
 
+- id: los-angeles
+  role: city
+  alt: "Downtown Los Angeles skyline"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/los-angeles-640.webp
+    "960": photos/los-angeles-960.webp
+    "1280": photos/los-angeles-1280.webp
+  author: "Levi Clancy"
+  source_url: "https://commons.wikimedia.org/wiki/File:Skyline_of_Los_Angeles,_Downtown_Los_Angeles,_California_13.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: long-beach
+  role: city
+  alt: "Long Beach, California"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/long-beach-640.webp
+    "960": photos/long-beach-960.webp
+    "1280": photos/long-beach-1280.webp
+  author: "Eric Fredericks"
+  source_url: "https://commons.wikimedia.org/wiki/File:Long_Beach_California-02.jpg"
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  credit_required: true
+
+- id: anaheim
+  role: city
+  alt: "Anaheim City Hall"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/anaheim-640.webp
+    "960": photos/anaheim-960.webp
+    "1280": photos/anaheim-1280.webp
+  author: "Ken Lund"
+  source_url: "https://commons.wikimedia.org/wiki/File:Anaheim_City_Hall,_Anaheim,_CA,_west_side_with_Ducks_banner_and_crosswalk.jpg"
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  credit_required: true
+
+- id: riverside
+  role: city
+  alt: "Downtown Riverside, California, from Mount Rubidoux"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/riverside-640.webp
+    "960": photos/riverside-960.webp
+    "1280": photos/riverside-1280.webp
+  author: "Z3lvs"
+  source_url: "https://commons.wikimedia.org/wiki/File:Downtown_Riverside_skyline_from_Mount_Rubidoux,_California.jpg"
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit_required: false
+
+- id: ontario
+  role: city
+  alt: "Downtown Ontario, California"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/ontario-640.webp
+    "960": photos/ontario-960.webp
+    "1280": photos/ontario-1280.webp
+  author: "U.S. Department of Agriculture Lance Cheung/Multimedia PhotoJournalist"
+  source_url: "https://commons.wikimedia.org/wiki/File:Downtown_Ontario_California_2018.jpg"
+  license: Public domain
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  credit_required: false
+
+- id: corona
+  role: city
+  alt: "Corona, California, with the San Gabriel Mountains behind Interstate 15"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/corona-640.webp
+    "960": photos/corona-960.webp
+    "1280": photos/corona-1280.webp
+  author: "FredBren"
+  source_url: "https://commons.wikimedia.org/wiki/File:CoronaCA.jpg"
+  license: Public domain
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  credit_required: false
+
+- id: temecula
+  role: city
+  alt: "Old Town Temecula, California"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/temecula-640.webp
+    "960": photos/temecula-960.webp
+    "1280": photos/temecula-1280.webp
+  author: "John Ward Jdubphoto.com"
+  source_url: "https://commons.wikimedia.org/wiki/File:Old_Town_Temecula.jpg"
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+
+- id: fontana
+  role: city
+  alt: "Aerial view of Fontana, California"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/fontana-640.webp
+    "960": photos/fontana-960.webp
+    "1280": photos/fontana-1280.webp
+  author: "formulanone"
+  source_url: "https://commons.wikimedia.org/wiki/File:Fontana_California_Aerial.jpg"
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  credit_required: true
+
+- id: rancho-cucamonga
+  role: city
+  alt: "Upland and Rancho Cucamonga, California"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/rancho-cucamonga-640.webp
+    "960": photos/rancho-cucamonga-960.webp
+    "1280": photos/rancho-cucamonga-1280.webp
+  author: "formulanone"
+  source_url: "https://commons.wikimedia.org/wiki/File:Upland_and_Rancho_Cucamonga_Aerial.jpg"
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  credit_required: true
+
 - id: life-rv-coast
   role: generic
   alt: A motorhome parked above the coast at sunset, not a storage facility
