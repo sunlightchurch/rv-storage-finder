@@ -1,0 +1,72 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: salisbury-md
+city: Salisbury
+state: Maryland
+state_code: MD
+metro: Salisbury
+summary: >-
+  Saltwater Storage and Storage Station each publish outdoor parking for
+  boats and RVs in Salisbury. Neither page prints a rate for a specific space.
+sparefoot_slug: Salisbury-MD
+neighbor_path: maryland/salisbury
+sparefoot_note: null
+photo: salisbury
+listings:
+  - slug: saltwater-storage-salisbury
+    name: Saltwater Storage
+    street: 2440 Goddard Parkway
+    city: Salisbury
+    state_code: MD
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(443) 864-8922"
+    website: https://saltwater-storage.com/
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The homepage lists outdoor and covered storage for boats, RVs, and other vehicles at 2440 Goddard Parkway. No monthly rate is printed, and no ZIP code is printed.
+    sources:
+      - url: https://saltwater-storage.com/
+        title: Saltwater Storage homepage
+    last_verified: "2026-12-01"
+
+  - slug: storage-station-salisbury
+    name: Storage Station
+    street: 196 Beaglin Park Dr
+    city: Salisbury
+    state_code: MD
+    postal_code: '21804'
+    lat: null
+    lng: null
+    phone: "(410) 734-3591"
+    website: https://www.storagestationsby.com/
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "7:00 AM - 10:00 PM"
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The homepage lists outdoor parking for RVs, boats, cars, and trailers at 196 Beaglin Park Dr. It says the lot is fenced and gated, with cameras, and that access is 7:00 AM to 10:00 PM. Starting prices are printed without a size, so they are not used as a monthly rate.
+    sources:
+      - url: https://www.storagestationsby.com/
+        title: Storage Station homepage
+    last_verified: "2026-12-01"

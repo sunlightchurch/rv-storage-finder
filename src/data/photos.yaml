@@ -6443,3 +6443,59 @@
   license: CC BY-SA 3.0
   license_url: https://creativecommons.org/licenses/by-sa/3.0
   credit_required: true
+- id: toledo
+  role: city
+  alt: "Downtown Toledo, Ohio"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/toledo-640.webp
+    "960": photos/toledo-960.webp
+    "1280": photos/toledo-1280.webp
+  author: "NorthernMagnolia"
+  source_url: https://commons.wikimedia.org/wiki/File:Toledo_Ohio_skyline_at_night.jpg
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+- id: cleveland
+  role: city
+  alt: "Downtown Cleveland, Ohio"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/cleveland-640.webp
+    "960": photos/cleveland-960.webp
+    "1280": photos/cleveland-1280.webp
+  author: "Erik Drost"
+  source_url: https://commons.wikimedia.org/wiki/File:Cleveland,_Ohio_Skyline_at_Sunrise_at_Edgewater_Park_(8668176495).jpg
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  credit_required: true
+- id: rockford
+  role: city
+  alt: "Courthouse in Rockford, Illinois"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/rockford-640.webp
+    "960": photos/rockford-960.webp
+    "1280": photos/rockford-1280.webp
+  author: "Ben Jacobson (Kranar Drogin)"
+  source_url: https://commons.wikimedia.org/wiki/File:Rockford,_IL_Winnebago_County_Justice_Center_01.JPG
+  license: CC BY 2.5
+  license_url: https://creativecommons.org/licenses/by/2.5
+  credit_required: true
+- id: salisbury
+  role: city
+  alt: "Wicomico County Courthouse in Salisbury, Maryland"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/salisbury-640.webp
+    "960": photos/salisbury-960.webp
+    "1280": photos/salisbury-1280.webp
+  author: "Acroterion"
+  source_url: https://commons.wikimedia.org/wiki/File:Wicomico_County_Courthouse_MD1.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true

@@ -5,7 +5,7 @@ state: Michigan
 state_code: MI
 metro: Detroit
 summary: >-
-  These facilities publish RV or boat storage in Detroit, Warren, Livonia, Dearborn, Traverse City, Muskegon Heights, and other Michigan towns. Each card uses only what that page states.
+  These facilities publish RV or boat storage in Detroit, Warren, Livonia, Dearborn, Traverse City, Muskegon Heights, Adrian, Ottawa Lake, and other Michigan towns. Each card uses only what that page states.
 sparefoot_slug: Detroit-MI
 neighbor_path: michigan/detroit
 sparefoot_note: null
@@ -470,4 +470,69 @@ listings:
     sources:
       - url: https://grandpointemarina.com/services/storage/
         title: Grand Pointe Marina storage
+    last_verified: "2026-12-01"
+
+  - slug: lock-it-up-adrian
+    name: Lock It Up - Adrian
+    street: 5725 US-223
+    city: Adrian
+    state_code: MI
+    postal_code: "49221"
+    lat: null
+    lng: null
+    phone: "(517) 366-2707"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The RV and boat page names Adrian, and the location index prints 5725
+      US-223. No monthly rate is printed for the RV or boat spaces.
+    sources:
+      - url: https://www.lock-it-up.com/rv-boat-storage
+        title: RV and boat storage page
+      - url: https://www.lock-it-up.com/self-storage
+        title: Location index
+    last_verified: "2026-12-01"
+
+  - slug: lock-it-up-ottawa-lake
+    name: Lock It Up - Ottawa Lake
+    street: 6424 Memorial Hwy
+    city: Ottawa Lake
+    state_code: MI
+    postal_code: "49267"
+    lat: null
+    lng: null
+    phone: "(419) 556-6627"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The RV and boat page names Ottawa Lake, north of Sylvania, and the
+      location index prints 6424 Memorial Hwy. No monthly rate is printed for
+      the RV or boat spaces.
+    sources:
+      - url: https://www.lock-it-up.com/rv-boat-storage
+        title: RV and boat storage page
+      - url: https://www.lock-it-up.com/self-storage
+        title: Location index
     last_verified: "2026-12-01"

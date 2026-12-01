@@ -5,7 +5,7 @@ state: Massachusetts
 state_code: MA
 metro: Springfield
 summary: >-
-  Good Storage in Springfield and Valley Vault in Westfield publish boat and RV storage. Neither page prints a rate.
+  These facilities publish boat or RV storage in Springfield, Westfield, and Sheffield. None of the pages prints a monthly rate.
 sparefoot_slug: Springfield-MA
 neighbor_path: massachusetts/springfield
 sparefoot_note: null
@@ -69,4 +69,38 @@ listings:
     sources:
       - url: https://www.valleyvaultstorage.com/109-summit-lock-rd-westfield-ma-01085
         title: "Valley Vault Storage"
+    last_verified: "2026-12-01"
+
+  - slug: stor-it-all-sheffield
+    name: Stor-It-All - Sheffield
+    street: 1915 North Main Street
+    city: Sheffield
+    state_code: MA
+    postal_code: "01257"
+    lat: null
+    lng: null
+    phone: "(413) 528-4141"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The boat and RV page says these facilities offer indoor and outdoor
+      boat and RV storage. The Sheffield page lists 1915 North Main Street
+      and 24 hour access. No monthly rate is printed for the boat or RV
+      spaces.
+    sources:
+      - url: https://www.allstarstorage.net/boat-rv-storage.html
+        title: Boat and RV storage page
+      - url: https://www.allstarstorage.net/sheffield-ma-self-storage.html
+        title: Sheffield location page
     last_verified: "2026-12-01"
