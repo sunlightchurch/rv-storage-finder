@@ -7,9 +7,8 @@ state: Oklahoma
 state_code: OK
 metro: Tulsa
 summary: >-
-  These facilities publish RV or boat storage in Tulsa or, for one lot, in
-  Glenpool. No regular monthly rate was printed on the pages opened for this
-  batch.
+  These facilities publish RV or boat storage in Tulsa, Glenpool, or Broken
+  Arrow. Each card uses only what that page states.
 sparefoot_slug: Tulsa-OK
 neighbor_path: oklahoma/tulsa
 sparefoot_note: null
@@ -190,3 +189,67 @@ listings:
       - url: https://rvstoragetulsa.com/
         title: Official website
     last_verified: "2026-11-30"
+
+  - slug: battlecreek-broken-arrow
+    name: BattleCreek Storage
+    street: 3000 N Aspen Ave
+    city: Broken Arrow
+    state_code: OK
+    postal_code: "74012"
+    lat: null
+    lng: null
+    phone: "(918) 258-1958"
+    website: https://battlecreekstorage.net/
+    vehicles: [rv, boat]
+    storage_types: [covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Gate 7am-9pm daily. Office Monday-Saturday 10am-6pm."
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    fees:
+      deposit: "A $25.00 non-refundable deposit reserves a unit and goes toward the first month's rent."
+    notes: >-
+      The page lists enclosed RV and boat spaces with lights and electricity, plus covered parking, at 3000 N Aspen Ave. The gate is open 7am to 9pm every day. No monthly rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://battlecreekstorage.net/
+        title: BattleCreek Storage
+    last_verified: "2026-12-01"
+
+  - slug: click-broken-arrow
+    name: Click Storage Broken Arrow
+    street: 21801 E. 96th Street
+    city: Broken Arrow
+    state_code: OK
+    postal_code: "74014"
+    lat: null
+    lng: null
+    phone: "(918) 890-2128"
+    website: https://click4storage.com/location/secure-boat-rv-storage-in-broken-arrow/
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    access_hours: "Gate 6:30 AM - 10:30 PM daily. Phone support 8am - 8pm, 7 days."
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The location page lists uncovered 10 by 30 parking and enclosed 14 by 50 vehicle storage for RVs and boats at 21801 E. 96th Street. It says the gate is open 6:30 AM to 10:30 PM and that 24-hour access is available. Digital surveillance and gated access are listed. No monthly rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://click4storage.com/location/secure-boat-rv-storage-in-broken-arrow/
+        title: Click Storage Broken Arrow
+    last_verified: "2026-12-01"
