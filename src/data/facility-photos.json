@@ -52007,5 +52007,95 @@
         "1024": "facility-photos/uhaul-056750-sat-800.webp"
       }
     }
+  ],
+  "ttt-storage-foley": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/ttt-storage-foley-sat-640.webp",
+        "1024": "facility-photos/ttt-storage-foley-sat-800.webp"
+      }
+    }
+  ],
+  "ajm-boat-rv-storage-jacksonville-nc": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/ajm-boat-rv-storage-jacksonville-nc-sat-640.webp",
+        "1024": "facility-photos/ajm-boat-rv-storage-jacksonville-nc-sat-800.webp"
+      }
+    }
+  ],
+  "storquest-apopka": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/storquest-apopka-sat-640.webp",
+        "1024": "facility-photos/storquest-apopka-sat-800.webp"
+      }
+    }
+  ],
+  "storage-place-branford": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/storage-place-branford-sat-640.webp",
+        "1024": "facility-photos/storage-place-branford-sat-800.webp"
+      }
+    }
+  ],
+  "spicewood-boat-rv": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/spicewood-boat-rv-sat-640.webp",
+        "1024": "facility-photos/spicewood-boat-rv-sat-800.webp"
+      }
+    }
+  ],
+  "northstar-brighton": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/northstar-brighton-sat-640.webp",
+        "1024": "facility-photos/northstar-brighton-sat-800.webp"
+      }
+    }
   ]
 }
