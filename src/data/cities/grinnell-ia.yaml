@@ -1,0 +1,41 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: grinnell-ia
+city: Grinnell
+state: Iowa
+state_code: IA
+metro: Grinnell
+summary: >-
+  Grinnell Storage publishes outdoor boat, RV, and camper parking on 6th Avenue West. The page does not print a rate.
+sparefoot_slug: Grinnell-IA
+neighbor_path: iowa/grinnell
+sparefoot_note: null
+photo: grinnell
+listings:
+  - slug: grinnell-6th
+    name: "Grinnell Storage"
+    street: "203 6th Ave W"
+    city: "Grinnell"
+    state_code: IA
+    postal_code: "50112"
+    lat: null
+    lng: null
+    phone: "(641) 990-6439"
+    website: "https://www.grinnellstorageia.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor boat, RV, and camper parking at 203 6th Ave W, with 24-hour access and video surveillance. Climate-controlled household units are also listed. No rate is printed.
+    sources:
+      - url: https://www.grinnellstorageia.com/
+        title: "Grinnell Storage"
+    last_verified: "2026-12-01"

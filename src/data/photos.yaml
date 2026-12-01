@@ -6583,6 +6583,20 @@
   license: CC BY-SA 3.0
   license_url: https://creativecommons.org/licenses/by-sa/3.0
   credit_required: true
+- id: grinnell
+  role: city
+  alt: "Downtown Grinnell, Iowa"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/grinnell-640.webp
+    "960": photos/grinnell-960.webp
+    "1280": photos/grinnell-1280.webp
+  author: "Aaron Tait"
+  source_url: https://commons.wikimedia.org/wiki/File:Grinnell_Iowa_-_downtown.jpg
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  credit_required: true
 - id: driggs
   role: city
   alt: "Driggs, Idaho"
