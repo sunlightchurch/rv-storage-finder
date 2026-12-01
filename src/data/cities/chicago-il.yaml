@@ -1,0 +1,163 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: chicago-il
+city: Chicago
+state: Illinois
+state_code: IL
+metro: Chicago
+summary: >-
+  These facilities publish RV or boat storage in Chicago and the western suburbs. Cards keep the city printed on each page.
+sparefoot_slug: Chicago-IL
+neighbor_path: illinois/chicago
+sparefoot_note: null
+photo: chicago
+listings:
+  - slug: midway-storage-chicago
+    name: "Midway Storage"
+    street: "5660 W 55th Street"
+    city: "Chicago"
+    state_code: IL
+    postal_code: "60638"
+    lat: null
+    lng: null
+    phone: "(773) 906-4062"
+    website: "https://www.themidwaystorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The page lists RV, auto, and boat storage, with a fence, lights, video surveillance, and 24-hour keypad access. No vehicle rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.themidwaystorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: wheaton-boat-and-rv
+    name: "Wheaton Boat and RV Storage"
+    street: "709 Childs Street"
+    city: "Wheaton"
+    state_code: IL
+    postal_code: "60187"
+    lat: null
+    lng: null
+    phone: "(630) 653-4444"
+    website: "https://www.wheatonboatandrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor spaces of 12 by 40 feet for RVs, boats, and cars, with access described as 24 hours a day. The page still says reservations are for fall 2025. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.wheatonboatandrvstorage.com/
+        title: "Official website"
+      - url: https://www.wheatonboatandrvstorage.com/contact
+        title: "Contact"
+    last_verified: "2026-12-01"
+
+  - slug: fox-25-storage
+    name: "Fox 25 Storage"
+    street: "5N160 Route 25"
+    city: "St. Charles"
+    state_code: IL
+    postal_code: "60174"
+    lat: null
+    lng: null
+    phone: "(630) 788-2783"
+    website: "https://www.fox25storage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Parking for RVs, boats, trailers, and cars. The page says the lot is fenced, with an electronic gate, a keypad, and 24/7 security cameras. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.fox25storage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: bieritz-plano
+    name: "Bieritz Boat and RV Storage"
+    street: "100 South Bill Street"
+    city: "Plano"
+    state_code: IL
+    postal_code: "60545"
+    lat: null
+    lng: null
+    phone: "(630) 877-3774"
+    website: "https://bieritzboatrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat, RV, and travel-trailer storage. The page says the yard is gated and lighted, with security cameras, and access is 24 hours. It describes this address as near capacity. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://bieritzboatrvstorage.com/
+        title: "Official website"
+      - url: https://bieritzboatrvstorage.com/contact/
+        title: "Contact"
+    last_verified: "2026-12-01"
+
+  - slug: bieritz-sandwich
+    name: "Bieritz Boat and RV Storage"
+    street: "2500 E Church Street"
+    city: "Sandwich"
+    state_code: IL
+    postal_code: "60548"
+    lat: null
+    lng: null
+    phone: "(630) 877-3774"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The same operator lists this second yard, west of Yorkville on Route 34, and says it is accepting reservations. The page says access is 24 hours. Cover, a gate, and a rate are not repeated for this address alone. No reusable photo of this lot was found.
+    sources:
+      - url: https://bieritzboatrvstorage.com/
+        title: "Official website"
+      - url: https://bieritzboatrvstorage.com/contact/
+        title: "Contact"
+    last_verified: "2026-12-01"

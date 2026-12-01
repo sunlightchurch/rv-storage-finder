@@ -1,0 +1,43 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: norwood-nj
+city: Norwood
+state: New Jersey
+state_code: NJ
+metro: Norwood
+summary: >-
+  Access Self Storage in Norwood is named on the company's RV and boat storage page. The location page prints the street and does not print a vehicle rate.
+sparefoot_slug: Norwood-NJ
+neighbor_path: new-jersey/norwood
+sparefoot_note: null
+photo: norwood
+listings:
+  - slug: access-norwood
+    name: "Access Self Storage"
+    street: "500 Livingston Street"
+    city: "Norwood"
+    state_code: NJ
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: "https://www.accessselfstorage.com/self-storage-locations/new-jersey/norwood/500-livingston-street/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The company page lists RV and boat storage in this city. This location page prints the street. It does not print a phone number or a vehicle rate. Cover and gate details are not stated for this address alone. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.accessselfstorage.com/rv-and-boat-storage/
+        title: "Access RV and boat storage"
+      - url: https://www.accessselfstorage.com/self-storage-locations/new-jersey/norwood/500-livingston-street/
+        title: "Access Self Storage in Norwood"
+    last_verified: "2026-12-01"

@@ -1,0 +1,42 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: toms-river-nj
+city: Toms River
+state: New Jersey
+state_code: NJ
+metro: Toms River
+summary: >-
+  U-Haul on Route 9 publishes RV, boat, and vehicle storage in Toms River. The page does not print a vehicle rate.
+sparefoot_slug: Toms-River-NJ
+neighbor_path: new-jersey/toms-river
+sparefoot_note: null
+photo: toms-river
+listings:
+  - slug: uhaul-toms-river-route-9
+    name: "U-Haul Moving & Storage at Route 9"
+    street: "2180 US-9"
+    city: "Toms River"
+    state_code: NJ
+    postal_code: "08755"
+    lat: null
+    lng: null
+    phone: "(732) 367-0004"
+    website: "https://www.uhaul.com/Locations/Self-Storage-near-Toms-River-NJ-08755/925032/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Storage access 5:00 AM-10:00 PM daily."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The location page lists RV, boat, and vehicle storage. It says to ask whether 24-hour access is available outside those hours. No vehicle rate is printed. The page says there is no deposit and no admin fee. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.uhaul.com/Locations/Self-Storage-near-Toms-River-NJ-08755/925032/
+        title: "U-Haul at Route 9"
+    last_verified: "2026-12-01"

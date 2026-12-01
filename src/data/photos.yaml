@@ -4380,6 +4380,411 @@
   license: CC BY-SA 2.0
   license_url: https://creativecommons.org/licenses/by-sa/2.0
   credit_required: true
+- id: illinois
+  role: state
+  alt: "Illinois State Capitol in Springfield"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/illinois-640.webp
+    "960": photos/illinois-960.webp
+    "1280": photos/illinois-1280.webp
+  author: "Meagan Davis"
+  source_url: "https://commons.wikimedia.org/wiki/File:Illinois_State_Capitol,_2012.JPG"
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+
+- id: indiana
+  role: state
+  alt: "Indiana State Capitol in Indianapolis"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/indiana-640.webp
+    "960": photos/indiana-960.webp
+    "1280": photos/indiana-1280.webp
+  author: "Daniel Schwen"
+  source_url: "https://commons.wikimedia.org/wiki/File:Indiana_State_Capitol_Market_St.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: wisconsin
+  role: state
+  alt: "Wisconsin State Capitol in Madison"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/wisconsin-640.webp
+    "960": photos/wisconsin-960.webp
+    "1280": photos/wisconsin-1280.webp
+  author: "ORDSpotter41"
+  source_url: "https://commons.wikimedia.org/wiki/File:Wisconsin_State_Capitol_Building_with_Forward_Statue.jpg"
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit_required: false
+
+- id: minnesota
+  role: state
+  alt: "Minnesota State Capitol in St. Paul"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/minnesota-640.webp
+    "960": photos/minnesota-960.webp
+    "1280": photos/minnesota-1280.webp
+  author: "xiquinhosilva"
+  source_url: "https://commons.wikimedia.org/wiki/File:Minnesota_State_Capitol_-_54147528679.jpg"
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  credit_required: true
+
+- id: maryland
+  role: state
+  alt: "Maryland State House in Annapolis"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/maryland-640.webp
+    "960": photos/maryland-960.webp
+    "1280": photos/maryland-1280.webp
+  author: "Martin Falbisoner"
+  source_url: "https://commons.wikimedia.org/wiki/File:Maryland_State_House_from_Church_Circle.JPG"
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+
+- id: new-jersey
+  role: state
+  alt: "New Jersey State House in Trenton"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/new-jersey-640.webp
+    "960": photos/new-jersey-960.webp
+    "1280": photos/new-jersey-1280.webp
+  author: "Ken Lund"
+  source_url: "https://commons.wikimedia.org/wiki/File:New_Jersey_State_House,_Trenton,_New_Jersey_(32569524987).jpg"
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  credit_required: true
+
+- id: new-york
+  role: state
+  alt: "New York State Capitol in Albany"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/new-york-640.webp
+    "960": photos/new-york-960.webp
+    "1280": photos/new-york-1280.webp
+  author: "Beyond My Ken"
+  source_url: "https://commons.wikimedia.org/wiki/File:2019_New_York_State_Capitol_northwest_facade,_Albany,_New_York.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: chicago
+  role: city
+  alt: "Chicago skyline"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/chicago-640.webp
+    "960": photos/chicago-960.webp
+    "1280": photos/chicago-1280.webp
+  author: "NorbertNagel"
+  source_url: "https://commons.wikimedia.org/wiki/File:Chicago_Skyline_-_August_2026_-_01.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: indianapolis
+  role: city
+  alt: "Indianapolis skyline"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/indianapolis-640.webp
+    "960": photos/indianapolis-960.webp
+    "1280": photos/indianapolis-1280.webp
+  author: "Chris Bowman"
+  source_url: "https://commons.wikimedia.org/wiki/File:Indianapolis_skyline_-_2014_April_-_Chris_Bowman.jpg"
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  credit_required: true
+
+- id: milwaukee
+  role: city
+  alt: "Milwaukee skyline"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/milwaukee-640.webp
+    "960": photos/milwaukee-960.webp
+    "1280": photos/milwaukee-1280.webp
+  author: "Michael Barera"
+  source_url: "https://commons.wikimedia.org/wiki/File:Milwaukee_August_2022_053_(skyline).jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: minneapolis
+  role: city
+  alt: "Minneapolis skyline across the Mississippi River"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/minneapolis-640.webp
+    "960": photos/minneapolis-960.webp
+    "1280": photos/minneapolis-1280.webp
+  author: "Guywelch2000"
+  source_url: "https://commons.wikimedia.org/wiki/File:Downtown_Minneapolis_skyline_across_the_Mississippi_River.jpg"
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  credit_required: true
+
+- id: baltimore
+  role: city
+  alt: "Baltimore skyline"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/baltimore-640.webp
+    "960": photos/baltimore-960.webp
+    "1280": photos/baltimore-1280.webp
+  author: "BullDawg2021"
+  source_url: "https://commons.wikimedia.org/wiki/File:Baltimore_skyline_2021.jpg"
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  credit_required: true
+
+- id: edison
+  role: city
+  alt: "The Edison monument at Menlo Park in Edison, New Jersey"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/edison-640.webp
+    "960": photos/edison-960.webp
+    "1280": photos/edison-1280.webp
+  author: "Unknown"
+  source_url: "https://commons.wikimedia.org/wiki/File:Edison_monument_and_tablet_at_Menlo_Park,_New_Jersey._(a1462d718cf94e41bbbc42a6f2eeee5e).jpg"
+  license: Public domain
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  credit_required: false
+
+- id: toms-river
+  role: city
+  alt: "Downtown Toms River, New Jersey"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/toms-river-640.webp
+    "960": photos/toms-river-960.webp
+    "1280": photos/toms-river-1280.webp
+  author: "Mr. Matté"
+  source_url: "https://commons.wikimedia.org/wiki/File:Downtown_Toms_River,_NJ.jpg"
+  license: CC BY 3.0
+  license_url: https://creativecommons.org/licenses/by/3.0
+  credit_required: true
+
+- id: rochester
+  role: city
+  alt: "Rochester, New York skyline along the Genesee River"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/rochester-640.webp
+    "960": photos/rochester-960.webp
+    "1280": photos/rochester-1280.webp
+  author: "Andre Carrotflower"
+  source_url: "https://commons.wikimedia.org/wiki/File:Genesee_River_and_downtown_skyline_from_Ford_Street_bridge,_Rochester,_New_York_-_20190914.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: aquebogue
+  role: city
+  alt: "Sunrise on the North Fork of Long Island"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/aquebogue-640.webp
+    "960": photos/aquebogue-960.webp
+    "1280": photos/aquebogue-1280.webp
+  author: "CGP Grey"
+  source_url: "https://commons.wikimedia.org/wiki/File:2005-12-25_-_US_-_New_York_-_Long_Island_-_North_Fork_-_Sunrise_(4887948293).jpg"
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  credit_required: true
+
+- id: ogden
+  role: city
+  alt: "25th Street in Ogden, Utah"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/ogden-640.webp
+    "960": photos/ogden-960.webp
+    "1280": photos/ogden-1280.webp
+  author: "Thomas Wozniak"
+  source_url: "https://commons.wikimedia.org/wiki/File:US_Utah_Ogden_25th_Street.JPG"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: hattiesburg
+  role: city
+  alt: "Hattiesburg, Mississippi"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/hattiesburg-640.webp
+    "960": photos/hattiesburg-960.webp
+    "1280": photos/hattiesburg-1280.webp
+  author: "Quintin Soloviev"
+  source_url: "https://commons.wikimedia.org/wiki/File:Hattiesburg,_Mississippi.jpg"
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  credit_required: true
+
+- id: bernardsville
+  role: city
+  alt: "Bernardsville, New Jersey"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/bernardsville-640.webp
+    "960": photos/bernardsville-960.webp
+    "1280": photos/bernardsville-1280.webp
+  author: "Dougtone"
+  source_url: "https://commons.wikimedia.org/wiki/File:Bernardsville,_New_Jersey_-_4292162289.jpg"
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  credit_required: true
+
+- id: clark-nj
+  role: city
+  alt: "A banner in Clark, New Jersey"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/clark-nj-640.webp
+    "960": photos/clark-nj-960.webp
+    "1280": photos/clark-nj-1280.webp
+  author: "Jerrye and Roy Klotz"
+  source_url: "https://commons.wikimedia.org/wiki/File:Clark_Banner.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: haledon
+  role: city
+  alt: "A street in Haledon, New Jersey"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/haledon-640.webp
+    "960": photos/haledon-960.webp
+    "1280": photos/haledon-1280.webp
+  author: "SeoMac"
+  source_url: "https://commons.wikimedia.org/wiki/File:Haledon,_New_Jersey_street_scene.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: kenilworth
+  role: city
+  alt: "Kenilworth Municipal Building in New Jersey"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/kenilworth-640.webp
+    "960": photos/kenilworth-960.webp
+    "1280": photos/kenilworth-1280.webp
+  author: "Alyssa Maree Padovano"
+  source_url: "https://commons.wikimedia.org/wiki/File:Kenilworth_Municipal_Building.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: manahawkin
+  role: city
+  alt: "Bay Avenue in Manahawkin, New Jersey"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/manahawkin-640.webp
+    "960": photos/manahawkin-960.webp
+    "1280": photos/manahawkin-1280.webp
+  author: "Mr. Matté"
+  source_url: "https://commons.wikimedia.org/wiki/File:Bay_Avenue,_Manahawkin,_March_2021_(1).jpg"
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+
+- id: norwood
+  role: city
+  alt: "200 Tappan Road in Norwood, New Jersey"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/norwood-640.webp
+    "960": photos/norwood-960.webp
+    "1280": photos/norwood-1280.webp
+  author: "Jerrye and Roy Klotz"
+  source_url: "https://commons.wikimedia.org/wiki/File:200_Tappan_Road,_Norwood,_NJ.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: oakland-nj
+  role: city
+  alt: "The Demarest House in Oakland, New Jersey"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/oakland-nj-640.webp
+    "960": photos/oakland-nj-960.webp
+    "1280": photos/oakland-nj-1280.webp
+  author: "Jerrye and Roy Klotz"
+  source_url: "https://commons.wikimedia.org/wiki/File:Demarest_House,_Oakland,_Bergen_County,_NJ.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: long-island-city
+  role: city
+  alt: "Long Island City, New York"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/long-island-city-640.webp
+    "960": photos/long-island-city-960.webp
+    "1280": photos/long-island-city-1280.webp
+  author: "King of Hearts"
+  source_url: "https://commons.wikimedia.org/wiki/File:Long_Island_City_New_York_May_2015_004.jpg"
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+
+- id: west-milford
+  role: city
+  alt: "West Milford municipal building in New Jersey"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/west-milford-640.webp
+    "960": photos/west-milford-960.webp
+    "1280": photos/west-milford-1280.webp
+  author: "Mr. Matté"
+  source_url: "https://commons.wikimedia.org/wiki/File:West_Milford,_NJ_municipal_building,_Jan._2023.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
 - id: life-rv-coast
   role: generic
   alt: A motorhome parked above the coast at sunset, not a storage facility

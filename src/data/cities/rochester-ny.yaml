@@ -1,0 +1,107 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: rochester-ny
+city: Rochester
+state: New York
+state_code: NY
+metro: Rochester
+summary: >-
+  Three Rochester facilities publish RV or boat storage. Empire Storage and Rochester RV Storage print monthly figures. Buffalo Road does not print a vehicle rate.
+sparefoot_slug: Rochester-NY
+neighbor_path: new-york/rochester
+sparefoot_note: null
+photo: rochester
+listings:
+  - slug: empire-storage-rochester
+    name: "Empire Storage & Gated Parking"
+    street: "1385 Empire Blvd"
+    city: "Rochester"
+    state_code: NY
+    postal_code: "14609"
+    lat: null
+    lng: null
+    phone: "(585) 482-7000"
+    website: "https://storageinrochester.com/rv-boat/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    access_hours: "Office Monday-Friday 9:00 AM-4:00 PM."
+    price_notes: "Outdoor spaces are $65/month for 12 by 25 and 11 by 30, $70/month for 12 by 35, $75/month for 15 by 35, and $80/month for 12 by 40."
+    waitlist: null
+    notes: >-
+      Numbered outdoor parking for RVs and boats. The header also prints suite 3. Shrink wrapping and winterization are available on request and are not given a price. No reusable photo of this lot was found.
+    sources:
+      - url: https://storageinrochester.com/rv-boat/
+        title: "RV and boat parking"
+    last_verified: "2026-12-01"
+
+  - slug: rochester-rv-storage
+    name: "Rochester RV Storage"
+    street: "40 Pixley Industrial Pkwy"
+    city: "Rochester"
+    state_code: NY
+    postal_code: "14624"
+    lat: null
+    lng: null
+    phone: null
+    website: "https://rochesterrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    billing_detail: "The $60 figure is for an annual lease."
+    price_notes: "Open-air storage is $60/month for an annual lease."
+    waitlist: null
+    notes: >-
+      Storage for RVs, campers, and boats. The contact page prints the street and does not print a phone. No reusable photo of this lot was found.
+    sources:
+      - url: https://rochesterrvstorage.com/
+        title: "Official website"
+      - url: https://rochesterrvstorage.com/pricing/
+        title: "Pricing"
+      - url: https://rochesterrvstorage.com/contact/
+        title: "Contact"
+    last_verified: "2026-12-01"
+
+  - slug: rochester-storage-buffalo-road
+    name: "Rochester Storage Units"
+    street: "1094 Buffalo Road"
+    city: "Rochester"
+    state_code: NY
+    postal_code: "14624"
+    lat: null
+    lng: null
+    phone: "(585) 522-0311"
+    website: "https://www.storageunitsinrochester.com/boat-rv-storage-in-rochester-ny"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access 5:00 AM-9:00 PM daily. Office Monday-Saturday 9:00 AM-5:00 PM. Sunday office by appointment."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Uncovered and oversized parking for small boats and RVs. The page says the gate is automatic and cameras monitor the lot. No vehicle rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.storageunitsinrochester.com/boat-rv-storage-in-rochester-ny
+        title: "Boat and RV storage"
+    last_verified: "2026-12-01"

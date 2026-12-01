@@ -1,0 +1,41 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: west-milford-nj
+city: West Milford
+state: New Jersey
+state_code: NJ
+metro: West Milford
+summary: >-
+  Brett Brothers publishes fenced RV and boat storage on Cahill Cross Road in West Milford. The page does not print a rate.
+sparefoot_slug: West-Milford-NJ
+neighbor_path: new-jersey/west-milford
+sparefoot_note: null
+photo: west-milford
+listings:
+  - slug: brett-brothers-west-milford
+    name: "Brett Brothers RV and Boat Storage"
+    street: "228 Cahill Cross Road"
+    city: "West Milford"
+    state_code: NJ
+    postal_code: "07480"
+    lat: null
+    lng: null
+    phone: "(973) 713-8211"
+    website: "https://www.rvboatstoragenj.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      A fenced and gated lot with lights and 24-hour video surveillance for RVs and boats. The page says vehicles must be registered and insured, and that vehicles over 10 years old are not accepted. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.rvboatstoragenj.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
