@@ -5,7 +5,7 @@ state: Arkansas
 state_code: AR
 metro: Little Rock
 summary: >-
-  These facilities publish RV or boat storage in Little Rock and North Little Rock. Northshore prints monthly cash rates. The other two pages do not print a vehicle rate.
+  These facilities publish RV or boat storage in Little Rock, North Little Rock, and Conway. Northshore prints monthly cash rates. The Conway pages and the other Little Rock pages do not print a vehicle rate.
 sparefoot_slug: Little-Rock-AR
 neighbor_path: arkansas/little-rock
 sparefoot_note: null
@@ -104,4 +104,64 @@ listings:
     sources:
       - url: https://www.storagenearme.com/locations/arkansas-10-little-rock-ar-72223
         title: "Highway 10 Storage"
+    last_verified: "2026-12-01"
+
+  - slug: storage-center-conway
+    name: "The Storage Center"
+    street: "425 West 6th Street"
+    city: "Conway"
+    state_code: AR
+    postal_code: ""
+    lat: null
+    lng: null
+    phone: "(501) 255-9059"
+    website: "https://thestoragecenter.com/facilities/ar/little-rock/425-west-6th-street-conway-ar/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The Conway page says vehicle storage at 425 West 6th Street fits cars, boats, and recreational RVs, including parking spaces and covered vehicle storage. The printed monthly figures are starting rates for household units, not a vehicle size. The page does not print a ZIP code. This is Conway, not Little Rock.
+    sources:
+      - url: https://thestoragecenter.com/facilities/ar/little-rock/425-west-6th-street-conway-ar/
+        title: "The Storage Center on West 6th Street"
+    last_verified: "2026-12-01"
+
+  - slug: new-frontier-salem
+    name: "New Frontier Self Storage"
+    street: "2505 Salem Rd"
+    city: "Conway"
+    state_code: AR
+    postal_code: ""
+    lat: null
+    lng: null
+    phone: "(501) 358-4442"
+    website: "https://www.newfrontierselfstorage.com/locations/conway-ar-72032"
+    vehicles: [rv]
+    storage_types: [enclosed]
+    max_length_ft: 42
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: null
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      Enclosed vehicle and RV storage at 2505 Salem Rd, Conway, in sizes from 10 by 19 feet to 14 by 42 feet, with high-bay doors. Some RV units have 30-amp outlets. The page shows a web special on vehicle spaces, so those displayed amounts are not used as the regular monthly rate. The page says rentals are month to month and mentions 24/7 surveillance. It does not print a ZIP code.
+    sources:
+      - url: https://www.newfrontierselfstorage.com/locations/conway-ar-72032
+        title: "New Frontier Self Storage Conway"
     last_verified: "2026-12-01"

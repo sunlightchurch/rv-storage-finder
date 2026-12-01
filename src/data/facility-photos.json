@@ -55266,5 +55266,80 @@
         "1024": "facility-photos/us-storage-aloma-sat-800.webp"
       }
     }
+  ],
+  "storage-stables-us89": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/storage-stables-us89-sat-640.webp",
+        "1024": "facility-photos/storage-stables-us89-sat-800.webp"
+      }
+    }
+  ],
+  "star-valley-etna": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/star-valley-etna-sat-640.webp",
+        "1024": "facility-photos/star-valley-etna-sat-800.webp"
+      }
+    }
+  ],
+  "allied-15th-fayetteville": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/allied-15th-fayetteville-sat-640.webp",
+        "1024": "facility-photos/allied-15th-fayetteville-sat-800.webp"
+      }
+    }
+  ],
+  "storage-center-conway": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/storage-center-conway-sat-640.webp",
+        "1024": "facility-photos/storage-center-conway-sat-800.webp"
+      }
+    }
+  ],
+  "new-frontier-salem": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/new-frontier-salem-sat-640.webp",
+        "1024": "facility-photos/new-frontier-salem-sat-800.webp"
+      }
+    }
   ]
 }

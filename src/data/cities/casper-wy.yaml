@@ -5,7 +5,7 @@ state: Wyoming
 state_code: WY
 metro: Casper
 summary: >-
-  Casper RV Storage publishes uncovered space for RVs, boats, and trailers. The page prints a monthly rate.
+  Casper RV Storage publishes uncovered space for RVs, boats, and trailers. The page prints a monthly rate. Jackson and Etna yards in this file do not print a vehicle rate.
 sparefoot_slug: Casper-WY
 neighbor_path: wyoming/casper
 sparefoot_note: null
@@ -134,4 +134,65 @@ listings:
         title: "Opportunity Boat and RV Storage"
       - url: https://www.kandlstorage.com/
         title: "K and L Storage locations"
+    last_verified: "2026-12-01"
+
+  - slug: storage-stables-us89
+    name: "Storage Stables"
+    street: "3400 S US 89"
+    city: "Jackson"
+    state_code: WY
+    postal_code: "83001"
+    lat: null
+    lng: null
+    phone: "(307) 733-6876"
+    website: "https://storagestables.com/3400-s-us-89-jackson-wy-83001/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access 7:00 AM-10:00 PM every day. Office Monday-Friday 9:00 AM-5:00 PM and Saturday 9:00 AM-1:00 PM."
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The location page offers vehicle, boat, and RV storage at 3400 S US Highway 89, Jackson. It says customers use a personal gate code and the lot has digital video surveillance. No rate is printed. This is Jackson, Wyoming.
+    sources:
+      - url: https://storagestables.com/3400-s-us-89-jackson-wy-83001/
+        title: "Storage Stables at 3400 S US 89"
+    last_verified: "2026-12-01"
+
+  - slug: star-valley-etna
+    name: "Star Valley Storage"
+    street: "1071 Co Rd 115"
+    city: "Etna"
+    state_code: WY
+    postal_code: "83118"
+    lat: null
+    lng: null
+    phone: "(307) 880-4333"
+    website: "https://www.starvalleystoragewyoming.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      Outdoor parking for boats, RVs, and other vehicles at 1071 County Road 115, Etna. The page says the lot is fenced and gated. No rate is printed. This is Etna, Wyoming.
+    sources:
+      - url: https://www.starvalleystoragewyoming.com/
+        title: "Star Valley Storage"
     last_verified: "2026-12-01"
