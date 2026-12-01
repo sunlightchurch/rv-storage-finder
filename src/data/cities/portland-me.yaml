@@ -5,7 +5,7 @@ state: Maine
 state_code: ME
 metro: Portland
 summary: >-
-  Portland Motor Club publishes heated indoor storage for boats and RVs. The rate is per foot and also says per month. Storage Star publishes covered parking for RVs and boats in York, Maine.
+  Portland Motor Club publishes heated indoor storage for boats and RVs. The rate is per foot and also says per month. Storage Star publishes covered parking for RVs and boats in York, Maine. Berwick, Westbrook, and Newburgh do not print a regular vehicle rate.
 sparefoot_slug: Portland-ME
 neighbor_path: maine/portland-me
 sparefoot_note: null
@@ -70,4 +70,97 @@ listings:
     sources:
       - url: https://www.storagestar.com/storage-units/maine/york/us-1
         title: "Storage Star on US-1 in York"
+    last_verified: "2026-12-01"
+
+  - slug: berwick-portland-st
+    name: "Berwick Self Storage"
+    street: "474 Portland Street"
+    city: "Berwick"
+    state_code: ME
+    postal_code: "03901"
+    lat: null
+    lng: null
+    phone: "(207) 384-5400"
+    website: "https://www.BerwickStorage.com"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      RV and boat parking at 474 Portland Street, Berwick. The page says the facility is gated, has digital video surveillance, and that gate hours run all day. No rate is printed. This is Berwick, not Portland.
+    sources:
+      - url: https://www.BerwickStorage.com
+        title: "Berwick Self Storage"
+    last_verified: "2026-12-01"
+
+  - slug: all-american-westbrook
+    name: "All American Self Storage"
+    street: "45 County Road"
+    city: "Westbrook"
+    state_code: ME
+    postal_code: "04092"
+    lat: null
+    lng: null
+    phone: "(207) 774-8857"
+    website: "https://www.storagepro.com/storage-units/maine/westbrook/all-american-storage-westbrook-3502033/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    fees:
+      admin: "$29"
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The Westbrook page lists RV, car, and boat storage and shows outdoor pavement parking spaces. Displayed amounts are starting prices with a first month free, so they are not the regular rate. A $29 administration fee is due at move-in. This is Westbrook.
+    sources:
+      - url: https://www.storagepro.com/storage-units/maine/westbrook/all-american-storage-westbrook-3502033/
+        title: "All American Self Storage"
+    last_verified: "2026-12-01"
+
+  - slug: bomarc-carmel
+    name: "Bomarc Self Storage"
+    street: "2419 Carmel Rd N"
+    city: "Newburgh"
+    state_code: ME
+    postal_code: "04444"
+    lat: null
+    lng: null
+    phone: "(207) 355-7974"
+    website: "https://www.bomarcselfstorage.com/location/USA/ME/Newburgh/bomarc-newburgh-163771/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    access_hours: "Gate access 24 hours. Office Monday-Friday 9:00 AM-5:00 PM. Closed Saturday and Sunday."
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      Boat, camper, and RV parking at 2419 Carmel Rd N, Newburgh. The page says the lots are well lit and access is 24/7. No parking rate is printed. This is Newburgh, not Portland.
+    sources:
+      - url: https://www.bomarcselfstorage.com/location/USA/ME/Newburgh/bomarc-newburgh-163771/
+        title: "Bomarc Self Storage"
     last_verified: "2026-12-01"

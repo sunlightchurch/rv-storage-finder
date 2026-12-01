@@ -55746,5 +55746,260 @@
         "1024": "facility-photos/summit-gun-club-sat-800.webp"
       }
     }
+  ],
+  "storite-jewel-lake": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/storite-jewel-lake-sat-640.webp",
+        "1024": "facility-photos/storite-jewel-lake-sat-800.webp"
+      }
+    }
+  ],
+  "storage-depot-hedgelawn": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/storage-depot-hedgelawn-sat-640.webp",
+        "1024": "facility-photos/storage-depot-hedgelawn-sat-800.webp"
+      }
+    }
+  ],
+  "sentinel-main-middletown": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/sentinel-main-middletown-sat-640.webp",
+        "1024": "facility-photos/sentinel-main-middletown-sat-800.webp"
+      }
+    }
+  ],
+  "fox-den-moon-meadows": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/fox-den-moon-meadows-sat-640.webp",
+        "1024": "facility-photos/fox-den-moon-meadows-sat-800.webp"
+      }
+    }
+  ],
+  "newmarket-exeter": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/newmarket-exeter-sat-640.webp",
+        "1024": "facility-photos/newmarket-exeter-sat-800.webp"
+      }
+    }
+  ],
+  "peterborough-hancock": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/peterborough-hancock-sat-640.webp",
+        "1024": "facility-photos/peterborough-hancock-sat-800.webp"
+      }
+    }
+  ],
+  "milford-wilton": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/milford-wilton-sat-640.webp",
+        "1024": "facility-photos/milford-wilton-sat-800.webp"
+      }
+    }
+  ],
+  "berwick-portland-st": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/berwick-portland-st-sat-640.webp",
+        "1024": "facility-photos/berwick-portland-st-sat-800.webp"
+      }
+    }
+  ],
+  "all-american-westbrook": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/all-american-westbrook-sat-640.webp",
+        "1024": "facility-photos/all-american-westbrook-sat-800.webp"
+      }
+    }
+  ],
+  "bomarc-carmel": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/bomarc-carmel-sat-640.webp",
+        "1024": "facility-photos/bomarc-carmel-sat-800.webp"
+      }
+    }
+  ],
+  "infinity-1st-lincoln": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/infinity-1st-lincoln-sat-640.webp",
+        "1024": "facility-photos/infinity-1st-lincoln-sat-800.webp"
+      }
+    }
+  ],
+  "falcon-florence": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/falcon-florence-sat-640.webp",
+        "1024": "facility-photos/falcon-florence-sat-800.webp"
+      }
+    }
+  ],
+  "anchor-watch-elmo": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/anchor-watch-elmo-sat-640.webp",
+        "1024": "facility-photos/anchor-watch-elmo-sat-800.webp"
+      }
+    }
+  ],
+  "lolo-mormon-creek": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/lolo-mormon-creek-sat-640.webp",
+        "1024": "facility-photos/lolo-mormon-creek-sat-800.webp"
+      }
+    }
+  ],
+  "buckhouse-lane": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/buckhouse-lane-sat-640.webp",
+        "1024": "facility-photos/buckhouse-lane-sat-800.webp"
+      }
+    }
+  ],
+  "all-seasons-florence": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/all-seasons-florence-sat-640.webp",
+        "1024": "facility-photos/all-seasons-florence-sat-800.webp"
+      }
+    }
+  ],
+  "wye-jellystone": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/wye-jellystone-sat-640.webp",
+        "1024": "facility-photos/wye-jellystone-sat-800.webp"
+      }
+    }
   ]
 }

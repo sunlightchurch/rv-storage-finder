@@ -5,7 +5,7 @@ state: South Dakota
 state_code: SD
 metro: Rapid City
 summary: >-
-  These facilities publish boat or RV storage in Rapid City or Spearfish. Each card uses only what that page states.
+  These facilities publish boat or RV storage in Rapid City or Spearfish. Fox Den's "as low as" figure is a starting price, not a space rate. Each card uses only what that page states.
 sparefoot_slug: Rapid-City-SD
 neighbor_path: south-dakota/rapid-city
 sparefoot_note: null
@@ -98,4 +98,36 @@ listings:
     sources:
       - url: https://www.redhillrvstorage.com/pages/rent
         title: Red Hill RV Storage rent page
+    last_verified: "2026-12-01"
+
+  - slug: fox-den-moon-meadows
+    name: "Fox Den Store-It"
+    street: "2201 Moon Meadows"
+    city: "Rapid City"
+    state_code: SD
+    postal_code: "57702"
+    lat: null
+    lng: null
+    phone: "(605) 791-2209"
+    website: "https://www.foxdenstore-it.com/rapid-city-moon-meadows"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    fees:
+      admin: "$15"
+    price_notes: null
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      The Moon Meadows page says the units store vehicles and boats, and lists boat storage and RV storage. Access is gated and 24 hours, with cameras. A one-time $15 administrative fee is required. "As low as $60 a month" is a starting price, not a space rate.
+    sources:
+      - url: https://www.foxdenstore-it.com/rapid-city-moon-meadows
+        title: "Fox Den Store-It"
     last_verified: "2026-12-01"

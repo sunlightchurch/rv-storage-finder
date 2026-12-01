@@ -5,7 +5,7 @@ state: New Hampshire
 state_code: NH
 metro: Manchester
 summary: >-
-  NH Self Storage publishes indoor and outdoor vehicle storage for RVs and boats. The climate-controlled rate is per linear foot. Nashua Marine prints monthly summer boat storage in Nashua. Cards use the city printed for each address.
+  NH Self Storage publishes indoor and outdoor vehicle storage for RVs and boats. The climate-controlled rate is per linear foot. Nashua Marine prints monthly summer boat storage in Nashua. Newmarket, Peterborough, and Milford do not print a vehicle rate. Cards use the city printed for each address.
 sparefoot_slug: Manchester-NH
 neighbor_path: new-hampshire/manchester
 sparefoot_note: null
@@ -225,4 +225,97 @@ listings:
     sources:
       - url: https://www.storagesense.com/location/USA/NH/Londonderry/sense-londonderry/
         title: "Storage Sense Londonderry"
+    last_verified: "2026-12-01"
+
+  - slug: newmarket-exeter
+    name: "Newmarket Storage"
+    street: "133 Exeter Road"
+    city: "Newmarket"
+    state_code: NH
+    postal_code: "03857"
+    lat: null
+    lng: null
+    phone: "(603) 659-7959"
+    website: "https://newmarketstorage.net/"
+    vehicles: [boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The page offers a place to store a boat or car at 133 Exeter Road, Newmarket. No rate is printed. This is Newmarket, not Manchester.
+    sources:
+      - url: https://newmarketstorage.net/
+        title: "Newmarket Storage"
+    last_verified: "2026-12-01"
+
+  - slug: peterborough-hancock
+    name: "Self Storage of Peterborough"
+    street: "451 Hancock Rd"
+    city: "Peterborough"
+    state_code: NH
+    postal_code: "03458"
+    lat: null
+    lng: null
+    phone: null
+    website: "https://www.selfstorageofjaffrey.com/451-hancock-rd-peterborough-nh-03458"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 30
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    fees:
+      deposit: "$40"
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      Indoor storage for a spare car, boat, camper, or RV up to 10 by 30 feet at 451 Hancock Rd, Peterborough. The page says access is 24/7 and the facility has a gate. A one-time $40 security deposit is added to the first month. No monthly vehicle rate is printed. This is Peterborough, not Manchester.
+    sources:
+      - url: https://www.selfstorageofjaffrey.com/451-hancock-rd-peterborough-nh-03458
+        title: "Self Storage of Peterborough"
+    last_verified: "2026-12-01"
+
+  - slug: milford-wilton
+    name: "Milford Mini-Storage"
+    street: "16 Old Wilton Rd"
+    city: "Milford"
+    state_code: NH
+    postal_code: "03055"
+    lat: null
+    lng: null
+    phone: "(603) 673-7156"
+    website: "https://milfordministorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    access_hours: "Office Monday, Wednesday, and Friday 12:30 PM-4:30 PM. Facility access 24 hours."
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The Milford page says the facility stores furniture through RVs, and lists boats, RVs, and vehicles, at 16 Old Wilton Rd. Customers have 24-hour access. No rate is printed. This is Milford, not Manchester.
+    sources:
+      - url: https://milfordministorage.com/
+        title: "Milford Mini-Storage"
     last_verified: "2026-12-01"

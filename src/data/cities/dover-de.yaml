@@ -5,7 +5,7 @@ state: Delaware
 state_code: DE
 metro: Dover
 summary: >-
-  Air Base Mini Storage publishes RV and boat storage on South State Street in Dover. Cast-Away, Henlopen Storage, and RT.9 Boat & RV Storage publish boat and RV storage in Lewes. This page is Dover, Delaware, not Dover, Pennsylvania.
+  Air Base Mini Storage publishes RV and boat storage on South State Street in Dover. Cast-Away, Henlopen Storage, and RT.9 Boat & RV Storage publish boat and RV storage in Lewes. A Storage Depot and Sentinel publish RV and boat parking in Middletown and do not print a rate. This page is Dover, Delaware, not Dover, Pennsylvania.
 sparefoot_slug: Dover-DE
 neighbor_path: delaware/dover
 sparefoot_note: null
@@ -130,4 +130,65 @@ listings:
     sources:
       - url: https://www.rt9boatandrvstorage.com/
         title: "RT.9 Boat and RV Storage"
+    last_verified: "2026-12-01"
+
+  - slug: storage-depot-hedgelawn
+    name: "A Storage Depot"
+    street: "730 Hedgelawn Way"
+    city: "Middletown"
+    state_code: DE
+    postal_code: "19709"
+    lat: null
+    lng: null
+    phone: null
+    website: "https://www.astoragedepot.com/locations/middletown-de-19709"
+    vehicles: [rv, boat]
+    storage_types: [covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      Covered parking for RVs and boats at 730 Hedgelawn Way, Middletown. The page says the facility is gated and has security cameras, and that leases are month to month. No phone number or rate is printed. This is Middletown, not Dover.
+    sources:
+      - url: https://www.astoragedepot.com/locations/middletown-de-19709
+        title: "A Storage Depot"
+    last_verified: "2026-12-01"
+
+  - slug: sentinel-main-middletown
+    name: "Sentinel Self Storage"
+    street: "213 East Main St"
+    city: "Middletown"
+    state_code: DE
+    postal_code: "19709"
+    lat: null
+    lng: null
+    phone: null
+    website: "https://www.storeatsentinel.com/locations/middletown-de-19709"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate hours 6:00 AM-9:00 PM, seven days a week."
+    price_notes: null
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      Outdoor parking for boats and RVs at 213 East Main St, Middletown. The page says the location is gated and has security cameras. No phone number or rate is printed. This is Middletown, not Dover.
+    sources:
+      - url: https://www.storeatsentinel.com/locations/middletown-de-19709
+        title: "Sentinel Self Storage"
     last_verified: "2026-12-01"

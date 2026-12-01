@@ -5,7 +5,7 @@ state: Nebraska
 state_code: NE
 metro: Lincoln
 summary: >-
-  Big Red Self Storage says all eight Lincoln locations can store boats and RVs. The pages do not print a vehicle rate or a phone number for each lot.
+  Big Red Self Storage says all eight Lincoln locations can store boats and RVs. The pages do not print a vehicle rate or a phone number for each lot. Infinity Self Storage on South 1st Street also stores boats and RVs and does not print a rate.
 sparefoot_slug: Lincoln-NE
 neighbor_path: nebraska/lincoln
 sparefoot_note: null
@@ -294,4 +294,34 @@ listings:
     sources:
       - url: https://ashhollowstorage.com/
         title: "Ash Hollow Storage"
+    last_verified: "2026-12-01"
+
+  - slug: infinity-1st-lincoln
+    name: "Infinity Self Storage"
+    street: "1542 South 1st Street"
+    city: "Lincoln"
+    state_code: NE
+    postal_code: "68502"
+    lat: null
+    lng: null
+    phone: "(402) 527-6260"
+    website: "https://www.infinityselfstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The Lincoln page says the facility at 1542 South 1st Street stores boats, RVs, and vehicles. No rate is printed.
+    sources:
+      - url: https://www.infinityselfstorage.com/
+        title: "Infinity Self Storage"
     last_verified: "2026-12-01"
