@@ -5,8 +5,8 @@ state: Nevada
 state_code: NV
 metro: Carson City
 summary: >-
-  These facilities publish an RV or boat storage page in Carson City. Each card
-  uses only what that page states. This is not a complete inventory.
+  These facilities publish an RV or boat storage page in Carson City. Carson Tahoe
+  prints an 8 by 40 RV parking rate. Each card uses only what that page states.
 sparefoot_slug: Carson-City-NV
 neighbor_path: nevada/carson-city
 sparefoot_note: null
@@ -203,3 +203,34 @@ listings:
       - url: "https://www.uhaul.com/Locations/Self-Storage-near-Carson-City-NV-89706/1031462"
         title: Carson City Storage location page
     last_verified: "2026-11-20"
+
+  - slug: carson-tahoe-clear-creek
+    name: "Carson Tahoe Self Storage"
+    street: "750 Old Clear Creek Rd."
+    city: "Carson City"
+    state_code: NV
+    postal_code: "89705"
+    lat: null
+    lng: null
+    phone: "(775) 888-9777"
+    website: "https://carsontahoestorage.com"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Gate access 24 hours. Office weekdays 10:00 AM-4:00 PM."
+    price_notes: "An 8 by 40 foot RV parking space is $100 a month. The yearly rate on the same line is $1,100."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      Inside and outside boat and RV storage at 750 Old Clear Creek Rd. The rate table labels monthly and yearly columns. Other parking lines are not labeled as RV or boat spaces, so only the 8 by 40 RV parking rate is used.
+    sources:
+      - url: https://carsontahoestorage.com
+        title: "Carson Tahoe Self Storage"
+    last_verified: "2026-12-01"

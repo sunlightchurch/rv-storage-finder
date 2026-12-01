@@ -55476,5 +55476,170 @@
         "1024": "facility-photos/park-n-place-hamilton-sat-800.webp"
       }
     }
+  ],
+  "canyon-road-boulder": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/canyon-road-boulder-sat-640.webp",
+        "1024": "facility-photos/canyon-road-boulder-sat-800.webp"
+      }
+    }
+  ],
+  "henderson-rv-blvd": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/henderson-rv-blvd-sat-640.webp",
+        "1024": "facility-photos/henderson-rv-blvd-sat-800.webp"
+      }
+    }
+  ],
+  "carson-tahoe-clear-creek": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/carson-tahoe-clear-creek-sat-640.webp",
+        "1024": "facility-photos/carson-tahoe-clear-creek-sat-800.webp"
+      }
+    }
+  ],
+  "durango-blue-diamond": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/durango-blue-diamond-sat-640.webp",
+        "1024": "facility-photos/durango-blue-diamond-sat-800.webp"
+      }
+    }
+  ],
+  "max-security-charleston": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/max-security-charleston-sat-640.webp",
+        "1024": "facility-photos/max-security-charleston-sat-800.webp"
+      }
+    }
+  ],
+  "smart-aztec-mesquite": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/smart-aztec-mesquite-sat-640.webp",
+        "1024": "facility-photos/smart-aztec-mesquite-sat-800.webp"
+      }
+    }
+  ],
+  "bubba-fulquartz": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/bubba-fulquartz-sat-640.webp",
+        "1024": "facility-photos/bubba-fulquartz-sat-800.webp"
+      }
+    }
+  ],
+  "hwy99-rv-toy": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/hwy99-rv-toy-sat-640.webp",
+        "1024": "facility-photos/hwy99-rv-toy-sat-800.webp"
+      }
+    }
+  ],
+  "tanasbourne-cornell": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/tanasbourne-cornell-sat-640.webp",
+        "1024": "facility-photos/tanasbourne-cornell-sat-800.webp"
+      }
+    }
+  ],
+  "chinook-marine-fairview": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/chinook-marine-fairview-sat-640.webp",
+        "1024": "facility-photos/chinook-marine-fairview-sat-800.webp"
+      }
+    }
+  ],
+  "springfield-mohawk": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/springfield-mohawk-sat-640.webp",
+        "1024": "facility-photos/springfield-mohawk-sat-800.webp"
+      }
+    }
   ]
 }

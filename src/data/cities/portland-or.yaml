@@ -5,8 +5,8 @@ state: Oregon
 state_code: OR
 metro: Portland
 summary: >-
-  These facilities publish RV or boat storage in Portland. None of the pages
-  printed a monthly rate.
+  These facilities publish RV or boat storage in Portland, Hillsboro, or Fairview.
+  The Hillsboro and Fairview pages do not print a vehicle rate.
 sparefoot_slug: Portland-OR
 neighbor_path: oregon/portland
 sparefoot_note: null
@@ -109,4 +109,67 @@ listings:
     sources:
       - url: https://www.tomahawk-storage.com/rv-and-boat-storage
         title: Tomahawk RV and boat storage
+    last_verified: "2026-12-01"
+
+  - slug: tanasbourne-cornell
+    name: "Tanasbourne RV & Mini Storage"
+    street: "7980 NE Cornell Rd"
+    city: "Hillsboro"
+    state_code: OR
+    postal_code: ""
+    lat: null
+    lng: null
+    phone: "(503) 714-7143"
+    website: "https://www.tanasbournemini.com/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: true
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      Covered and uncovered parking for motorhomes, travel trailers, fifth wheels, boats, jet skis, and utility trailers at 7980 NE Cornell Rd, Hillsboro, with an on-site RV dump station. Household units are listed starting at $65, $85, and $165, which are not vehicle space rates. The page does not print a ZIP code. This is Hillsboro.
+    sources:
+      - url: https://www.tanasbournemini.com/
+        title: "Tanasbourne RV and Mini Storage"
+    last_verified: "2026-12-01"
+
+  - slug: chinook-marine-fairview
+    name: "Chinook RV Storage"
+    street: "23000 NE Marine Dr"
+    city: "Fairview"
+    state_code: OR
+    postal_code: "97024"
+    lat: null
+    lng: null
+    phone: "(503) 661-2345"
+    website: "http://chinookrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: 65
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: true
+    gated: true
+    cameras: true
+    access_24h: null
+    access_hours: "Office Tuesday-Saturday 10:00 AM-6:00 PM. Closed Sunday and Monday."
+    fees:
+      admin: "$30"
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      Covered RV, boat, and trailer storage up to 45 feet and uncovered storage up to 65 feet at 23000 NE Marine Dr, Fairview. The page lists a wash bay, a personal gate, and 24-hour camera monitoring. A one-time $30 admin fee applies to a new account. Online discounts up to 50 percent are not the regular rate. This is Fairview.
+    sources:
+      - url: http://chinookrvstorage.com/
+        title: "Chinook RV Storage"
     last_verified: "2026-12-01"

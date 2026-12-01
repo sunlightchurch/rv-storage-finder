@@ -5,7 +5,7 @@ state: Oregon
 state_code: OR
 metro: Salem
 summary: >-
-  East Salem and South Salem both publish RV and boat storage. Neither home page prints a vehicle rate.
+  East Salem, South Salem, Grand Ronde, and Dundee publish RV or boat storage. Grand Ronde prints monthly space rates. The Dundee page does not print a rate.
 sparefoot_slug: Salem-OR
 neighbor_path: oregon/salem
 sparefoot_note: null
@@ -99,4 +99,34 @@ listings:
     sources:
       - url: https://www.grand-storage.com/rv-parking.html
         title: "Grand Storage RV parking"
+    last_verified: "2026-12-01"
+
+  - slug: bubba-fulquartz
+    name: "Bubba's Boat & RV Storage"
+    street: "21205 SE Fulquartz Landing Rd"
+    city: "Dundee"
+    state_code: OR
+    postal_code: "97115"
+    lat: null
+    lng: null
+    phone: "(503) 832-4111"
+    website: "https://www.bubbasrvstorage.com"
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      Covered and uncovered boat and RV parking at 21205 SE Fulquartz Landing Rd, Dundee, with 24-hour access. The page also lists an office at 259 SE 8th St. No rate is printed. This is Dundee, not Salem.
+    sources:
+      - url: https://www.bubbasrvstorage.com
+        title: "Bubba's Boat and RV Storage"
     last_verified: "2026-12-01"
