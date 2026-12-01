@@ -1,0 +1,76 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: medford-or
+city: Medford
+state: Oregon
+state_code: OR
+metro: Medford
+summary: >-
+  West Coast Self-Storage's Medford page lists RV and boat storage at two
+  streets. The Samike Drive page repeats outdoor parking for RVs and boats.
+sparefoot_slug: Medford-OR
+neighbor_path: oregon/medford
+sparefoot_note: null
+photo: medford
+listings:
+  - slug: medford-sentry-storage
+    name: Medford Sentry Storage
+    street: 330 Earhart St
+    city: Medford
+    state_code: OR
+    postal_code: "97501"
+    lat: null
+    lng: null
+    phone: "(541) 772-5244"
+    website: https://www.westcoastselfstorage.com/self-storage/oregon/medford/
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Medford locations page says the facilities offer RV storage and boat
+      storage, and lists this street with phone (541) 772-5244. No rate or
+      cover type is printed for this address.
+    sources:
+      - url: https://www.westcoastselfstorage.com/self-storage/oregon/medford/
+        title: Medford locations page
+    last_verified: "2026-12-01"
+
+  - slug: south-medford-self-storage
+    name: South Medford Self Storage
+    street: 3071 Samike Dr
+    city: Medford
+    state_code: OR
+    postal_code: "97501"
+    lat: null
+    lng: null
+    phone: "(541) 734-5544"
+    website: https://www.westcoastselfstorage.com/self-storage/oregon/medford/3071-samike-dr-97501
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The location page lists dedicated RV, vehicle, boat, and trailer parking,
+      including 11 by 30 and 12 by 40 RV parking spaces. It names automatic
+      gates and 24/7 video surveillance. Access hours are 7:00 AM to 9:00 PM
+      every day. No dollar rate is printed for those spaces.
+    sources:
+      - url: https://www.westcoastselfstorage.com/self-storage/oregon/medford/3071-samike-dr-97501
+        title: Official location page
+    last_verified: "2026-12-01"
