@@ -31014,6 +31014,19 @@
   ],
   "aaa-secure-rv-boat-storage": [
     {
+      "creator": "AAA Secure RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.aaasecurervstorage.com/units",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 529,
+      "files": {
+        "640": "facility-photos/aaa-secure-rv-boat-storage-1-640.webp",
+        "1024": "facility-photos/aaa-secure-rv-boat-storage-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -34868,21 +34881,19 @@
       }
     }
   ],
-  "cox-boat-rv-ontario": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/cox-boat-rv-ontario-sat-640.webp",
-        "1024": "facility-photos/cox-boat-rv-ontario-sat-800.webp"
-      }
+  "cox-boat-rv-ontario": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/cox-boat-rv-ontario-sat-640.webp",
+      "1024": "facility-photos/cox-boat-rv-ontario-sat-800.webp"
     }
-  ],
+  },
   "cubesmart-apache-junction": [
     {
       "creator": "Esri",
@@ -37661,21 +37672,19 @@
       }
     }
   ],
-  "horns-auto-el-cajon": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/horns-auto-el-cajon-sat-640.webp",
-        "1024": "facility-photos/horns-auto-el-cajon-sat-800.webp"
-      }
+  "horns-auto-el-cajon": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/horns-auto-el-cajon-sat-640.webp",
+      "1024": "facility-photos/horns-auto-el-cajon-sat-800.webp"
     }
-  ],
+  },
   "i-10-rv-storage": [
     {
       "creator": "Esri",
@@ -42046,6 +42055,32 @@
   ],
   "rcmc-buena-park": [
     {
+      "creator": "RCMC RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://rcmcrvboatstorage.com/buena-park-orangethorpe",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/rcmc-buena-park-1-640.webp",
+        "1024": "facility-photos/rcmc-buena-park-1-800.webp"
+      }
+    },
+    {
+      "creator": "RCMC RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://rcmcrvboatstorage.com/buena-park-orangethorpe",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 400,
+      "files": {
+        "640": "facility-photos/rcmc-buena-park-2-640.webp",
+        "1024": "facility-photos/rcmc-buena-park-2-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -42589,6 +42624,19 @@
     }
   ],
   "river-city-rv-storage": [
+    {
+      "creator": "River City Indoor RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.rivercityrvstorage.com/about-us",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 680,
+      "height": 510,
+      "files": {
+        "640": "facility-photos/river-city-rv-storage-1-640.webp",
+        "1024": "facility-photos/river-city-rv-storage-1-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -50536,6 +50584,71 @@
   ],
   "valet-storage-sacramento": [
     {
+      "creator": "Valet Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://valetstorage.net/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/valet-storage-sacramento-1-640.webp",
+        "1024": "facility-photos/valet-storage-sacramento-1-800.webp"
+      }
+    },
+    {
+      "creator": "Valet Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://valetstorage.net/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/valet-storage-sacramento-2-640.webp",
+        "1024": "facility-photos/valet-storage-sacramento-2-800.webp"
+      }
+    },
+    {
+      "creator": "Valet Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://valetstorage.net/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/valet-storage-sacramento-3-640.webp",
+        "1024": "facility-photos/valet-storage-sacramento-3-800.webp"
+      }
+    },
+    {
+      "creator": "Valet Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://valetstorage.net/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/valet-storage-sacramento-4-640.webp",
+        "1024": "facility-photos/valet-storage-sacramento-4-800.webp"
+      }
+    },
+    {
+      "creator": "Valet Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://valetstorage.net/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 639,
+      "files": {
+        "640": "facility-photos/valet-storage-sacramento-5-640.webp",
+        "1024": "facility-photos/valet-storage-sacramento-5-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -52167,21 +52280,19 @@
       }
     }
   ],
-  "quality-rv-storage-fresno": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/quality-rv-storage-fresno-sat-640.webp",
-        "1024": "facility-photos/quality-rv-storage-fresno-sat-800.webp"
-      }
+  "quality-rv-storage-fresno": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/quality-rv-storage-fresno-sat-640.webp",
+      "1024": "facility-photos/quality-rv-storage-fresno-sat-800.webp"
     }
-  ],
+  },
   "harrisburg-east-rv-storage": [
     {
       "creator": "Esri",
@@ -53309,21 +53420,19 @@
       }
     }
   ],
-  "walker-marine-tahoe": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/walker-marine-tahoe-sat-640.webp",
-        "1024": "facility-photos/walker-marine-tahoe-sat-800.webp"
-      }
+  "walker-marine-tahoe": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/walker-marine-tahoe-sat-640.webp",
+      "1024": "facility-photos/walker-marine-tahoe-sat-800.webp"
     }
-  ],
+  },
   "shenandoah-storage-winchester": [
     {
       "creator": "Shenandoah Storage Connection",
@@ -55178,6 +55287,71 @@
     }
   ],
   "recnation-66th": [
+    {
+      "creator": "RecNation RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.recnationstorage.com/storage-facility/ca/sacramento/5650-66th-ave/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/recnation-66th-1-640.webp",
+        "1024": "facility-photos/recnation-66th-1-800.webp"
+      }
+    },
+    {
+      "creator": "RecNation RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.recnationstorage.com/storage-facility/ca/sacramento/5650-66th-ave/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 480,
+      "height": 360,
+      "files": {
+        "640": "facility-photos/recnation-66th-2-640.webp",
+        "1024": "facility-photos/recnation-66th-2-800.webp"
+      }
+    },
+    {
+      "creator": "RecNation RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.recnationstorage.com/storage-facility/ca/sacramento/5650-66th-ave/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/recnation-66th-3-640.webp",
+        "1024": "facility-photos/recnation-66th-3-800.webp"
+      }
+    },
+    {
+      "creator": "RecNation RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.recnationstorage.com/storage-facility/ca/sacramento/5650-66th-ave/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/recnation-66th-4-640.webp",
+        "1024": "facility-photos/recnation-66th-4-800.webp"
+      }
+    },
+    {
+      "creator": "RecNation RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.recnationstorage.com/storage-facility/ca/sacramento/5650-66th-ave/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/recnation-66th-5-640.webp",
+        "1024": "facility-photos/recnation-66th-5-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
