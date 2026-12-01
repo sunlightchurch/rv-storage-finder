@@ -162,7 +162,7 @@ const dataJson = JSON.stringify(searchData).replaceAll('<', '\\u003c');
         image.sizes = '(min-width: 1000px) 380px, 100vw';
         image.width = item.photo.width;
         image.height = item.photo.height;
-        image.alt = `Street-level photo of ${item.name}`;
+        image.alt = item.photo.source_kind === 'satellite' ? `Satellite view of ${item.name}` : `Photo of ${item.name}`;
         image.loading = 'lazy';
         image.decoding = 'async';
         const credit = document.createElement('a');
@@ -174,7 +174,9 @@ const dataJson = JSON.stringify(searchData).replaceAll('<', '\\u003c');
           ? `Photo: ${item.name} website`
           : item.photo.source_kind === 'social'
             ? `Photo: ${item.name} social page`
-            : `Photo: ${item.photo.creator} / Mapillary, CC BY-SA 4.0`;
+            : item.photo.source_kind === 'satellite'
+              ? 'Satellite view. Satellite imagery: Esri, Maxar, Earthstar Geographics'
+              : `Photo: ${item.photo.creator} / Mapillary, CC BY-SA 4.0`;
         media.append(image, credit);
       }
       const body = document.createElement('div');
