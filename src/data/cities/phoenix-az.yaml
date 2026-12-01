@@ -1017,3 +1017,152 @@ listings:
       - url: "https://www.extraspace.com/storage/facilities/us/arizona/phoenix/1000000920/id/vehicle-storage/"
         title: Extra Space Phoenix Broadway Road vehicle storage
     last_verified: "2026-11-20"
+
+  - slug: shield-goodyear
+    name: "Shield RV & Boat Storage"
+    street: "3419 S Citrus Road"
+    city: "Goodyear"
+    state_code: AZ
+    postal_code: "85338"
+    lat: null
+    lng: null
+    phone: "(623) 263-2323"
+    website: "https://www.shieldrvboatstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate 6:00 AM-7:00 PM daily. Office 8:00 AM-6:00 PM daily."
+    price_notes: "A 10 by 18 foot parking space is $75. The page does not say the billing period."
+    waitlist: null
+    notes: >-
+      Boat and RV parking. The lot is fenced, with a keypad and video surveillance. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.shieldrvboatstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: buckeye-rv-mc85
+    name: "Buckeye RV & Boat Storage"
+    street: "26500 W MC 85 Ste A"
+    city: "Buckeye"
+    state_code: AZ
+    postal_code: "85326"
+    lat: null
+    lng: null
+    phone: "(623) 230-4211"
+    website: "https://buckeyervboatstorage.com/contact/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    access_hours: "Access 24 hours. Phone hours 8:00 AM-6:00 PM daily."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      RV and boat storage. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://buckeyervboatstorage.com/contact/
+        title: "Location"
+    last_verified: "2026-12-01"
+
+  - slug: buckeye-ranch-tonopah
+    name: "Buckeye Ranch RV Storage"
+    street: "105 N 339th Avenue"
+    city: "Tonopah"
+    state_code: AZ
+    postal_code: "85354"
+    lat: null
+    lng: null
+    phone: "(623) 343-9140"
+    website: "https://www.buckeyeranchrvstorage.com/faq"
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Daily 7:00 AM-9:00 PM. Office 9:00 AM-5:00 PM every day."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor parking for RVs, boats, and vehicles, including covered sites. The lot is fenced and the page says video runs 24 hours. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.buckeyeranchrvstorage.com/faq
+        title: "FAQ"
+    last_verified: "2026-12-01"
+
+  - slug: carefree-san-tan
+    name: "Carefree Covered RV Storage"
+    street: "2897 E Combs Rd"
+    city: "San Tan Valley"
+    state_code: AZ
+    postal_code: "85140"
+    lat: null
+    lng: null
+    phone: "(480) 640-8741"
+    website: "https://www.carefreecoveredrvstorage.com/self-storage"
+    vehicles: [rv, boat]
+    storage_types: [covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Prices start at $135. The page does not say the billing period."
+    waitlist: null
+    notes: >-
+      Covered storage for RVs, boats, and trailers. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.carefreecoveredrvstorage.com/self-storage
+        title: "Locations"
+    last_verified: "2026-12-01"
+
+  - slug: carefree-maricopa
+    name: "Carefree Covered RV Storage"
+    street: "45760 W Estrella Pkwy"
+    city: "Maricopa"
+    state_code: AZ
+    postal_code: "85139"
+    lat: null
+    lng: null
+    phone: "(520) 701-1601"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Prices start at $144. The page does not say the billing period."
+    waitlist: null
+    notes: >-
+      The same page lists this Maricopa lot for covered RV, boat, and trailer storage. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.carefreecoveredrvstorage.com/self-storage
+        title: "Locations"
+    last_verified: "2026-12-01"

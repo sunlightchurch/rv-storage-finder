@@ -592,3 +592,329 @@ listings:
     - url: "https://www.uhaul.com/Locations/Self-Storage-near-Mcdonough-GA-30253/763073"
       title: "U-Haul Moving & Storage of McDonough location page"
   last_verified: "2026-11-20"
+
+- slug: advantage-kelly-mill
+  name: "Advantage Boat Center"
+  street: "506 Kelly Mill Rd"
+  city: "Cumming"
+  state_code: GA
+  postal_code: "30040"
+  lat: null
+  lng: null
+  phone: "(678) 771-8745"
+  website: "https://advantageboatcenter.com/locations/"
+  vehicles: [rv, boat]
+  storage_types: [open, covered]
+  max_length_ft: null
+  clearance_ft: null
+  power_hookups: null
+  dump_station: null
+  wash_station: null
+  gated: true
+  cameras: true
+  access_24h: true
+  billing_term: month-to-month
+  price_notes: "Spaces start at $75/mo. The printed table runs from an 11 by 20 at $75/mo to a 13 by 45 at $130/mo. A 30-foot covered space at this lot is $130/mo."
+  waitlist: null
+  notes: >-
+    Covered and uncovered gravel storage for boats, RVs, trailers, and vehicles. The page says all four Cumming lots have 24/7 electronic gate access. No reusable photo of this lot was found.
+  sources:
+    - url: https://advantageboatcenter.com/locations/
+      title: "Storage locations"
+  last_verified: "2026-12-01"
+
+- slug: advantage-drive-cumming
+  name: "Advantage Boat Center"
+  street: "225 Advantage Dr"
+  city: "Cumming"
+  state_code: GA
+  postal_code: "30040"
+  lat: null
+  lng: null
+  phone: "(678) 771-8745"
+  website: null
+  vehicles: [rv, boat]
+  storage_types: [open, covered]
+  max_length_ft: null
+  clearance_ft: null
+  power_hookups: null
+  dump_station: null
+  wash_station: null
+  gated: true
+  cameras: true
+  access_24h: true
+  billing_term: month-to-month
+  price_notes: "Spaces start at $75/mo. A 30-foot covered space at this lot is $130/mo."
+  waitlist: null
+  notes: >-
+    Covered and uncovered gravel storage on the same locations page. No reusable photo of this lot was found.
+  sources:
+    - url: https://advantageboatcenter.com/locations/
+      title: "Storage locations"
+  last_verified: "2026-12-01"
+
+- slug: advantage-bald-ridge
+  name: "Advantage Boat Center"
+  street: "318 Bald Ridge Rd"
+  city: "Cumming"
+  state_code: GA
+  postal_code: "30040"
+  lat: null
+  lng: null
+  phone: "(678) 771-8745"
+  website: null
+  vehicles: [rv, boat]
+  storage_types: [open]
+  max_length_ft: null
+  clearance_ft: null
+  power_hookups: null
+  dump_station: null
+  wash_station: null
+  gated: true
+  cameras: true
+  access_24h: true
+  billing_term: month-to-month
+  price_notes: "Uncovered spaces start at $75/mo. The printed table runs from an 11 by 20 at $75/mo to a 13 by 45 at $130/mo."
+  waitlist: null
+  notes: >-
+    Uncovered gravel storage. The page says covered 30-foot spaces are only at Kelly Mill Road and Advantage Drive. No reusable photo of this lot was found.
+  sources:
+    - url: https://advantageboatcenter.com/locations/
+      title: "Storage locations"
+  last_verified: "2026-12-01"
+
+- slug: advantage-buford-dam
+  name: "Advantage Boat Center"
+  street: "500 Buford Dam Rd"
+  city: "Cumming"
+  state_code: GA
+  postal_code: "30040"
+  lat: null
+  lng: null
+  phone: "(678) 771-8745"
+  website: "https://advantageboatcenter.com/locations/buford-dam/"
+  vehicles: [rv, boat]
+  storage_types: [open]
+  max_length_ft: null
+  clearance_ft: null
+  power_hookups: null
+  dump_station: null
+  wash_station: null
+  gated: true
+  cameras: true
+  access_24h: true
+  billing_term: month-to-month
+  price_notes: "An 11 by 20 is $75/mo, an 11 by 25 is $82/mo, an 11 by 30 is $89/mo, an 11 by 35 is $99/mo, an 11 by 40 is $110/mo, and a 13 by 45 is $130/mo."
+  waitlist: null
+  notes: >-
+    Uncovered gravel storage for boats, RVs, trailers, and vehicles, with an electronic gate and cameras. No reusable photo of this lot was found.
+  sources:
+    - url: https://advantageboatcenter.com/locations/buford-dam/
+      title: "Buford Dam Road"
+  last_verified: "2026-12-01"
+
+- slug: waters-edge-cumming
+  name: "Waters Edge Storage"
+  street: "5775 Charleston Park Road"
+  city: "Cumming"
+  state_code: GA
+  postal_code: "30041"
+  lat: null
+  lng: null
+  phone: "(470) 294-9797"
+  website: "https://www.watersedgestorage.com/"
+  vehicles: [rv, boat]
+  storage_types: []
+  max_length_ft: null
+  clearance_ft: null
+  power_hookups: true
+  dump_station: null
+  wash_station: null
+  gated: null
+  cameras: true
+  access_24h: true
+  price_notes: "A 12 by 30 foot boat space is from $80 per month. A first-year rate is from $960 per year."
+  waitlist: null
+  notes: >-
+    Boat and RV storage at Charleston Park on Lake Lanier. The page says cameras run 24 hours and that electricity and water are available. RVs and oversize vehicles incur an extra fee. No reusable photo of this lot was found.
+  sources:
+    - url: https://www.watersedgestorage.com/
+      title: "Official website"
+  last_verified: "2026-12-01"
+
+- slug: toonigh-woodstock
+  name: "Toonigh Boat & RV Storage"
+  street: "482 Toonigh Road"
+  city: "Woodstock"
+  state_code: GA
+  postal_code: "30188"
+  lat: null
+  lng: null
+  phone: "(770) 988-4080"
+  website: "https://www.toonighstorage.com/"
+  vehicles: [rv, boat]
+  storage_types: [open]
+  max_length_ft: null
+  clearance_ft: null
+  power_hookups: null
+  dump_station: null
+  wash_station: null
+  gated: null
+  cameras: true
+  access_24h: true
+  price_notes: null
+  waitlist: null
+  notes: >-
+    Uncovered parking for boats, RVs, and vehicles, with sizes the page lists as 15, 25, and 35 feet. Video surveillance is digital. No rate is printed. No reusable photo of this lot was found.
+  sources:
+    - url: https://www.toonighstorage.com/
+      title: "Official website"
+  last_verified: "2026-12-01"
+
+- slug: coweta-storage-newnan
+  name: "Coweta Storage"
+  street: "30 RV Drive"
+  city: "Newnan"
+  state_code: GA
+  postal_code: "30263"
+  lat: null
+  lng: null
+  phone: "(770) 252-2601"
+  website: "https://www.cowetastorage.com/"
+  vehicles: [rv, boat]
+  storage_types: [open, enclosed]
+  max_length_ft: 50
+  clearance_ft: null
+  power_hookups: null
+  dump_station: null
+  wash_station: null
+  gated: null
+  cameras: null
+  access_24h: true
+  price_notes: null
+  waitlist: null
+  notes: >-
+    Enclosed units are 15 feet wide and 50 feet long for boats, wave runners, campers, and motorhomes. Outdoor parking is also offered. The page says access is 24 hours. No rate is printed. No reusable photo of this lot was found.
+  sources:
+    - url: https://www.cowetastorage.com/
+      title: "Official website"
+  last_verified: "2026-12-01"
+
+- slug: routine-holdings-senoia
+  name: "Routine Holdings RV Storage"
+  street: "688 Hwy 85 South"
+  city: "Senoia"
+  state_code: GA
+  postal_code: "30276"
+  lat: null
+  lng: null
+  phone: "(770) 856-3443"
+  website: null
+  vehicles: [rv, boat]
+  storage_types: [covered]
+  max_length_ft: null
+  clearance_ft: null
+  power_hookups: null
+  dump_station: null
+  wash_station: true
+  gated: true
+  cameras: true
+  access_24h: true
+  price_notes: null
+  waitlist: null
+  notes: >-
+    The Peachtree City page lists this second lot for RVs, boats, and trailers, with a security gate, cameras, and a wash rack. A second phone, 770-315-8803, is also printed. No rate is printed. No reusable photo of this lot was found.
+  sources:
+    - url: https://www.ptcrvstorage.com/
+      title: "Routine Holdings"
+  last_verified: "2026-12-01"
+
+- slug: three-way-campers-marietta
+  name: "Three Way Campers"
+  street: "1400 Cobb Parkway N."
+  city: "Marietta"
+  state_code: GA
+  postal_code: "30062"
+  lat: null
+  lng: null
+  phone: "(770) 422-9300"
+  website: "https://www.threewaycampers.com/rv-storage"
+  vehicles: [rv]
+  storage_types: []
+  max_length_ft: null
+  clearance_ft: null
+  power_hookups: null
+  dump_station: null
+  wash_station: null
+  gated: null
+  cameras: null
+  access_24h: false
+  access_hours: "Access during business hours. Monday-Friday 8:30 AM-6:00 PM, Saturday 8:30 AM-5:00 PM. Sunday closed."
+  price_notes: "Storage is $110.00 per month, or $1,210.00 annually if paid in advance."
+  waitlist: "The page says the lot is currently full and has no spots available."
+  notes: >-
+    The dealership says it has 300 rental spaces for RVs. No reusable photo of this lot was found.
+  sources:
+    - url: https://www.threewaycampers.com/rv-storage
+      title: "RV storage"
+  last_verified: "2026-12-01"
+
+- slug: marietta-outdoor-winfred
+  name: "Marietta Outdoor Storage"
+  street: "4450 Winfred Drive"
+  city: "Marietta"
+  state_code: GA
+  postal_code: "30066"
+  lat: null
+  lng: null
+  phone: "(770) 404-9330"
+  website: "https://mariettaoutdoorstorage.com/rv-and-boat-storage-in-marietta/"
+  vehicles: [rv, boat]
+  storage_types: [open]
+  max_length_ft: null
+  clearance_ft: null
+  power_hookups: null
+  dump_station: null
+  wash_station: null
+  gated: true
+  cameras: null
+  access_24h: false
+  access_hours: "Gate Monday-Friday 8:00 AM-5:00 PM. Saturday and Sunday by appointment. Staffed Monday-Friday 8:00 AM-5:00 PM."
+  billing_term: month-to-month
+  price_notes: "A 10 by 10 is $99 per month, a 10 by 20 is $109 per month, a 10 by 30 is $139 per month, a 10 by 40 is $159 per month, and a 10 by 50 is $199 per month."
+  waitlist: null
+  notes: >-
+    Outdoor storage for RVs, boats on trailers, and oversized vehicles. The lot is fenced. Vehicles must be operational, registered, and insured. No reusable photo of this lot was found.
+  sources:
+    - url: https://mariettaoutdoorstorage.com/rv-and-boat-storage-in-marietta/
+      title: "RV and boat storage"
+  last_verified: "2026-12-01"
+
+- slug: southern-rv-cumming
+  name: "Southern RV VIP Storage"
+  street: "5410 Chattahoochee Ind Park"
+  city: "Cumming"
+  state_code: GA
+  postal_code: "30041"
+  lat: null
+  lng: null
+  phone: "(678) 968-4678"
+  website: null
+  vehicles: [rv]
+  storage_types: []
+  max_length_ft: null
+  clearance_ft: null
+  power_hookups: null
+  dump_station: null
+  wash_station: null
+  gated: null
+  cameras: true
+  access_24h: null
+  price_notes: "VIP storage starts at $109 per month. Monthly rates vary by RV length."
+  waitlist: null
+  notes: >-
+    The McDonough storage page also lists this Cumming dealership lot for travel trailers, fifth wheels, and motorhomes, with valet drop-off and video surveillance. No reusable photo of this lot was found.
+  sources:
+    - url: https://www.southernrv.com/southern-rv-storage-mcdonough
+      title: "Southern RV VIP Storage"
+  last_verified: "2026-12-01"
