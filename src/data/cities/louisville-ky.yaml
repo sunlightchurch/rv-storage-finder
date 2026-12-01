@@ -1,0 +1,102 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: louisville-ky
+city: Louisville
+state: Kentucky
+state_code: KY
+metro: Louisville
+summary: >-
+  These facilities publish RV or boat storage in Louisville. Louisville Underground prints monthly length rates. The others do not print a regular vehicle rate.
+sparefoot_slug: Louisville-KY
+neighbor_path: kentucky/louisville
+sparefoot_note: null
+photo: louisville
+listings:
+  - slug: louisville-underground
+    name: "Louisville Underground"
+    street: "1841 Taylor Ave"
+    city: "Louisville"
+    state_code: KY
+    postal_code: "40213"
+    lat: null
+    lng: null
+    phone: "(502) 458-4370"
+    website: "https://louisvilleunderground.com/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: true
+    gated: null
+    cameras: true
+    access_24h: false
+    access_hours: "Visits by appointment. Office Monday-Friday 8:00 AM-4:00 PM."
+    price_notes: "Monthly rates for a boat, RV, or trailer: 12 ft $117, 14 ft $117, 16 ft $124, 18 ft $138, 20 ft $152, 22 ft $166, 24 ft $179, 26 ft $193, 28 ft $207, 30 ft $221, 32 ft $250, and 33 ft $250."
+    waitlist: null
+    notes: >-
+      Underground storage for boats, RVs, and vehicles at 1841 Taylor Ave. The page says the space is temperature controlled, more than 100 feet underground, and monitored 24/7 with cameras. Visits are by appointment. Boat washing is listed. No reusable photo of this lot was found.
+    sources:
+      - url: https://louisvilleunderground.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: marine-sales-louisville
+    name: "Marine Sales & Service"
+    street: "2929 River Road"
+    city: "Louisville"
+    state_code: KY
+    postal_code: "40206"
+    lat: null
+    lng: null
+    phone: "(502) 897-1881"
+    website: "https://www.mssboats.com/storage"
+    vehicles: [boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    billing_detail: "Storage agreements are offered in six month increments, for winter or summer only."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Dry storage for boats on an eleven-acre lot beside the Ohio River. The page says indoor, outdoor, and limited carport storage are offered, plus trailer-only storage in summer. Storage customers can use the ramp, electricity, and water. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.mssboats.com/storage
+        title: "Marine Sales storage"
+    last_verified: "2026-12-01"
+
+  - slug: freeup-storage-aiken
+    name: "FreeUp Storage Louisville"
+    street: "13100 Aiken Rd"
+    city: "Louisville"
+    state_code: KY
+    postal_code: "40223"
+    lat: null
+    lng: null
+    phone: "(502) 244-0071"
+    website: "https://www.freeupstorage.com/self-storage/kentucky/louisville/13100-aiken-rd"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate 6:00 AM-10:00 PM daily. Office Monday-Friday 10:00 AM-6:00 PM, Saturday 9:00 AM-3:00 PM. Sunday office closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Uncovered parking for RVs, cars, and boats. The page says the lot is fenced and gated, with security cameras and drive-up access. No vehicle rate was printed on the page. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.freeupstorage.com/self-storage/kentucky/louisville/13100-aiken-rd
+        title: "FreeUp Storage on Aiken Road"
+    last_verified: "2026-12-01"

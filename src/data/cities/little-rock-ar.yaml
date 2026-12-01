@@ -1,0 +1,107 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: little-rock-ar
+city: Little Rock
+state: Arkansas
+state_code: AR
+metro: Little Rock
+summary: >-
+  These facilities publish RV or boat storage in Little Rock and North Little Rock. Northshore prints monthly cash rates. The other two pages do not print a vehicle rate.
+sparefoot_slug: Little-Rock-AR
+neighbor_path: arkansas/little-rock
+sparefoot_note: null
+photo: little-rock
+listings:
+  - slug: northshore-rv-and-boat
+    name: "Northshore RV and Boat Storage"
+    street: "5200 Northshore Dr"
+    city: "North Little Rock"
+    state_code: AR
+    postal_code: "72118"
+    lat: null
+    lng: null
+    phone: "(501) 851-2004"
+    website: "https://northshorervandboat.com/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: 60
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: "Cash rates: outdoor $125/month, covered 40 ft $195/month, indoor basic $175/month to $350/month, and indoor premium with electricity $200/month to $400/month. A 40 by 65 building is $1100/month and a 50 by 55 building is $1250/month."
+    waitlist: null
+    notes: >-
+      Indoor, covered, and outdoor parking for RVs and boats. Premium indoor units include electrical service, up to 50 amp on the longest spaces. The page says rates are cash rates and credit cards cost an extra fee. A special says pay 11 months up front and the 12th month is free. A camera-feed subscription is $20 per month. The rates page said the listed spaces had no vacancy. Payments can be mailed to P.O. Box 25213, Little Rock, AR 72221. No reusable photo of this lot was found.
+    sources:
+      - url: https://northshorervandboat.com/
+        title: "Official website"
+      - url: https://northshorervandboat.com/storage-rates
+        title: "Storage rates"
+    last_verified: "2026-12-01"
+
+  - slug: us-storage-cunningham-lake
+    name: "US Storage Centers"
+    street: "8500 Cunningham Lake Road"
+    city: "Little Rock"
+    state_code: AR
+    postal_code: "72205"
+    lat: null
+    lng: null
+    phone: "(501) 302-4438"
+    website: "https://www.usstoragecenters.com/storage-units/ar/little-rock/8500-cunningham-lake-rd"
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: 30
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access 6:00 AM-10:00 PM. Office 9:30 AM-6:00 PM."
+    fees:
+      admin: "$29.00"
+      lock_or_insurance: "Protection plan from $15 a month, refundable with proof of insurance. Lock purchase $17.99 plus tax."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered and uncovered spaces for RVs, boats, trailers, and cars. The page says uncovered spaces are 18 feet and covered spaces are 21 and 30 feet. Electronic gate and 24/7 video recording. Promotional unit prices on the page were not used as the regular vehicle rate. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.usstoragecenters.com/storage-units/ar/little-rock/8500-cunningham-lake-rd
+        title: "US Storage Centers on Cunningham Lake Road"
+    last_verified: "2026-12-01"
+
+  - slug: highway-10-storage
+    name: "Highway 10 Storage"
+    street: "23001 Arkansas 10"
+    city: "Little Rock"
+    state_code: AR
+    postal_code: "72223"
+    lat: null
+    lng: null
+    phone: null
+    website: "https://www.storagenearme.com/locations/arkansas-10-little-rock-ar-72223"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    access_hours: "Daily access 6:00 AM-10:00 PM. 24/7 access can be requested."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor and outdoor storage for boats, RVs, campers, and toy haulers. A resident manager is on site Monday through Saturday. The page does not print a phone number or a vehicle rate. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.storagenearme.com/locations/arkansas-10-little-rock-ar-72223
+        title: "Highway 10 Storage"
+    last_verified: "2026-12-01"

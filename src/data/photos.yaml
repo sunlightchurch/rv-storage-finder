@@ -4030,6 +4030,356 @@
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   credit_required: true
+- id: kentucky
+  role: state
+  alt: "Kentucky State Capitol in Frankfort"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/kentucky-640.webp
+    "960": photos/kentucky-960.webp
+    "1280": photos/kentucky-1280.webp
+  author: TheLexingtonTimes
+  source_url: "https://commons.wikimedia.org/wiki/File:Kentucky_State_Capitol_Building.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: arkansas
+  role: state
+  alt: "Arkansas State Capitol in Little Rock"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/arkansas-640.webp
+    "960": photos/arkansas-960.webp
+    "1280": photos/arkansas-1280.webp
+  author: xiquinhosilva
+  source_url: "https://commons.wikimedia.org/wiki/File:Arkansas_State_Capitol_(2024).jpg"
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  credit_required: true
+- id: michigan
+  role: state
+  alt: "Michigan State Capitol in Lansing"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/michigan-640.webp
+    "960": photos/michigan-960.webp
+    "1280": photos/michigan-1280.webp
+  author: Roguerenaissance
+  source_url: "https://commons.wikimedia.org/wiki/File:Michigan_State_Capitol_Building.jpg"
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit_required: false
+- id: ohio
+  role: state
+  alt: "Ohio Statehouse in Columbus"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/ohio-640.webp
+    "960": photos/ohio-960.webp
+    "1280": photos/ohio-1280.webp
+  author: Emilymodell
+  source_url: "https://commons.wikimedia.org/wiki/File:Ohio_Statehouse.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: pennsylvania
+  role: state
+  alt: "Pennsylvania State Capitol in Harrisburg"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/pennsylvania-640.webp
+    "960": photos/pennsylvania-960.webp
+    "1280": photos/pennsylvania-1280.webp
+  author: J. Passepartout
+  source_url: "https://commons.wikimedia.org/wiki/File:Pa_state_capitol_fulton.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: louisville
+  role: city
+  alt: "Louisville, Kentucky skyline at night"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/louisville-640.webp
+    "960": photos/louisville-960.webp
+    "1280": photos/louisville-1280.webp
+  author: Fleur-Design
+  source_url: "https://commons.wikimedia.org/wiki/File:Louisville_skyline_night.jpg"
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  credit_required: true
+- id: lexington
+  role: city
+  alt: "Lexington, Kentucky skyline"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/lexington-640.webp
+    "960": photos/lexington-960.webp
+    "1280": photos/lexington-1280.webp
+  author: J654567
+  source_url: "https://commons.wikimedia.org/wiki/File:Lexington,_KY_skyline.jpg"
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+- id: little-rock
+  role: city
+  alt: "Little Rock, Arkansas skyline"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/little-rock-640.webp
+    "960": photos/little-rock-960.webp
+    "1280": photos/little-rock-1280.webp
+  author: Quintin Soloviev
+  source_url: "https://commons.wikimedia.org/wiki/File:Little_Rock,_Arkansas_skyline.jpg"
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  credit_required: true
+- id: detroit
+  role: city
+  alt: "Detroit, Michigan skyline"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/detroit-640.webp
+    "960": photos/detroit-960.webp
+    "1280": photos/detroit-1280.webp
+  author: Lrgjr72
+  source_url: "https://commons.wikimedia.org/wiki/File:Detroit_Skyline_(Nov2021).jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: provo
+  role: city
+  alt: "Downtown Provo, Utah"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/provo-640.webp
+    "960": photos/provo-960.webp
+    "1280": photos/provo-1280.webp
+  author: Poodledoodledude
+  source_url: "https://commons.wikimedia.org/wiki/File:Downtown_Provo,_Utah_looking_west.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: santa-fe
+  role: city
+  alt: "The plaza in Santa Fe, New Mexico"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/santa-fe-640.webp
+    "960": photos/santa-fe-960.webp
+    "1280": photos/santa-fe-1280.webp
+  author: miheco
+  source_url: "https://commons.wikimedia.org/wiki/File:The_plaza_@_Santa_Fe_(265825262).jpg"
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  credit_required: true
+- id: las-cruces
+  role: city
+  alt: "Las Cruces, New Mexico in 1941"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/las-cruces-640.webp
+    "960": photos/las-cruces-960.webp
+    "1280": photos/las-cruces-1280.webp
+  author: Don O'Brien
+  source_url: "https://commons.wikimedia.org/wiki/File:Las_Cruces,_New_Mexico_-_June_24,_1941.jpg"
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  credit_required: true
+- id: salem
+  role: city
+  alt: "Salem, Oregon skyline"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/salem-640.webp
+    "960": photos/salem-960.webp
+    "1280": photos/salem-1280.webp
+  author: M.O. Stevens
+  source_url: "https://commons.wikimedia.org/wiki/File:Capitol_Center_skyline.JPG"
+  license: CC BY 3.0
+  license_url: https://creativecommons.org/licenses/by/3.0
+  credit_required: true
+- id: eugene
+  role: city
+  alt: "Eugene, Oregon"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/eugene-640.webp
+    "960": photos/eugene-960.webp
+    "1280": photos/eugene-1280.webp
+  author: Ljmajer
+  source_url: "https://commons.wikimedia.org/wiki/File:Eugene_panorama.jpg"
+  license: Public domain
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  credit_required: false
+- id: tacoma
+  role: city
+  alt: "Downtown Tacoma, Washington"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/tacoma-640.webp
+    "960": photos/tacoma-960.webp
+    "1280": photos/tacoma-1280.webp
+  author: SounderBruce
+  source_url: "https://commons.wikimedia.org/wiki/File:Downtown_Tacoma_skyline_from_Pacific_Avenue_%26_32nd_Street_(2024).jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: spokane
+  role: city
+  alt: "Spokane, Washington skyline"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/spokane-640.webp
+    "960": photos/spokane-960.webp
+    "1280": photos/spokane-1280.webp
+  author: Lucasreynolds16
+  source_url: "https://commons.wikimedia.org/wiki/File:Spokane_Skyline_2024.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: kansas-city
+  role: city
+  alt: "Kansas City, Missouri skyline at night"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/kansas-city-640.webp
+    "960": photos/kansas-city-960.webp
+    "1280": photos/kansas-city-1280.webp
+  author: Lasse Fuss
+  source_url: "https://commons.wikimedia.org/wiki/File:Kansas_City,_MO_skyline_at_night.jpg"
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+- id: norfolk
+  role: city
+  alt: "Downtown Norfolk, Virginia"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/norfolk-640.webp
+    "960": photos/norfolk-960.webp
+    "1280": photos/norfolk-1280.webp
+  author: TheAnonymous1065
+  source_url: "https://commons.wikimedia.org/wiki/File:Downtown_Norfolk_VA_skyline_Nov_2021.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: virginia-beach
+  role: city
+  alt: "The oceanfront at Virginia Beach, Virginia"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/virginia-beach-640.webp
+    "960": photos/virginia-beach-960.webp
+    "1280": photos/virginia-beach-1280.webp
+  author: Greyfiveys
+  source_url: "https://commons.wikimedia.org/wiki/File:Beach_at_Virginia_Beach_Oceanfront_01.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: tuscaloosa
+  role: city
+  alt: "Denny Chimes at the University of Alabama in Tuscaloosa"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/tuscaloosa-640.webp
+    "960": photos/tuscaloosa-960.webp
+    "1280": photos/tuscaloosa-1280.webp
+  author: Carol M. Highsmith
+  source_url: "https://commons.wikimedia.org/wiki/File:Denny_Chimes_by_Highsmith.jpg"
+  license: Public domain
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  credit_required: false
+- id: lawton
+  role: city
+  alt: "The former Lawton High School in Lawton, Oklahoma"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/lawton-640.webp
+    "960": photos/lawton-960.webp
+    "1280": photos/lawton-1280.webp
+  author: Crimsonedge34
+  source_url: "https://commons.wikimedia.org/wiki/File:Old_Lawton_High_School.jpg"
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+- id: columbus-oh
+  role: city
+  alt: "Columbus, Ohio skyline in the evening"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/columbus-oh-640.webp
+    "960": photos/columbus-oh-960.webp
+    "1280": photos/columbus-oh-1280.webp
+  author: Wifikitten
+  source_url: "https://commons.wikimedia.org/wiki/File:Columbus_Ohio_Skyline_in_Evening.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: cincinnati
+  role: city
+  alt: "Cincinnati, Ohio skyline at night"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/cincinnati-640.webp
+    "960": photos/cincinnati-960.webp
+    "1280": photos/cincinnati-1280.webp
+  author: Jason Zhang
+  source_url: "https://commons.wikimedia.org/wiki/File:Cincinnati_night_skyline_from_Covington,_January_2019_(2).jpg"
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+- id: pittsburgh
+  role: city
+  alt: "Pittsburgh skyline from Mount Washington"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/pittsburgh-640.webp
+    "960": photos/pittsburgh-960.webp
+    "1280": photos/pittsburgh-1280.webp
+  author: Dllu
+  source_url: "https://commons.wikimedia.org/wiki/File:Pittsburgh_skyline_2015_from_Mount_Washington.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: warren-oh
+  role: city
+  alt: "Downtown Warren, Ohio"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/warren-oh-640.webp
+    "960": photos/warren-oh-960.webp
+    "1280": photos/warren-oh-1280.webp
+  author: Jack Pearce
+  source_url: "https://commons.wikimedia.org/wiki/File:WarrenOH_Downtown.jpg"
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  credit_required: true
 - id: life-rv-coast
   role: generic
   alt: A motorhome parked above the coast at sunset, not a storage facility

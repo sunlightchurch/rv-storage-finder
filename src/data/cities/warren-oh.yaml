@@ -1,0 +1,42 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: warren-oh
+city: Warren
+state: Ohio
+state_code: OH
+metro: Warren
+summary: >-
+  STORExpress in Warren publishes indoor and outdoor parking for cars, RVs, and boats. The location page does not print a vehicle rate.
+sparefoot_slug: Warren-OH
+neighbor_path: ohio/warren
+sparefoot_note: null
+photo: warren-oh
+listings:
+  - slug: storexpress-warren
+    name: "STORExpress Warren"
+    street: "3390 Youngstown Road Southeast"
+    city: "Warren"
+    state_code: OH
+    postal_code: "44484"
+    lat: null
+    lng: null
+    phone: "(330) 590-5625"
+    website: "https://www.storexpressselfstorage.com/locations/warren-oh-44484"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor and outdoor parking for cars, RVs, and boats, with keypad access. The page does not print a vehicle rate. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.storexpressselfstorage.com/locations/warren-oh-44484
+        title: "STORExpress Warren"
+    last_verified: "2026-12-01"

@@ -1,0 +1,70 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: cincinnati-oh
+city: Cincinnati
+state: Ohio
+state_code: OH
+metro: Cincinnati
+summary: >-
+  Premier RV and Boat Storage in Cleves and Two Silos in Middletown publish indoor RV and boat storage for the Cincinnati area. Neither page prints a rate.
+sparefoot_slug: Cincinnati-OH
+neighbor_path: ohio/cincinnati
+sparefoot_note: null
+photo: cincinnati
+listings:
+  - slug: premier-rv-cleves
+    name: "Premier RV and Boat Storage"
+    street: "5792 State Route 128"
+    city: "Cleves"
+    state_code: OH
+    postal_code: "45002"
+    lat: null
+    lng: null
+    phone: "(513) 353-0617"
+    website: "https://www.premierrvandboatstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [covered, enclosed]
+    max_length_ft: 55
+    clearance_ft: null
+    power_hookups: true
+    dump_station: true
+    wash_station: true
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Private indoor bays of 15 by 55 feet and 18 by 55 feet. The page lists a wash bay, a sewage dump, fresh water, 50-amp service that is individually metered, heat on request, a keypad on each unit, and a fence. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.premierrvandboatstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: two-silos-middletown
+    name: "Two Silos RV and Boat Storage"
+    street: "6404 Trenton Franklin Rd"
+    city: "Middletown"
+    state_code: OH
+    postal_code: "45042"
+    lat: null
+    lng: null
+    phone: "(513) 658-7747"
+    website: "https://www.twosilosrvandboatstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor and outdoor storage for RVs and boats. The page says access is 24/7 and security is on site. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.twosilosrvandboatstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"

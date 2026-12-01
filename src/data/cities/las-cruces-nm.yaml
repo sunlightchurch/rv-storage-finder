@@ -1,0 +1,72 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: las-cruces-nm
+city: Las Cruces
+state: New Mexico
+state_code: NM
+metro: Las Cruces
+summary: >-
+  Premier RV & Boat Storage is in Las Cruces. Sun Country is north of town at Radium Springs. Sun Country prints space prices without calling them a monthly rate.
+sparefoot_slug: Las-Cruces-NM
+neighbor_path: new-mexico/las-cruces
+sparefoot_note: null
+photo: las-cruces
+listings:
+  - slug: premier-rv-las-cruces
+    name: "Premier RV & Boat Storage"
+    street: "4545 W Picacho Ave"
+    city: "Las Cruces"
+    state_code: NM
+    postal_code: "88007"
+    lat: null
+    lng: null
+    phone: "(575) 281-4924"
+    website: "https://www.premierstoragesolutions.com/"
+    vehicles: [rv, boat]
+    storage_types: [covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: true
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered and enclosed parking on a paved lot. The page lists a dump station, an air station, power outlets for battery maintainers, a fence and gate, and 24-hour video surveillance. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.premierstoragesolutions.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: sun-country-rv-radium-springs
+    name: "Sun Country RV & Boat Storage"
+    street: "823 Ft. Selden Rd"
+    city: "Radium Springs"
+    state_code: NM
+    postal_code: "88007"
+    lat: null
+    lng: null
+    phone: "(575) 222-1333"
+    website: "https://www.suncountryrvandboatstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "5:00 AM-10:00 PM."
+    billing_term: month-to-month
+    price_notes: "Small covered $80, medium covered $100, large covered $115, and open parking $50. The page does not label those figures per month."
+    waitlist: null
+    notes: >-
+      The address line prints Las Cruces, and the same page says the lot is at Exit 19 in Radium Springs, 13 miles north of Las Cruces. Spaces run about 22 to 40 feet. The page lists video surveillance and keypad entry. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.suncountryrvandboatstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"

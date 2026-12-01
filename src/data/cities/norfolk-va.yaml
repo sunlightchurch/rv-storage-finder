@@ -1,0 +1,72 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: norfolk-va
+city: Norfolk
+state: Virginia
+state_code: VA
+metro: Norfolk
+summary: >-
+  Morningstar Little Creek publishes enclosed dry storage for boats. Naval Station Norfolk publishes an RV and boat lot for eligible service members. Neither page prints a rate.
+sparefoot_slug: Norfolk-VA
+neighbor_path: virginia/norfolk
+sparefoot_note: null
+photo: norfolk
+listings:
+  - slug: morningstar-little-creek
+    name: "Morningstar Marinas Little Creek"
+    street: "8166 Shore Drive"
+    city: "Norfolk"
+    state_code: VA
+    postal_code: "23518"
+    lat: null
+    lng: null
+    phone: "(757) 587-8000"
+    website: "https://www.morningstarmarinas.com/location/716/va/norfolk/little-creek/"
+    vehicles: [boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    access_hours: "Marina hours 9:00 AM-5:00 PM daily."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Fully enclosed dry-slip storage. The page also prints 4707 Pretty Lake Ave as the same location. Forklifts are listed as capable of boats of 28 feet or 16,000 pounds. No storage rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.morningstarmarinas.com/location/716/va/norfolk/little-creek/
+        title: "Morningstar Little Creek"
+    last_verified: "2026-12-01"
+
+  - slug: ns-norfolk-rv-boat-storage
+    name: "NS Norfolk R/V & Boat Storage"
+    street: "10th Ave. & A St., Bldg. SP-314"
+    city: "Norfolk"
+    state_code: VA
+    postal_code: "23511"
+    lat: null
+    lng: null
+    phone: "(757) 444-2631"
+    website: "https://www.navylifema.com/programs/041eba98-acee-4035-a66d-c97cbfbc7a2b"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    access_hours: "Office Monday-Friday 9:00 AM-4:00 PM. Saturday and Sunday office closed. The page says two lots have 24/7 access."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Recreational vehicle storage on Naval Station Norfolk for active duty, retirees, and Department of War employees. The page says boats, jet skis, travel trailers, and campers may be stored. Call for the fee. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.navylifema.com/programs/041eba98-acee-4035-a66d-c97cbfbc7a2b
+        title: "Navy Life Mid-Atlantic"
+    last_verified: "2026-12-01"

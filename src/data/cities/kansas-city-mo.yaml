@@ -1,0 +1,43 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: kansas-city-mo
+city: Kansas City
+state: Missouri
+state_code: MO
+metro: Kansas City
+summary: >-
+  Kansas City North Storage publishes enclosed and outdoor parking for RVs and boats. The uncovered rates on the page exclude boats.
+sparefoot_slug: Kansas-City-MO
+neighbor_path: missouri/kansas-city
+sparefoot_note: null
+photo: kansas-city
+listings:
+  - slug: kansas-city-north-storage
+    name: "Kansas City North Storage"
+    street: "7557 NW Cookingham Dr"
+    city: "Kansas City"
+    state_code: MO
+    postal_code: "64163"
+    lat: null
+    lng: null
+    phone: "(816) 410-0704"
+    website: "https://www.kansascitynorthstorage.com/rv-boat-storage/"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    access_hours: "Gate access 24/7. Office Monday-Friday 8:00 AM-5:00 PM, Saturday 9:00 AM-1:00 PM."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Enclosed spaces for RVs and boats, including 10 by 20, 10 by 25, and 13.5 by 50 feet. Uncovered parking is also listed. The uncovered 8.5 by 20 space is $115/month and the 9 by 30 space is $120/month, and both say cars, trucks, SUVs, campers, RVs, and trailers, with no boats. Those uncovered spaces were on a waitlist. No separate monthly figure is printed for the enclosed boat spaces. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.kansascitynorthstorage.com/rv-boat-storage/
+        title: "RV and boat storage"
+    last_verified: "2026-12-01"

@@ -1,0 +1,195 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: detroit-mi
+city: Detroit
+state: Michigan
+state_code: MI
+metro: Detroit
+summary: >-
+  These facilities publish RV or boat storage in Detroit, Warren, Livonia, and Dearborn. Warren RV Storage and Store Space print monthly vehicle rates. The others do not.
+sparefoot_slug: Detroit-MI
+neighbor_path: michigan/detroit
+sparefoot_note: null
+photo: detroit
+listings:
+  - slug: safe-harbor-detroit-river
+    name: "Safe Harbor Detroit River"
+    street: "100 Meadowbrook St"
+    city: "Detroit"
+    state_code: MI
+    postal_code: "48214"
+    lat: null
+    lng: null
+    phone: "(313) 822-4500"
+    website: "https://safeharbor.com/locations/safe-harbor-detroit-river/"
+    vehicles: [boat]
+    storage_types: [open, enclosed]
+    max_length_ft: 63
+    clearance_ft: 30
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    access_hours: "Office Monday-Friday 9:00 AM-4:30 PM. Saturday and Sunday closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Dry storage for boats from 10 to 63 feet, in an in-and-out rack or dry stack, or outdoors. Winter storage is indoor heated or outdoor, for boats from 10 to 55 feet, and includes haul-out and spring launch. No storage rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://safeharbor.com/locations/safe-harbor-detroit-river/
+        title: "Safe Harbor Detroit River"
+    last_verified: "2026-12-01"
+
+  - slug: warren-rv-storage
+    name: "Warren RV Storage"
+    street: "6900 E. 14 Mile Road"
+    city: "Warren"
+    state_code: MI
+    postal_code: "48092"
+    lat: null
+    lng: null
+    phone: "(586) 977-2770"
+    website: "https://www.warrenrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 75
+    clearance_ft: null
+    power_hookups: null
+    dump_station: true
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Office Monday-Friday 9:00 AM-5:00 PM. Gate access is 24 hours. Enter from Hollingsworth Ave."
+    billing_detail: "A 12-month contract is paid at the start, then leasing is month to month on auto-pay."
+    price_notes: "Current pricing: a standard RV site about 12 by 25 feet is $75/month, a pull-through site about 12 by 50 feet is $90/month, and a paved site with electricity about 12 by 60 feet is $185/month."
+    waitlist: null
+    notes: >-
+      Fenced storage for motorhomes, travel trailers, fifth wheels, boats, and other vehicles, with sites from 20 to 75 feet. The page lists a black and gray water disposal, a fresh-water rinse, and compressed air. An older line on the pricing page says that as of April 1, 2021 a regular RV site would be $55 a month. The current pricing section is the rate used here. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.warrenrvstorage.com/
+        title: "Official website"
+      - url: https://www.warrenrvstorage.com/pricing-policy/
+        title: "Pricing policy"
+    last_verified: "2026-12-01"
+
+  - slug: pine-cove-rv-livonia
+    name: "Pine Cove RV & Boat Storage"
+    street: "33730 Plymouth Road"
+    city: "Livonia"
+    state_code: MI
+    postal_code: "48150"
+    lat: null
+    lng: null
+    phone: "(734) 278-8186"
+    website: "https://www.pinecovervstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate hours 8:00 AM-8:00 PM in summer and 8:00 AM-6:00 PM in winter, following daylight saving time. New customers by appointment."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      RV and boat parking on a milled asphalt lot. The page says the yard is gated, lighted, and has security cameras, with spaces marked. No rate is printed on the home page. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.pinecovervstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: sunset-rv-storage-livonia
+    name: "Sunset RV Storage & Service"
+    street: "12641 Stark Road"
+    city: "Livonia"
+    state_code: MI
+    postal_code: "48150"
+    lat: null
+    lng: null
+    phone: "(734) 422-3220"
+    website: "https://sunsetrvstorage.com/"
+    vehicles: [rv]
+    storage_types: [open]
+    max_length_ft: 35
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate 8:00 AM-9:00 PM every day. Office Monday-Friday 9:00 AM-4:00 PM. Saturday and Sunday office closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      About 175 RV spaces on blacktop millings, with angled and straight-in parking. The page says the lot is gated and has cameras. It does not mention boats. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://sunsetrvstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: mac-yard-livonia
+    name: "Mac Yard"
+    street: "13520 Merriman Rd"
+    city: "Livonia"
+    state_code: MI
+    postal_code: "48150"
+    lat: null
+    lng: null
+    phone: "(313) 291-5503"
+    website: "https://www.macyardllc.com/contact-us.html"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    access_hours: "Monday-Friday 8:00 AM-4:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor storage for boats, RVs, and other large vehicles. The page says estimates are given by phone. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.macyardllc.com/contact-us.html
+        title: "Mac Yard contact"
+    last_verified: "2026-12-01"
+
+  - slug: store-space-dearborn-wyoming
+    name: "Store Space Self Storage"
+    street: "6470 Wyoming Avenue"
+    city: "Dearborn"
+    state_code: MI
+    postal_code: "48126"
+    lat: null
+    lng: null
+    phone: "(313) 349-6500"
+    website: "https://www.storespace.com/storage-locations/michigan/storage-units-in-dearborn/store-space-6470-wyoming-avenue-dearborn-48126"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Access 6:00 AM-10:00 PM daily. Office 9:00 AM-5:30 PM daily."
+    price_notes: "Regular rates: a 20-foot vehicle space is $158 per month and a 40-foot vehicle space is $178 per month. A 50 percent promotion for three months is also printed and is not the regular rate."
+    waitlist: null
+    notes: >-
+      Vehicle parking for RVs up to 40 feet, trailers, trucks, and small boats. The page says most cars, trucks, toy haulers, camper vans, and small boats fit spaces of 17 to 25 feet. The lot is fenced with a digital gate. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.storespace.com/storage-locations/michigan/storage-units-in-dearborn/store-space-6470-wyoming-avenue-dearborn-48126
+        title: "Store Space on Wyoming Avenue"
+    last_verified: "2026-12-01"

@@ -1,0 +1,103 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: provo-ut
+city: Provo
+state: Utah
+state_code: UT
+metro: Provo
+summary: >-
+  These facilities publish RV or boat storage in Provo. Bear River prints a monthly vehicle rate. The other pages do not.
+sparefoot_slug: Provo-UT
+neighbor_path: utah/provo
+sparefoot_note: null
+photo: provo
+listings:
+  - slug: aaa-lakeside-storage-provo
+    name: "AAA Lakeside Storage"
+    street: "4095 West Center St"
+    city: "Provo"
+    state_code: UT
+    postal_code: "84601"
+    lat: null
+    lng: null
+    phone: "(801) 377-5900"
+    website: "https://www.aaalakesidestorage.com/company/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate 5:00 AM-11:00 PM every day. Office Monday-Saturday 9:00 AM-6:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      A 16-acre facility with large units for trailers, boats, motorhomes, and trucks. The page says the gates are monitored, the fence includes barbed wire, and cameras record 24 hours. No vehicle rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.aaalakesidestorage.com/company/
+        title: "AAA Lakeside Storage"
+    last_verified: "2026-12-01"
+
+  - slug: bear-river-storage-provo
+    name: "Bear River Storage - South Provo"
+    street: "1544 South State Street"
+    city: "Provo"
+    state_code: UT
+    postal_code: "84606"
+    lat: null
+    lng: null
+    phone: "(801) 218-2228"
+    website: "https://www.uhaul.com/Locations/Self-Storage-near-Provo-UT-84606/1032315/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Storage access 6:00 AM-10:00 PM daily. Office Monday-Friday 9:30 AM-6:00 PM, Saturday 9:00 AM-5:30 PM. Sunday office closed."
+    billing_term: month-to-month
+    price_notes: "A 12 by 30 by 10 foot vehicle space for an RV, boat, or other vehicle is $115.00 per month."
+    waitlist: null
+    notes: >-
+      U-Haul affiliate with RV and boat storage. The page lists electronic gate access, video surveillance, and a fenced perimeter. It also lists 24-hour access among features, while the storage access hours are 6:00 AM to 10:00 PM. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.uhaul.com/Locations/Self-Storage-near-Provo-UT-84606/1032315/
+        title: "Bear River Storage on U-Haul"
+    last_verified: "2026-12-01"
+
+  - slug: protection-self-storage-provo
+    name: "Protection Self Storage"
+    street: "1768 South Industrial Parkway"
+    city: "Provo"
+    state_code: UT
+    postal_code: "84606"
+    lat: null
+    lng: null
+    phone: "(385) 286-0001"
+    website: "https://www.protectionselfstorage.com/locations/provo-ut-84606"
+    vehicles: [boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    access_hours: "Gate 5:00 AM-11:00 PM, or 24 hours with approval. Office Monday-Friday 9:00 AM-5:00 PM, Saturday 10:00 AM-4:00 PM. Sunday office closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The page offers boat parking for short or long terms and says surveillance runs 24/7. It does not print a boat rate. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.protectionselfstorage.com/locations/provo-ut-84606
+        title: "Protection Self Storage Provo"
+    last_verified: "2026-12-01"

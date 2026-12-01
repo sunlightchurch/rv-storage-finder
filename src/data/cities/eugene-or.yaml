@@ -1,0 +1,71 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: eugene-or
+city: Eugene
+state: Oregon
+state_code: OR
+metro: Eugene
+summary: >-
+  Eugene RV & Boat Storage and Stor-A-Coach publish RV and boat storage in Eugene. Neither page prints a rate.
+sparefoot_slug: Eugene-OR
+neighbor_path: oregon/eugene
+sparefoot_note: null
+photo: eugene
+listings:
+  - slug: eugene-rv-and-boat-storage
+    name: "Eugene RV & Boat Storage"
+    street: "29943 Awbrey Lane"
+    city: "Eugene"
+    state_code: OR
+    postal_code: "97402"
+    lat: null
+    lng: null
+    phone: "(541) 688-0462"
+    website: "http://www.eugenervstorage.com/index.html"
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: 75
+    clearance_ft: null
+    power_hookups: null
+    dump_station: true
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Gate 6:30 AM-9:45 PM daily. Office Tuesday-Saturday 9:00 AM-4:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered RV spaces from 25 to 75 feet, pull-through spaces from 32 to 75 feet, and outside parking. Covered boat spaces run 25 to 60 feet. Enclosed boat storage fits a trailer up to 24.5 feet. An on-site dump station is for RV storage customers. The page says the property is fenced and alarmed. No reusable photo of this lot was found.
+    sources:
+      - url: http://www.eugenervstorage.com/index.html
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: stor-a-coach-eugene
+    name: "Stor-A-Coach"
+    street: "29488 Airport Road"
+    city: "Eugene"
+    state_code: OR
+    postal_code: "97402"
+    lat: null
+    lng: null
+    phone: "(541) 345-5934"
+    website: "https://storacoach.com/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: true
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor storage for RVs, boats, and smaller vehicles. The page says larger units have electrical hookups, doors are 14 feet, and 30-amp breakers are available. A dump station is for RV storage customers. Mailing address P.O. Box 40245, Eugene, OR 97404. No rate is printed on the home page. No reusable photo of this lot was found.
+    sources:
+      - url: https://storacoach.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
