@@ -5,7 +5,7 @@ state: Montana
 state_code: MT
 metro: Missoula
 summary: >-
-  These facilities publish RV or boat storage in Missoula, Lolo, Florence, Stevensville, St. Regis, or Elmo. Montana Secure Storage prints outdoor and canopy monthly rates. Falcon's $45 figure is shown next to See Units, so it is not posted as a regular rate.
+  These facilities publish RV or boat storage in Missoula, Lolo, Florence, Stevensville, St. Regis, or Elmo. Montana Secure Storage prints outdoor and canopy monthly rates. Falcon's $45 figure is shown next to See Units, so it is not posted as a regular rate. Copperstone does not print a parking rate.
 sparefoot_slug: Missoula-MT
 neighbor_path: montana/missoula
 sparefoot_note: null
@@ -429,4 +429,34 @@ listings:
     sources:
       - url: https://www.sroa.com/find-storage/montana/missoula/missoula-6385-us-hwy-10-w
         title: "Storage Rentals of America on US Hwy 10"
+    last_verified: "2026-12-01"
+
+  - slug: copperstone-roller-coaster
+    name: "Copperstone Stor-All"
+    street: "8700 Roller Coaster Rd"
+    city: "Missoula"
+    state_code: MT
+    postal_code: "59808"
+    lat: null
+    lng: null
+    phone: "(406) 728-7867"
+    website: "https://www.copperstonestorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    access_hours: "Office Monday-Friday 9:00 AM-5:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Missoula page offers oversized RV units with pull-through access, lights, and electrical, plus enclosed boat storage. The lot is gated, and the page says access is available day or night. No parking rate is printed.
+    sources:
+      - url: https://www.copperstonestorage.com/
+        title: "Copperstone Stor-All"
     last_verified: "2026-12-01"

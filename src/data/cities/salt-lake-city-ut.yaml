@@ -6,9 +6,10 @@ state: Utah
 state_code: UT
 metro: Salt Lake City
 summary: >-
-  These facilities publish RV or boat storage in Salt Lake City or West Valley
-  City. Millcreek prints monthly rates. The others do not print a billing period
-  or a regular rate.
+  These facilities publish RV or boat storage in Salt Lake City, West Valley
+  City, Taylorsville, Huntsville, St. George, or Washington. Millcreek and
+  StoragePlus print monthly rates. St. George Storage prints figures without a
+  billing period.
 sparefoot_slug: Salt-Lake-City-UT
 neighbor_path: utah/salt-lake-city
 sparefoot_note: null
@@ -356,4 +357,180 @@ listings:
     sources:
       - url: https://www.storagesense.com/location/USA/UT/Magna/sense-magna/
         title: "Storage Sense Magna"
+    last_verified: "2026-12-01"
+
+  - slug: atherton-taylorsville
+    name: "Atherton Storage"
+    street: "972 West Atherton Drive"
+    city: "Taylorsville"
+    state_code: UT
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(801) 262-1119"
+    website: "https://athertonstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 36
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Taylorsville page offers storage for boats and RVs at 972 West Atherton Drive. Parking spaces run up to 36 feet. No parking rate is printed.
+    sources:
+      - url: https://athertonstorage.com/
+        title: "Atherton Storage"
+    last_verified: "2026-12-01"
+
+  - slug: storageplus-midvalley
+    name: "StoragePlus Midvalley"
+    street: "5937 South 1650 West"
+    city: "Taylorsville"
+    state_code: UT
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(801) 590-4594"
+    website: "https://www.storageplus.com/locations/midvalley-taylorsville-utah"
+    vehicles: [rv]
+    storage_types: [open]
+    max_length_ft: 30
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "Outdoor RV parking, 10 by 30, is $140 a month. The page says there is no deposit and no admin fee."
+    waitlist: null
+    notes: >-
+      The Midvalley Taylorsville page lists outdoor RV parking at 5937 South 1650 West. Rentals are month to month.
+    sources:
+      - url: https://www.storageplus.com/locations/midvalley-taylorsville-utah
+        title: "StoragePlus Midvalley"
+    last_verified: "2026-12-01"
+
+  - slug: storageplus-300-west
+    name: "StoragePlus"
+    street: "4018 South 300 West"
+    city: "Salt Lake City"
+    state_code: UT
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(801) 590-4439"
+    website: "https://www.storageplus.com/locations/salt-lake-city-utah"
+    vehicles: [rv]
+    storage_types: [open]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "Outdoor RV parking, 14 by 50, is $159 a month. The page says there is no deposit and no admin fee."
+    waitlist: null
+    notes: >-
+      The Salt Lake page lists outdoor RV parking at 4018 South 300 West. Rentals are month to month.
+    sources:
+      - url: https://www.storageplus.com/locations/salt-lake-city-utah
+        title: "StoragePlus on 300 West"
+    last_verified: "2026-12-01"
+
+  - slug: pineview-huntsville
+    name: "Pineview Storage"
+    street: "7800 East"
+    city: "Huntsville"
+    state_code: UT
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(385) 777-9001"
+    website: "https://pineviewstorageut.com"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor boat and RV storage with drive-through bays, just south of Pineview Reservoir off 7800 East in Huntsville. The page says the gate is accessible 24/7. No rate is printed.
+    sources:
+      - url: https://pineviewstorageut.com
+        title: "Pineview Storage"
+    last_verified: "2026-12-01"
+
+  - slug: st-george-storage-4340
+    name: "St. George Storage"
+    street: "1519 E 4340 S"
+    city: "St. George"
+    state_code: UT
+    postal_code: "84790"
+    lat: null
+    lng: null
+    phone: "(435) 680-9535"
+    website: "https://www.stgeorgestorageut.com/"
+    vehicles: [rv, boat]
+    storage_types: [covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: "Covered parking is $145. Indoor boat and RV storage starts at $280. The page does not say the billing period."
+    waitlist: null
+    notes: >-
+      Boat and RV storage at 1519 E 4340 S, St. George, with covered parking and indoor storage. The lot has a coded gate and digital video surveillance.
+    sources:
+      - url: https://www.stgeorgestorageut.com/
+        title: "St. George Storage"
+    last_verified: "2026-12-01"
+
+  - slug: bella-vista-washington
+    name: "Bella Vista Storage"
+    street: "930 E Telegraph Street"
+    city: "Washington"
+    state_code: UT
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(435) 652-8280"
+    website: "https://bvstorage.com/"
+    vehicles: [rv]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Storage units and RV parking at 930 E Telegraph Street in Washington. The page does not say whether the RV spaces are covered, and it does not print a rate.
+    sources:
+      - url: https://bvstorage.com/
+        title: "Bella Vista Storage"
     last_verified: "2026-12-01"
