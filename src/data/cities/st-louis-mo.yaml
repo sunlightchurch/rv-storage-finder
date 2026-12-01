@@ -7,7 +7,7 @@ state_code: MO
 metro: St. Louis
 summary: >-
   These facilities publish RV or boat storage in the St. Louis area, including
-  Old Monroe, Eureka, High Ridge, Valley Park, and Wentzville. Each card uses
+  Old Monroe, Eureka, High Ridge, Valley Park, Wentzville, and Union. Each card uses
   only what that page states.
 sparefoot_slug: St-Louis-MO
 neighbor_path: missouri/st-louis
@@ -173,4 +173,91 @@ listings:
     sources:
       - url: https://www.stlboatrv.com/pages/rent
         title: StL Boat and RV Storage rent page
+    last_verified: "2026-12-01"
+
+  - slug: old-monroe-storage
+    name: "Old Monroe Storage"
+    street: "25 Bothe Hills Lane"
+    city: "Old Monroe"
+    state_code: MO
+    postal_code: "63369"
+    lat: null
+    lng: null
+    phone: null
+    website: "https://www.oldmonroestorage.com"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Indoor storage starts at $50. Outdoor storage starts at $28. The page does not say the billing period."
+    waitlist: null
+    notes: >-
+      RV, boat, and self storage at 25 Bothe Hills Lane, Old Monroe. The page lists indoor and outdoor storage. No phone number is printed.
+    sources:
+      - url: https://www.oldmonroestorage.com
+        title: "Old Monroe Storage"
+    last_verified: "2026-12-01"
+
+  - slug: arts-high-ridge
+    name: "Art's High Ridge Self Storage"
+    street: "2737 Capetown Village Road"
+    city: "High Ridge"
+    state_code: MO
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(636) 677-1960"
+    website: "https://artsselfstorage.com/"
+    vehicles: [rv]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      RV storage at 2737 Capetown Village Road, High Ridge. The facility has surveillance cameras and a gated keypad. No rate is printed.
+    sources:
+      - url: https://artsselfstorage.com/
+        title: "Art's High Ridge Self Storage"
+    last_verified: "2026-12-01"
+
+  - slug: ezmove-union-rv
+    name: "EZMove Storage"
+    street: "5866 Hwy 47"
+    city: "Union"
+    state_code: MO
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(636) 584-1917"
+    website: "https://ezmovestorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The site lists boat and RV storage for its Union location at 5866 Hwy 47, separate from the West Springfield self-storage office. No rate is printed.
+    sources:
+      - url: https://ezmovestorage.com/
+        title: "EZMove Storage"
     last_verified: "2026-12-01"

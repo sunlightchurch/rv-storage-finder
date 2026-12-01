@@ -8,7 +8,7 @@ metro: Nashville
 summary: >-
   These facilities publish an RV or boat storage page and are in Nashville or
   nearby, including Antioch, Hendersonville near Old Hickory Lake, Mount
-  Juliet, and Crump. Each card uses only what that page states.
+  Juliet, Crump, Huntingdon, and Murfreesboro. Each card uses only what that page states.
 sparefoot_slug: Nashville-TN
 neighbor_path: tennessee/nashville
 sparefoot_note: null
@@ -406,4 +406,62 @@ listings:
     sources:
       - url: https://www.rivercreststorage.com/pages/rent
         title: RiverCrest Boat and RV Storage rent page
+    last_verified: "2026-12-01"
+
+  - slug: big-stuff-huntingdon
+    name: "Big Stuff Storage"
+    street: "50 Voss Lane"
+    city: "Huntingdon"
+    state_code: TN
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(731) 418-0888"
+    website: "https://www.bigstuffstoragetn.com"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat, RV, and large-item storage at 50 Voss Lane in Huntingdon, near the Carroll County lake. The lot is fenced, gated, and camera-monitored. No rate is printed.
+    sources:
+      - url: https://www.bigstuffstoragetn.com
+        title: "Big Stuff Storage"
+    last_verified: "2026-12-01"
+
+  - slug: storplace-lascassas
+    name: "StorPlace Self Storage"
+    street: "2079 Lascassas Pike"
+    city: "Murfreesboro"
+    state_code: TN
+    postal_code: "37130"
+    lat: null
+    lng: null
+    phone: "(615) 617-5943"
+    website: "https://www.storplaceselfstorage.com/storage-units/tennessee/murfreesboro/storplace-of-lascassas-pike-347044/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Lascassas Pike page lists RV, car, and boat parking at 2079 Lascassas Pike, Murfreesboro. The facility has a gate and 24-hour cameras. No parking rate is printed.
+    sources:
+      - url: https://www.storplaceselfstorage.com/storage-units/tennessee/murfreesboro/storplace-of-lascassas-pike-347044/
+        title: "StorPlace on Lascassas Pike"
     last_verified: "2026-12-01"
