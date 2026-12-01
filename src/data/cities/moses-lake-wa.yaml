@@ -1,0 +1,51 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: moses-lake-wa
+city: Moses Lake
+state: Washington
+state_code: WA
+metro: Moses Lake
+summary: >-
+  Click It RV lists outdoor and indoor monthly prices and names 12976 N
+  Frontage Road as one of its storage locations.
+sparefoot_slug: Moses-Lake-WA
+neighbor_path: washington/moses-lake
+sparefoot_note: null
+photo: moses-lake
+listings:
+  - slug: click-it-moses-lake
+    name: Click It RV Storage - Moses Lake
+    street: 12976 N Frontage Rd
+    city: Moses Lake
+    state_code: WA
+    postal_code: "98837"
+    lat: null
+    lng: null
+    phone: "(509) 765-2966"
+    website: null
+    vehicles: [rv]
+    storage_types: [open, enclosed]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: >-
+      Outdoor space up to 33 feet is $79 per month. Outdoor space over 33
+      feet is $99 per month. Indoor units are $224 per month for 20 by 12,
+      $274 per month for 30 by 12, $279 per month for 32 by 14, $299 per
+      month for 30 by 14, $325 per month for 40 by 12, $399 per month for 40
+      by 14, and $449 per month for 50 by 14.
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      The storage page lists this Moses Lake street with the Spokane and
+      Union Gap streets and prints one monthly price table. It says indoor
+      units include lights. It also describes a coded gate. It does not say
+      the table differs by street.
+    sources:
+      - url: https://www.clickitrv.com/rv-storage
+        title: Click It RV storage page
+    last_verified: "2026-12-01"

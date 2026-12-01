@@ -1,0 +1,48 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: dubuque-ia
+city: Dubuque
+state: Iowa
+state_code: IA
+metro: Dubuque
+summary: >-
+  Dubuque Storage prints a monthly rate for outdoor trailer and camper
+  parking at 1800 Radford Road.
+sparefoot_slug: Dubuque-IA
+neighbor_path: iowa/dubuque
+sparefoot_note: null
+photo: dubuque
+listings:
+  - slug: dubuque-storage-radford
+    name: Dubuque Storage
+    street: 1800 Radford Road
+    city: Dubuque
+    state_code: IA
+    postal_code: "52002"
+    lat: null
+    lng: null
+    phone: "(563) 581-3226"
+    website: https://www.dbqstorage.com/pages/RadfordRoad
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: 45
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: >-
+      A 12 by 45 outdoor spot for one trailer, camper, or vehicle is $70 per
+      month. A 10 by 20 unit the page says is for jet skis or snowmobiles is
+      $120 per month.
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      The Radford Road rent page lists those two prices as one month. Other
+      sizes on the same page are marked starting at, or are household
+      closets, and are not listed here.
+    sources:
+      - url: https://www.dbqstorage.com/pages/RadfordRoad
+        title: Radford Road rent page
+    last_verified: "2026-12-01"

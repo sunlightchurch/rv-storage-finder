@@ -1,0 +1,49 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: grass-valley-ca
+city: Grass Valley
+state: California
+state_code: CA
+metro: Grass Valley
+summary: >-
+  Stamp Mill Storage offers outdoor boat and RV parking at 11352 East
+  Bennett Road. The page prints a starting range rather than a rate for
+  each space.
+sparefoot_slug: Grass-Valley-CA
+neighbor_path: california/grass-valley
+sparefoot_note: null
+photo: grass-valley
+listings:
+  - slug: stamp-mill-storage
+    name: Stamp Mill Storage
+    street: 11352 East Bennett Road
+    city: Grass Valley
+    state_code: CA
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(530) 277-9282"
+    website: https://www.stampmillstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 60
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      The homepage lists outdoor spaces for boats, RVs, and trailers at
+      11352 East Bennett Road, from about 10 by 20 up to 60 feet long. It
+      says rates start at $95 a month and run up to $130 or more, so that
+      range is not used as a rate for a specific space. It says the lot is
+      fenced, with 24-hour tenant access and 24-hour video surveillance. No
+      ZIP code is printed.
+    sources:
+      - url: https://www.stampmillstorage.com/
+        title: Stamp Mill Storage homepage
+    last_verified: "2026-12-01"

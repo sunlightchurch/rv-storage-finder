@@ -1,0 +1,49 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: indian-mound-tn
+city: Indian Mound
+state: Tennessee
+state_code: TN
+metro: Clarksville
+summary: >-
+  Voyage Boat & RV Storage prints monthly rates for enclosed boat units at
+  2880 Highway 79, on the road between Clarksville and Kentucky Lake.
+sparefoot_slug: Indian-Mound-TN
+neighbor_path: tennessee/indian-mound
+sparefoot_note: null
+photo: indian-mound
+listings:
+  - slug: voyage-indian-mound
+    name: Voyage Boat & RV Storage
+    street: 2880 Highway 79
+    city: Indian Mound
+    state_code: TN
+    postal_code: "37079"
+    lat: null
+    lng: null
+    phone: "(931) 272-2025"
+    website: https://www.voyageboatandrv.com/kentucky-lake-boat-storage
+    vehicles: [boat]
+    storage_types: [enclosed]
+    max_length_ft: 50
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: null
+    wash_station: true
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: >-
+      A 30-foot indoor unit is $210 a month. A 40-foot indoor unit is $240 a
+      month. A 50-foot indoor unit is $280 a month.
+    billing_detail: Three-month minimum.
+    waitlist: null
+    notes: >-
+      The Kentucky Lake page lists enclosed indoor units at 2880 Highway 79,
+      each 14 feet wide and 14 feet high, with outlets, lights, and a
+      wash-down area. The page dates the rates September 2026 and says the
+      rental has a three-month minimum. It describes boat storage and does
+      not mention RVs.
+    sources:
+      - url: https://www.voyageboatandrv.com/kentucky-lake-boat-storage
+        title: Kentucky Lake boat storage page
+    last_verified: "2026-12-01"

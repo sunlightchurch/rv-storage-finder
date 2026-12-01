@@ -6359,3 +6359,73 @@
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0
   credit_required: true
+- id: burkesville
+  role: city
+  alt: "Courthouse in Burkesville, Kentucky"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/burkesville-640.webp
+    "960": photos/burkesville-960.webp
+    "1280": photos/burkesville-1280.webp
+  author: "Nyttend"
+  source_url: https://commons.wikimedia.org/wiki/File:Cumberland_County_Courthouse,_Burkesville.jpg
+  license: Public domain
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  credit_required: false
+- id: indian-mound
+  role: city
+  alt: "A mural in Clarksville, Tennessee"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/indian-mound-640.webp
+    "960": photos/indian-mound-960.webp
+    "1280": photos/indian-mound-1280.webp
+  author: "Jugarum of English Wikipedia"
+  source_url: https://commons.wikimedia.org/wiki/File:ClarksvilleMural.jpg
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+- id: dubuque
+  role: city
+  alt: "Shot tower in Dubuque, Iowa"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/dubuque-640.webp
+    "960": photos/dubuque-960.webp
+    "1280": photos/dubuque-1280.webp
+  author: "Michael from Palatine, Illinois"
+  source_url: https://commons.wikimedia.org/wiki/File:George_W_Rogers_Company_Shot_Tower.jpg
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  credit_required: true
+- id: moses-lake
+  role: city
+  alt: "Moses Lake, Washington"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/moses-lake-640.webp
+    "960": photos/moses-lake-960.webp
+    "1280": photos/moses-lake-1280.webp
+  author: "Joe Mabel"
+  source_url: https://commons.wikimedia.org/wiki/File:Aerial_-_Moses_Lake,_WA_03_-_white_balanced_(9794714986).jpg
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+- id: grass-valley
+  role: city
+  alt: "Home of Lola Montez in Grass Valley, California"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/grass-valley-640.webp
+    "960": photos/grass-valley-960.webp
+    "1280": photos/grass-valley-1280.webp
+  author: "Jane Pojawa"
+  source_url: https://commons.wikimedia.org/wiki/File:Home_of_Lola_Montez_front.jpg
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true

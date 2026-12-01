@@ -1,0 +1,46 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: burkesville-ky
+city: Burkesville
+state: Kentucky
+state_code: KY
+metro: Burkesville
+summary: >-
+  Dale Hollow Storage prints an outdoor monthly rate for boats and RVs at
+  4580 Modoc Road, near Dale Hollow Lake State Park.
+sparefoot_slug: Burkesville-KY
+neighbor_path: kentucky/burkesville
+sparefoot_note: null
+photo: burkesville
+listings:
+  - slug: dale-hollow-storage
+    name: Dale Hollow Storage
+    street: 4580 Modoc Rd
+    city: Burkesville
+    state_code: KY
+    postal_code: "42717"
+    lat: null
+    lng: null
+    phone: "(270) 576-2762"
+    website: https://www.dalehollowstorage.com/wp/
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: Outside parking for a boat, RV, or trailer is $70 per month.
+    waitlist: null
+    notes: >-
+      The storage page lists indoor and outside parking at 4580 Modoc Rd.
+      Indoor storage is $50 per linear foot per year, so that figure is not
+      a monthly rate. Six-month and 12-month outside prices are lower than
+      the monthly rate and are not used here. The page says indoor storage
+      has 24 hour accessibility and that video surveillance runs 24 hours.
+    sources:
+      - url: https://www.dalehollowstorage.com/wp/
+        title: RV and boat storage page
+    last_verified: "2026-12-01"

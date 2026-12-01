@@ -53502,5 +53502,209 @@
         "1024": "facility-photos/hwy-281-storage-marble-falls-4-800.webp"
       }
     }
+  ],
+  "dubuque-storage-radford": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/dubuque-storage-radford-sat-640.webp",
+        "1024": "facility-photos/dubuque-storage-radford-sat-800.webp"
+      }
+    }
+  ],
+  "stamp-mill-storage": [
+    {
+      "creator": "Stamp Mill Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.stampmillstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/stamp-mill-storage-1-640.webp",
+        "1024": "facility-photos/stamp-mill-storage-1-800.webp"
+      }
+    },
+    {
+      "creator": "Stamp Mill Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.stampmillstorage.com/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/stamp-mill-storage-2-640.webp",
+        "1024": "facility-photos/stamp-mill-storage-2-800.webp"
+      }
+    }
+  ],
+  "voyage-indian-mound": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/voyage-indian-mound-sat-640.webp",
+        "1024": "facility-photos/voyage-indian-mound-sat-800.webp"
+      }
+    }
+  ],
+  "y-road-marine-linn-creek": [
+    {
+      "creator": "Y-Road Marine",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.yroadmarine.com/storage/",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/y-road-marine-linn-creek-1-640.webp",
+        "1024": "facility-photos/y-road-marine-linn-creek-1-800.webp"
+      }
+    }
+  ],
+  "point-25-eagle-rock": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/point-25-eagle-rock-sat-640.webp",
+        "1024": "facility-photos/point-25-eagle-rock-sat-800.webp"
+      }
+    }
+  ],
+  "click-it-moses-lake": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/click-it-moses-lake-sat-640.webp",
+        "1024": "facility-photos/click-it-moses-lake-sat-800.webp"
+      }
+    }
+  ],
+  "click-it-spokane": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/click-it-spokane-sat-640.webp",
+        "1024": "facility-photos/click-it-spokane-sat-800.webp"
+      }
+    }
+  ],
+  "mohave-desert-trail": [
+    {
+      "creator": "Mohave Parkway Storage - Laughlin Ranch",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.mohavestorage.com/pages/parkway2725DesertTrailLaughlinRanch",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 640,
+      "height": 480,
+      "files": {
+        "640": "facility-photos/mohave-desert-trail-1-640.webp",
+        "1024": "facility-photos/mohave-desert-trail-1-800.webp"
+      }
+    }
+  ],
+  "mohave-interstate-place": [
+    {
+      "creator": "Mohave Storage - Interstate Place",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.mohavestorage.com/pages/1129-interstate-place",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 640,
+      "height": 480,
+      "files": {
+        "640": "facility-photos/mohave-interstate-place-2-640.webp",
+        "1024": "facility-photos/mohave-interstate-place-2-800.webp"
+      }
+    },
+    {
+      "creator": "Mohave Storage - Interstate Place",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.mohavestorage.com/pages/1129-interstate-place",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 640,
+      "height": 480,
+      "files": {
+        "640": "facility-photos/mohave-interstate-place-3-640.webp",
+        "1024": "facility-photos/mohave-interstate-place-3-800.webp"
+      }
+    },
+    {
+      "creator": "Mohave Storage - Interstate Place",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.mohavestorage.com/pages/1129-interstate-place",
+      "source_kind": "website",
+      "license": "Operator website",
+      "width": 640,
+      "height": 480,
+      "files": {
+        "640": "facility-photos/mohave-interstate-place-4-640.webp",
+        "1024": "facility-photos/mohave-interstate-place-4-800.webp"
+      }
+    }
+  ],
+  "guardian-burnet": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/guardian-burnet-sat-640.webp",
+        "1024": "facility-photos/guardian-burnet-sat-800.webp"
+      }
+    }
+  ],
+  "click-it-union-gap": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/click-it-union-gap-sat-640.webp",
+        "1024": "facility-photos/click-it-union-gap-sat-800.webp"
+      }
+    }
   ]
 }

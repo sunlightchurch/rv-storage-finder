@@ -5,8 +5,9 @@ state: Washington
 state_code: WA
 metro: Yakima
 summary: >-
-  Circle H RV Park & Storage names storage lots at 1107 S 18th Street. The
-  page does not print a monthly storage rate.
+  Circle H RV Park & Storage is in Yakima. Click It RV lists a lot in
+  Union Gap and prints a monthly table on the same page as its other
+  locations.
 sparefoot_slug: Yakima-WA
 neighbor_path: washington/yakima
 sparefoot_note: null
@@ -44,4 +45,41 @@ listings:
     sources:
       - url: http://www.circlehrvpark.com/
         title: Official website
+    last_verified: "2026-12-01"
+
+  - slug: click-it-union-gap
+    name: Click It RV Storage - Union Gap
+    street: 1180 Market St
+    city: Union Gap
+    state_code: WA
+    postal_code: "98903"
+    lat: null
+    lng: null
+    phone: "(509) 248-4331"
+    website: null
+    vehicles: [rv]
+    storage_types: [open, enclosed]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: >-
+      Outdoor space up to 33 feet is $79 per month. Outdoor space over 33
+      feet is $99 per month. Indoor units are $224 per month for 20 by 12,
+      $274 per month for 30 by 12, $279 per month for 32 by 14, $299 per
+      month for 30 by 14, $325 per month for 40 by 12, $399 per month for 40
+      by 14, and $449 per month for 50 by 14.
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      The storage page lists this Union Gap street with the Spokane and
+      Moses Lake streets and prints one monthly price table. It does not say
+      the table differs by street.
+    sources:
+      - url: https://www.clickitrv.com/rv-storage
+        title: Click It RV storage page
     last_verified: "2026-12-01"

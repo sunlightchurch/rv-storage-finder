@@ -249,3 +249,80 @@ listings:
       - url: https://www.arizona68boatandrv.com/
         title: Arizona 68 Boat and RV Storage
     last_verified: "2026-12-01"
+
+  - slug: mohave-desert-trail
+    name: Mohave Parkway Storage - Laughlin Ranch
+    street: 2725 Desert Trail Dr
+    city: Bullhead City
+    state_code: AZ
+    postal_code: "86429"
+    lat: null
+    lng: null
+    phone: "(928) 404-1223"
+    website: https://www.mohavestorage.com/pages/parkway2725DesertTrailLaughlinRanch
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 60
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: true
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    price_notes: >-
+      A 12 by 30 enclosed unit is $330 per month. A 14 by 40 unit is $400 per
+      month. A 14 by 50 unit is $500 per month. A 14 by 60 unit is $675 per
+      month. A 16 by 50 unit is $525 per month.
+    fees:
+      admin: "$10 set-up"
+    waitlist: null
+    notes: >-
+      The rent page lists enclosed RV and boat units at 2725 Desert Trail Dr,
+      with power outlets, a dump station, and powered gates. A displayed half
+      price applies to the first two months for new customers and is not the
+      regular rate. The page says customers get access any time after they
+      rent.
+    sources:
+      - url: https://www.mohavestorage.com/pages/parkway2725DesertTrailLaughlinRanch
+        title: Desert Trail rent page
+    last_verified: "2026-12-01"
+
+  - slug: mohave-interstate-place
+    name: Mohave Storage - Interstate Place
+    street: 1129 Interstate Place
+    city: Bullhead City
+    state_code: AZ
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(928) 219-6598"
+    website: https://www.mohavestorage.com/pages/1129-interstate-place
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 45
+    clearance_ft: 15
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: >-
+      A 12 by 25 enclosed unit is $285 per month. A 14 by 25 unit is $275 per
+      month. A 14 by 30 unit is $310 per month. A 14 by 35 unit is $325 per
+      month. A 14 by 40 unit is $390 per month. A 14 by 45 unit is $400 per
+      month.
+    fees:
+      admin: "$10 set-up"
+    waitlist: null
+    notes: >-
+      The rent page lists those enclosed boat and RV units at 1129 Interstate
+      Place, with lights, outlets, cameras, and powered gates. A displayed
+      half price applies to the first month or first two months for new
+      customers and is not the regular rate. Hallway units on the same page
+      are household sizes and are not listed here. No ZIP code is printed.
+    sources:
+      - url: https://www.mohavestorage.com/pages/1129-interstate-place
+        title: Interstate Place rent page
+    last_verified: "2026-12-01"
