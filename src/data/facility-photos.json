@@ -52427,5 +52427,245 @@
         "1024": "facility-photos/tuck-rv-boat-bryson-city-sat-800.webp"
       }
     }
+  ],
+  "bc-storage-radisson": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/bc-storage-radisson-sat-640.webp",
+        "1024": "facility-photos/bc-storage-radisson-sat-800.webp"
+      }
+    }
+  ],
+  "bc-storage-marcellus": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/bc-storage-marcellus-sat-640.webp",
+        "1024": "facility-photos/bc-storage-marcellus-sat-800.webp"
+      }
+    }
+  ],
+  "bc-storage-bridgeport": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/bc-storage-bridgeport-sat-640.webp",
+        "1024": "facility-photos/bc-storage-bridgeport-sat-800.webp"
+      }
+    }
+  ],
+  "bc-storage-weedsport": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/bc-storage-weedsport-sat-640.webp",
+        "1024": "facility-photos/bc-storage-weedsport-sat-800.webp"
+      }
+    }
+  ],
+  "bc-storage-baldwinsville-fair": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/bc-storage-baldwinsville-fair-sat-640.webp",
+        "1024": "facility-photos/bc-storage-baldwinsville-fair-sat-800.webp"
+      }
+    }
+  ],
+  "bc-storage-central-square": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/bc-storage-central-square-sat-640.webp",
+        "1024": "facility-photos/bc-storage-central-square-sat-800.webp"
+      }
+    }
+  ],
+  "bc-storage-onondaga-hill": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/bc-storage-onondaga-hill-sat-640.webp",
+        "1024": "facility-photos/bc-storage-onondaga-hill-sat-800.webp"
+      }
+    }
+  ],
+  "bc-storage-drott": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/bc-storage-drott-sat-640.webp",
+        "1024": "facility-photos/bc-storage-drott-sat-800.webp"
+      }
+    }
+  ],
+  "bc-storage-liverpool-morgan": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/bc-storage-liverpool-morgan-sat-640.webp",
+        "1024": "facility-photos/bc-storage-liverpool-morgan-sat-800.webp"
+      }
+    }
+  ],
+  "bc-storage-tully": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/bc-storage-tully-sat-640.webp",
+        "1024": "facility-photos/bc-storage-tully-sat-800.webp"
+      }
+    }
+  ],
+  "bc-storage-north-syracuse": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/bc-storage-north-syracuse-sat-640.webp",
+        "1024": "facility-photos/bc-storage-north-syracuse-sat-800.webp"
+      }
+    }
+  ],
+  "bc-storage-liverpool-vine": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/bc-storage-liverpool-vine-sat-640.webp",
+        "1024": "facility-photos/bc-storage-liverpool-vine-sat-800.webp"
+      }
+    }
+  ],
+  "bc-storage-skaneateles": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/bc-storage-skaneateles-sat-640.webp",
+        "1024": "facility-photos/bc-storage-skaneateles-sat-800.webp"
+      }
+    }
+  ],
+  "bc-storage-weller": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/bc-storage-weller-sat-640.webp",
+        "1024": "facility-photos/bc-storage-weller-sat-800.webp"
+      }
+    }
+  ],
+  "canyon-bluffs-boat-rv": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/canyon-bluffs-boat-rv-sat-640.webp",
+        "1024": "facility-photos/canyon-bluffs-boat-rv-sat-800.webp"
+      }
+    }
+  ],
+  "canyon-lake-north-storage": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/canyon-lake-north-storage-sat-640.webp",
+        "1024": "facility-photos/canyon-lake-north-storage-sat-800.webp"
+      }
+    }
   ]
 }

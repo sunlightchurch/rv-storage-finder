@@ -5,7 +5,8 @@ state_code: TX
 photo: county-texas-comal
 summary: >-
   RV and boat storage in Comal County with a street address from each facility
-  page. Towns on this page: Canyon Lake.
+  page. Towns on this page: Canyon Lake, including three more lots on FM 306
+  and Cranes Mill Road.
 listings:
   - slug: canyon-lake-boat-rv
     name: Canyon Lake Boat & RV Storage
@@ -36,3 +37,105 @@ listings:
       - url: https://www.storagecanyonlake.com/
         title: Canyon Lake Boat and RV Storage
     last_verified: "2026-11-20"
+
+  - slug: canyon-bluffs-boat-rv
+    name: Canyon Bluffs Boat & RV Storage
+    street: 22554 N Cranes Mill Rd
+    city: Canyon Lake
+    state_code: TX
+    postal_code: "78133"
+    lat: null
+    lng: null
+    phone: "(210) 861-4275"
+    website: https://rentcanyonlake.com/
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 26
+    clearance_ft: 8
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: Enclosed storage 10 feet wide by 26 feet deep by 8 feet high is $95 per month.
+    waitlist: null
+    notes: >-
+      The page says the lot is at 22554 N Cranes Mill Rd, next to boat ramp
+      23. Open storage is priced per linear foot and is not listed as a
+      monthly amount.
+    sources:
+      - url: https://rentcanyonlake.com/
+        title: Official website
+    last_verified: "2026-12-01"
+
+  - slug: canyon-lake-north-storage
+    name: Canyon Lake North Boat & RV Storage
+    street: 22690 FM 306
+    city: Canyon Lake
+    state_code: TX
+    postal_code: "78133"
+    lat: null
+    lng: null
+    phone: "(830) 935-2333"
+    website: https://www.canyonlakenorthstorage.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [covered, enclosed, open]
+    max_length_ft: 60
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    fees:
+      deposit: "$25 to reserve a unit, credited on the first invoice."
+    price_notes: >-
+      Open parking 32 by 12 is $55 per month and 40 by 12 is $60 per month.
+      Covered 30 by 12 is $110 per month. Covered 40 by 12 and 45 by 12 are
+      $165 per month. Covered 50 by 12 is $185 per month. Covered 60 by 12 is
+      $220 per month. Enclosed 45 by 14 is $200 per month. Empty-trailer
+      parking 30 by 10 is $75 per month.
+    waitlist: null
+    notes: >-
+      The rent page lists those boat, RV, and vehicle spaces at 22690 FM 306.
+      Covered spaces include electricity and lights. The enclosed unit has a
+      12-foot by 14-foot roll-up door.
+    sources:
+      - url: https://www.canyonlakenorthstorage.com/pages/rent
+        title: Rent page
+    last_verified: "2026-12-01"
+
+  - slug: freedom-boat-rv-canyon-lake
+    name: Freedom Boat RV Storage
+    street: 23226 FM 306
+    city: Canyon Lake
+    state_code: TX
+    postal_code: "78133"
+    lat: null
+    lng: null
+    phone: "(210) 540-4552"
+    website: https://freedomboatrvstorage.storageunitsoftware.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [covered, enclosed]
+    max_length_ft: 45
+    clearance_ft: 16
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: >-
+      Covered 14 by 36 is $129 per month. Covered 14 by 45 is $135 per month.
+      Enclosed 12 by 36 is $155 per month. Enclosed 14 by 40 is $175 per month.
+    waitlist: null
+    notes: >-
+      The rent page lists covered and enclosed boat and RV storage with
+      110-volt power at 23226 FM 306. Each size is also shown at half that
+      amount. The half-price figure is not used as the regular monthly rate.
+    sources:
+      - url: https://freedomboatrvstorage.storageunitsoftware.com/pages/rent
+        title: Rent page
+    last_verified: "2026-12-01"
