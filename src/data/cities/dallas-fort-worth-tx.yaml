@@ -834,3 +834,513 @@ listings:
       - url: "https://www.uhaul.com/Locations/Self-Storage-near-McKinney-TX-75071/931025"
         title: "U-Haul Moving & Storage of West McKinney location page"
     last_verified: "2026-11-20"
+
+  - slug: recnation-vinson-3475
+    name: "RecNation RV & Boat Storage"
+    street: "3475 Vinson Rd"
+    city: "Wylie"
+    state_code: TX
+    postal_code: "75098"
+    lat: null
+    lng: null
+    phone: null
+    website: "https://www.recnationstorage.com/rv-storage/tx/dallas/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $76/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run 24 hours, and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/tx/dallas/
+        title: "RecNation Dallas RV storage"
+    last_verified: "2026-12-01"
+
+  - slug: recnation-vinson-2618
+    name: "RecNation RV & Boat Storage"
+    street: "2618 Vinson Road"
+    city: "Wylie"
+    state_code: TX
+    postal_code: "75098"
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $105/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run 24 hours, and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/tx/dallas/
+        title: "RecNation Dallas RV storage"
+    last_verified: "2026-12-01"
+
+  - slug: recnation-vinson-2340
+    name: "RecNation RV & Boat Storage"
+    street: "2340 Vinson Road"
+    city: "Wylie"
+    state_code: TX
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $112/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run 24 hours, and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/tx/dallas/
+        title: "RecNation Dallas RV storage"
+    last_verified: "2026-12-01"
+
+  - slug: recnation-wylie-78
+    name: "RecNation RV & Boat Storage"
+    street: "4010 S State Hwy 78"
+    city: "Wylie"
+    state_code: TX
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run 24 hours, and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No rate is printed for this address. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/tx/dallas/
+        title: "RecNation Dallas RV storage"
+    last_verified: "2026-12-01"
+
+  - slug: recnation-princeton-982
+    name: "RecNation RV & Boat Storage"
+    street: "2389 FM 982"
+    city: "Princeton"
+    state_code: TX
+    postal_code: "75407"
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $69/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run 24 hours, and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/tx/dallas/
+        title: "RecNation Dallas RV storage"
+    last_verified: "2026-12-01"
+
+  - slug: recnation-corinth
+    name: "RecNation RV & Boat Storage"
+    street: "2750 W Shady Shores Rd"
+    city: "Corinth"
+    state_code: TX
+    postal_code: "76208"
+    lat: null
+    lng: null
+    phone: null
+    website: "https://www.recnationstorage.com/rv-storage/tx/mckinney/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $63/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run 24 hours, and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/tx/mckinney/
+        title: "RecNation McKinney RV storage"
+    last_verified: "2026-12-01"
+
+  - slug: recnation-anna-455
+    name: "RecNation RV & Boat Storage"
+    street: "2380 FM 455"
+    city: "Anna"
+    state_code: TX
+    postal_code: "75409"
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $80/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run 24 hours, and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/tx/mckinney/
+        title: "RecNation McKinney RV storage"
+    last_verified: "2026-12-01"
+
+  - slug: recnation-anna-121
+    name: "RecNation RV & Boat Storage"
+    street: "13255 N State Hwy 121"
+    city: "Anna"
+    state_code: TX
+    postal_code: "75409"
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $41/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run 24 hours, and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/tx/mckinney/
+        title: "RecNation McKinney RV storage"
+    last_verified: "2026-12-01"
+
+  - slug: recnation-melissa
+    name: "RecNation RV & Boat Storage"
+    street: "6053 N. McDonald Street"
+    city: "Melissa"
+    state_code: TX
+    postal_code: "75454"
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $111/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run 24 hours, and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/tx/mckinney/
+        title: "RecNation McKinney RV storage"
+    last_verified: "2026-12-01"
+
+  - slug: recnation-aledo
+    name: "RecNation RV & Boat Storage"
+    street: "6200 E Interstate I-20"
+    city: "Aledo"
+    state_code: TX
+    postal_code: "76008"
+    lat: null
+    lng: null
+    phone: null
+    website: "https://www.recnationstorage.com/rv-storage/tx/fort-worth/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $90/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run 24 hours, and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/tx/fort-worth/
+        title: "RecNation Fort Worth RV storage"
+    last_verified: "2026-12-01"
+
+  - slug: rv-380-mckinney
+    name: "380 RV & Boat Storage"
+    street: "3366 East US Highway 380"
+    city: "McKinney"
+    state_code: TX
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(214) 544-2644"
+    website: "https://www.380rvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: true
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered, enclosed, and uncovered spaces. The office is at 3210 East US Highway 380. Mail goes to P.O. Box 3027, McKinney, TX 75070. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.380rvstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: stonebridge-mckinney
+    name: "Stonebridge RV & Boat Storage"
+    street: "1721 Memory Lane"
+    city: "McKinney"
+    state_code: TX
+    postal_code: "75072"
+    lat: null
+    lng: null
+    phone: "(214) 469-8885"
+    website: "https://www.stonebridgervstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: "Open parking starts at $64. Covered parking starts at $225. Pull-through parking starts at $199. The page does not say the billing period."
+    waitlist: null
+    notes: >-
+      Open, small covered, and large covered parking, with 24-hour access and video surveillance. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.stonebridgervstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: teasley-lane-denton
+    name: "Teasley Lane Self Storage"
+    street: "8388 Teasley Ln"
+    city: "Denton"
+    state_code: TX
+    postal_code: "76210"
+    lat: null
+    lng: null
+    phone: "(940) 222-2312"
+    website: "https://www.teasleylanestorage.com/storage-types/boat-rv-and-vehicle-storage/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor and outdoor boat storage and RV spaces. The page says some spaces have electrical hookups, and that video runs 24 hours. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.teasleylanestorage.com/storage-types/boat-rv-and-vehicle-storage/
+        title: "Boat, RV, and vehicle storage"
+    last_verified: "2026-12-01"
+
+  - slug: texas-380-denton
+    name: "Texas 380 RV Storage & Park"
+    street: "5112 E University Dr"
+    city: "Denton"
+    state_code: TX
+    postal_code: "76208"
+    lat: null
+    lng: null
+    phone: "(940) 305-2283"
+    website: "https://www.texas380rv.com/facility/texas-380-rv-storage--park"
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: false
+    access_hours: "Daily 6:00 AM-10:00 PM. Office Monday-Friday 9:00 AM-6:00 PM, Saturday 8:00 AM-5:00 PM, Sunday 10:00 AM-5:00 PM."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Canopy parking from 14 by 30 feet to 14 by 50 feet, uncovered pull-through spaces up to 60 feet, and enclosed units. Some spaces have 30-amp power. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.texas380rv.com/facility/texas-380-rv-storage--park
+        title: "Texas 380 RV Storage"
+    last_verified: "2026-12-01"
+
+  - slug: advantage-stonebrook-frisco
+    name: "Advantage Storage"
+    street: "301 Rose Lane"
+    city: "Frisco"
+    state_code: TX
+    postal_code: "75036"
+    lat: null
+    lng: null
+    phone: "(469) 305-1565"
+    website: "https://www.advantagestorage.net/storage-locations/tx/frisco/301-rose-lane/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    billing_term: month-to-month
+    price_notes: "A 14 by 50 foot parking unit is $665. The page does not say the billing period."
+    waitlist: null
+    notes: >-
+      Indoor, covered, and outdoor parking for cars, boats, and RVs, up to 50 feet. The lot is fenced, with a code gate and cameras. Access is listed as 24 hours. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.advantagestorage.net/storage-locations/tx/frisco/301-rose-lane/
+        title: "Advantage Storage Stonebrook"
+    last_verified: "2026-12-01"
+
+  - slug: a-affordable-mansfield
+    name: "A-Affordable Storage"
+    street: "8040 Rendon Bloodworth Rd"
+    city: "Mansfield"
+    state_code: TX
+    postal_code: "76063"
+    lat: null
+    lng: null
+    phone: "(817) 874-0183"
+    website: "https://a-affordablestorage.net/mansfield/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: 70
+    clearance_ft: 16
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Gate 24 hours. Office 8:00 AM-5:00 PM."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered and open spaces up to 70 feet, with 16-foot clearance on the listed sizes. Some units have electric hookups. The page says the lot is gated and monitored. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://a-affordablestorage.net/mansfield/
+        title: "Mansfield location"
+    last_verified: "2026-12-01"
+
+  - slug: rem-mansfield-fm157
+    name: "Mansfield Boat & RV Storage"
+    street: "1945 FM157"
+    city: "Mansfield"
+    state_code: TX
+    postal_code: "76063"
+    lat: null
+    lng: null
+    phone: "(817) 473-1982"
+    website: "https://www.remstorage.com/1945-fm157-mansfield-tx-76063"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Access 24 hours. Office Tuesday-Saturday 9:00 AM-6:00 PM. Sunday and Monday office closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor parking for RVs, vehicles, and boats, with a coded gate, video surveillance, and power outlets. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.remstorage.com/1945-fm157-mansfield-tx-76063
+        title: "Mansfield I"
+    last_verified: "2026-12-01"

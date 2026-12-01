@@ -846,3 +846,481 @@ listings:
       - url: "https://www.uhaul.com/Locations/Self-Storage-near-Spring-TX-77386/929052"
         title: "U-Haul Moving & Storage of Woodlands location page"
     last_verified: "2026-11-20"
+
+  - slug: recnation-garrett
+    name: "RecNation RV & Boat Storage"
+    street: "15250 Garrett Rd"
+    city: "Houston"
+    state_code: TX
+    postal_code: "77044"
+    lat: null
+    lng: null
+    phone: null
+    website: "https://www.recnationstorage.com/rv-storage/tx/houston/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $42/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run 24 hours, and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/tx/houston/
+        title: "RecNation Houston RV storage"
+    last_verified: "2026-12-01"
+
+  - slug: recnation-french-17602
+    name: "RecNation RV & Boat Storage"
+    street: "17602 French Rd"
+    city: "Houston"
+    state_code: TX
+    postal_code: "77084"
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $83/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run 24 hours, and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/tx/houston/
+        title: "RecNation Houston RV storage"
+    last_verified: "2026-12-01"
+
+  - slug: recnation-french-17819
+    name: "RecNation RV & Boat Storage"
+    street: "17819 French Rd"
+    city: "Houston"
+    state_code: TX
+    postal_code: "77084"
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $116/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run 24 hours, and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/tx/houston/
+        title: "RecNation Houston RV storage"
+    last_verified: "2026-12-01"
+
+  - slug: recnation-french-17610
+    name: "RecNation RV & Boat Storage"
+    street: "17610 French Rd"
+    city: "Houston"
+    state_code: TX
+    postal_code: "77084"
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $231/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run 24 hours, and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/tx/houston/
+        title: "RecNation Houston RV storage"
+    last_verified: "2026-12-01"
+
+  - slug: recnation-french-17818
+    name: "RecNation RV & Boat Storage"
+    street: "17818 French Rd"
+    city: "Houston"
+    state_code: TX
+    postal_code: "77070"
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $92/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run 24 hours, and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/tx/houston/
+        title: "RecNation Houston RV storage"
+    last_verified: "2026-12-01"
+
+  - slug: recnation-little-york
+    name: "RecNation RV & Boat Storage"
+    street: "18103 West Little York Rd."
+    city: "Katy"
+    state_code: TX
+    postal_code: "77449"
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $167/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run 24 hours, and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/tx/houston/
+        title: "RecNation Houston RV storage"
+    last_verified: "2026-12-01"
+
+  - slug: recnation-northpark
+    name: "RecNation RV & Boat Storage"
+    street: "1424 Northpark Dr"
+    city: "Kingwood"
+    state_code: TX
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $68/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run 24 hours, and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/tx/houston/
+        title: "RecNation Houston RV storage"
+    last_verified: "2026-12-01"
+
+  - slug: recnation-kelly
+    name: "RecNation RV & Boat Storage"
+    street: "25203 Kelly Road"
+    city: "Porter"
+    state_code: TX
+    postal_code: "77365"
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $63/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run 24 hours, and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/tx/houston/
+        title: "RecNation Houston RV storage"
+    last_verified: "2026-12-01"
+
+  - slug: recnation-sorters
+    name: "RecNation RV & Boat Storage"
+    street: "24495 Sorters Rd"
+    city: "Porter"
+    state_code: TX
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $116/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run 24 hours, and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/tx/houston/
+        title: "RecNation Houston RV storage"
+    last_verified: "2026-12-01"
+
+  - slug: recnation-cypress-church
+    name: "RecNation RV & Boat Storage"
+    street: "19930 Cypress Church Rd"
+    city: "Cypress"
+    state_code: TX
+    postal_code: "77433"
+    lat: null
+    lng: null
+    phone: null
+    website: "https://www.recnationstorage.com/boat-storage/tx/sugar-land/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $101/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run 24 hours, and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/boat-storage/tx/sugar-land/
+        title: "RecNation Sugar Land boat storage"
+    last_verified: "2026-12-01"
+
+  - slug: katy-boat-hockley
+    name: "Katy Boat & RV Storage"
+    street: "2510 Katy Hockley Cut Off Rd"
+    city: "Katy"
+    state_code: TX
+    postal_code: "77493"
+    lat: null
+    lng: null
+    phone: "(713) 937-9971"
+    website: "https://www.katyboatstorage.com/contact/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    access_hours: "Access 24 hours. Office Monday-Friday 8:00 AM-5:00 PM. Saturday and Sunday office closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat and RV storage. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.katyboatstorage.com/contact/
+        title: "Contact"
+    last_verified: "2026-12-01"
+
+  - slug: katy-boat-fm-529
+    name: "Katy Boat & RV Storage"
+    street: "21025 FM 529"
+    city: "Katy"
+    state_code: TX
+    postal_code: "77449"
+    lat: null
+    lng: null
+    phone: "(713) 937-9971"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    access_hours: "Access 24 hours. Office Monday-Friday 8:00 AM-5:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The same contact page lists this second Katy lot. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.katyboatstorage.com/contact/
+        title: "Contact"
+    last_verified: "2026-12-01"
+
+  - slug: katy-boat-fulshear
+    name: "Katy Boat & RV Storage"
+    street: "28912 FM 1093"
+    city: "Fulshear"
+    state_code: TX
+    postal_code: "77441"
+    lat: null
+    lng: null
+    phone: "(713) 937-9971"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    access_hours: "Access 24 hours. Office Monday-Friday 8:00 AM-5:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The same contact page lists this Fulshear lot. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.katyboatstorage.com/contact/
+        title: "Contact"
+    last_verified: "2026-12-01"
+
+  - slug: katy-boat-franz
+    name: "Katy Boat & RV Storage"
+    street: "20002 Franz Rd"
+    city: "Katy"
+    state_code: TX
+    postal_code: "77449"
+    lat: null
+    lng: null
+    phone: "(713) 937-9971"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The same contact page lists this Franz Road lot with 24-hour access. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.katyboatstorage.com/contact/
+        title: "Contact"
+    last_verified: "2026-12-01"
+
+  - slug: cypress-rv-houston-drive
+    name: "Cypress RV & Boat Storage"
+    street: "17101 Houston Drive"
+    city: "Cypress"
+    state_code: TX
+    postal_code: "77433"
+    lat: null
+    lng: null
+    phone: "(281) 808-9094"
+    website: "https://www.cypressrvboatstorage.com/reserveandrenew"
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "An uncovered parking space is $125.00 for one month. A covered stall is $150.00 for one month."
+    waitlist: null
+    notes: >-
+      The reserve page lists those two prices and says both were sold out when the page was opened. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.cypressrvboatstorage.com/reserveandrenew
+        title: "Reserve and renew"
+    last_verified: "2026-12-01"
+
+  - slug: wood-boat-spring
+    name: "Wood Boat & RV Storage"
+    street: "18901 Kuykendahl Rd"
+    city: "Spring"
+    state_code: TX
+    postal_code: "77379"
+    lat: null
+    lng: null
+    phone: "(281) 900-9155"
+    website: "https://www.woodboatrvstorage.com/contact-us"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    access_hours: "Office Tuesday-Friday 9:00 AM-6:00 PM, Saturday 10:00 AM-4:00 PM. Sunday and Monday office closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat and RV storage on Kuykendahl Road. The access-hours heading does not print a clock time. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.woodboatrvstorage.com/contact-us
+        title: "Contact"
+    last_verified: "2026-12-01"
