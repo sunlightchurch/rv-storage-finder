@@ -66269,5 +66269,478 @@
       "640": "facility-photos/storageplus-300-west-sat-640.webp",
       "1024": "facility-photos/storageplus-300-west-sat-800.webp"
     }
+  },
+  "olde-town-jonesborough": [
+    {
+      "creator": "Olde Town Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.oldetownstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/olde-town-jonesborough-1-640.webp",
+        "1024": "facility-photos/olde-town-jonesborough-1-800.webp"
+      }
+    },
+    {
+      "creator": "Olde Town Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.oldetownstorage.com/about",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 800,
+      "files": {
+        "640": "facility-photos/olde-town-jonesborough-2-640.webp",
+        "1024": "facility-photos/olde-town-jonesborough-2-800.webp"
+      }
+    }
+  ],
+  "solway-jim-jones": [
+    {
+      "creator": "West Knox Solway Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://solwaystorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/solway-jim-jones-1-640.webp",
+        "1024": "facility-photos/solway-jim-jones-1-800.webp"
+      }
+    },
+    {
+      "creator": "West Knox Solway Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://solwaystorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/solway-jim-jones-2-640.webp",
+        "1024": "facility-photos/solway-jim-jones-2-800.webp"
+      }
+    },
+    {
+      "creator": "West Knox Solway Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://solwaystorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/solway-jim-jones-3-640.webp",
+        "1024": "facility-photos/solway-jim-jones-3-800.webp"
+      }
+    },
+    {
+      "creator": "West Knox Solway Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://solwaystorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/solway-jim-jones-4-640.webp",
+        "1024": "facility-photos/solway-jim-jones-4-800.webp"
+      }
+    }
+  ],
+  "store-safe-maynardville": [
+    {
+      "creator": "Store Safe Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://storesafestorage.com/about-us-2/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/store-safe-maynardville-1-640.webp",
+        "1024": "facility-photos/store-safe-maynardville-1-800.webp"
+      }
+    },
+    {
+      "creator": "Store Safe Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://storesafestorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/store-safe-maynardville-2-640.webp",
+        "1024": "facility-photos/store-safe-maynardville-2-800.webp"
+      }
+    },
+    {
+      "creator": "Store Safe Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://storesafestorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/store-safe-maynardville-5-640.webp",
+        "1024": "facility-photos/store-safe-maynardville-5-800.webp"
+      }
+    }
+  ],
+  "just-store-it-johnson-city": [
+    {
+      "creator": "Just Store It!",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.juststoreit.com/locations/west-johnson-city-tn-37604",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/just-store-it-johnson-city-1-640.webp",
+        "1024": "facility-photos/just-store-it-johnson-city-1-800.webp"
+      }
+    },
+    {
+      "creator": "Just Store It!",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.juststoreit.com/locations/johnson-city-tn-37604",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/just-store-it-johnson-city-2-640.webp",
+        "1024": "facility-photos/just-store-it-johnson-city-2-800.webp"
+      }
+    },
+    {
+      "creator": "Just Store It!",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.juststoreit.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/just-store-it-johnson-city-3-640.webp",
+        "1024": "facility-photos/just-store-it-johnson-city-3-800.webp"
+      }
+    }
+  ],
+  "american-louisville-tn": {
+    "creator": "American Self Storage Center",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.americanselfstoragetn.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 581,
+    "files": {
+      "640": "facility-photos/american-louisville-tn-1-640.webp",
+      "1024": "facility-photos/american-louisville-tn-1-800.webp"
+    }
+  },
+  "big-stuff-huntingdon": [
+    {
+      "creator": "Big Stuff Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.bigstuffstoragetn.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/big-stuff-huntingdon-1-640.webp",
+        "1024": "facility-photos/big-stuff-huntingdon-1-800.webp"
+      }
+    },
+    {
+      "creator": "Big Stuff Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.bigstuffstoragetn.com/pages/rent",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 1046,
+      "files": {
+        "640": "facility-photos/big-stuff-huntingdon-2-640.webp",
+        "1024": "facility-photos/big-stuff-huntingdon-2-800.webp"
+      }
+    },
+    {
+      "creator": "Big Stuff Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.bigstuffstoragetn.com/pages/rent",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 529,
+      "files": {
+        "640": "facility-photos/big-stuff-huntingdon-3-640.webp",
+        "1024": "facility-photos/big-stuff-huntingdon-3-800.webp"
+      }
+    }
+  ],
+  "storplace-lascassas": [
+    {
+      "creator": "StorPlace Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storplaceselfstorage.com/storage-units/tennessee/murfreesboro/storplace-of-lascassas-pike-347044/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 520,
+      "files": {
+        "640": "facility-photos/storplace-lascassas-4-640.webp",
+        "1024": "facility-photos/storplace-lascassas-4-800.webp"
+      }
+    },
+    {
+      "creator": "StorPlace Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storplaceselfstorage.com/storage-units/tennessee/murfreesboro/storplace-of-lascassas-pike-347044/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 520,
+      "files": {
+        "640": "facility-photos/storplace-lascassas-5-640.webp",
+        "1024": "facility-photos/storplace-lascassas-5-800.webp"
+      }
+    }
+  ],
+  "melton-lake-oak-ridge": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/melton-lake-oak-ridge-sat-640.webp",
+      "1024": "facility-photos/melton-lake-oak-ridge-sat-800.webp"
+    }
+  },
+  "duckhead-lake-ozark": {
+    "creator": "Duckhead Self Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.duckheadstorage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 534,
+    "files": {
+      "640": "facility-photos/duckhead-lake-ozark-1-640.webp",
+      "1024": "facility-photos/duckhead-lake-ozark-1-800.webp"
+    }
+  },
+  "serenity-sunrise-beach": [
+    {
+      "creator": "Serenity Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://serenitystorage.com/sunrise/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 480,
+      "files": {
+        "640": "facility-photos/serenity-sunrise-beach-1-640.webp",
+        "1024": "facility-photos/serenity-sunrise-beach-1-800.webp"
+      }
+    },
+    {
+      "creator": "Serenity Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://serenitystorage.com/sunrise/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 500,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/serenity-sunrise-beach-3-640.webp",
+        "1024": "facility-photos/serenity-sunrise-beach-3-800.webp"
+      }
+    }
+  ],
+  "serenity-linn-creek": {
+    "creator": "Serenity Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://serenitystorage.com/linncreek/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 450,
+    "files": {
+      "640": "facility-photos/serenity-linn-creek-1-640.webp",
+      "1024": "facility-photos/serenity-linn-creek-1-800.webp"
+    }
+  },
+  "bcm-linn-creek": {
+    "creator": "BCM Storage",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.bcm-storage.com/",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 346,
+    "files": {
+      "640": "facility-photos/bcm-linn-creek-1-640.webp",
+      "1024": "facility-photos/bcm-linn-creek-1-800.webp"
+    }
+  },
+  "old-monroe-storage": [
+    {
+      "creator": "Old Monroe Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.oldmonroestorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 372,
+      "files": {
+        "640": "facility-photos/old-monroe-storage-1-640.webp",
+        "1024": "facility-photos/old-monroe-storage-1-800.webp"
+      }
+    },
+    {
+      "creator": "Old Monroe Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.oldmonroestorage.com/pages/rent",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 400,
+      "files": {
+        "640": "facility-photos/old-monroe-storage-2-640.webp",
+        "1024": "facility-photos/old-monroe-storage-2-800.webp"
+      }
+    },
+    {
+      "creator": "Old Monroe Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.oldmonroestorage.com/pages/rent",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 372,
+      "files": {
+        "640": "facility-photos/old-monroe-storage-3-640.webp",
+        "1024": "facility-photos/old-monroe-storage-3-800.webp"
+      }
+    },
+    {
+      "creator": "Old Monroe Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.oldmonroestorage.com/pages/rent",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 529,
+      "files": {
+        "640": "facility-photos/old-monroe-storage-4-640.webp",
+        "1024": "facility-photos/old-monroe-storage-4-800.webp"
+      }
+    },
+    {
+      "creator": "Old Monroe Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.oldmonroestorage.com/pages/rent",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 529,
+      "files": {
+        "640": "facility-photos/old-monroe-storage-5-640.webp",
+        "1024": "facility-photos/old-monroe-storage-5-800.webp"
+      }
+    }
+  ],
+  "arts-high-ridge": [
+    {
+      "creator": "Art's High Ridge Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://artsselfstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/arts-high-ridge-1-640.webp",
+        "1024": "facility-photos/arts-high-ridge-1-800.webp"
+      }
+    },
+    {
+      "creator": "Art's High Ridge Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://artsselfstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/arts-high-ridge-2-640.webp",
+        "1024": "facility-photos/arts-high-ridge-2-800.webp"
+      }
+    },
+    {
+      "creator": "Art's High Ridge Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://artsselfstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/arts-high-ridge-3-640.webp",
+        "1024": "facility-photos/arts-high-ridge-3-800.webp"
+      }
+    },
+    {
+      "creator": "Art's High Ridge Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://artsselfstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/arts-high-ridge-4-640.webp",
+        "1024": "facility-photos/arts-high-ridge-4-800.webp"
+      }
+    },
+    {
+      "creator": "Art's High Ridge Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://artsselfstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/arts-high-ridge-5-640.webp",
+        "1024": "facility-photos/arts-high-ridge-5-800.webp"
+      }
+    }
+  ],
+  "ezmove-union-rv": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/ezmove-union-rv-sat-640.webp",
+      "1024": "facility-photos/ezmove-union-rv-sat-800.webp"
+    }
   }
 }

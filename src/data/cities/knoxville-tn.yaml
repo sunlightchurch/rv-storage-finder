@@ -7,7 +7,8 @@ state_code: TN
 metro: Knoxville
 summary: >-
   These facilities publish RV or boat storage in Knoxville, Heiskell,
-  Jacksboro, or Newport. Newport prints a regular monthly parking rate.
+  Jacksboro, Newport, Jonesborough, Oak Ridge, Louisville, or Johnson City.
+  Newport and Olde Town print a regular monthly parking rate.
 sparefoot_slug: Knoxville-TN
 neighbor_path: tennessee/knoxville
 sparefoot_note: null
@@ -169,4 +170,178 @@ listings:
     sources:
       - url: https://www.usastoragesolutions.com/pages/boat-rv-storage-newport-tn
         title: "Boat and RV storage in Newport"
+    last_verified: "2026-12-01"
+
+  - slug: olde-town-jonesborough
+    name: "Olde Town Storage"
+    street: "2021 Andrew Johnson Highway"
+    city: "Jonesborough"
+    state_code: TN
+    postal_code: "37659"
+    lat: null
+    lng: null
+    phone: "(423) 788-6082"
+    website: "https://www.oldetownstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 45
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: "Outdoor RV parking, from 12 by 20 to 12 by 45, starts at $50 a month."
+    waitlist: null
+    notes: >-
+      The Jonesborough page lists recreational vehicle storage and boat storage at 2021 Andrew Johnson Highway, with a pin-pad. Outdoor RV spaces run from 12 by 20 to 12 by 45.
+    sources:
+      - url: https://www.oldetownstorage.com/
+        title: "Olde Town Storage"
+    last_verified: "2026-12-01"
+
+  - slug: melton-lake-oak-ridge
+    name: "Melton Lake Boat/RV Storage"
+    street: "124 Melton Lake Drive"
+    city: "Oak Ridge"
+    state_code: TN
+    postal_code: "37830"
+    lat: null
+    lng: null
+    phone: "(865) 482-8330"
+    website: "https://www.meltonlakestorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat and RV storage at 124 Melton Lake Drive, Oak Ridge. The page says entry is available 24 hours a day and video is recorded 24 hours. No parking rate is printed.
+    sources:
+      - url: https://www.meltonlakestorage.com/
+        title: "Melton Lake Self Storage"
+    last_verified: "2026-12-01"
+
+  - slug: solway-jim-jones
+    name: "West Knox Solway Storage"
+    street: "5006 Jim Jones Lane"
+    city: "Knoxville"
+    state_code: TN
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: "https://solwaystorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered and outdoor storage for boats and RVs at 5006 Jim Jones Lane, off Highway 62. No phone number and no rate are printed.
+    sources:
+      - url: https://solwaystorage.com/
+        title: "West Knox Solway Storage"
+    last_verified: "2026-12-01"
+
+  - slug: store-safe-maynardville
+    name: "Store Safe Storage"
+    street: "6417 Maynardville Pike"
+    city: "Knoxville"
+    state_code: TN
+    postal_code: "37918"
+    lat: null
+    lng: null
+    phone: "(865) 687-3600"
+    website: "https://storesafestorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Knoxville page offers covered and uncovered RV and boat storage and says the service is available at either of its locations, including 6417 Maynardville Pike. No RV parking rate is printed.
+    sources:
+      - url: https://storesafestorage.com/
+        title: "Store Safe Storage"
+    last_verified: "2026-12-01"
+
+  - slug: just-store-it-johnson-city
+    name: "Just Store It!"
+    street: "904 N State of Franklin Rd"
+    city: "Johnson City"
+    state_code: TN
+    postal_code: "37604"
+    lat: null
+    lng: null
+    phone: null
+    website: "https://www.juststoreit.com/locations/johnson-city-tn-37604"
+    vehicles: [rv, boat]
+    storage_types: [covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Johnson City page offers covered boat and RV storage at 904 N State of Franklin Rd. No phone number and no parking rate are printed.
+    sources:
+      - url: https://www.juststoreit.com/locations/johnson-city-tn-37604
+        title: "Just Store It in Johnson City"
+    last_verified: "2026-12-01"
+
+  - slug: american-louisville-tn
+    name: "American Self Storage Center"
+    street: "3517 Central Park Blvd"
+    city: "Louisville"
+    state_code: TN
+    postal_code: "37777"
+    lat: null
+    lng: null
+    phone: "(865) 970-9170"
+    website: "https://www.americanselfstoragetn.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat and RV storage at 3517 Central Park Blvd, Louisville, at Topside Road and Pellissippi Parkway. The lot has computer-controlled gated access and digital video surveillance. No parking rate is printed.
+    sources:
+      - url: https://www.americanselfstoragetn.com/
+        title: "American Self Storage Center"
     last_verified: "2026-12-01"

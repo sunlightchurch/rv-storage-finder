@@ -6,7 +6,8 @@ state_code: MO
 metro: Lake of the Ozarks
 summary: >-
   These facilities publish boat or RV storage around Table Rock Lake, the
-  Lake of the Ozarks, and Branson. Each card uses only what that page states.
+  Lake of the Ozarks, Branson, Lake Ozark, Sunrise Beach, and Linn Creek.
+  Each card uses only what that page states.
 sparefoot_slug: Lake-Ozark-MO
 neighbor_path: missouri/lake-ozark
 sparefoot_note: null
@@ -239,4 +240,120 @@ listings:
     sources:
       - url: https://www.pt25rvbs.com/
         title: Point 25 RV and boat storage
+    last_verified: "2026-12-01"
+
+  - slug: duckhead-lake-ozark
+    name: "Duckhead Self Storage"
+    street: "495 Duckhead Road"
+    city: "Lake Ozark"
+    state_code: MO
+    postal_code: "65049"
+    lat: null
+    lng: null
+    phone: null
+    website: "https://www.duckheadstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Outside storage starts at $25.00 per day."
+    waitlist: null
+    notes: >-
+      Outside storage for trailers, RVs, boats, and vehicles at 495 Duckhead Road, Lake Ozark. The page also offers short-term outside storage. No phone number is printed.
+    sources:
+      - url: https://www.duckheadstorage.com/
+        title: "Duckhead Self Storage"
+    last_verified: "2026-12-01"
+
+  - slug: serenity-sunrise-beach
+    name: "Serenity Storage"
+    street: "17 Sparkling Water Cir"
+    city: "Sunrise Beach"
+    state_code: MO
+    postal_code: "65079"
+    lat: null
+    lng: null
+    phone: "(573) 374-0505"
+    website: "https://serenitystorage.com/sunrise/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat and RV storage units at 17 Sparkling Water Cir, Sunrise Beach, including Class A spaces up to 14 by 50. No rate is printed.
+    sources:
+      - url: https://serenitystorage.com/sunrise/
+        title: "Serenity Storage Sunrise Beach"
+    last_verified: "2026-12-01"
+
+  - slug: serenity-linn-creek
+    name: "Serenity Storage"
+    street: "4765 US-54"
+    city: "Linn Creek"
+    state_code: MO
+    postal_code: "65052"
+    lat: null
+    lng: null
+    phone: "(573) 317-4390"
+    website: "https://serenitystorage.com/linncreek/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      A boat and RV facility at 4765 US-54, Linn Creek, a quarter mile west of the waterpark. The page lists boat units of 10 by 30 and larger spaces of 12 by 35 and 12 by 40. No rate is printed.
+    sources:
+      - url: https://serenitystorage.com/linncreek/
+        title: "Serenity Storage Linn Creek"
+    last_verified: "2026-12-01"
+
+  - slug: bcm-linn-creek
+    name: "BCM Storage"
+    street: "3861 E US Highway 54"
+    city: "Linn Creek"
+    state_code: MO
+    postal_code: "65052"
+    lat: null
+    lng: null
+    phone: "(573) 346-6174"
+    website: "http://bcmstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      RV, boat, and trailer parking at 3861 E US Highway 54, Linn Creek, along with storage units. No parking rate is printed.
+    sources:
+      - url: http://bcmstorage.com/
+        title: "BCM Storage"
     last_verified: "2026-12-01"
