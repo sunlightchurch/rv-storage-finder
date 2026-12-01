@@ -54636,5 +54636,215 @@
         "1024": "facility-photos/sense-dahlonega-sat-800.webp"
       }
     }
+  ],
+  "storage-star-york": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/storage-star-york-sat-640.webp",
+        "1024": "facility-photos/storage-star-york-sat-800.webp"
+      }
+    }
+  ],
+  "boxcar-hampton": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/boxcar-hampton-sat-640.webp",
+        "1024": "facility-photos/boxcar-hampton-sat-800.webp"
+      }
+    }
+  ],
+  "sense-londonderry": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/sense-londonderry-sat-640.webp",
+        "1024": "facility-photos/sense-londonderry-sat-800.webp"
+      }
+    }
+  ],
+  "sense-folly-charleston": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/sense-folly-charleston-sat-640.webp",
+        "1024": "facility-photos/sense-folly-charleston-sat-800.webp"
+      }
+    }
+  ],
+  "sense-westminster": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/sense-westminster-sat-640.webp",
+        "1024": "facility-photos/sense-westminster-sat-800.webp"
+      }
+    }
+  ],
+  "sense-lexington-lake": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/sense-lexington-lake-sat-640.webp",
+        "1024": "facility-photos/sense-lexington-lake-sat-800.webp"
+      }
+    }
+  ],
+  "sense-seneca": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/sense-seneca-sat-640.webp",
+        "1024": "facility-photos/sense-seneca-sat-800.webp"
+      }
+    }
+  ],
+  "sense-surf-city": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/sense-surf-city-sat-640.webp",
+        "1024": "facility-photos/sense-surf-city-sat-800.webp"
+      }
+    }
+  ],
+  "sense-williamsburg": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/sense-williamsburg-sat-640.webp",
+        "1024": "facility-photos/sense-williamsburg-sat-800.webp"
+      }
+    }
+  ],
+  "sense-clarkesville": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/sense-clarkesville-sat-640.webp",
+        "1024": "facility-photos/sense-clarkesville-sat-800.webp"
+      }
+    }
+  ],
+  "sense-bonaire": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/sense-bonaire-sat-640.webp",
+        "1024": "facility-photos/sense-bonaire-sat-800.webp"
+      }
+    }
+  ],
+  "bentonville-boat-rv": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/bentonville-boat-rv-sat-640.webp",
+        "1024": "facility-photos/bentonville-boat-rv-sat-800.webp"
+      }
+    }
+  ],
+  "mockingbird-rogers": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/mockingbird-rogers-sat-640.webp",
+        "1024": "facility-photos/mockingbird-rogers-sat-800.webp"
+      }
+    }
+  ],
+  "walker-south-denham": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/walker-south-denham-sat-640.webp",
+        "1024": "facility-photos/walker-south-denham-sat-800.webp"
+      }
+    }
   ]
 }

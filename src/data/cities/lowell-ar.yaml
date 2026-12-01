@@ -39,3 +39,61 @@ listings:
       - url: https://www.arkansasselfstorage.com/rv-and-boat-storage-solutions
         title: "RV and boat storage"
     last_verified: "2026-12-01"
+
+  - slug: bentonville-boat-rv
+    name: "Bentonville Boat & RV Storage"
+    street: "10049 E Hwy 72"
+    city: "Bentonville"
+    state_code: AR
+    postal_code: "72712"
+    lat: null
+    lng: null
+    phone: "(479) 295-9804"
+    website: "https://bentonvilleboatandrvstorage.com/pricing/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "An uncovered 11 by 15 foot spot is $49 a month. An 11 by 20 foot spot is $55 a month. An 11 by 25 foot spot is $65 a month. An 11 by 30 foot spot and an 11 by 40 foot spot are $75 a month."
+    waitlist: null
+    notes: >-
+      Uncovered boat and RV spots at 10049 E Hwy 72, Bentonville. The pricing page lists those monthly amounts by size.
+    sources:
+      - url: https://bentonvilleboatandrvstorage.com/pricing/
+        title: "Bentonville Boat and RV Storage pricing"
+    last_verified: "2026-12-01"
+
+  - slug: mockingbird-rogers
+    name: "Mockingbird Storage"
+    street: "2851 Honeysuckle Lane, Suite B"
+    city: "Rogers"
+    state_code: AR
+    postal_code: "72758"
+    lat: null
+    lng: null
+    phone: "(479) 310-0687"
+    website: "https://mockingbirdstorage.com/services/vehicle-rv-and-boat-storage/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor parking for RVs, boats, and cars at 2851 Honeysuckle Lane, Suite B, Rogers. The page says spaces start at $40 a month and lists 12 by 20, 12 by 30, and 12 by 50. A starting price is not a size rate. It says the lot has video surveillance and computerized 24/7 access.
+    sources:
+      - url: https://mockingbirdstorage.com/services/vehicle-rv-and-boat-storage/
+        title: "Mockingbird vehicle, RV, and boat storage"
+    last_verified: "2026-12-01"

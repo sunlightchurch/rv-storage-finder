@@ -798,3 +798,33 @@ listings:
       - url: https://www.barkerboatandrv.com/pages/rent
         title: Barkers Boat and RV Storage rent page
     last_verified: "2026-12-01"
+
+  - slug: sense-claremont
+    name: "Storage Sense"
+    street: "2991 Centennial Blvd"
+    city: "Claremont"
+    state_code: NC
+    postal_code: "28610"
+    lat: null
+    lng: null
+    phone: "(828) 615-4071"
+    website: "https://www.storagesense.com/location/USA/NC/Claremont/sense-claremont/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Access Monday-Sunday 6:00 AM-10:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Paved uncovered parking for vehicles, RVs, and boats at 2991 Centennial Blvd, Claremont, North Carolina. No vehicle rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.storagesense.com/location/USA/NC/Claremont/sense-claremont/
+        title: "Storage Sense Claremont"
+    last_verified: "2026-12-01"

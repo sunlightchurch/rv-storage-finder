@@ -339,3 +339,33 @@ listings:
       - url: "https://www.uhaul.com/Locations/Self-Storage-near-Wilmington-NC-28412/1030251"
         title: "Masonboro Landing Boat & Rv Maxi Storage location page"
     last_verified: "2026-11-20"
+
+  - slug: sense-surf-city
+    name: "Storage Sense"
+    street: "14001 NC-50"
+    city: "Surf City"
+    state_code: NC
+    postal_code: "28445"
+    lat: null
+    lng: null
+    phone: "(910) 225-4144"
+    website: "https://www.storagesense.com/location/USA/NC/Surf-City/sense-surf-city/"
+    vehicles: [rv, boat]
+    storage_types: [covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Access Monday-Sunday 6:00 AM-10:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered and enclosed parking for RVs and boats at 14001 NC-50, Surf City. The page prints a range of $48 to $244 a month for 10 by 26 through 10 by 32 parking. That range is not one space's monthly rate. The lot is gated and fenced, with keypad access.
+    sources:
+      - url: https://www.storagesense.com/location/USA/NC/Surf-City/sense-surf-city/
+        title: "Storage Sense Surf City"
+    last_verified: "2026-12-01"

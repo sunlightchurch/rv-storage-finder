@@ -7,7 +7,7 @@ state_code: SC
 metro: Columbia
 summary: >-
   These facilities publish RV or boat storage in Columbia, West Columbia, Irmo,
-  or McCormick. Each card uses only what that page states.
+  McCormick, Lexington, Westminster, or Seneca. Each card uses only what that page states. Lexington on this page is South Carolina.
 sparefoot_slug: Columbia-SC
 neighbor_path: south-carolina/columbia
 sparefoot_note: null
@@ -170,4 +170,95 @@ listings:
     sources:
       - url: https://www.highway7boatrvstorage.com/pages/rent
         title: Highway 7 Boat and RV Storage rent page
+    last_verified: "2026-12-01"
+
+  - slug: sense-westminster
+    name: "Storage Sense"
+    street: "2254 Sandifer Blvd"
+    city: "Westminster"
+    state_code: SC
+    postal_code: "29693"
+    lat: null
+    lng: null
+    phone: "(864) 647-9020"
+    website: "https://www.storagesense.com/location/USA/SC/Westminster/sense-westminster/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Access Monday-Sunday 6:00 AM-10:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor parking for RVs, boats, and other vehicles at 2254 Sandifer Blvd, Westminster. The page describes a 12 by 30 foot RV space and keypad entry. No dollar rate is printed. This is Westminster, South Carolina.
+    sources:
+      - url: https://www.storagesense.com/location/USA/SC/Westminster/sense-westminster/
+        title: "Storage Sense Westminster"
+    last_verified: "2026-12-01"
+
+  - slug: sense-lexington-lake
+    name: "Storage Sense"
+    street: "2530 S Lake Dr"
+    city: "Lexington"
+    state_code: SC
+    postal_code: "29073"
+    lat: null
+    lng: null
+    phone: "(803) 213-0795"
+    website: "https://www.storagesense.com/location/USA/SC/Lexington/sense-lexington-south-lake/"
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Access Monday-Sunday 6:00 AM-10:00 PM."
+    price_notes: null
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      Covered and uncovered storage for boats, RVs, and vehicles at 2530 S Lake Dr, Lexington, South Carolina. No vehicle rate is printed. This is Lexington, South Carolina, not Lexington in another state.
+    sources:
+      - url: https://www.storagesense.com/location/USA/SC/Lexington/sense-lexington-south-lake/
+        title: "Storage Sense on South Lake Drive"
+    last_verified: "2026-12-01"
+
+  - slug: sense-seneca
+    name: "Storage Sense"
+    street: "365 Keowee School Rd"
+    city: "Seneca"
+    state_code: SC
+    postal_code: "29672"
+    lat: null
+    lng: null
+    phone: "(864) 885-0368"
+    website: "https://www.storagesense.com/location/USA/SC/Seneca/sense-seneca/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access Monday-Sunday 6:00 AM-10:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat and RV parking at 365 Keowee School Rd, Seneca. The page says the lot is fenced, with an electronic gate, a keypad, and 24/7 recording. No vehicle rate is printed.
+    sources:
+      - url: https://www.storagesense.com/location/USA/SC/Seneca/sense-seneca/
+        title: "Storage Sense Seneca"
     last_verified: "2026-12-01"
