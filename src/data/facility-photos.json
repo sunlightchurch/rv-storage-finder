@@ -55056,5 +55056,140 @@
         "1024": "facility-photos/stomax-tupelo-sat-800.webp"
       }
     }
+  ],
+  "storage-star-sheridan": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/storage-star-sheridan-sat-640.webp",
+        "1024": "facility-photos/storage-star-sheridan-sat-800.webp"
+      }
+    }
+  ],
+  "grand-storage-ronde": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/grand-storage-ronde-sat-640.webp",
+        "1024": "facility-photos/grand-storage-ronde-sat-800.webp"
+      }
+    }
+  ],
+  "prime-parking-rogers": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/prime-parking-rogers-sat-640.webp",
+        "1024": "facility-photos/prime-parking-rogers-sat-800.webp"
+      }
+    }
+  ],
+  "alaska-park-eagle-river": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/alaska-park-eagle-river-sat-640.webp",
+        "1024": "facility-photos/alaska-park-eagle-river-sat-800.webp"
+      }
+    }
+  ],
+  "kl-cy-rv": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/kl-cy-rv-sat-640.webp",
+        "1024": "facility-photos/kl-cy-rv-sat-800.webp"
+      }
+    }
+  ],
+  "christmas-colonial": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/christmas-colonial-sat-640.webp",
+        "1024": "facility-photos/christmas-colonial-sat-800.webp"
+      }
+    }
+  ],
+  "sunstar-humble": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/sunstar-humble-sat-640.webp",
+        "1024": "facility-photos/sunstar-humble-sat-800.webp"
+      }
+    }
+  ],
+  "recnation-schiel": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/recnation-schiel-sat-640.webp",
+        "1024": "facility-photos/recnation-schiel-sat-800.webp"
+      }
+    }
+  ],
+  "recnation-66th": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/recnation-66th-sat-640.webp",
+        "1024": "facility-photos/recnation-66th-sat-800.webp"
+      }
+    }
   ]
 }

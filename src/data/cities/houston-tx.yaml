@@ -1324,3 +1324,91 @@ listings:
       - url: https://www.woodboatrvstorage.com/contact-us
         title: "Contact"
     last_verified: "2026-12-01"
+
+  - slug: space-city-brookshire
+    name: "Space City Parking"
+    street: "1688 Fm 362"
+    city: "Brookshire"
+    state_code: TX
+    postal_code: "77423"
+    lat: null
+    lng: null
+    phone: "(832) 557-1010"
+    website: "https://spacecityparking.com"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    access_hours: "Office 9:00 AM-5:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Truck, trailer, RV, and boat parking at 1688 Fm 362, Brookshire. The page says the lot is fenced, lighted, and watched by cameras, with a license-plate gate. No monthly dollar amount is printed. This is Brookshire, not Houston. No reusable photo of this lot was found.
+    sources:
+      - url: https://spacecityparking.com
+        title: "Space City Parking"
+    last_verified: "2026-12-01"
+
+  - slug: sunstar-humble
+    name: "Sun Star Self Storage"
+    street: "3225 Farm to Market 1960 Rd E"
+    city: "Humble"
+    state_code: TX
+    postal_code: "77338"
+    lat: null
+    lng: null
+    phone: "(281) 524-3111"
+    website: "https://sunstarselfstorage.com/houston-parking-and-storage/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Uncovered parking for trucks, trailers, RVs, and boats at 3225 Farm to Market 1960 Rd E, Humble. The page says access is 24/7, with perimeter fencing and digital surveillance. No vehicle rate is printed. This is Humble, not Houston.
+    sources:
+      - url: https://sunstarselfstorage.com/houston-parking-and-storage/
+        title: "Sun Star parking and storage"
+    last_verified: "2026-12-01"
+
+  - slug: recnation-schiel
+    name: "RecNation RV & Boat Storage"
+    street: "22614 Schiel Road"
+    city: "Cypress"
+    state_code: TX
+    postal_code: "77433"
+    lat: null
+    lng: null
+    phone: "(281) 840-1616"
+    website: "https://www.recnationstorage.com/storage-facility/tx/cypress/22614-schiel-road/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The location page offers RV and boat storage at 22614 Schiel Road, Cypress. It says vehicle storage starts from $63 a month, which is not a size rate. This is Cypress, not Houston.
+    sources:
+      - url: https://www.recnationstorage.com/storage-facility/tx/cypress/22614-schiel-road/
+        title: "RecNation on Schiel Road"
+    last_verified: "2026-12-01"

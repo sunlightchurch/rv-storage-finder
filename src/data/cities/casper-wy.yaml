@@ -40,3 +40,98 @@ listings:
       - url: https://casperrvstorage.com/
         title: "Official website"
     last_verified: "2026-12-01"
+
+  - slug: storage-star-sheridan
+    name: "Storage Star"
+    street: "5211 Coffeen Ave"
+    city: "Sheridan"
+    state_code: WY
+    postal_code: "82801"
+    lat: null
+    lng: null
+    phone: "(307) 674-7355"
+    website: "https://www.storagestar.com/storage-units/wyoming/sheridan/coffeen-avenue"
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access daily 6:00 AM-10:00 PM. Office Monday-Friday 9:30 AM-6:00 PM and Saturday 9:00 AM-4:00 PM."
+    price_notes: "A 10 by 25 foot parking space has a standard rate of $77 a month."
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      Outdoor and covered parking for cars, RVs, boats, and trailers at 5211 Coffeen Ave, Sheridan. The page also prints a web rate of $46 and a $1 move-in. Those are not the standard monthly rate. The lot has a security fence and 24/7 video surveillance.
+    sources:
+      - url: https://www.storagestar.com/storage-units/wyoming/sheridan/coffeen-avenue
+        title: "Storage Star on Coffeen Avenue"
+    last_verified: "2026-12-01"
+
+  - slug: kl-cy-rv
+    name: "K & L Storage"
+    street: "3260 Prospector Dr."
+    city: "Casper"
+    state_code: WY
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(307) 265-1291"
+    website: "https://www.kandlstorage.com/facility/cy-rv-storage/"
+    vehicles: [rv]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    access_hours: "Office Monday, Wednesday, and Friday 9:00 AM-5:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Casper homepage lists this address as CY RV Storage. It says the facilities use a gate code and are security monitored, with digital surveillance. No rate is printed on the location page. The page does not print a ZIP code.
+    sources:
+      - url: https://www.kandlstorage.com/facility/cy-rv-storage/
+        title: "CY RV Storage"
+      - url: https://www.kandlstorage.com/
+        title: "K and L Storage locations"
+    last_verified: "2026-12-01"
+
+  - slug: kl-opportunity
+    name: "K & L Storage"
+    street: "3470 Opportunity Blvd."
+    city: "Casper"
+    state_code: WY
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(307) 265-1291"
+    website: "https://www.kandlstorage.com/opportunity-boatrv/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    access_hours: "Office Monday, Wednesday, and Friday 9:00 AM-5:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The location page is titled Opportunity Boat and RV Storage, and the Casper homepage lists 3470 Opportunity Blvd. for that lot. The homepage says the facilities use a gate code and digital surveillance. No rate is printed. The page does not print a ZIP code. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.kandlstorage.com/opportunity-boatrv/
+        title: "Opportunity Boat and RV Storage"
+      - url: https://www.kandlstorage.com/
+        title: "K and L Storage locations"
+    last_verified: "2026-12-01"

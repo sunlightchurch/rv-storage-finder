@@ -202,3 +202,32 @@ listings:
       - url: https://www.brentwoodrvandtrailerstorage.com/pages/rent
         title: Brentwood RV and Trailer Storage rent page
     last_verified: "2026-12-01"
+
+  - slug: recnation-66th
+    name: "RecNation RV & Boat Storage"
+    street: "5650 66th Ave"
+    city: "Sacramento"
+    state_code: CA
+    postal_code: "95823"
+    lat: null
+    lng: null
+    phone: "(916) 395-5563"
+    website: "https://www.recnationstorage.com/storage-facility/ca/sacramento/5650-66th-ave/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The location page offers RV and boat storage at 5650 66th Ave, Sacramento. It says storage starts from $51 a month, which is not a size rate.
+    sources:
+      - url: https://www.recnationstorage.com/storage-facility/ca/sacramento/5650-66th-ave/
+        title: "RecNation on 66th Avenue"
+    last_verified: "2026-12-01"

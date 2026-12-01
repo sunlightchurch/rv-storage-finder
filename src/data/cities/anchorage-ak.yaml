@@ -69,3 +69,33 @@ listings:
       - url: https://www.aksecuredstorage.com/boat-and-rv-storage
         title: "Boat and RV storage"
     last_verified: "2026-12-01"
+
+  - slug: alaska-park-eagle-river
+    name: "Alaska Park and Store"
+    street: "17450 Northgate Drive"
+    city: "Eagle River"
+    state_code: AK
+    postal_code: "99577"
+    lat: null
+    lng: null
+    phone: "(907) 531-7541"
+    website: "https://www.alaskaparkandstore.com/resource-center/anchorage-boat-storage"
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate access 6:00 AM-12:00 AM daily. Phone support Monday-Friday 9:00 AM-6:00 PM."
+    price_notes: "An uncovered space up to 20 feet is $125 a month. An uncovered 40-foot or 43-foot space is $225 a month. A small covered carport is $225 a month. An uncovered 60-foot space is $325 a month."
+    waitlist: null
+    notes: >-
+      Boat and RV storage at 17450 Northgate Drive, Eagle River, about 12 miles from Anchorage. The page says the gate has entry and exit keypads with cameras. This is Eagle River, not Anchorage.
+    sources:
+      - url: https://www.alaskaparkandstore.com/resource-center/anchorage-boat-storage
+        title: "Alaska Park and Store boat storage"
+    last_verified: "2026-12-01"

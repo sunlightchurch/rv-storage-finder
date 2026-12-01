@@ -70,3 +70,33 @@ listings:
       - url: https://www.southsalemrvandstorage.com/
         title: "Official website"
     last_verified: "2026-12-01"
+
+  - slug: grand-storage-ronde
+    name: "Grand Storage"
+    street: "29005 Salmon River Hwy"
+    city: "Grand Ronde"
+    state_code: OR
+    postal_code: "97347"
+    lat: null
+    lng: null
+    phone: "(971) 252-7976"
+    website: "https://www.grand-storage.com/rv-parking.html"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: "An 11 by 20 foot space for an RV, trailer, or boat is $39 a month. An 11 by 40 foot space is $60 a month."
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      Outdoor vehicle, boat, and RV parking at 29005 Salmon River Hwy, Grand Ronde. The page says the lot is fenced and gated, with video surveillance, and that these prices are fixed for 2026. The headline also says starting at $39 a month, which is the 11 by 20 price.
+    sources:
+      - url: https://www.grand-storage.com/rv-parking.html
+        title: "Grand Storage RV parking"
+    last_verified: "2026-12-01"

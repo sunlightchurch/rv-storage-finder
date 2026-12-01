@@ -97,3 +97,33 @@ listings:
       - url: https://mockingbirdstorage.com/services/vehicle-rv-and-boat-storage/
         title: "Mockingbird vehicle, RV, and boat storage"
     last_verified: "2026-12-01"
+
+  - slug: prime-parking-rogers
+    name: "Prime Parking NWA"
+    street: "2808 N 26th St."
+    city: "Rogers"
+    state_code: AR
+    postal_code: "72756"
+    lat: null
+    lng: null
+    phone: "(479) 640-7396"
+    website: "https://www.primeparkingnwa.com/boat-storage"
+    vehicles: [boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      Paved boat, jet-ski, and watercraft parking at 2808 N 26th St., Rogers. The page says storage starts from $80 a month, with 24/7 gated access and cameras. A starting price is not a size rate.
+    sources:
+      - url: https://www.primeparkingnwa.com/boat-storage
+        title: "Prime Parking NWA boat storage"
+    last_verified: "2026-12-01"
