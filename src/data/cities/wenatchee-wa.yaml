@@ -1,0 +1,46 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: wenatchee-wa
+city: Wenatchee
+state: Washington
+state_code: WA
+metro: Wenatchee
+summary: >-
+  EZ Access Storage publishes covered RV parking and boat storage at 7 S
+  Riverside Place in Rock Island, between East Wenatchee and Rock Island.
+sparefoot_slug: Wenatchee-WA
+neighbor_path: washington/wenatchee
+sparefoot_note: null
+photo: wenatchee
+listings:
+  - slug: ez-access-storage-rock-island
+    name: EZ Access Storage
+    street: 7 S Riverside Place
+    city: Rock Island
+    state_code: WA
+    postal_code: "98850"
+    lat: null
+    lng: null
+    phone: "(509) 886-3216"
+    website: https://www.ezaccess-storage.com/
+    vehicles: [rv, boat]
+    storage_types: [covered]
+    max_length_ft: 46
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The site offers covered RV parking in 14 sizes from 20 to 46 feet, with
+      110-volt power at every space, and separate boat storage. The lot is at
+      7 S Riverside Place. An outlet option is described as an additional $10
+      per month above the standard rate. The standard rate itself is not
+      printed.
+    sources:
+      - url: https://www.ezaccess-storage.com/
+        title: Official website
+    last_verified: "2026-12-01"

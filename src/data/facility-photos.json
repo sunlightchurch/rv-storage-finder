@@ -52187,5 +52187,215 @@
         "1024": "facility-photos/south-medford-self-storage-sat-800.webp"
       }
     }
+  ],
+  "blue-sky-rv-boat-bernalillo": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/blue-sky-rv-boat-bernalillo-sat-640.webp",
+        "1024": "facility-photos/blue-sky-rv-boat-bernalillo-sat-800.webp"
+      }
+    }
+  ],
+  "lake-travis-rv-checotah": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/lake-travis-rv-checotah-sat-640.webp",
+        "1024": "facility-photos/lake-travis-rv-checotah-sat-800.webp"
+      }
+    }
+  ],
+  "lake-travis-boat-spicewood": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/lake-travis-boat-spicewood-sat-640.webp",
+        "1024": "facility-photos/lake-travis-boat-spicewood-sat-800.webp"
+      }
+    }
+  ],
+  "aztec-rv-boat-storage": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/aztec-rv-boat-storage-sat-640.webp",
+        "1024": "facility-photos/aztec-rv-boat-storage-sat-800.webp"
+      }
+    }
+  ],
+  "lake-cumberland-boat-storage": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/lake-cumberland-boat-storage-sat-640.webp",
+        "1024": "facility-photos/lake-cumberland-boat-storage-sat-800.webp"
+      }
+    }
+  ],
+  "big-toyz-storage-chetek": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/big-toyz-storage-chetek-sat-640.webp",
+        "1024": "facility-photos/big-toyz-storage-chetek-sat-800.webp"
+      }
+    }
+  ],
+  "upsize-storage-fairfax": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/upsize-storage-fairfax-sat-640.webp",
+        "1024": "facility-photos/upsize-storage-fairfax-sat-800.webp"
+      }
+    }
+  ],
+  "norris-lake-boat-rv-jacksboro": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/norris-lake-boat-rv-jacksboro-sat-640.webp",
+        "1024": "facility-photos/norris-lake-boat-rv-jacksboro-sat-800.webp"
+      }
+    }
+  ],
+  "table-rock-storage-shell-knob": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/table-rock-storage-shell-knob-sat-640.webp",
+        "1024": "facility-photos/table-rock-storage-shell-knob-sat-800.webp"
+      }
+    }
+  ],
+  "lake-house-storage-reeds-spring": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/lake-house-storage-reeds-spring-sat-640.webp",
+        "1024": "facility-photos/lake-house-storage-reeds-spring-sat-800.webp"
+      }
+    }
+  ],
+  "big-oak-storage-camdenton": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/big-oak-storage-camdenton-sat-640.webp",
+        "1024": "facility-photos/big-oak-storage-camdenton-sat-800.webp"
+      }
+    }
+  ],
+  "als-54-boat-storage": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/als-54-boat-storage-sat-640.webp",
+        "1024": "facility-photos/als-54-boat-storage-sat-800.webp"
+      }
+    }
+  ],
+  "shasta-lake-rv-boat-redding": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/shasta-lake-rv-boat-redding-sat-640.webp",
+        "1024": "facility-photos/shasta-lake-rv-boat-redding-sat-800.webp"
+      }
+    }
+  ],
+  "circle-h-rv-park-yakima": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/circle-h-rv-park-yakima-sat-640.webp",
+        "1024": "facility-photos/circle-h-rv-park-yakima-sat-800.webp"
+      }
+    }
   ]
 }

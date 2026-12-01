@@ -6024,6 +6024,104 @@
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0
   credit_required: true
+- id: lake-ozarks
+  role: city
+  alt: "Aerial view of the Lake of the Ozarks, Missouri"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/lake-ozarks-640.webp
+    "960": photos/lake-ozarks-960.webp
+    "1280": photos/lake-ozarks-1280.webp
+  author: Jay Dugger
+  source_url: https://commons.wikimedia.org/wiki/File:Aerial_panorama_of_Lake_of_the_Ozarks_MO-JDugger.jpg
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  credit_required: true
+- id: aztec
+  role: city
+  alt: "Weathered timbers at Aztec Ruins National Monument, New Mexico"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/aztec-640.webp
+    "960": photos/aztec-960.webp
+    "1280": photos/aztec-1280.webp
+  author: "Michael Gäbler"
+  source_url: https://commons.wikimedia.org/wiki/File:Weathered_growth_rings_at_Aztec_Ruins_National_Monument.jpg
+  license: CC BY 3.0
+  license_url: https://creativecommons.org/licenses/by/3.0
+  credit_required: true
+- id: redding
+  role: city
+  alt: "Sundial Bridge at Turtle Bay in Redding, California"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/redding-640.webp
+    "960": photos/redding-960.webp
+    "1280": photos/redding-1280.webp
+  author: Chad K
+  source_url: https://commons.wikimedia.org/wiki/File:Sundial_Bridge_at_Turtle_Bay.jpg
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  credit_required: true
+- id: burnside
+  role: city
+  alt: "Burnside United Methodist Church in Burnside, Kentucky"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/burnside-640.webp
+    "960": photos/burnside-960.webp
+    "1280": photos/burnside-1280.webp
+  author: Nyttend
+  source_url: https://commons.wikimedia.org/wiki/File:Burnside_United_Methodist_Church.jpg
+  license: Public domain
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  credit_required: false
+- id: yakima
+  role: city
+  alt: "Downtown farmers market in Yakima, Washington"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/yakima-640.webp
+    "960": photos/yakima-960.webp
+    "1280": photos/yakima-1280.webp
+  author: Steve Groom
+  source_url: https://commons.wikimedia.org/wiki/File:Yakima_Downtown_Farmers_Market_10-21-2018.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: wenatchee
+  role: city
+  alt: "Wenatchee, Washington, in 1966"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/wenatchee-640.webp
+    "960": photos/wenatchee-960.webp
+    "1280": photos/wenatchee-1280.webp
+  author: US Geological Survey
+  source_url: https://commons.wikimedia.org/wiki/File:Wenatchee_1966.jpg
+  license: Public domain
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  credit_required: false
+- id: chetek
+  role: city
+  alt: "US Highway 53 at Chetek, Wisconsin"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/chetek-640.webp
+    "960": photos/chetek-960.webp
+    "1280": photos/chetek-1280.webp
+  author: Doug Kerr
+  source_url: https://commons.wikimedia.org/wiki/File:US_Highway_53_at_Chetek_WI.jpg
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  credit_required: true
 - id: medford
   role: city
   alt: "A temple building in Medford, Oregon"

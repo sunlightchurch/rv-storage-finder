@@ -5,7 +5,7 @@ state: Iowa
 state_code: IA
 metro: Des Moines
 summary: >-
-  These facilities publish RV or boat storage in Des Moines, nearby suburbs, and Iowa City. Each card uses only what that page states.
+  These facilities publish RV or boat storage in Des Moines, nearby suburbs, Iowa City, and Fairfax. Each card uses only what that page states.
 sparefoot_slug: Des-Moines-IA
 neighbor_path: iowa/des-moines
 sparefoot_note: null
@@ -280,4 +280,38 @@ listings:
     sources:
       - url: https://www.vsrvstorage.com/pages/rent
         title: V's RV storage rent page
+    last_verified: "2026-12-01"
+
+  - slug: upsize-storage-fairfax
+    name: Upsize Storage
+    street: 76 Williams Blvd
+    city: Fairfax
+    state_code: IA
+    postal_code: "52228"
+    lat: null
+    lng: null
+    phone: "(319) 988-2999"
+    website: https://www.upsizestorage.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 44
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: >-
+      A 35 by 12 boat or camper unit is $220 per month. A 44 by 14 RV unit is
+      $305 per month.
+    waitlist: null
+    notes: >-
+      The rent page lists indoor covered storage at 76 Williams Blvd for RVs,
+      motorhomes, and boats, with 24-hour access. The boat unit has an 11-foot
+      by 12-foot door. The RV unit has a 12-foot by 14-foot door. Both include
+      a 110-volt outlet and an interior light.
+    sources:
+      - url: https://www.upsizestorage.com/pages/rent
+        title: Rent page
     last_verified: "2026-12-01"

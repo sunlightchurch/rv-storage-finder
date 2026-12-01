@@ -1,0 +1,49 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: aztec-nm
+city: Aztec
+state: New Mexico
+state_code: NM
+metro: Aztec
+summary: >-
+  Aztec RV & Boat Storage prints enclosed, covered, and open monthly rates at
+  16384 US 550.
+sparefoot_slug: Aztec-NM
+neighbor_path: new-mexico/aztec
+sparefoot_note: null
+photo: aztec
+listings:
+  - slug: aztec-rv-boat-storage
+    name: Aztec RV & Boat Storage
+    street: 16384 US 550
+    city: Aztec
+    state_code: NM
+    postal_code: "87410"
+    lat: null
+    lng: null
+    phone: "(505) 375-6646"
+    website: https://www.aztecrvboatstorage.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [covered, enclosed, open]
+    max_length_ft: 50
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: >-
+      Enclosed storage 30 by 14 is $325 per month and 50 by 14 is $375 per
+      month. Covered parking 30 by 12 is $110 per month, another 30 by 12 is
+      $120 per month, 50 by 12 is $130 per month, and 50 by 14 is $150 per
+      month. Open parking 20 by 12 is $25 per month and 30 by 12 is $30 per
+      month.
+    waitlist: null
+    notes: >-
+      The rent page says open and covered storage are available for boats and
+      RVs at 16384 US 550. Enclosed units have roll-up doors, interior lights,
+      concrete floors, and a 120-volt outlet.
+    sources:
+      - url: https://www.aztecrvboatstorage.com/pages/rent
+        title: Rent page
+    last_verified: "2026-12-01"
