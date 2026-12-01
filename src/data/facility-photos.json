@@ -40553,6 +40553,19 @@
   ],
   "orange-gate-boat-rv-storage": [
     {
+      "creator": "Orange Gate Boat And RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.orangegatestorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 415,
+      "files": {
+        "640": "facility-photos/orange-gate-boat-rv-storage-1-640.webp",
+        "1024": "facility-photos/orange-gate-boat-rv-storage-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -46371,21 +46384,19 @@
       }
     }
   ],
-  "three-way-campers-marietta": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/three-way-campers-marietta-sat-640.webp",
-        "1024": "facility-photos/three-way-campers-marietta-sat-800.webp"
-      }
+  "three-way-campers-marietta": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/three-way-campers-marietta-sat-640.webp",
+      "1024": "facility-photos/three-way-campers-marietta-sat-800.webp"
     }
-  ],
+  },
   "toy-box-oshkosh": [
     {
       "creator": "Toy Box Boat and RV Storage",
@@ -49770,21 +49781,19 @@
       }
     }
   ],
-  "uhaul-777026": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/uhaul-777026-sat-640.webp",
-        "1024": "facility-photos/uhaul-777026-sat-800.webp"
-      }
+  "uhaul-777026": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/uhaul-777026-sat-640.webp",
+      "1024": "facility-photos/uhaul-777026-sat-800.webp"
     }
-  ],
+  },
   "uhaul-777064": [
     {
       "creator": "Esri",
@@ -56198,6 +56207,32 @@
   ],
   "sense-cumming": [
     {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/GA/Cumming/sense-cumming-834/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 534,
+      "files": {
+        "640": "facility-photos/sense-cumming-1-640.webp",
+        "1024": "facility-photos/sense-cumming-1-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/GA/Cumming/sense-cumming-834/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 600,
+      "height": 400,
+      "files": {
+        "640": "facility-photos/sense-cumming-2-640.webp",
+        "1024": "facility-photos/sense-cumming-2-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -56227,6 +56262,58 @@
     }
   ],
   "usa-warrenton": [
+    {
+      "creator": "USA Storage Solutions",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.usastoragesolutions.com/pages/warrenton",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 530,
+      "files": {
+        "640": "facility-photos/usa-warrenton-1-640.webp",
+        "1024": "facility-photos/usa-warrenton-1-800.webp"
+      }
+    },
+    {
+      "creator": "USA Storage Solutions",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.usastoragesolutions.com/pages/warrenton",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/usa-warrenton-2-640.webp",
+        "1024": "facility-photos/usa-warrenton-2-800.webp"
+      }
+    },
+    {
+      "creator": "USA Storage Solutions",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.usastoragesolutions.com/pages/storage-units-in-kenansville",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 457,
+      "files": {
+        "640": "facility-photos/usa-warrenton-3-640.webp",
+        "1024": "facility-photos/usa-warrenton-3-800.webp"
+      }
+    },
+    {
+      "creator": "USA Storage Solutions",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.usastoragesolutions.com/pages/storage-units-in-kenansville",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 530,
+      "files": {
+        "640": "facility-photos/usa-warrenton-4-640.webp",
+        "1024": "facility-photos/usa-warrenton-4-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -56365,6 +56452,19 @@
     }
   ],
   "sense-dahlonega": [
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/GA/Dahlonega/sense-dahlonega/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/sense-dahlonega-1-640.webp",
+        "1024": "facility-photos/sense-dahlonega-1-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -56530,6 +56630,19 @@
     }
   ],
   "sense-bonaire": [
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/GA/Bonaire/sense-bonaire/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 422,
+      "files": {
+        "640": "facility-photos/sense-bonaire-1-640.webp",
+        "1024": "facility-photos/sense-bonaire-1-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -57654,6 +57767,19 @@
   ],
   "apple-bankhead": [
     {
+      "creator": "Apple Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.appleselfstoragecarrollton.net/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 376,
+      "files": {
+        "640": "facility-photos/apple-bankhead-1-640.webp",
+        "1024": "facility-photos/apple-bankhead-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -57668,6 +57794,71 @@
     }
   ],
   "smart-hwy11-social-circle": [
+    {
+      "creator": "Smart Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.smartstorage11.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/smart-hwy11-social-circle-1-640.webp",
+        "1024": "facility-photos/smart-hwy11-social-circle-1-800.webp"
+      }
+    },
+    {
+      "creator": "Smart Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.smartstorage11.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/smart-hwy11-social-circle-2-640.webp",
+        "1024": "facility-photos/smart-hwy11-social-circle-2-800.webp"
+      }
+    },
+    {
+      "creator": "Smart Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.smartstorage11.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 1067,
+      "files": {
+        "640": "facility-photos/smart-hwy11-social-circle-3-640.webp",
+        "1024": "facility-photos/smart-hwy11-social-circle-3-800.webp"
+      }
+    },
+    {
+      "creator": "Smart Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.smartstorage11.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 1067,
+      "files": {
+        "640": "facility-photos/smart-hwy11-social-circle-4-640.webp",
+        "1024": "facility-photos/smart-hwy11-social-circle-4-800.webp"
+      }
+    },
+    {
+      "creator": "Smart Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.smartstorage11.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/smart-hwy11-social-circle-5-640.webp",
+        "1024": "facility-photos/smart-hwy11-social-circle-5-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
