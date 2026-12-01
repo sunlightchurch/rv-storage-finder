@@ -5,7 +5,7 @@ state: Hawaii
 state_code: HI
 metro: Honolulu
 summary: >-
-  Ohana Self Storage publishes indoor and outdoor space for boats, RVs, and trailers on Puuhale Road. The page does not print a vehicle rate.
+  Ohana Self Storage publishes indoor and outdoor space for boats, RVs, and trailers on Puuhale Road. SecureSpace in Waipahu publishes outdoor parking for RVs and boats. Neither page prints a vehicle rate.
 sparefoot_slug: Honolulu-HI
 neighbor_path: hawaii/honolulu
 sparefoot_note: null
@@ -38,4 +38,35 @@ listings:
     sources:
       - url: https://www.ohanaselfstorage.com/units
         title: "Ohana Self Storage units"
+    last_verified: "2026-12-01"
+
+  - slug: securespace-leokane
+    name: "SecureSpace Self Storage"
+    street: "94-130 Leokane St"
+    city: "Waipahu"
+    state_code: HI
+    postal_code: "96797"
+    lat: null
+    lng: null
+    phone: "(808) 818-7929"
+    website: "https://securespace.com/storage-units/hi/waipahu-self-storage/94-130-leokane-st-waipahu-hi-96797"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Access and move-in daily 6:00 AM-10:00 PM."
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The Waipahu page says this location rents outdoor parking for motor vehicles, RVs, boats, and cars. Displayed unit prices are household lockers and flash sales, not a parking rate. This is Waipahu, not Honolulu.
+    sources:
+      - url: https://securespace.com/storage-units/hi/waipahu-self-storage/94-130-leokane-st-waipahu-hi-96797
+        title: "SecureSpace on Leokane Street"
     last_verified: "2026-12-01"
