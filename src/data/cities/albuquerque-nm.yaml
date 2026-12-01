@@ -6,7 +6,7 @@ state_code: NM
 metro: Albuquerque
 summary: >-
   These facilities publish RV or boat storage in Albuquerque, Rio Rancho, or
-  Bernalillo. Each card uses only what that page states.
+  Bernalillo. Economy Storage does not print a parking rate. Each card uses only what that page states.
 sparefoot_slug: Albuquerque-NM
 neighbor_path: new-mexico/albuquerque
 sparefoot_note: null
@@ -199,4 +199,34 @@ listings:
     sources:
       - url: https://www.blueskyrvandboatstorage.com/pages/rent
         title: Rent page
+    last_verified: "2026-12-01"
+
+  - slug: economy-candelaria
+    name: "Economy Storage"
+    street: "10308 Candelaria Road NE"
+    city: "Albuquerque"
+    state_code: NM
+    postal_code: "87112"
+    lat: null
+    lng: null
+    phone: "(505) 299-4444"
+    website: "https://www.economystoragegroup.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    access_hours: "Office Monday-Saturday 9:00 AM-5:00 PM, Sunday 12:00 PM-5:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor parking for boats, RVs, trailers, and other vehicles at 10308 Candelaria Road NE, with 24-hour access. The page says the lot is lighted, alarmed, and has on-site managers. No rate is printed.
+    sources:
+      - url: https://www.economystoragegroup.com/
+        title: "Economy Storage"
     last_verified: "2026-12-01"

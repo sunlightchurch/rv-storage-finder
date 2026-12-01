@@ -56406,5 +56406,35 @@
         "1024": "facility-photos/freedom-gateway-carlisle-sat-800.webp"
       }
     }
+  ],
+  "economy-candelaria": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/economy-candelaria-sat-640.webp",
+        "1024": "facility-photos/economy-candelaria-sat-800.webp"
+      }
+    }
+  ],
+  "around-the-corner-erica": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/around-the-corner-erica-sat-640.webp",
+        "1024": "facility-photos/around-the-corner-erica-sat-800.webp"
+      }
+    }
   ]
 }

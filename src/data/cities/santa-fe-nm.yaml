@@ -5,7 +5,7 @@ state: New Mexico
 state_code: NM
 metro: Santa Fe
 summary: >-
-  These facilities publish RV or boat storage in Santa Fe. Martinez prints a monthly rate. Santa Fe Executive RV Storage does not.
+  These facilities publish RV or boat storage in Santa Fe. Martinez prints a monthly rate. Santa Fe Executive RV Storage and Around the Corner on Erica Road do not.
 sparefoot_slug: Santa-Fe-NM
 neighbor_path: new-mexico/santa-fe
 sparefoot_note: null
@@ -70,4 +70,34 @@ listings:
     sources:
       - url: https://www.aroundthecornerselfstorage.com/4517-nm-14-santa-fe-nm-87508
         title: "Santa Fe Executive RV Storage"
+    last_verified: "2026-12-01"
+
+  - slug: around-the-corner-erica
+    name: "Around the Corner Self Storage"
+    street: "18 Erica Rd"
+    city: "Santa Fe"
+    state_code: NM
+    postal_code: "87507"
+    lat: null
+    lng: null
+    phone: "(505) 393-3463"
+    website: "https://www.aroundthecornerselfstorage.com/self-storage-santa-fe-nm-f8437"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Access 24 hours. Office by appointment."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      RV, boat, and vehicle parking at 18 Erica Rd. The lot is fenced and gated, with video surveillance. No rate is printed.
+    sources:
+      - url: https://www.aroundthecornerselfstorage.com/self-storage-santa-fe-nm-f8437
+        title: "Around the Corner Self Storage on Erica Road"
     last_verified: "2026-12-01"
