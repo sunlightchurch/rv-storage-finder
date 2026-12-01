@@ -6597,6 +6597,34 @@
   license: CC BY 2.0
   license_url: https://creativecommons.org/licenses/by/2.0
   credit_required: true
+- id: clifton
+  role: city
+  alt: "Clifton station on the Main Line in Clifton, New Jersey"
+  width: 1280
+  height: 960
+  files:
+    "640": photos/clifton-640.webp
+    "960": photos/clifton-960.webp
+    "1280": photos/clifton-1280.webp
+  author: "Adam Moss"
+  source_url: https://commons.wikimedia.org/wiki/File:Clifton_main_line_station_-_October_2014.jpg
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  credit_required: true
+- id: pennsville
+  role: city
+  alt: "St. George's Episcopal Church in Pennsville, New Jersey"
+  width: 1280
+  height: 1707
+  files:
+    "640": photos/pennsville-640.webp
+    "960": photos/pennsville-960.webp
+    "1280": photos/pennsville-1280.webp
+  author: "Dclemens1971"
+  source_url: https://commons.wikimedia.org/wiki/File:St._George%E2%80%99s_Episcopal_Church_Pennsville_New_Jersey_05.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
 - id: opelika
   role: city
   alt: "Downtown Opelika, Alabama"

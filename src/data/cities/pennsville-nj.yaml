@@ -1,0 +1,42 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: pennsville-nj
+city: Pennsville
+state: New Jersey
+state_code: NJ
+metro: Pennsville
+summary: >-
+  Sentinel publishes RV and boat parking at 376 North Broadway in Pennsville. The page does not print a rate or a phone number.
+sparefoot_slug: Pennsville-NJ
+neighbor_path: new-jersey/pennsville
+sparefoot_note: null
+photo: pennsville
+listings:
+  - slug: sentinel-broadway-pennsville
+    name: "Sentinel Self Storage"
+    street: "376 North Broadway"
+    city: "Pennsville"
+    state_code: NJ
+    postal_code: "08070"
+    lat: null
+    lng: null
+    phone: null
+    website: "https://www.storeatsentinel.com/locations/north-broadway-pennsville-nj-08070"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      RV and boat parking at 376 North Broadway, Pennsville, along with indoor and drive-up units. The lot is fenced, with a keypad gate and cameras. A 24/7 kiosk is for renting, not a statement of gate hours. No rate and no phone number are printed.
+    sources:
+      - url: https://www.storeatsentinel.com/locations/north-broadway-pennsville-nj-08070
+        title: "Sentinel Self Storage Pennsville"
+    last_verified: "2026-12-01"

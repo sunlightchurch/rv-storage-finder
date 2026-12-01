@@ -56481,5 +56481,35 @@
         "1024": "facility-photos/midgard-cloverleaf-sat-800.webp"
       }
     }
+  ],
+  "bright-box-piaget": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/bright-box-piaget-sat-640.webp",
+        "1024": "facility-photos/bright-box-piaget-sat-800.webp"
+      }
+    }
+  ],
+  "sentinel-broadway-pennsville": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/sentinel-broadway-pennsville-sat-640.webp",
+        "1024": "facility-photos/sentinel-broadway-pennsville-sat-800.webp"
+      }
+    }
   ]
 }

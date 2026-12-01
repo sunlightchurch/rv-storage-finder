@@ -1,0 +1,42 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: clifton-nj
+city: Clifton
+state: New Jersey
+state_code: NJ
+metro: Clifton
+summary: >-
+  Bright Box publishes outdoor parking for boats, RVs, and vehicles on Piaget Avenue in Clifton. The page does not print a parking rate.
+sparefoot_slug: Clifton-NJ
+neighbor_path: new-jersey/clifton
+sparefoot_note: null
+photo: clifton
+listings:
+  - slug: bright-box-piaget
+    name: "Bright Box Self Storage"
+    street: "196 Piaget Ave"
+    city: "Clifton"
+    state_code: NJ
+    postal_code: "07011"
+    lat: null
+    lng: null
+    phone: "(973) 437-5188"
+    website: "https://www.brightboxusa.com/196-piaget-ave-clifton-nj-07011"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access 5:00 AM-11:00 PM daily. Office Monday-Friday 9:00 AM-6:00 PM, Saturday 9:00 AM-5:00 PM, Sunday 10:00 AM-4:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor spaces for a boat, RV, or vehicle at 196 Piaget Ave. The lot has an electronic gate and cameras. A no-rent-until-2027 offer is a promotion, not a monthly rate.
+    sources:
+      - url: https://www.brightboxusa.com/196-piaget-ave-clifton-nj-07011
+        title: "Bright Box Self Storage Clifton"
+    last_verified: "2026-12-01"
