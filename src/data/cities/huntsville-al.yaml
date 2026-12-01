@@ -6,8 +6,8 @@ state_code: AL
 metro: Huntsville
 summary: >-
   These facilities publish RV or boat storage in Huntsville, Owens Cross
-  Roads, Laceys Spring, and Tanner. Each card keeps the city printed on that page.
-  Ditto Landing's dry-storage rates are separate from its campground rates.
+  Roads, Laceys Spring, Tanner, and Athens. Each card keeps the city printed on that page.
+  Ditto Landing's dry-storage rates are separate from its campground rates. Midgard in Athens does not print a parking rate.
 sparefoot_slug: Huntsville-AL
 neighbor_path: alabama/huntsville
 sparefoot_note: null
@@ -239,4 +239,34 @@ listings:
     sources:
       - url: https://www.lakeguntersvilleboatstorage.com/
         title: "Lake Guntersville Boat Storage"
+    last_verified: "2026-12-01"
+
+  - slug: midgard-cloverleaf
+    name: "Midgard Self Storage"
+    street: "110 Cloverleaf Dr"
+    city: "Athens"
+    state_code: AL
+    postal_code: "35611"
+    lat: null
+    lng: null
+    phone: null
+    website: "https://www.midgardselfstorage.com/alabama/athens/cloverleaf-dr"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    access_hours: "The office is open Monday-Sunday 8:00 AM-7:00 PM. Gate hours are described as extended, without a clock time."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Uncovered parking for RVs, boats, trailers, and commercial vehicles at 110 Cloverleaf Dr in Athens. The lot has a keypad gate and cameras. The page prints several phone numbers without assigning one to this lot. No parking rate is printed.
+    sources:
+      - url: https://www.midgardselfstorage.com/alabama/athens/cloverleaf-dr
+        title: "Midgard Self Storage Athens"
     last_verified: "2026-12-01"

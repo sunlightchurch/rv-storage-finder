@@ -6597,6 +6597,20 @@
   license: CC BY 2.0
   license_url: https://creativecommons.org/licenses/by/2.0
   credit_required: true
+- id: opelika
+  role: city
+  alt: "Downtown Opelika, Alabama"
+  width: 1280
+  height: 960
+  files:
+    "640": photos/opelika-640.webp
+    "960": photos/opelika-960.webp
+    "1280": photos/opelika-1280.webp
+  author: "AuburnPilot"
+  source_url: https://commons.wikimedia.org/wiki/File:Downtown_Opelika_Alabama.jpg
+  license: Public domain
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  credit_required: false
 - id: driggs
   role: city
   alt: "Driggs, Idaho"
