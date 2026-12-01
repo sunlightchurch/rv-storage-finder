@@ -1,0 +1,44 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: omaha-ne
+city: Omaha
+state: Nebraska
+state_code: NE
+metro: Omaha
+summary: >-
+  Citywide Storage publishes RV, boat, and car storage on Sapp Brothers Drive in Omaha. The RV page does not print a monthly vehicle rate.
+sparefoot_slug: Omaha-NE
+neighbor_path: nebraska/omaha
+sparefoot_note: null
+photo: omaha
+listings:
+  - slug: citywide-storage-omaha
+    name: "Citywide Storage"
+    street: "10702 Sapp Brothers Drive"
+    city: "Omaha"
+    state_code: NE
+    postal_code: "68138"
+    lat: null
+    lng: null
+    phone: "(402) 933-8002"
+    website: "https://www.citywidestorageomaha.com/pages/rv-boat-auto"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    access_hours: "Office Monday-Friday 9:00 AM-5:00 PM. Saturday and Sunday by appointment."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Open-air parking for RVs, boats, and cars. The home page prints outdoor storage at $90 and up and does not say that figure is the RV or boat rate or the billing period. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.citywidestorageomaha.com/pages/rv-boat-auto
+        title: "RV, boat, and auto storage"
+      - url: https://www.citywidestorageomaha.com/
+        title: "Citywide Storage"
+    last_verified: "2026-12-01"

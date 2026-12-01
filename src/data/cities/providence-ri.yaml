@@ -1,0 +1,42 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: providence-ri
+city: Providence
+state: Rhode Island
+state_code: RI
+metro: Providence
+summary: >-
+  Compass Self Storage on Branch Avenue publishes uncovered parking for boats and RVs in Providence. The page does not print a vehicle rate.
+sparefoot_slug: Providence-RI
+neighbor_path: rhode-island/providence
+sparefoot_note: null
+photo: providence
+listings:
+  - slug: compass-branch-avenue
+    name: "Compass Self Storage"
+    street: "711 Branch Avenue"
+    city: "Providence"
+    state_code: RI
+    postal_code: "02904"
+    lat: null
+    lng: null
+    phone: "(401) 226-0303"
+    website: "https://www.compassselfstorage.com/self-storage/ri/providence/branch-avenue/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Paved uncovered spaces for Class B motorhomes, campers, motorboats, sailboats, and jet skis. The page says cameras run 24/7, the gate is a keypad, and the lot is fenced and lighted. No vehicle rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.compassselfstorage.com/self-storage/ri/providence/branch-avenue/
+        title: "Compass on Branch Avenue"
+    last_verified: "2026-12-01"

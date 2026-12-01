@@ -1,0 +1,74 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: wichita-ks
+city: Wichita
+state: Kansas
+state_code: KS
+metro: Wichita
+summary: >-
+  Bayside and Hoffman publish boat and RV parking in Wichita. Hoffman prints a monthly space rate. Bayside does not.
+sparefoot_slug: Wichita-KS
+neighbor_path: kansas/wichita
+sparefoot_note: null
+photo: wichita
+listings:
+  - slug: bayside-storage-wichita
+    name: "Bayside Storage"
+    street: "2417 N Hoover Rd"
+    city: "Wichita"
+    state_code: KS
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(316) 364-7202"
+    website: "https://www.baysidestorage.net/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Access 24 hours. The office is listed as closed, with help by phone."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered and uncovered parking for boats, RVs, and trailers. The page says the lot is fenced, with a coded gate, lights, and 24-hour video. Power is available for battery maintainers. No ZIP code and no rate are printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.baysidestorage.net/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: hoffman-boat-rv-wichita
+    name: "Hoffman Boat & RV Storage"
+    street: "4011 W. MacArthur"
+    city: "Wichita"
+    state_code: KS
+    postal_code: "67215"
+    lat: null
+    lng: null
+    phone: "(316) 524-7664"
+    website: "https://hoffmanstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: false
+    access_hours: "Keyless entry 6:00 AM-9:00 PM. Office Monday-Friday 8:00 AM-5:00 PM."
+    fees:
+      deposit: "No deposit."
+    price_notes: "$60.00 monthly, due on the 1st. A limited number of commercial spots are $125 a month."
+    waitlist: null
+    notes: >-
+      Numbered spaces with cameras and LED lighting. The office is in the Hoffman Trucking building west of the lot. No reusable photo of this lot was found.
+    sources:
+      - url: https://hoffmanstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"

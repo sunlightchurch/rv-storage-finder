@@ -1,0 +1,41 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: south-dartmouth-ma
+city: South Dartmouth
+state: Massachusetts
+state_code: MA
+metro: New Bedford
+summary: >-
+  South Wharf publishes heated indoor storage for boats and RVs in South Dartmouth. The page does not print a rate.
+sparefoot_slug: South-Dartmouth-MA
+neighbor_path: massachusetts/south-dartmouth
+sparefoot_note: null
+photo: south-dartmouth
+listings:
+  - slug: south-wharf-storage
+    name: "South Wharf"
+    street: "218 Elm Street"
+    city: "South Dartmouth"
+    state_code: MA
+    postal_code: "02748"
+    lat: null
+    lng: null
+    phone: "(508) 990-1011"
+    website: "https://www.southwharf.com/boat-storage/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Heated indoor storage, about 40,000 square feet, for boats up to 50 feet and for RVs. The page says the building is monitored. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.southwharf.com/boat-storage/
+        title: "Boat and RV storage"
+    last_verified: "2026-12-01"

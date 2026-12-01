@@ -1,0 +1,43 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: boston-ma
+city: Boston
+state: Massachusetts
+state_code: MA
+metro: Boston
+summary: >-
+  Boston Harbor Shipyard publishes winter land storage for boats in East Boston. The prices are per linear foot for the winter contract, not a monthly rate.
+sparefoot_slug: Boston-MA
+neighbor_path: massachusetts/boston
+sparefoot_note: null
+photo: boston
+listings:
+  - slug: boston-harbor-shipyard
+    name: "Boston Harbor Shipyard & Marina"
+    street: "256 Marginal Street"
+    city: "East Boston"
+    state_code: MA
+    postal_code: "02128"
+    lat: null
+    lng: null
+    phone: "(617) 561-1400"
+    website: "https://www.bhsmarina.com/the-shipyard/boatyard-storage"
+    vehicles: [boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: false
+    access_hours: "Open 9:00 AM-5:00 PM Monday-Friday."
+    billing_detail: "Winter land storage contracts run from November 1 through April 30 and include haul-out, a bottom wash, blocks, and launch."
+    price_notes: "Ocean Access diamond rate is $102, $106, or $122 per linear foot by boat length. Standard rate is $112, $116, or $132 per linear foot."
+    waitlist: null
+    notes: >-
+      Land storage with water and electricity. Guards and cameras monitor the lot. The prices are for the winter contract, by the foot, not a monthly rate. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.bhsmarina.com/the-shipyard/boatyard-storage
+        title: "Boatyard storage"
+    last_verified: "2026-12-01"
