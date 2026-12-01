@@ -1,0 +1,45 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: twin-falls-id
+city: Twin Falls
+state: Idaho
+state_code: ID
+metro: Twin Falls
+summary: >-
+  SJ Storage publishes enclosed space for RVs, boats, and trailers on Blake Street in Twin Falls. The page says rates start from $110 and $210 a month, so those figures are not posted as a flat rate.
+sparefoot_slug: Twin-Falls-ID
+neighbor_path: idaho/twin-falls
+sparefoot_note: null
+photo: twin-falls
+listings:
+  - slug: sj-blake
+    name: "SJ Storage"
+    street: "225 Blake Street South"
+    city: "Twin Falls"
+    state_code: ID
+    postal_code: "83301"
+    lat: null
+    lng: null
+    phone: "(208) 420-6328"
+    website: "https://sjstorage.net/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 30
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate 6:00 AM-10:00 PM every day."
+    billing_term: month-to-month
+    fees:
+      deposit: "The 8 by 20 ft container deposit is $50. The 12 by 30 ft unit deposit is $210. Both are refundable."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Enclosed units at 225 Blake Street South for RVs, boats on trailers, and other vehicles. The indoor units have low-amp outlets for trickle chargers. Cameras run around the clock. The page says an 8 by 20 ft outdoor container is from $110 a month and a 12 by 30 ft powered indoor unit is from $210 a month. Those are starting figures.
+    sources:
+      - url: https://sjstorage.net/
+        title: "SJ Storage"
+    last_verified: "2026-12-01"
