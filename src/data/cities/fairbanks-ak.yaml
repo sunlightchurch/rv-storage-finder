@@ -1,0 +1,71 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: fairbanks-ak
+city: Fairbanks
+state: Alaska
+state_code: AK
+metro: Fairbanks
+summary: >-
+  H and H Service publishes year-round storage for RVs, boats, and campers at two Fairbanks lots. The page prints monthly rates.
+sparefoot_slug: Fairbanks-AK
+neighbor_path: alaska/fairbanks
+sparefoot_note: null
+photo: fairbanks
+listings:
+  - slug: hh-service-van-horn
+    name: "H & H Service"
+    street: "2090 Van Horn Road"
+    city: "Fairbanks"
+    state_code: AK
+    postal_code: "99701"
+    lat: null
+    lng: null
+    phone: "(907) 479-0834"
+    website: "https://h-hservice.com/vehicle-storage/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Storage hours on the page include Monday-Friday 8:00 AM-5:00 PM. The lots are locked outside business hours."
+    price_notes: "Vehicles $60/mth, or $54.00/month for six months or longer. Boats and loaded trailers up to 20 feet $75.00 a month, or $67.50/month for six months or longer. RVs and campers $99/mth."
+    waitlist: null
+    notes: >-
+      Year-round storage for RVs, trucks, cars, boats, and equipment. Payments are handled at this address. No reusable photo of this lot was found.
+    sources:
+      - url: https://h-hservice.com/vehicle-storage/
+        title: "Vehicle storage"
+    last_verified: "2026-12-01"
+
+  - slug: hh-service-phillips-field
+    name: "H & H Service"
+    street: "3050 Phillips Field Road"
+    city: "Fairbanks"
+    state_code: AK
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(907) 479-0834"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    price_notes: "Vehicles $60/mth, or $54.00/month for six months or longer. Boats and loaded trailers up to 20 feet $75.00 a month, or $67.50/month for six months or longer. RVs and campers $99/mth."
+    waitlist: null
+    notes: >-
+      The same page lists this second lot. Customer service starts at 2090 Van Horn Road. The lot is locked outside business hours. No ZIP code is printed for this address. No reusable photo of this lot was found.
+    sources:
+      - url: https://h-hservice.com/vehicle-storage/
+        title: "Vehicle storage"
+    last_verified: "2026-12-01"

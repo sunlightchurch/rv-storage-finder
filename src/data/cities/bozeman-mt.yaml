@@ -1,0 +1,41 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: bozeman-mt
+city: Bozeman
+state: Montana
+state_code: MT
+metro: Bozeman
+summary: >-
+  TES RV publishes RV, boat, and truck storage off I-90 in Bozeman. The page does not print a phone number or a rate.
+sparefoot_slug: Bozeman-MT
+neighbor_path: montana/bozeman
+sparefoot_note: null
+photo: bozeman
+listings:
+  - slug: tes-rv-bozeman
+    name: "TES RV"
+    street: "4455 E Valley Center Rd"
+    city: "Bozeman"
+    state_code: MT
+    postal_code: "59718"
+    lat: null
+    lng: null
+    phone: null
+    website: "https://tesrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: true
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Storage for RVs, boats, and trucks, with automated gates, an on-site RV dump, and cameras. No phone number and no rate are printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://tesrvstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"

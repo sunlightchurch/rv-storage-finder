@@ -1,0 +1,41 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: naples-me
+city: Naples
+state: Maine
+state_code: ME
+metro: Sebago Lake
+summary: >-
+  Long Lake Marina publishes winter boat storage in Naples. The printed prices are seasonal packages, not a monthly rate.
+sparefoot_slug: Naples-ME
+neighbor_path: maine/naples-me
+sparefoot_note: null
+photo: naples-me
+listings:
+  - slug: long-lake-marina-naples
+    name: "Long Lake Marina"
+    street: "933 Roosevelt Trail"
+    city: "Naples"
+    state_code: ME
+    postal_code: "04055"
+    lat: null
+    lng: null
+    phone: "(207) 739-3040"
+    website: "https://www.longlakemarine.com/hartford-ct-boat-storage/"
+    vehicles: [boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Heated on-trailer storage $2,950, heated rack $2,400, indoor on-trailer $2,300, indoor rack $1,800, and outdoor shrink wrap $1,750. Personal watercraft is $925 heated, $775 indoor, and $725 outdoor shrink wrap. The page does not call these monthly."
+    waitlist: null
+    notes: >-
+      Winter boat storage at the Naples marina. Boats over 26 feet are subject to a rate increase. Haul and launch are included. A service center is also printed at 24 Lambs Mill Rd, Naples, ME 04055, (207) 693-3159. After June 1 the page adds $15 a day unless other arrangements are made. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.longlakemarine.com/hartford-ct-boat-storage/
+        title: "Boat storage"
+    last_verified: "2026-12-01"

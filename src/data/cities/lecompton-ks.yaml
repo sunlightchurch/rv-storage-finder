@@ -1,0 +1,42 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: lecompton-ks
+city: Lecompton
+state: Kansas
+state_code: KS
+metro: Lawrence
+summary: >-
+  SNL Storage publishes covered and uncovered stalls for boats, RVs, and campers in Lecompton, between Lawrence and Topeka. The page does not print a rate.
+sparefoot_slug: Lecompton-KS
+neighbor_path: kansas/lecompton
+sparefoot_note: null
+photo: lecompton
+listings:
+  - slug: snl-storage-lecompton
+    name: "SNL Storage"
+    street: "568 N 1800 Rd"
+    city: "Lecompton"
+    state_code: KS
+    postal_code: "66050"
+    lat: null
+    lng: null
+    phone: "(785) 748-1015"
+    website: "https://www.snlstoragellc.com/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    billing_detail: "Contracts are 6 months or 12 months."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor covered and uncovered stalls near Clinton Lake and Perry Lake. Mail goes to 4000 W. 6th, Suite B #209, Lawrence, KS 66049. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.snlstoragellc.com/
+        title: "Official website"
+    last_verified: "2026-12-01"

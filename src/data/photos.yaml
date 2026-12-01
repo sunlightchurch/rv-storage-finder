@@ -5130,6 +5130,306 @@
   license_url: https://creativecommons.org/licenses/by-sa/4.0
   credit_required: true
 
+- id: alaska
+  role: state
+  alt: "Anchorage skyline across Cook Inlet"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/alaska-640.webp
+    "960": photos/alaska-960.webp
+    "1280": photos/alaska-1280.webp
+  author: "Quintin Soloviev"
+  source_url: "https://commons.wikimedia.org/wiki/File:Anchorage,_Alaska_skyline.jpg"
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  credit_required: true
+
+- id: hawaii
+  role: state
+  alt: "Waikiki Beach and Diamond Head in Honolulu"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/hawaii-640.webp
+    "960": photos/hawaii-960.webp
+    "1280": photos/hawaii-1280.webp
+  author: "Frank Schulenburg"
+  source_url: "https://commons.wikimedia.org/wiki/File:Waikiki_Beach_(2024)-L1004709.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: montana
+  role: state
+  alt: "Montana State Capitol in Helena"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/montana-640.webp
+    "960": photos/montana-960.webp
+    "1280": photos/montana-1280.webp
+  author: "David Wilson from Oak Park, Illinois, USA"
+  source_url: "https://commons.wikimedia.org/wiki/File:20210805_77_Montana_State_Capitol,_Helena,_Montana_(51813232911).jpg"
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  credit_required: true
+
+- id: north-dakota
+  role: state
+  alt: "North Dakota State Capitol in Bismarck"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/north-dakota-640.webp
+    "960": photos/north-dakota-960.webp
+    "1280": photos/north-dakota-1280.webp
+  author: "Farragutful"
+  source_url: "https://commons.wikimedia.org/wiki/File:North_Dakota_State_Capitol_04.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: south-dakota
+  role: state
+  alt: "Falls Park on the Big Sioux River in Sioux Falls"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/south-dakota-640.webp
+    "960": photos/south-dakota-960.webp
+    "1280": photos/south-dakota-1280.webp
+  author: "Richard N Horne"
+  source_url: "https://commons.wikimedia.org/wiki/File:Falls_Park,_Sioux_Falls,_South_Dakota.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: wyoming
+  role: state
+  alt: "Wyoming State Capitol in Cheyenne"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/wyoming-640.webp
+    "960": photos/wyoming-960.webp
+    "1280": photos/wyoming-1280.webp
+  author: "Boston Public Library"
+  source_url: "https://commons.wikimedia.org/wiki/File:State_capitol_building,_Cheyenne,_Wyoming.jpg"
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  credit_required: true
+
+- id: anchorage
+  role: city
+  alt: "Downtown Anchorage, Alaska"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/anchorage-640.webp
+    "960": photos/anchorage-960.webp
+    "1280": photos/anchorage-1280.webp
+  author: "Quintin Soloviev"
+  source_url: "https://commons.wikimedia.org/wiki/File:Anchorage,_Alaska.jpg"
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  credit_required: true
+
+- id: fairbanks
+  role: city
+  alt: "Downtown Fairbanks, Alaska"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/fairbanks-640.webp
+    "960": photos/fairbanks-960.webp
+    "1280": photos/fairbanks-1280.webp
+  author: "FairbanksMike"
+  source_url: "https://commons.wikimedia.org/wiki/File:Downtown_Fairbanks,_Alaska.jpg"
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  credit_required: true
+
+- id: honolulu
+  role: city
+  alt: "The Royal Hawaiian hotel on Waikiki Beach"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/honolulu-640.webp
+    "960": photos/honolulu-960.webp
+    "1280": photos/honolulu-1280.webp
+  author: "Frank Schulenburg"
+  source_url: "https://commons.wikimedia.org/wiki/File:The_Royal_Hawaiian_(2024)-L1004750.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: billings
+  role: city
+  alt: "Billings, Montana skyline from the railyard"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/billings-640.webp
+    "960": photos/billings-960.webp
+    "1280": photos/billings-1280.webp
+  author: "Quintin Soloviev"
+  source_url: "https://commons.wikimedia.org/wiki/File:Billings,_Montana_skyline_from_the_railyard.jpg"
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  credit_required: true
+
+- id: missoula
+  role: city
+  alt: "The Missoula valley and mountains in Montana"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/missoula-640.webp
+    "960": photos/missoula-960.webp
+    "1280": photos/missoula-1280.webp
+  author: "Jstuby"
+  source_url: "https://commons.wikimedia.org/wiki/File:Missoula_Montana_20210630.jpg"
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit_required: false
+
+- id: bozeman
+  role: city
+  alt: "The Hathhorn Building in downtown Bozeman, Montana"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/bozeman-640.webp
+    "960": photos/bozeman-960.webp
+    "1280": photos/bozeman-1280.webp
+  author: "Tim Evanson"
+  source_url: "https://commons.wikimedia.org/wiki/File:Hathhorn_Building_-_Bozeman_Montana_-_2013-07-09.jpg"
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  credit_required: true
+
+- id: fargo
+  role: city
+  alt: "Downtown Fargo, North Dakota"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/fargo-640.webp
+    "960": photos/fargo-960.webp
+    "1280": photos/fargo-1280.webp
+  author: "P. Hughes"
+  source_url: "https://commons.wikimedia.org/wiki/File:Downtown_Fargo_District_01.jpg"
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  credit_required: true
+
+- id: bismarck
+  role: city
+  alt: "Downtown Bismarck, North Dakota"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/bismarck-640.webp
+    "960": photos/bismarck-960.webp
+    "1280": photos/bismarck-1280.webp
+  author: "Andrew Filer from Seattle (ex-Minneapolis)"
+  source_url: "https://commons.wikimedia.org/wiki/File:Bismarck,_North_Dakota_(3824855267).jpg"
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  credit_required: true
+
+- id: sioux-falls
+  role: city
+  alt: "Falls Park and downtown Sioux Falls, South Dakota"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/sioux-falls-640.webp
+    "960": photos/sioux-falls-960.webp
+    "1280": photos/sioux-falls-1280.webp
+  author: "Maxpower2727"
+  source_url: "https://commons.wikimedia.org/wiki/File:Falls_Park_and_Downtown_09-17-23.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: cheyenne
+  role: city
+  alt: "Downtown Cheyenne, Wyoming"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/cheyenne-640.webp
+    "960": photos/cheyenne-960.webp
+    "1280": photos/cheyenne-1280.webp
+  author: "Tony Webster from Minneapolis, Minnesota"
+  source_url: "https://commons.wikimedia.org/wiki/File:Downtown_Cheyenne,_Wyoming_(28169024324).jpg"
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  credit_required: true
+
+- id: casper
+  role: city
+  alt: "The Bishop House in Casper, Wyoming"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/casper-640.webp
+    "960": photos/casper-960.webp
+    "1280": photos/casper-1280.webp
+  author: "Chevsapher"
+  source_url: "https://commons.wikimedia.org/wiki/File:Bishop_House_(Casper,_Wyoming)_1.JPG"
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit_required: false
+
+- id: topeka
+  role: city
+  alt: "Kansas State Capitol in Topeka"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/topeka-640.webp
+    "960": photos/topeka-960.webp
+    "1280": photos/topeka-1280.webp
+  author: "w_lemay"
+  source_url: "https://commons.wikimedia.org/wiki/File:Kansas_State_Capitol,_8th_Avenue_and_Van_Buren_Street,_Topeka,_KS.jpg"
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  credit_required: true
+
+- id: lecompton
+  role: city
+  alt: "Lecompton City Hall in Kansas"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/lecompton-640.webp
+    "960": photos/lecompton-960.webp
+    "1280": photos/lecompton-1280.webp
+  author: "Ser Amantio di Nicolao"
+  source_url: "https://commons.wikimedia.org/wiki/File:Lecompton,_Kansas_city_hall.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: naples-me
+  role: city
+  alt: "Naples, Maine, beside Long Lake"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/naples-me-640.webp
+    "960": photos/naples-me-960.webp
+    "1280": photos/naples-me-1280.webp
+  author: "Peetlesnumber1"
+  source_url: "https://commons.wikimedia.org/wiki/File:Naples_Maine_aerial_01.JPG"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
 - id: life-rv-coast
   role: generic
   alt: A motorhome parked above the coast at sunset, not a storage facility

@@ -1,0 +1,71 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: anchorage-ak
+city: Anchorage
+state: Alaska
+state_code: AK
+metro: Anchorage
+summary: >-
+  These Anchorage yards publish storage for boats and RVs. Neither page prints a monthly rate.
+sparefoot_slug: Anchorage-AK
+neighbor_path: alaska/anchorage
+sparefoot_note: null
+photo: anchorage
+listings:
+  - slug: alaska-recreational-storage
+    name: "Alaska Recreational Storage"
+    street: "540 W Potter Drive"
+    city: "Anchorage"
+    state_code: AK
+    postal_code: "99503"
+    lat: null
+    lng: null
+    phone: "(907) 360-6333"
+    website: "https://www.alaskarecstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      A monitored yard for boats, RVs, autos, and trailers, with 20, 30, and 35 foot spaces. Access is 24 hours. A mechanic is on site. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.alaskarecstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: ak-secured-46th
+    name: "AK Secured Self-Storage"
+    street: "941 E 46th Court"
+    city: "Anchorage"
+    state_code: AK
+    postal_code: "99503"
+    lat: null
+    lng: null
+    phone: "(907) 330-4199"
+    website: "https://www.aksecuredstorage.com/boat-and-rv-storage"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Uncovered outdoor storage for boats, campers, and RVs. The lot is fenced and lighted, with a mobile gate and surveillance. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.aksecuredstorage.com/boat-and-rv-storage
+        title: "Boat and RV storage"
+    last_verified: "2026-12-01"

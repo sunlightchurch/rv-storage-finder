@@ -1,0 +1,41 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: honolulu-hi
+city: Honolulu
+state: Hawaii
+state_code: HI
+metro: Honolulu
+summary: >-
+  Ohana Self Storage publishes indoor and outdoor space for boats, RVs, and trailers on Puuhale Road. The page does not print a vehicle rate.
+sparefoot_slug: Honolulu-HI
+neighbor_path: hawaii/honolulu
+sparefoot_note: null
+photo: honolulu
+listings:
+  - slug: ohana-puuhale
+    name: "Ohana Self Storage"
+    street: "348 Puuhale Rd"
+    city: "Honolulu"
+    state_code: HI
+    postal_code: "96819"
+    lat: null
+    lng: null
+    phone: null
+    website: "https://www.ohanaselfstorage.com/units"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Enclosed boat parking and indoor and outdoor vehicle storage for boats, RVs, and trailers. The page says video surveillance runs 24/7. No phone number and no vehicle rate are printed on the units page. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.ohanaselfstorage.com/units
+        title: "Ohana Self Storage units"
+    last_verified: "2026-12-01"

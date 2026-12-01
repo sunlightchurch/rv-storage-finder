@@ -1,0 +1,42 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: missoula-mt
+city: Missoula
+state: Montana
+state_code: MT
+metro: Missoula
+summary: >-
+  O'Keefe Creek publishes RV and boat storage on Highway 10 West in Missoula. The page does not print a phone number or a rate.
+sparefoot_slug: Missoula-MT
+neighbor_path: montana/missoula
+sparefoot_note: null
+photo: missoula
+listings:
+  - slug: okeefe-creek-missoula
+    name: "O'Keefe Creek RV & Boat Storage"
+    street: "9070 Highway 10 West"
+    city: "Missoula"
+    state_code: MT
+    postal_code: "59808"
+    lat: null
+    lng: null
+    phone: null
+    website: "https://www.okeefecreekrvandboatstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    access_hours: "Access 24 hours. Office 9:00 AM-5:00 PM every day."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The page lists on-site security and digital video surveillance. No phone number and no rate are printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.okeefecreekrvandboatstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"

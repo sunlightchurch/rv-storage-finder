@@ -1,0 +1,72 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: cheyenne-wy
+city: Cheyenne
+state: Wyoming
+state_code: WY
+metro: Cheyenne
+summary: >-
+  I-25 RV Storage and Cowboy Storage publish RV and boat parking in Cheyenne. Cowboy prints space prices without a billing period. I-25 does not print a rate.
+sparefoot_slug: Cheyenne-WY
+neighbor_path: wyoming/cheyenne
+sparefoot_note: null
+photo: cheyenne
+listings:
+  - slug: i25-rv-storage
+    name: "I-25 RV Storage"
+    street: "2750 Broken Arrow Rd"
+    city: "Cheyenne"
+    state_code: WY
+    postal_code: "82007"
+    lat: null
+    lng: null
+    phone: "(307) 788-7867"
+    website: "https://www.i-25rvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: true
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access 6:00 AM-10:00 PM daily. Office Monday-Friday 9:30 AM-5:30 PM, Saturday-Sunday 10:00 AM-4:00 PM."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered and uncovered parking for RVs and boats. The page lists a dump station, an air compressor, one-hour electric outlets, a fence, and video surveillance. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.i-25rvstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: cowboy-storage-cheyenne
+    name: "Cowboy Storage"
+    street: "2262 Road 220"
+    city: "Cheyenne"
+    state_code: WY
+    postal_code: "82009"
+    lat: null
+    lng: null
+    phone: "(307) 316-3299"
+    website: "https://www.cowboystoragewyo.com/"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: "Uncovered parking is $82.50 and up. Enclosed parking is $293.33. The page does not say the billing period."
+    waitlist: null
+    notes: >-
+      Enclosed and uncovered parking north of Cheyenne at exit 21. The page says access is 24 hours and video surveillance is digital. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.cowboystoragewyo.com/
+        title: "Official website"
+    last_verified: "2026-12-01"

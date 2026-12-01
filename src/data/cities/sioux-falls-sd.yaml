@@ -1,0 +1,100 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: sioux-falls-sd
+city: Sioux Falls
+state: South Dakota
+state_code: SD
+metro: Sioux Falls
+summary: >-
+  These facilities publish RV or boat storage around Sioux Falls, in Harrisburg, Worthing, and Hartford. I-29 Storage prints unit prices without a billing period.
+sparefoot_slug: Sioux-Falls-SD
+neighbor_path: south-dakota/sioux-falls
+sparefoot_note: null
+photo: sioux-falls
+listings:
+  - slug: i29-harrisburg
+    name: "I29 Storage"
+    street: "47106 Tallgrass Cir."
+    city: "Harrisburg"
+    state_code: SD
+    postal_code: "57032"
+    lat: null
+    lng: null
+    phone: "(605) 359-9691"
+    website: "https://www.i-29storage.com/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: "A 14 by 45 foot unit is $210 and a 14 by 65 foot unit is $240. The page does not say the billing period."
+    waitlist: null
+    notes: >-
+      Enclosed units for RVs, campers, and boats, with 12-foot-wide by 14-foot-tall doors, lights, and electrical outlets. Access is 24/7. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.i-29storage.com/
+        title: "I29 Storage"
+    last_verified: "2026-12-01"
+
+  - slug: i29-worthing
+    name: "I29 Storage"
+    street: "28019 Boondock Ave."
+    city: "Worthing"
+    state_code: SD
+    postal_code: "57077"
+    lat: null
+    lng: null
+    phone: "(605) 359-9691"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: "A 15 by 50 foot unit is $220. The page does not say the billing period."
+    waitlist: null
+    notes: >-
+      The same page lists this Worthing lot for RVs, campers, and boats, with the same 12-by-14-foot doors and 24/7 access. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.i-29storage.com/
+        title: "I29 Storage"
+    last_verified: "2026-12-01"
+
+  - slug: hartford-rv-sd
+    name: "Hartford RV & Boat Storage Solutions"
+    street: "1135 Rudd Trail"
+    city: "Hartford"
+    state_code: SD
+    postal_code: "57033"
+    lat: null
+    lng: null
+    phone: "(605) 400-7537"
+    website: "https://www.hartfordrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Access 24 hours. Office 9:00 AM-5:00 PM every day."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Storage for campers, motorhomes, boats, and trucks just west of Sioux Falls. The lot is fenced and cameras run 24/7. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.hartfordrvstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
