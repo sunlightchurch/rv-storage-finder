@@ -45357,6 +45357,32 @@
   ],
   "storexpress-ambridge": [
     {
+      "creator": "STORExpress Ambridge",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storexpressselfstorage.com/locations/ambridge-pa-15003",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/storexpress-ambridge-1-640.webp",
+        "1024": "facility-photos/storexpress-ambridge-1-800.webp"
+      }
+    },
+    {
+      "creator": "STORExpress Ambridge",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storexpressselfstorage.com/locations/warren-oh-44484",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 618,
+      "height": 340,
+      "files": {
+        "640": "facility-photos/storexpress-ambridge-2-640.webp",
+        "1024": "facility-photos/storexpress-ambridge-2-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -45425,6 +45451,19 @@
     }
   ],
   "storexpress-etna-butler": [
+    {
+      "creator": "STORExpress Etna on Butler",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storexpressselfstorage.com/locations/pittsburgh-pa-15223",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/storexpress-etna-butler-1-640.webp",
+        "1024": "facility-photos/storexpress-etna-butler-1-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -45495,6 +45534,19 @@
   ],
   "storexpress-forest-hills": [
     {
+      "creator": "STORExpress Forest Hills",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storexpressselfstorage.com/locations/pittsburgh-pa-15221",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/storexpress-forest-hills-1-640.webp",
+        "1024": "facility-photos/storexpress-forest-hills-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -45523,6 +45575,19 @@
   },
   "storexpress-mckees-rocks": [
     {
+      "creator": "STORExpress McKees Rocks",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storexpressselfstorage.com/locations/mc-kees-rocks-pa-15136",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 848,
+      "files": {
+        "640": "facility-photos/storexpress-mckees-rocks-1-640.webp",
+        "1024": "facility-photos/storexpress-mckees-rocks-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -45537,6 +45602,32 @@
     }
   ],
   "storexpress-slippery-rock": [
+    {
+      "creator": "STORExpress Slippery Rock",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storexpressselfstorage.com/locations/slippery-rock-pa-16057",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/storexpress-slippery-rock-1-640.webp",
+        "1024": "facility-photos/storexpress-slippery-rock-1-800.webp"
+      }
+    },
+    {
+      "creator": "STORExpress Slippery Rock",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storexpressselfstorage.com/view-locations",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/storexpress-slippery-rock-2-640.webp",
+        "1024": "facility-photos/storexpress-slippery-rock-2-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -45553,6 +45644,19 @@
   ],
   "storexpress-export": [
     {
+      "creator": "STORExpress Murrysville",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storexpressselfstorage.com/locations/export-pa-15632",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/storexpress-export-1-640.webp",
+        "1024": "facility-photos/storexpress-export-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -45568,6 +45672,19 @@
   ],
   "storexpress-south-hills": [
     {
+      "creator": "STORExpress South Hills",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storexpressselfstorage.com/locations/pittsburgh-pa-15210",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/storexpress-south-hills-1-640.webp",
+        "1024": "facility-photos/storexpress-south-hills-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -45582,6 +45699,19 @@
     }
   ],
   "storexpress-new-kensington": [
+    {
+      "creator": "STORExpress New Kensington",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storexpressselfstorage.com/locations/new-kensington-pa-15068",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 618,
+      "height": 340,
+      "files": {
+        "640": "facility-photos/storexpress-new-kensington-1-640.webp",
+        "1024": "facility-photos/storexpress-new-kensington-1-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -45612,6 +45742,19 @@
     }
   ],
   "storexpress-mount-pleasant": [
+    {
+      "creator": "STORExpress Mount Pleasant",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storexpressselfstorage.com/locations/mount-pleasant-pa-15666",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 597,
+      "files": {
+        "640": "facility-photos/storexpress-mount-pleasant-1-640.webp",
+        "1024": "facility-photos/storexpress-mount-pleasant-1-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -53021,6 +53164,71 @@
   },
   "harrisburg-east-rv-storage": [
     {
+      "creator": "Harrisburg East Campground & Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://hbgeastcampground.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 389,
+      "files": {
+        "640": "facility-photos/harrisburg-east-rv-storage-1-640.webp",
+        "1024": "facility-photos/harrisburg-east-rv-storage-1-800.webp"
+      }
+    },
+    {
+      "creator": "Harrisburg East Campground & Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://hbgeastcampground.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 500,
+      "height": 375,
+      "files": {
+        "640": "facility-photos/harrisburg-east-rv-storage-2-640.webp",
+        "1024": "facility-photos/harrisburg-east-rv-storage-2-800.webp"
+      }
+    },
+    {
+      "creator": "Harrisburg East Campground & Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://hbgeastcampground.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 500,
+      "height": 340,
+      "files": {
+        "640": "facility-photos/harrisburg-east-rv-storage-3-640.webp",
+        "1024": "facility-photos/harrisburg-east-rv-storage-3-800.webp"
+      }
+    },
+    {
+      "creator": "Harrisburg East Campground & Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://hbgeastcampground.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 500,
+      "height": 375,
+      "files": {
+        "640": "facility-photos/harrisburg-east-rv-storage-4-640.webp",
+        "1024": "facility-photos/harrisburg-east-rv-storage-4-800.webp"
+      }
+    },
+    {
+      "creator": "Harrisburg East Campground & Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://hbgeastcampground.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 500,
+      "height": 314,
+      "files": {
+        "640": "facility-photos/harrisburg-east-rv-storage-5-640.webp",
+        "1024": "facility-photos/harrisburg-east-rv-storage-5-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -54257,6 +54465,32 @@
   ],
   "heritage-rv-leesport": [
     {
+      "creator": "Heritage RV Storage - Leesport",
+      "captured_at": "2026-12-01",
+      "source_url": "https://heritagervstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/heritage-rv-leesport-1-640.webp",
+        "1024": "facility-photos/heritage-rv-leesport-1-800.webp"
+      }
+    },
+    {
+      "creator": "Heritage RV Storage - Leesport",
+      "captured_at": "2026-12-01",
+      "source_url": "https://heritagervstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 450,
+      "files": {
+        "640": "facility-photos/heritage-rv-leesport-2-640.webp",
+        "1024": "facility-photos/heritage-rv-leesport-2-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -55273,6 +55507,32 @@
   ],
   "premier-dillsburg": [
     {
+      "creator": "Premier Boat & RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.premierboatrvstorage.com/about",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 622,
+      "height": 295,
+      "files": {
+        "640": "facility-photos/premier-dillsburg-1-640.webp",
+        "1024": "facility-photos/premier-dillsburg-1-800.webp"
+      }
+    },
+    {
+      "creator": "Premier Boat & RV Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.premierboatrvstorage.com/units",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 687,
+      "height": 266,
+      "files": {
+        "640": "facility-photos/premier-dillsburg-2-640.webp",
+        "1024": "facility-photos/premier-dillsburg-2-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -55288,6 +55548,71 @@
   ],
   "storage-sense-dover-pa": [
     {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/PA/Dover/sense-dover-virginia-avenue-self-service/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 525,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/storage-sense-dover-pa-1-640.webp",
+        "1024": "facility-photos/storage-sense-dover-pa-1-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/PA/Dover/sense-dover-virginia-avenue-self-service/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 525,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/storage-sense-dover-pa-2-640.webp",
+        "1024": "facility-photos/storage-sense-dover-pa-2-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/PA/Dover/sense-dover-virginia-avenue-self-service/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 525,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/storage-sense-dover-pa-3-640.webp",
+        "1024": "facility-photos/storage-sense-dover-pa-3-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/PA/Dover/sense-dover-virginia-avenue-self-service/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 525,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/storage-sense-dover-pa-4-640.webp",
+        "1024": "facility-photos/storage-sense-dover-pa-4-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/PA/Dover/sense-dover-virginia-avenue-self-service/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 525,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/storage-sense-dover-pa-5-640.webp",
+        "1024": "facility-photos/storage-sense-dover-pa-5-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -55302,6 +55627,71 @@
     }
   ],
   "storage-point-portersville": [
+    {
+      "creator": "Storage Point",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.thestorageadvantage.com/storage-units/pennsylvania/portersville/storage-point/fisher-rd",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 675,
+      "height": 425,
+      "files": {
+        "640": "facility-photos/storage-point-portersville-1-640.webp",
+        "1024": "facility-photos/storage-point-portersville-1-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Point",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.thestorageadvantage.com/storage-units/pennsylvania/portersville/storage-point/fisher-rd",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 675,
+      "height": 425,
+      "files": {
+        "640": "facility-photos/storage-point-portersville-2-640.webp",
+        "1024": "facility-photos/storage-point-portersville-2-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Point",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.thestorageadvantage.com/storage-units/pennsylvania/portersville/storage-point/fisher-rd",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 675,
+      "height": 425,
+      "files": {
+        "640": "facility-photos/storage-point-portersville-3-640.webp",
+        "1024": "facility-photos/storage-point-portersville-3-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Point",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.thestorageadvantage.com/storage-units/pennsylvania/portersville/storage-point/fisher-rd",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 675,
+      "height": 425,
+      "files": {
+        "640": "facility-photos/storage-point-portersville-4-640.webp",
+        "1024": "facility-photos/storage-point-portersville-4-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Point",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.thestorageadvantage.com/storage-units/pennsylvania/portersville/storage-point/fisher-rd",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 1280,
+      "files": {
+        "640": "facility-photos/storage-point-portersville-5-640.webp",
+        "1024": "facility-photos/storage-point-portersville-5-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -55468,6 +55858,45 @@
   ],
   "sense-scranton": [
     {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/PA/Scranton/sense-scranton/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 525,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/sense-scranton-1-640.webp",
+        "1024": "facility-photos/sense-scranton-1-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/PA/Scranton/sense-scranton/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 525,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/sense-scranton-2-640.webp",
+        "1024": "facility-photos/sense-scranton-2-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/PA/Scranton/sense-scranton/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 525,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/sense-scranton-3-640.webp",
+        "1024": "facility-photos/sense-scranton-3-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -55513,6 +55942,19 @@
   ],
   "sense-carlisle-trindle": [
     {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/PA/Carlisle/sense-carlisle-trindle/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 400,
+      "files": {
+        "640": "facility-photos/sense-carlisle-trindle-1-640.webp",
+        "1024": "facility-photos/sense-carlisle-trindle-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -55528,6 +55970,19 @@
   ],
   "sense-lancaster-gehman": [
     {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/PA/Lancaster/sense-lancaster-gehman/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 600,
+      "height": 350,
+      "files": {
+        "640": "facility-photos/sense-lancaster-gehman-1-640.webp",
+        "1024": "facility-photos/sense-lancaster-gehman-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -55542,6 +55997,19 @@
     }
   ],
   "sense-mechanicsburg": [
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/PA/Mechanicsburg/sense-mechanicsburg/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 600,
+      "height": 401,
+      "files": {
+        "640": "facility-photos/sense-mechanicsburg-1-640.webp",
+        "1024": "facility-photos/sense-mechanicsburg-1-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -55603,6 +56071,71 @@
   ],
   "sense-bethlehem": [
     {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/PA/Bethlehem/sense-bethlehem/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 525,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/sense-bethlehem-1-640.webp",
+        "1024": "facility-photos/sense-bethlehem-1-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/PA/Bethlehem/sense-bethlehem/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 525,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/sense-bethlehem-2-640.webp",
+        "1024": "facility-photos/sense-bethlehem-2-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/PA/Bethlehem/sense-bethlehem/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 525,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/sense-bethlehem-3-640.webp",
+        "1024": "facility-photos/sense-bethlehem-3-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/PA/Bethlehem/sense-bethlehem/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 525,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/sense-bethlehem-4-640.webp",
+        "1024": "facility-photos/sense-bethlehem-4-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/PA/Bethlehem/sense-bethlehem/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 525,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/sense-bethlehem-5-640.webp",
+        "1024": "facility-photos/sense-bethlehem-5-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -55632,6 +56165,19 @@
     }
   ],
   "sense-easton": [
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/PA/Easton/sense-easton-1117/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/sense-easton-1-640.webp",
+        "1024": "facility-photos/sense-easton-1-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -57883,5 +58429,31 @@
         "1024": "facility-photos/space-city-brookshire-5-800.webp"
       }
     }
-  ]
+  ],
+  "storexpress-etna-hafner": {
+    "creator": "STORExpress Etna on Hafner",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.storexpressselfstorage.com/locations/hafner-avenue-pittsburgh-pa-15223",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 533,
+    "files": {
+      "640": "facility-photos/storexpress-etna-hafner-1-640.webp",
+      "1024": "facility-photos/storexpress-etna-hafner-1-800.webp"
+    }
+  },
+  "storexpress-turtle-creek": {
+    "creator": "STORExpress Turtle Creek",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.storexpressselfstorage.com/locations/turtle-creek-pa-15145",
+    "source_kind": "website",
+    "license": "Facility website",
+    "width": 800,
+    "height": 450,
+    "files": {
+      "640": "facility-photos/storexpress-turtle-creek-1-640.webp",
+      "1024": "facility-photos/storexpress-turtle-creek-1-800.webp"
+    }
+  }
 }
