@@ -35257,6 +35257,71 @@
   ],
   "cubesmart-chatham-cary": [
     {
+      "creator": "CubeSmart Self Storage of Cary",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.cubesmart.com/north-carolina-self-storage/cary-self-storage/drive-up/399.html",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 571,
+      "files": {
+        "640": "facility-photos/cubesmart-chatham-cary-1-640.webp",
+        "1024": "facility-photos/cubesmart-chatham-cary-1-800.webp"
+      }
+    },
+    {
+      "creator": "CubeSmart Self Storage of Cary",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.cubesmart.com/north-carolina-self-storage/cary-self-storage/drive-up/399.html",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 686,
+      "height": 702,
+      "files": {
+        "640": "facility-photos/cubesmart-chatham-cary-2-640.webp",
+        "1024": "facility-photos/cubesmart-chatham-cary-2-800.webp"
+      }
+    },
+    {
+      "creator": "CubeSmart Self Storage of Cary",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.cubesmart.com/north-carolina-self-storage/cary-self-storage/drive-up/399.html",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 479,
+      "height": 700,
+      "files": {
+        "640": "facility-photos/cubesmart-chatham-cary-3-640.webp",
+        "1024": "facility-photos/cubesmart-chatham-cary-3-800.webp"
+      }
+    },
+    {
+      "creator": "CubeSmart Self Storage of Cary",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.cubesmart.com/north-carolina-self-storage/cary-self-storage/drive-up/399.html",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 576,
+      "height": 700,
+      "files": {
+        "640": "facility-photos/cubesmart-chatham-cary-4-640.webp",
+        "1024": "facility-photos/cubesmart-chatham-cary-4-800.webp"
+      }
+    },
+    {
+      "creator": "CubeSmart Self Storage of Cary",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.cubesmart.com/north-carolina-self-storage/cary-self-storage/drive-up/399.html",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 637,
+      "height": 700,
+      "files": {
+        "640": "facility-photos/cubesmart-chatham-cary-5-640.webp",
+        "1024": "facility-photos/cubesmart-chatham-cary-5-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -40997,6 +41062,19 @@
   ],
   "pinnacle-storage-air-station-jacksonville-nc": [
     {
+      "creator": "Pinnacle Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.pinnaclestorage.net/locations/jacksonville-nc-28540",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/pinnacle-storage-air-station-jacksonville-nc-1-640.webp",
+        "1024": "facility-photos/pinnacle-storage-air-station-jacksonville-nc-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -41011,6 +41089,32 @@
     }
   ],
   "pinnacle-storage-gum-branch-jacksonville-nc": [
+    {
+      "creator": "Pinnacle Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.pinnaclestorage.net/locations/gum-branch-road-jacksonville-nc-28540",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/pinnacle-storage-gum-branch-jacksonville-nc-1-640.webp",
+        "1024": "facility-photos/pinnacle-storage-gum-branch-jacksonville-nc-1-800.webp"
+      }
+    },
+    {
+      "creator": "Pinnacle Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.pinnaclestorage.net/view-locations",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 393,
+      "files": {
+        "640": "facility-photos/pinnacle-storage-gum-branch-jacksonville-nc-2-640.webp",
+        "1024": "facility-photos/pinnacle-storage-gum-branch-jacksonville-nc-2-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -48086,21 +48190,19 @@
       }
     }
   ],
-  "uhaul-1024319": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/uhaul-1024319-sat-640.webp",
-        "1024": "facility-photos/uhaul-1024319-sat-800.webp"
-      }
+  "uhaul-1024319": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/uhaul-1024319-sat-640.webp",
+      "1024": "facility-photos/uhaul-1024319-sat-800.webp"
     }
-  ],
+  },
   "uhaul-1027302": [
     {
       "creator": "Esri",
@@ -48671,21 +48773,19 @@
       }
     }
   ],
-  "uhaul-1036309": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/uhaul-1036309-sat-640.webp",
-        "1024": "facility-photos/uhaul-1036309-sat-800.webp"
-      }
+  "uhaul-1036309": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/uhaul-1036309-sat-640.webp",
+      "1024": "facility-photos/uhaul-1036309-sat-800.webp"
     }
-  ],
+  },
   "uhaul-1036410": [
     {
       "creator": "Esri",
@@ -55100,6 +55200,32 @@
   ],
   "bamboo-mini-boone": [
     {
+      "creator": "Bamboo Mini Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.bambooministorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 418,
+      "files": {
+        "640": "facility-photos/bamboo-mini-boone-1-640.webp",
+        "1024": "facility-photos/bamboo-mini-boone-1-800.webp"
+      }
+    },
+    {
+      "creator": "Bamboo Mini Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.bambooministorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 346,
+      "files": {
+        "640": "facility-photos/bamboo-mini-boone-2-640.webp",
+        "1024": "facility-photos/bamboo-mini-boone-2-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -55919,6 +56045,32 @@
   ],
   "usa-beulaville": [
     {
+      "creator": "USA Storage Solutions",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.usastoragesolutions.com/pages/rv-boat-storage-beulaville",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 441,
+      "files": {
+        "640": "facility-photos/usa-beulaville-1-640.webp",
+        "1024": "facility-photos/usa-beulaville-1-800.webp"
+      }
+    },
+    {
+      "creator": "USA Storage Solutions",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.usastoragesolutions.com/pages/rv-boat-storage-beulaville",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 521,
+      "files": {
+        "640": "facility-photos/usa-beulaville-2-640.webp",
+        "1024": "facility-photos/usa-beulaville-2-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -55948,6 +56100,19 @@
     }
   ],
   "usa-parkton": [
+    {
+      "creator": "USA Storage Solutions",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.usastoragesolutions.com/pages/camper-and-boat-storage-parkton-nc",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 350,
+      "files": {
+        "640": "facility-photos/usa-parkton-2-640.webp",
+        "1024": "facility-photos/usa-parkton-2-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -56585,6 +56750,71 @@
     }
   ],
   "sense-surf-city": [
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/NC/Surf-City/sense-surf-city/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 640,
+      "height": 360,
+      "files": {
+        "640": "facility-photos/sense-surf-city-1-640.webp",
+        "1024": "facility-photos/sense-surf-city-1-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/NC/Surf-City/sense-surf-city/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 640,
+      "height": 360,
+      "files": {
+        "640": "facility-photos/sense-surf-city-2-640.webp",
+        "1024": "facility-photos/sense-surf-city-2-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/NC/Surf-City/sense-surf-city/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 640,
+      "height": 360,
+      "files": {
+        "640": "facility-photos/sense-surf-city-3-640.webp",
+        "1024": "facility-photos/sense-surf-city-3-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/NC/Surf-City/sense-surf-city/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 640,
+      "height": 360,
+      "files": {
+        "640": "facility-photos/sense-surf-city-4-640.webp",
+        "1024": "facility-photos/sense-surf-city-4-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/NC/Surf-City/sense-surf-city/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 640,
+      "height": 360,
+      "files": {
+        "640": "facility-photos/sense-surf-city-5-640.webp",
+        "1024": "facility-photos/sense-surf-city-5-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -58818,5 +59048,72 @@
       "640": "facility-photos/storexpress-turtle-creek-1-640.webp",
       "1024": "facility-photos/storexpress-turtle-creek-1-800.webp"
     }
-  }
+  },
+  "sense-claremont": [
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/NC/Claremont/sense-claremont/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 525,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/sense-claremont-1-640.webp",
+        "1024": "facility-photos/sense-claremont-1-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/NC/Claremont/sense-claremont/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 525,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/sense-claremont-2-640.webp",
+        "1024": "facility-photos/sense-claremont-2-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/NC/Claremont/sense-claremont/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 525,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/sense-claremont-3-640.webp",
+        "1024": "facility-photos/sense-claremont-3-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/NC/Claremont/sense-claremont/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 525,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/sense-claremont-4-640.webp",
+        "1024": "facility-photos/sense-claremont-4-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Sense",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.storagesense.com/location/USA/NC/Claremont/sense-claremont/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 525,
+      "height": 300,
+      "files": {
+        "640": "facility-photos/sense-claremont-5-640.webp",
+        "1024": "facility-photos/sense-claremont-5-800.webp"
+      }
+    }
+  ]
 }
