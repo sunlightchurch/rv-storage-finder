@@ -12,19 +12,34 @@
       "1024": "facility-photos/advantage-boat-and-rv-surprise-1024.webp"
     }
   },
-  "boomoo-storage": {
-    "creator": "allen",
-    "captured_at": "2022-06-11",
-    "source_url": "https://www.mapillary.com/app/?pKey=188779756923051",
-    "mapillary_image_id": "188779756923051",
-    "license": "CC BY-SA 4.0",
-    "width": 1024,
-    "height": 768,
-    "files": {
-      "640": "facility-photos/boomoo-storage-640.webp",
-      "1024": "facility-photos/boomoo-storage-1024.webp"
+  "boomoo-storage": [
+    {
+      "creator": "BooMoo Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.boomoostorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 407,
+      "files": {
+        "640": "facility-photos/boomoo-storage-1-640.webp",
+        "1024": "facility-photos/boomoo-storage-1-800.webp"
+      }
+    },
+    {
+      "creator": "allen",
+      "captured_at": "2022-06-11",
+      "source_url": "https://www.mapillary.com/app/?pKey=188779756923051",
+      "mapillary_image_id": "188779756923051",
+      "license": "CC BY-SA 4.0",
+      "width": 1024,
+      "height": 768,
+      "files": {
+        "640": "facility-photos/boomoo-storage-640.webp",
+        "1024": "facility-photos/boomoo-storage-1024.webp"
+      }
     }
-  },
+  ],
   "burgarello-boat-rv-storage": {
     "creator": "marker_geo",
     "captured_at": "2025-08-03",
@@ -90,19 +105,60 @@
       "1024": "facility-photos/extra-space-phoenix-broadway-1024.webp"
     }
   },
-  "gator-state-storage-fort-pierce": {
-    "creator": "fdot_vl",
-    "captured_at": "2017-05-12",
-    "source_url": "https://www.mapillary.com/app/?pKey=915669188994449",
-    "mapillary_image_id": "915669188994449",
-    "license": "CC BY-SA 4.0",
-    "width": 1024,
-    "height": 768,
-    "files": {
-      "640": "facility-photos/gator-state-storage-fort-pierce-640.webp",
-      "1024": "facility-photos/gator-state-storage-fort-pierce-1024.webp"
+  "gator-state-storage-fort-pierce": [
+    {
+      "creator": "Gator State Storage - Fort Pierce",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.fortpierce-storage.com/pages/rent",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/gator-state-storage-fort-pierce-1-640.webp",
+        "1024": "facility-photos/gator-state-storage-fort-pierce-1-800.webp"
+      }
+    },
+    {
+      "creator": "Gator State Storage - Fort Pierce",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.fortpierce-storage.com/pages/rent",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 1067,
+      "files": {
+        "640": "facility-photos/gator-state-storage-fort-pierce-2-640.webp",
+        "1024": "facility-photos/gator-state-storage-fort-pierce-2-800.webp"
+      }
+    },
+    {
+      "creator": "Gator State Storage - Fort Pierce",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.fortpierce-storage.com/pages/rent",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/gator-state-storage-fort-pierce-3-640.webp",
+        "1024": "facility-photos/gator-state-storage-fort-pierce-3-800.webp"
+      }
+    },
+    {
+      "creator": "fdot_vl",
+      "captured_at": "2017-05-12",
+      "source_url": "https://www.mapillary.com/app/?pKey=915669188994449",
+      "mapillary_image_id": "915669188994449",
+      "license": "CC BY-SA 4.0",
+      "width": 1024,
+      "height": 768,
+      "files": {
+        "640": "facility-photos/gator-state-storage-fort-pierce-640.webp",
+        "1024": "facility-photos/gator-state-storage-fort-pierce-1024.webp"
+      }
     }
-  },
+  ],
   "one-more-toy-rv-boat-storage": {
     "creator": "marker_geo",
     "captured_at": "2022-03-16",
@@ -235,19 +291,86 @@
       "1024": "facility-photos/safari-rv-and-storage-1024.webp"
     }
   },
-  "storage-zone-capital-circle-sw": {
-    "creator": "fdot_vl",
-    "captured_at": "2015-10-31",
-    "source_url": "https://www.mapillary.com/app/?pKey=201175715184495",
-    "mapillary_image_id": "201175715184495",
-    "license": "CC BY-SA 4.0",
-    "width": 1024,
-    "height": 768,
-    "files": {
-      "640": "facility-photos/storage-zone-capital-circle-sw-640.webp",
-      "1024": "facility-photos/storage-zone-capital-circle-sw-1024.webp"
+  "storage-zone-capital-circle-sw": [
+    {
+      "creator": "Storage Zone - Self Storage & Business Center",
+      "captured_at": "2026-12-01",
+      "source_url": "https://mystoragezone.com/locations/florida/tallahassee/storage-zone-self-storage-business-center-2/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 600,
+      "height": 398,
+      "files": {
+        "640": "facility-photos/storage-zone-capital-circle-sw-1-640.webp",
+        "1024": "facility-photos/storage-zone-capital-circle-sw-1-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Zone - Self Storage & Business Center",
+      "captured_at": "2026-12-01",
+      "source_url": "https://mystoragezone.com/locations/florida/tallahassee/storage-zone-self-storage-business-center-2/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 600,
+      "height": 398,
+      "files": {
+        "640": "facility-photos/storage-zone-capital-circle-sw-2-640.webp",
+        "1024": "facility-photos/storage-zone-capital-circle-sw-2-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Zone - Self Storage & Business Center",
+      "captured_at": "2026-12-01",
+      "source_url": "https://mystoragezone.com/locations/florida/tallahassee/storage-zone-self-storage-business-center-2/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 600,
+      "height": 398,
+      "files": {
+        "640": "facility-photos/storage-zone-capital-circle-sw-3-640.webp",
+        "1024": "facility-photos/storage-zone-capital-circle-sw-3-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Zone - Self Storage & Business Center",
+      "captured_at": "2026-12-01",
+      "source_url": "https://mystoragezone.com/locations/florida/tallahassee/storage-zone-self-storage-business-center-2/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 600,
+      "height": 398,
+      "files": {
+        "640": "facility-photos/storage-zone-capital-circle-sw-4-640.webp",
+        "1024": "facility-photos/storage-zone-capital-circle-sw-4-800.webp"
+      }
+    },
+    {
+      "creator": "Storage Zone - Self Storage & Business Center",
+      "captured_at": "2026-12-01",
+      "source_url": "https://mystoragezone.com/locations/florida/tallahassee/storage-zone-self-storage-business-center-2/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 600,
+      "height": 398,
+      "files": {
+        "640": "facility-photos/storage-zone-capital-circle-sw-5-640.webp",
+        "1024": "facility-photos/storage-zone-capital-circle-sw-5-800.webp"
+      }
+    },
+    {
+      "creator": "fdot_vl",
+      "captured_at": "2015-10-31",
+      "source_url": "https://www.mapillary.com/app/?pKey=201175715184495",
+      "mapillary_image_id": "201175715184495",
+      "license": "CC BY-SA 4.0",
+      "width": 1024,
+      "height": 768,
+      "files": {
+        "640": "facility-photos/storage-zone-capital-circle-sw-640.webp",
+        "1024": "facility-photos/storage-zone-capital-circle-sw-1024.webp"
+      }
     }
-  },
+  ],
   "storagemax-boat-rv-storage": {
     "creator": "mly_aus07",
     "captured_at": "2017-11-16",
@@ -261,19 +384,86 @@
       "1024": "facility-photos/storagemax-boat-rv-storage-1024.webp"
     }
   },
-  "tallahassee-saver-self-storage": {
-    "creator": "fdot_vl",
-    "captured_at": "2015-10-31",
-    "source_url": "https://www.mapillary.com/app/?pKey=1639048582950884",
-    "mapillary_image_id": "1639048582950884",
-    "license": "CC BY-SA 4.0",
-    "width": 1024,
-    "height": 768,
-    "files": {
-      "640": "facility-photos/tallahassee-saver-self-storage-640.webp",
-      "1024": "facility-photos/tallahassee-saver-self-storage-1024.webp"
+  "tallahassee-saver-self-storage": [
+    {
+      "creator": "Tallahassee Saver Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.saverselfstorage.com/self-storage-tallahassee-fl-f8059",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 618,
+      "height": 340,
+      "files": {
+        "640": "facility-photos/tallahassee-saver-self-storage-1-640.webp",
+        "1024": "facility-photos/tallahassee-saver-self-storage-1-800.webp"
+      }
+    },
+    {
+      "creator": "Tallahassee Saver Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.saverselfstorage.com/self-storage-tallahassee-fl-f8059",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 576,
+      "height": 317,
+      "files": {
+        "640": "facility-photos/tallahassee-saver-self-storage-2-640.webp",
+        "1024": "facility-photos/tallahassee-saver-self-storage-2-800.webp"
+      }
+    },
+    {
+      "creator": "Tallahassee Saver Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.saverselfstorage.com/self-storage-tallahassee-fl-f8059",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 618,
+      "height": 340,
+      "files": {
+        "640": "facility-photos/tallahassee-saver-self-storage-3-640.webp",
+        "1024": "facility-photos/tallahassee-saver-self-storage-3-800.webp"
+      }
+    },
+    {
+      "creator": "Tallahassee Saver Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.saverselfstorage.com/self-storage-tallahassee-fl-f8059",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 576,
+      "height": 317,
+      "files": {
+        "640": "facility-photos/tallahassee-saver-self-storage-4-640.webp",
+        "1024": "facility-photos/tallahassee-saver-self-storage-4-800.webp"
+      }
+    },
+    {
+      "creator": "Tallahassee Saver Self Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.saverselfstorage.com/self-storage-tallahassee-fl-f8059",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 618,
+      "height": 340,
+      "files": {
+        "640": "facility-photos/tallahassee-saver-self-storage-5-640.webp",
+        "1024": "facility-photos/tallahassee-saver-self-storage-5-800.webp"
+      }
+    },
+    {
+      "creator": "fdot_vl",
+      "captured_at": "2015-10-31",
+      "source_url": "https://www.mapillary.com/app/?pKey=1639048582950884",
+      "mapillary_image_id": "1639048582950884",
+      "license": "CC BY-SA 4.0",
+      "width": 1024,
+      "height": 768,
+      "files": {
+        "640": "facility-photos/tallahassee-saver-self-storage-640.webp",
+        "1024": "facility-photos/tallahassee-saver-self-storage-1024.webp"
+      }
     }
-  },
+  ],
   "uhaul-1027226": {
     "creator": "allen",
     "captured_at": "2022-07-03",
@@ -32148,6 +32338,19 @@
   ],
   "airport-road-easy-storage": [
     {
+      "creator": "Airport Road Easy Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.airportroadeasystorage.net/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/airport-road-easy-storage-1-640.webp",
+        "1024": "facility-photos/airport-road-easy-storage-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -34130,21 +34333,19 @@
       }
     }
   ],
-  "cardinal-mini-storage-ocala": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/cardinal-mini-storage-ocala-sat-640.webp",
-        "1024": "facility-photos/cardinal-mini-storage-ocala-sat-800.webp"
-      }
+  "cardinal-mini-storage-ocala": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/cardinal-mini-storage-ocala-sat-640.webp",
+      "1024": "facility-photos/cardinal-mini-storage-ocala-sat-800.webp"
     }
-  ],
+  },
   "bwi-storage-glen-burnie": [
     {
       "creator": "Esri",
@@ -35302,21 +35503,19 @@
       }
     }
   ],
-  "cubesmart-winter-haven-cypress-gardens": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/cubesmart-winter-haven-cypress-gardens-sat-640.webp",
-        "1024": "facility-photos/cubesmart-winter-haven-cypress-gardens-sat-800.webp"
-      }
+  "cubesmart-winter-haven-cypress-gardens": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/cubesmart-winter-haven-cypress-gardens-sat-640.webp",
+      "1024": "facility-photos/cubesmart-winter-haven-cypress-gardens-sat-800.webp"
     }
-  ],
+  },
   "depot-storage-boat-rv": [
     {
       "creator": "Esri",
@@ -40592,6 +40791,71 @@
   ],
   "parksmart-rv-boat-storage-fort-myers": [
     {
+      "creator": "ParkSmart",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.rswparksmart.com/storage",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/parksmart-rv-boat-storage-fort-myers-1-640.webp",
+        "1024": "facility-photos/parksmart-rv-boat-storage-fort-myers-1-800.webp"
+      }
+    },
+    {
+      "creator": "ParkSmart",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.rswparksmart.com/storage",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/parksmart-rv-boat-storage-fort-myers-2-640.webp",
+        "1024": "facility-photos/parksmart-rv-boat-storage-fort-myers-2-800.webp"
+      }
+    },
+    {
+      "creator": "ParkSmart",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.rswparksmart.com/storage",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/parksmart-rv-boat-storage-fort-myers-3-640.webp",
+        "1024": "facility-photos/parksmart-rv-boat-storage-fort-myers-3-800.webp"
+      }
+    },
+    {
+      "creator": "ParkSmart",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.rswparksmart.com/storage",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 600,
+      "files": {
+        "640": "facility-photos/parksmart-rv-boat-storage-fort-myers-4-640.webp",
+        "1024": "facility-photos/parksmart-rv-boat-storage-fort-myers-4-800.webp"
+      }
+    },
+    {
+      "creator": "ParkSmart",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.rswparksmart.com/storage",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/parksmart-rv-boat-storage-fort-myers-5-640.webp",
+        "1024": "facility-photos/parksmart-rv-boat-storage-fort-myers-5-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -43436,6 +43700,19 @@
   ],
   "safe-and-secure-kissimmee": [
     {
+      "creator": "Safe and Secure RV and Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.safeandsecurervandboatstorage.com/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/safe-and-secure-kissimmee-1-640.webp",
+        "1024": "facility-photos/safe-and-secure-kissimmee-1-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -45166,21 +45443,19 @@
       }
     }
   ],
-  "store-it-all-largo": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/store-it-all-largo-sat-640.webp",
-        "1024": "facility-photos/store-it-all-largo-sat-800.webp"
-      }
+  "store-it-all-largo": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/store-it-all-largo-sat-640.webp",
+      "1024": "facility-photos/store-it-all-largo-sat-800.webp"
     }
-  ],
+  },
   "storexpress-mckees-rocks": [
     {
       "creator": "Esri",
@@ -46896,21 +47171,19 @@
       }
     }
   ],
-  "uhaul-037425": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/uhaul-037425-sat-640.webp",
-        "1024": "facility-photos/uhaul-037425-sat-800.webp"
-      }
+  "uhaul-037425": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/uhaul-037425-sat-640.webp",
+      "1024": "facility-photos/uhaul-037425-sat-800.webp"
     }
-  ],
+  },
   "uhaul-040379": [
     {
       "creator": "Esri",
@@ -52086,6 +52359,58 @@
   ],
   "your-place-for-space-stuart": [
     {
+      "creator": "Your Place For Space",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.yourplaceforspacefl.com/rv-boat-storage/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 548,
+      "files": {
+        "640": "facility-photos/your-place-for-space-stuart-1-640.webp",
+        "1024": "facility-photos/your-place-for-space-stuart-1-800.webp"
+      }
+    },
+    {
+      "creator": "Your Place For Space",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.yourplaceforspacefl.com/rv-boat-storage/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 533,
+      "files": {
+        "640": "facility-photos/your-place-for-space-stuart-2-640.webp",
+        "1024": "facility-photos/your-place-for-space-stuart-2-800.webp"
+      }
+    },
+    {
+      "creator": "Your Place For Space",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.yourplaceforspacefl.com/rv-boat-storage/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 417,
+      "files": {
+        "640": "facility-photos/your-place-for-space-stuart-3-640.webp",
+        "1024": "facility-photos/your-place-for-space-stuart-3-800.webp"
+      }
+    },
+    {
+      "creator": "Your Place For Space",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.yourplaceforspacefl.com/rv-boat-storage/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 598,
+      "files": {
+        "640": "facility-photos/your-place-for-space-stuart-4-640.webp",
+        "1024": "facility-photos/your-place-for-space-stuart-4-800.webp"
+      }
+    },
+    {
       "creator": "Esri",
       "captured_at": "2026-12-01",
       "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
@@ -52187,21 +52512,19 @@
       }
     }
   ],
-  "usave-storage-niceville": [
-    {
-      "creator": "Esri",
-      "captured_at": "2026-12-01",
-      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
-      "source_kind": "satellite",
-      "license": "Esri, Maxar, Earthstar Geographics",
-      "width": 800,
-      "height": 500,
-      "files": {
-        "640": "facility-photos/usave-storage-niceville-sat-640.webp",
-        "1024": "facility-photos/usave-storage-niceville-sat-800.webp"
-      }
+  "usave-storage-niceville": {
+    "creator": "Esri",
+    "captured_at": "2026-12-01",
+    "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "source_kind": "satellite",
+    "license": "Esri, Maxar, Earthstar Geographics",
+    "width": 800,
+    "height": 500,
+    "files": {
+      "640": "facility-photos/usave-storage-niceville-sat-640.webp",
+      "1024": "facility-photos/usave-storage-niceville-sat-800.webp"
     }
-  ],
+  },
   "four-mile-laramie": [
     {
       "creator": "Esri",
@@ -52278,6 +52601,19 @@
     }
   ],
   "watersports-west-largo": [
+    {
+      "creator": "Watersports West",
+      "captured_at": "2026-12-01",
+      "source_url": "https://watersportswest.com/rv-boat-car-and-trailer-parking/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 348,
+      "files": {
+        "640": "facility-photos/watersports-west-largo-1-640.webp",
+        "1024": "facility-photos/watersports-west-largo-1-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
@@ -55563,6 +55899,19 @@
     }
   ],
   "christmas-colonial": [
+    {
+      "creator": "Christmas RV & Boat Storage",
+      "captured_at": "2026-12-01",
+      "source_url": "https://christmasstorage.net/",
+      "source_kind": "website",
+      "license": "Facility website",
+      "width": 800,
+      "height": 447,
+      "files": {
+        "640": "facility-photos/christmas-colonial-1-640.webp",
+        "1024": "facility-photos/christmas-colonial-1-800.webp"
+      }
+    },
     {
       "creator": "Esri",
       "captured_at": "2026-12-01",
