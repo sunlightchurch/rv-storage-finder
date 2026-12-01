@@ -5,7 +5,7 @@ state: Montana
 state_code: MT
 metro: Billings
 summary: >-
-  SYT Storage and R E RV and Boat Storage publish RV and boat space in Billings. Both pages print monthly rates.
+  These facilities publish RV or boat storage in Billings. Each card uses only what that page states.
 sparefoot_slug: Billings-MT
 neighbor_path: montana/billings
 sparefoot_note: null
@@ -69,4 +69,34 @@ listings:
     sources:
       - url: https://www.rervboatstorage.com/
         title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: billings-storage-king
+    name: Billings Storage
+    street: 6909 King Ave West
+    city: Billings
+    state_code: MT
+    postal_code: "59106"
+    lat: null
+    lng: null
+    phone: "(406) 970-6650"
+    website: https://www.billingsstorage.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: 60
+    clearance_ft: 15
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Covered boat and RV storage is $225 per month for 60 feet, $160 per month for 40 feet, $150 per month for 38 feet, $130 per month for 28 feet, and $110 per month for 15 feet. Outdoor parking of 12 by 30 is $45 per month."
+    billing_term: null
+    waitlist: "Several covered sizes and the 12 by 30 outdoor space are marked Waiting List."
+    notes: >-
+      The rent page lists covered boat and RV spaces and outdoor parking at 6909 King Ave West. A 28-foot covered space also shows $104 per month with a discount through December 31, 2026. That discount is not the regular rate. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.billingsstorage.com/pages/rent
+        title: Billings Storage rent page
     last_verified: "2026-12-01"

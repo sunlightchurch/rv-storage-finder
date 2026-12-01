@@ -6,8 +6,8 @@ state: Mississippi
 state_code: MS
 metro: Jackson
 summary: >-
-  These facilities publish RV or boat storage in Jackson. None of the pages
-  printed a monthly vehicle rate.
+  These facilities publish RV or boat storage in Jackson or Olive Branch.
+  Each card uses only what that page states.
 sparefoot_slug: Jackson-MS
 neighbor_path: mississippi/jackson
 sparefoot_note: null
@@ -116,4 +116,34 @@ listings:
     sources:
       - url: https://www.jackson-selfstorage.com/boat-storage
         title: American Premier Storage boat storage
+    last_verified: "2026-12-01"
+
+  - slug: all-safe-olive-branch
+    name: All Safe RV & Boat Storage
+    street: 8101 Hacks Cross Rd
+    city: Olive Branch
+    state_code: MS
+    postal_code: "38654"
+    lat: null
+    lng: null
+    phone: "(662) 895-0099"
+    website: https://www.allsafervandboat.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Uncovered 14.5 by 50 parking is $125.00 per month. Covered 15 by 50 parking is $300 per month."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page lists covered and uncovered RV and boat parking at 8101 Hacks Cross Rd. Office hours are Monday through Thursday 8:00 AM to 4:30 PM and Friday 8:00 AM to 12:00 PM. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.allsafervandboat.com/pages/rent
+        title: All Safe RV and Boat Storage rent page
     last_verified: "2026-12-01"

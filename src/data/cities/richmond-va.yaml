@@ -6,8 +6,8 @@ state: Virginia
 state_code: VA
 metro: Richmond
 summary: >-
-  These facilities publish RV or boat storage in Richmond or Ashland. RVs in
-  RVA prints a per-foot rate. The others do not print a regular monthly rate.
+  These facilities publish RV or boat storage in Richmond, Ashland, or Bracey.
+  Each card uses only what that page states.
 sparefoot_slug: Richmond-VA
 neighbor_path: virginia/richmond
 sparefoot_note: null
@@ -172,4 +172,34 @@ listings:
     sources:
       - url: https://www.gostoreit.com/locations/virginia/richmond/27-n-courthouse-rd/
         title: Go Store It Richmond
+    last_verified: "2026-12-01"
+
+  - slug: poplar-pointe-bracey
+    name: Poplar Pointe Boat & RV Storage
+    street: 9150 Hwy 903
+    city: Bracey
+    state_code: VA
+    postal_code: "23919"
+    lat: null
+    lng: null
+    phone: "(434) 204-4900"
+    website: https://poplarpointeboatrvstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: 55
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: "Indoor secured storage listed as monthly is $258.00 for 11 by 30, $265.00 for 11 by 35 with a 10-foot door, and $278.00 for 11 by 35 with a 12-foot door. Covered storage listed as monthly is $162.00 for 20 feet, $173.00 for 25 feet, $185.00 for 30 feet, $209.00 for 36 feet, $220.00 for 40 feet, $235.00 for 45 feet, $245.00 for 50 feet, and $255.00 for 55 feet. Outdoor secured storage listed as monthly is $70.00."
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      The page labels those figures as monthly prices and prints them without a dollar sign. It also offers one month free with a one-year lease. Cameras are monitored 24 hours. Rentals can be month to month. No reusable photo of this lot was found.
+    sources:
+      - url: https://poplarpointeboatrvstorage.com/
+        title: Poplar Pointe Boat and RV Storage
     last_verified: "2026-12-01"
