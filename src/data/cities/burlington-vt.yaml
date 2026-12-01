@@ -1,0 +1,72 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: burlington-vt
+city: Burlington
+state: Vermont
+state_code: VT
+metro: Burlington
+summary: >-
+  Leisure World in South Burlington and the Community Sailing Center in Burlington publish boat storage. The sailing center's prices are a winter season, not a monthly rate.
+sparefoot_slug: Burlington-VT
+neighbor_path: vermont/burlington
+sparefoot_note: null
+photo: burlington
+listings:
+  - slug: leisure-world-south-burlington
+    name: "Leisure World Pools and Spas"
+    street: "1245 Airport Parkway"
+    city: "South Burlington"
+    state_code: VT
+    postal_code: "05403"
+    lat: null
+    lng: null
+    phone: "(802) 862-1552"
+    website: "https://www.leisureworldpool.com/boat-rv-storage/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Monday-Friday 9:00 AM-5:00 PM. Saturday 9:00 AM-4:00 PM. Sunday closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The business has been in South Burlington since 1970 and publishes a boat and RV storage page at this address. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.leisureworldpool.com/boat-rv-storage/
+        title: "Boat and RV storage"
+    last_verified: "2026-12-01"
+
+  - slug: community-sailing-center
+    name: "Community Sailing Center"
+    street: "505 Lake Street"
+    city: "Burlington"
+    state_code: VT
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(802) 864-2499"
+    website: "https://communitysailingcenter.org/boat-storage-hoist/"
+    vehicles: [boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    access_hours: "Office Monday-Friday 9:00 AM-4:00 PM."
+    price_notes: "Winter storage from November 1, 2025 to May 10, 2026. Outside ground storage is $3 per square foot. An outside rack is $200, plus $75 for another boat on the same rack. Inside ground storage is $5 per square foot. An inside rack is $350, plus $100 for another boat. A one-time hoist use is $5 per linear foot, and a season-long hoist use is $10 per linear foot."
+    waitlist: null
+    notes: >-
+      Winter storage for boats up to 25 feet, including boats on trailers, in an outside yard or a heated indoor space. Only winter storage was available when the page was opened. Mail goes to P.O. Box 64818, Burlington, VT 05406. No reusable photo of this lot was found.
+    sources:
+      - url: https://communitysailingcenter.org/boat-storage-hoist/
+        title: "Boat storage and hoist"
+    last_verified: "2026-12-01"

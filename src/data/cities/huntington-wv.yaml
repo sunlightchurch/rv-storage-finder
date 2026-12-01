@@ -1,0 +1,42 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: huntington-wv
+city: Huntington
+state: West Virginia
+state_code: WV
+metro: Huntington
+summary: >-
+  Huntington Storage publishes indoor and outdoor space for boats and RVs on 8th Avenue. The page does not print a rate.
+sparefoot_slug: Huntington-WV
+neighbor_path: west-virginia/huntington
+sparefoot_note: null
+photo: huntington
+listings:
+  - slug: huntington-storage
+    name: "Huntington Storage"
+    street: "2537 8th Avenue"
+    city: "Huntington"
+    state_code: WV
+    postal_code: "25703"
+    lat: null
+    lng: null
+    phone: "(304) 525-4100"
+    website: "https://www.huntingtonstorage.net/"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: true
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Gate Monday-Friday 8:00 AM-5:00 PM. Office Monday-Friday 8:00 AM-5:00 PM, Saturday 9:00 AM-12:00 PM. Sunday closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor and outdoor storage for boats, RVs, and trailers. The page says a wash station is on site and that 30-amp hookups are available. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.huntingtonstorage.net/
+        title: "Official website"
+    last_verified: "2026-12-01"

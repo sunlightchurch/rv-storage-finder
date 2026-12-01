@@ -1,0 +1,72 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: laramie-wy
+city: Laramie
+state: Wyoming
+state_code: WY
+metro: Laramie
+summary: >-
+  4 Mile RV and Boat Storage and Zip Storage publish RV and boat parking in Laramie. 4 Mile prints starting prices without a billing period.
+sparefoot_slug: Laramie-WY
+neighbor_path: wyoming/laramie
+sparefoot_note: null
+photo: laramie
+listings:
+  - slug: four-mile-laramie
+    name: "4 Mile RV & Boat Storage"
+    street: "24 Cannonball Road"
+    city: "Laramie"
+    state_code: WY
+    postal_code: "82070"
+    lat: null
+    lng: null
+    phone: "(307) 343-7801"
+    website: "https://www.4milestorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    access_hours: "Office 7:00 AM-7:00 PM every day."
+    price_notes: "Outdoor storage starts at $25, shipping containers at $120, and covered storage at $150. The page does not say the billing period."
+    waitlist: null
+    notes: >-
+      Boat, vehicle, and RV storage, including covered spaces up to 40 feet. Video surveillance is listed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.4milestorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: zip-storage-laramie
+    name: "Zip Storage"
+    street: "3911 Cherrywood West Loop"
+    city: "Laramie"
+    state_code: WY
+    postal_code: "82070"
+    lat: null
+    lng: null
+    phone: "(888) 525-5083"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate 6:00 AM-11:00 PM. Call center Monday-Saturday 9:00 AM-5:00 PM. Sunday by appointment."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The company page lists RV parking and boat parking and prints this Laramie address with the Rock Springs and Dickinson lots. A 50 percent discount is a promotion, not a regular rate. No regular rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.zipstorageunits.com/
+        title: "Zip Storage locations"
+    last_verified: "2026-12-01"

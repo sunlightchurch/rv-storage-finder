@@ -1,0 +1,43 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: kailua-kona-hi
+city: Kailua-Kona
+state: Hawaii
+state_code: HI
+metro: Kona
+summary: >-
+  Honokohau Marine Storage publishes boat and vehicle storage at Honokohau Small Boat Harbor. Boat rates are by the foot. Vehicle storage has a monthly rate.
+sparefoot_slug: Kailua-Kona-HI
+neighbor_path: hawaii/kailua-kona
+sparefoot_note: null
+photo: kailua-kona
+listings:
+  - slug: honokohau-marine-storage
+    name: "Honokohau Marine Storage"
+    street: "74-427 Kealakehe Parkway"
+    city: "Kailua-Kona"
+    state_code: HI
+    postal_code: "96740"
+    lat: null
+    lng: null
+    phone: "(808) 226-2512"
+    website: "https://honokohaustorage.com/"
+    vehicles: [boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Monday-Sunday 8:00 AM-4:30 PM."
+    billing_term: month-to-month
+    price_notes: "Boat storage is $11 per registered ft, paid month-to-month, or $10 per registered ft for a 6-month term paid in advance. Vehicle storage is a flat $200 per month plus tax."
+    waitlist: null
+    notes: >-
+      Self storage for boats, trailers, and vehicles at the Honokohau Small Boat Harbor. Proof of ownership is required. No reusable photo of this lot was found.
+    sources:
+      - url: https://honokohaustorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"

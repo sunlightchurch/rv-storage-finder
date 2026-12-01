@@ -100,3 +100,32 @@ listings:
       - url: https://www.freeupstorage.com/self-storage/kentucky/louisville/13100-aiken-rd
         title: "FreeUp Storage on Aiken Road"
     last_verified: "2026-12-01"
+
+  - slug: twenty-four-seven-farmington
+    name: "24-7 Self Storage"
+    street: "354 Farmington Ave"
+    city: "Louisville"
+    state_code: KY
+    postal_code: "40209"
+    lat: null
+    lng: null
+    phone: "(502) 636-1000"
+    website: "https://247selfstoragelouisville.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Drive-up storage with boat parking and RV parking. The page says the lot is gated, with security cameras and monitoring. A free second month is a promotion, not a regular rate. No vehicle rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://247selfstoragelouisville.com/
+        title: "Official website"
+    last_verified: "2026-12-01"

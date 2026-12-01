@@ -1,0 +1,73 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: montpelier-vt
+city: Montpelier
+state: Vermont
+state_code: VT
+metro: Montpelier
+summary: >-
+  Pioneer Public Storage and Abby's Self Storage publish boat storage in Montpelier. Neither page prints a rate.
+sparefoot_slug: Montpelier-VT
+neighbor_path: vermont/montpelier
+sparefoot_note: null
+photo: montpelier
+listings:
+  - slug: pioneer-public-storage
+    name: "Pioneer Public Storage"
+    street: "190 River St"
+    city: "Montpelier"
+    state_code: VT
+    postal_code: "05602"
+    lat: null
+    lng: null
+    phone: "(802) 223-2702"
+    website: "https://www.pioneerpublicstorage.com/"
+    vehicles: [boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The page lists trailers, vehicles, and boats among what can be stored, along with traditional and heated units. No boat rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.pioneerpublicstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: abbys-self-storage
+    name: "Abby's Self Storage"
+    street: "456 E Montpelier Rd"
+    city: "Montpelier"
+    state_code: VT
+    postal_code: "05602"
+    lat: null
+    lng: null
+    phone: "(802) 229-2645"
+    website: "https://abbysselfstorage.com/"
+    vehicles: [boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    access_hours: "Manager on site Monday-Friday 8:00 AM-4:00 PM. Saturday by appointment."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The home page says the facility can store automobiles, boats, and household goods. Units are ground floor with drive-up access. The street is printed on the contact page. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://abbysselfstorage.com/
+        title: "Official website"
+      - url: https://abbysselfstorage.com/contact/
+        title: "Contact"
+    last_verified: "2026-12-01"

@@ -1,0 +1,42 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: gillette-wy
+city: Gillette
+state: Wyoming
+state_code: WY
+metro: Gillette
+summary: >-
+  Gillette Self-Storage publishes outdoor boat and RV parking on Commercial Drive. The page does not print a rate.
+sparefoot_slug: Gillette-WY
+neighbor_path: wyoming/gillette
+sparefoot_note: null
+photo: gillette
+listings:
+  - slug: gillette-self-storage
+    name: "Gillette Self-Storage"
+    street: "507 N. Commercial Dr"
+    city: "Gillette"
+    state_code: WY
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: "https://www.gilletteselfstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access 7:00 AM-8:00 PM daily. Office Monday-Friday 9:30 AM-5:00 PM. Saturday and Sunday office closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor uncovered parking for boats, RVs, and vehicles. The lot is fenced, with cameras and a resident manager. No phone number and no rate are printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.gilletteselfstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"

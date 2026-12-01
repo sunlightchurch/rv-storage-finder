@@ -1,0 +1,42 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: dickinson-nd
+city: Dickinson
+state: North Dakota
+state_code: ND
+metro: Dickinson
+summary: >-
+  Zip Storage publishes RV and boat parking on Livestock Lane in Dickinson. The page does not print a regular rate.
+sparefoot_slug: Dickinson-ND
+neighbor_path: north-dakota/dickinson
+sparefoot_note: null
+photo: dickinson
+listings:
+  - slug: zip-storage-dickinson
+    name: "Zip Storage"
+    street: "677 Livestock Ln"
+    city: "Dickinson"
+    state_code: ND
+    postal_code: "58601"
+    lat: null
+    lng: null
+    phone: "(888) 525-5083"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate 6:00 AM-11:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The company page lists this Dickinson address with the Wyoming lots and says it offers RV parking and boat parking. No regular rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.zipstorageunits.com/
+        title: "Zip Storage locations"
+    last_verified: "2026-12-01"

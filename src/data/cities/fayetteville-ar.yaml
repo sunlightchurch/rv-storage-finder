@@ -1,0 +1,101 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: fayetteville-ar
+city: Fayetteville
+state: Arkansas
+state_code: AR
+metro: Fayetteville
+summary: >-
+  Three Fayetteville facilities publish RV or boat parking. Superior Storage prints an average monthly parking price. The other two do not print a vehicle rate.
+sparefoot_slug: Fayetteville-AR
+neighbor_path: arkansas/fayetteville
+sparefoot_note: null
+photo: fayetteville-ar
+listings:
+  - slug: arkansas-self-storage-gregg
+    name: "Arkansas Self Storage"
+    street: "2325 N. Gregg St."
+    city: "Fayetteville"
+    state_code: AR
+    postal_code: "72703"
+    lat: null
+    lng: null
+    phone: "(479) 571-3800"
+    website: "https://www.arkansasselfstorage.com/rv-and-boat-storage-solutions"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor and indoor storage for RVs, boats, and autos, in a fenced lot with video surveillance. The page says gate access is 24 hours, with restrictions, and asks customers to call for details. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.arkansasselfstorage.com/rv-and-boat-storage-solutions
+        title: "RV and boat storage"
+    last_verified: "2026-12-01"
+
+  - slug: all-around-city-lake
+    name: "All Around Storage"
+    street: "2650 S City Lake Road"
+    city: "Fayetteville"
+    state_code: AR
+    postal_code: "72701"
+    lat: null
+    lng: null
+    phone: "(479) 888-4116"
+    website: "https://www.allaroundselfstorage.com/2650-s-city-lake-road-fayetteville-ar-72701"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Access 24 hours. Office Monday-Friday 10:00 AM-5:00 PM, Saturday and Sunday 10:00 AM-2:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The page lists indoor and outdoor RV parking and outdoor boat and vehicle parking, with a fence and cameras. Unit prices on the page are not labeled as the RV or boat rate. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.allaroundselfstorage.com/2650-s-city-lake-road-fayetteville-ar-72701
+        title: "All Around Storage"
+    last_verified: "2026-12-01"
+
+  - slug: superior-joyce
+    name: "Superior Storage"
+    street: "3428 E Joyce Blvd"
+    city: "Fayetteville"
+    state_code: AR
+    postal_code: "72703"
+    lat: null
+    lng: null
+    phone: "(479) 888-8375"
+    website: "https://www.superiorstorage.com/self-storage/arkansas/fayetteville/superior-storage-joyce-blvd/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    access_hours: "Access 24 hours. Office Monday-Friday 8:30 AM-5:00 PM."
+    price_notes: "Uncovered outdoor parking for cars, RVs, trailers, and boats averages $90 per month. A pricing summary on the same page lists vehicle storage at $47."
+    waitlist: null
+    notes: >-
+      The Joyce Boulevard page says this facility stores boats and RVs in outdoor parking. A first month free offer is a promotion. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.superiorstorage.com/self-storage/arkansas/fayetteville/superior-storage-joyce-blvd/
+        title: "Superior Storage on Joyce Boulevard"
+    last_verified: "2026-12-01"

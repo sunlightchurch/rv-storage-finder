@@ -1,0 +1,42 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: rock-springs-wy
+city: Rock Springs
+state: Wyoming
+state_code: WY
+metro: Rock Springs
+summary: >-
+  Zip Storage publishes RV and boat parking on US-191 in Rock Springs. The page does not print a regular rate.
+sparefoot_slug: Rock-Springs-WY
+neighbor_path: wyoming/rock-springs
+sparefoot_note: null
+photo: rock-springs
+listings:
+  - slug: zip-storage-rock-springs
+    name: "Zip Storage"
+    street: "480 US-191"
+    city: "Rock Springs"
+    state_code: WY
+    postal_code: "82901"
+    lat: null
+    lng: null
+    phone: "(888) 525-5083"
+    website: "https://www.zipstorageunits.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate 6:00 AM-11:00 PM. Call center Monday-Saturday 9:00 AM-5:00 PM. Sunday by appointment."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The same page lists RV parking and boat parking at this address, plus lots in Laramie and Dickinson. A 50 percent discount is a promotion. No regular rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.zipstorageunits.com/
+        title: "Zip Storage locations"
+    last_verified: "2026-12-01"

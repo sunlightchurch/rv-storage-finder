@@ -5430,6 +5430,336 @@
   license_url: https://creativecommons.org/licenses/by-sa/4.0
   credit_required: true
 
+- id: vermont
+  role: state
+  alt: "Vermont State House in Montpelier"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/vermont-640.webp
+    "960": photos/vermont-960.webp
+    "1280": photos/vermont-1280.webp
+  author: "Kenneth C. Zirkel"
+  source_url: "https://commons.wikimedia.org/wiki/File:Vermont_State_Capitol_building-Montpelier.jpg"
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  credit_required: true
+
+- id: burlington
+  role: city
+  alt: "Waterfront in Burlington, Vermont"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/burlington-640.webp
+    "960": photos/burlington-960.webp
+    "1280": photos/burlington-1280.webp
+  author: "Tony Webster from Minneapolis, Minnesota"
+  source_url: "https://commons.wikimedia.org/wiki/File:Burlington,_Vermont_Waterfront_(30308921845).jpg"
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  credit_required: true
+
+- id: montpelier
+  role: city
+  alt: "State Street in downtown Montpelier, Vermont"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/montpelier-640.webp
+    "960": photos/montpelier-960.webp
+    "1280": photos/montpelier-1280.webp
+  author: "Artaxerxes"
+  source_url: "https://commons.wikimedia.org/wiki/File:Capitol_Plaza_Hotel_State_Street_downtown_Montpelier_VT_July_2016.jpg"
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+
+- id: dover-de
+  role: city
+  alt: "Legislative Hall in Dover, Delaware"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/dover-de-640.webp
+    "960": photos/dover-de-960.webp
+    "1280": photos/dover-de-1280.webp
+  author: "Adavyd"
+  source_url: "https://commons.wikimedia.org/wiki/File:Delaware_Legislative_Hall_Dover_DSC_3463_ad.JPG"
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+
+- id: lewiston
+  role: city
+  alt: "Lewiston, Maine"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/lewiston-640.webp
+    "960": photos/lewiston-960.webp
+    "1280": photos/lewiston-1280.webp
+  author: "Quintin Soloviev"
+  source_url: "https://commons.wikimedia.org/wiki/File:Lewiston,_Maine.jpg"
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  credit_required: true
+
+- id: west-gardiner
+  role: city
+  alt: "Morning skyline in Gardiner, Maine"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/west-gardiner-640.webp
+    "960": photos/west-gardiner-960.webp
+    "1280": photos/west-gardiner-1280.webp
+  author: "L'Mainer"
+  source_url: "https://commons.wikimedia.org/wiki/File:GardinerMaineMorningSkyline2022.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: winslow
+  role: city
+  alt: "Fort Halifax blockhouse in Winslow, Maine"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/winslow-640.webp
+    "960": photos/winslow-960.webp
+    "1280": photos/winslow-1280.webp
+  author: "Unknown photographer"
+  source_url: "https://commons.wikimedia.org/wiki/File:Fort_Halifax,_Winslow,_ME.jpg"
+  license: Public domain
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  credit_required: false
+
+- id: newport-ri
+  role: city
+  alt: "Cliff Walk at Newport, Rhode Island"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/newport-ri-640.webp
+    "960": photos/newport-ri-960.webp
+    "1280": photos/newport-ri-1280.webp
+  author: "EgorovaSvetlana"
+  source_url: "https://commons.wikimedia.org/wiki/File:Gooseberry_Island_View_Cliff_Walk_Newport_Rhode_Island.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: huntington
+  role: city
+  alt: "The Ohio River at Huntington, West Virginia"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/huntington-640.webp
+    "960": photos/huntington-960.webp
+    "1280": photos/huntington-1280.webp
+  author: "Fdy3k"
+  source_url: "https://commons.wikimedia.org/wiki/File:Ohio_River_at_Huntington_West_Virginia.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: morgantown
+  role: city
+  alt: "Morgantown, West Virginia"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/morgantown-640.webp
+    "960": photos/morgantown-960.webp
+    "1280": photos/morgantown-1280.webp
+  author: "Quintin Soloviev"
+  source_url: "https://commons.wikimedia.org/wiki/File:Morgantown,_West_Virginia.jpg"
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  credit_required: true
+
+- id: martinsburg
+  role: city
+  alt: "The roundhouse in Martinsburg, West Virginia"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/martinsburg-640.webp
+    "960": photos/martinsburg-960.webp
+    "1280": photos/martinsburg-1280.webp
+  author: "Acroterion"
+  source_url: "https://commons.wikimedia.org/wiki/File:Martinsburg_roundhouse_WV2.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: rapid-city
+  role: city
+  alt: "A downtown street in Rapid City, South Dakota"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/rapid-city-640.webp
+    "960": photos/rapid-city-960.webp
+    "1280": photos/rapid-city-1280.webp
+  author: "Tony Webster"
+  source_url: "https://commons.wikimedia.org/wiki/File:Downtown_Rapid_City_South_Dakota_Street.jpg"
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  credit_required: true
+
+- id: laramie
+  role: city
+  alt: "The downtown historic district in Laramie, Wyoming"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/laramie-640.webp
+    "960": photos/laramie-960.webp
+    "1280": photos/laramie-1280.webp
+  author: "Nyttend"
+  source_url: "https://commons.wikimedia.org/wiki/File:Laramie_Downtown_Historic_District.jpg"
+  license: Public domain
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  credit_required: false
+
+- id: gillette
+  role: city
+  alt: "Downtown Gillette, Wyoming"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/gillette-640.webp
+    "960": photos/gillette-960.webp
+    "1280": photos/gillette-1280.webp
+  author: "Tony Webster"
+  source_url: "https://commons.wikimedia.org/wiki/File:Downtown_Gillette_Wyoming_in_Summer_(54271653951).jpg"
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  credit_required: true
+
+- id: rock-springs
+  role: city
+  alt: "K Street in Rock Springs, Wyoming"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/rock-springs-640.webp
+    "960": photos/rock-springs-960.webp
+    "1280": photos/rock-springs-1280.webp
+  author: "Publichall"
+  source_url: "https://commons.wikimedia.org/wiki/File:Rock_Springs,_Wyoming_1977_-_K_Street.jpg"
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  credit_required: true
+
+- id: dickinson
+  role: city
+  alt: "Downtown Dickinson, North Dakota"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/dickinson-640.webp
+    "960": photos/dickinson-960.webp
+    "1280": photos/dickinson-1280.webp
+  author: "Andrew Filer from Seattle (ex-Minneapolis)"
+  source_url: "https://commons.wikimedia.org/wiki/File:DickinsonND_Downtown_2008.jpg"
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  credit_required: true
+
+- id: kailua-kona
+  role: city
+  alt: "Honokohau Harbor in Kailua-Kona, Hawaii"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/kailua-kona-640.webp
+    "960": photos/kailua-kona-960.webp
+    "1280": photos/kailua-kona-1280.webp
+  author: "W Nowicki"
+  source_url: "https://commons.wikimedia.org/wiki/File:Honokohau_Harbor.jpg"
+  license: CC BY 3.0
+  license_url: https://creativecommons.org/licenses/by/3.0
+  credit_required: true
+
+- id: lincoln
+  role: city
+  alt: "Nebraska State Capitol in Lincoln"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/lincoln-640.webp
+    "960": photos/lincoln-960.webp
+    "1280": photos/lincoln-1280.webp
+  author: "Nanilluc"
+  source_url: "https://commons.wikimedia.org/wiki/File:Nebraska_State_Capitol,_Lincoln,_NE.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: fayetteville-ar
+  role: city
+  alt: "Old Main at the University of Arkansas in Fayetteville"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/fayetteville-ar-640.webp
+    "960": photos/fayetteville-ar-960.webp
+    "1280": photos/fayetteville-ar-1280.webp
+  author: "Michael Barera"
+  source_url: "https://commons.wikimedia.org/wiki/File:University_of_Arkansas_May_2017_06_(Old_Main).jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: lowell-ar
+  role: city
+  alt: "City hall in Lowell, Arkansas"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/lowell-ar-640.webp
+    "960": photos/lowell-ar-960.webp
+    "1280": photos/lowell-ar-1280.webp
+  author: "Brandonrush"
+  source_url: "https://commons.wikimedia.org/wiki/File:Lowell_AR_City_Hall.jpg"
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+
+- id: jonesboro
+  role: city
+  alt: "Downtown Jonesboro, Arkansas"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/jonesboro-640.webp
+    "960": photos/jonesboro-960.webp
+    "1280": photos/jonesboro-1280.webp
+  author: "Brandonrush"
+  source_url: "https://commons.wikimedia.org/wiki/File:Jonesboro,_AR_012.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: fort-smith
+  role: city
+  alt: "The Arkansas River bridge at Fort Smith"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/fort-smith-640.webp
+    "960": photos/fort-smith-960.webp
+    "1280": photos/fort-smith-1280.webp
+  author: "Boston Public Library"
+  source_url: "https://commons.wikimedia.org/wiki/File:Million_dollar_free_bridge,_Fort_Smith,_Arkansas.jpg"
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  credit_required: true
+
 - id: life-rv-coast
   role: generic
   alt: A motorhome parked above the coast at sunset, not a storage facility

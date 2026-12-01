@@ -1,0 +1,41 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: west-gardiner-me
+city: West Gardiner
+state: Maine
+state_code: ME
+metro: Augusta
+summary: >-
+  Lifetime Storage publishes an indoor heated RV and boat bay in West Gardiner, in the Augusta area. The page prints a monthly starting rate.
+sparefoot_slug: West-Gardiner-ME
+neighbor_path: maine/west-gardiner
+sparefoot_note: null
+photo: west-gardiner
+listings:
+  - slug: lifetime-storage-townhouse
+    name: "Lifetime Storage"
+    street: "158 Townhouse Rd"
+    city: "West Gardiner"
+    state_code: ME
+    postal_code: "04345"
+    lat: null
+    lng: null
+    phone: "(207) 707-0008"
+    website: "https://www.lifetimestorageme.com/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 40
+    clearance_ft: 14
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    price_notes: "A 12 by 45 foot indoor heated bay is from $458/mo. The page says it fits boats up to 36 feet and RVs up to 40 feet."
+    waitlist: null
+    notes: >-
+      The large RV and boat bay is only at this address. An 80 percent discount on the first two months is a promotion, not the regular rate. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.lifetimestorageme.com/
+        title: "Official website"
+    last_verified: "2026-12-01"

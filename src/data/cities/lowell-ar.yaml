@@ -1,0 +1,41 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: lowell-ar
+city: Lowell
+state: Arkansas
+state_code: AR
+metro: Fayetteville
+summary: >-
+  Arkansas Self Storage publishes RV and boat storage on Bloomington Street in Lowell. The page does not print a rate.
+sparefoot_slug: Lowell-AR
+neighbor_path: arkansas/lowell
+sparefoot_note: null
+photo: lowell-ar
+listings:
+  - slug: arkansas-self-storage-lowell
+    name: "Arkansas Self Storage"
+    street: "510 N Bloomington St."
+    city: "Lowell"
+    state_code: AR
+    postal_code: "72745"
+    lat: null
+    lng: null
+    phone: "(479) 571-3800"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The same RV and boat page lists this Lowell lot with the Fayetteville location. Outdoor and indoor vehicle storage, with video surveillance. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.arkansasselfstorage.com/rv-and-boat-storage-solutions
+        title: "RV and boat storage"
+    last_verified: "2026-12-01"
