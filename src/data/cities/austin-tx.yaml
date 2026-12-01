@@ -6,8 +6,9 @@ state_code: TX
 metro: Austin
 summary: >-
   These facilities publish an RV or boat storage page in Austin or nearby
-  Round Rock. Each card uses only what that page states. Coordinates are
-  included only when the opened page prints them.
+  Round Rock, Georgetown, Leander, Cedar Park, Kyle, Pflugerville, or Volente.
+  Each card uses only what that page states. Coordinates are included only
+  when the opened page prints them.
 sparefoot_slug: Austin-TX
 neighbor_path: texas/austin
 sparefoot_note: null
@@ -610,3 +611,350 @@ listings:
       - url: "https://www.uhaul.com/Locations/Self-Storage-near-Round-Rock-TX-78681/756073"
         title: U-Haul Storage of Chisholm Valley location page
     last_verified: "2026-11-20"
+
+  - slug: oasis-rv-georgetown
+    name: Oasis RV Boat Storage
+    street: 752 Co Rd 234
+    city: Georgetown
+    state_code: TX
+    postal_code: "78633"
+    lat: null
+    lng: null
+    phone: null
+    website: https://oasisrvboatstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: 55
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    billing_term: month-to-month
+    waitlist: null
+    fees:
+      admin: "A one-time admin fee of $25."
+    notes: >-
+      The page lists open, covered, pull-through covered, and inside storage, with a unique gate code and 65 HD security cameras. It says customers can access a stored RV, boat, or vehicle any time of day or night, and that contracts are month-to-month with a one-month minimum. Printed prices use a "/m" label: open 50 ft $99/m, covered 27.5 ft $149/m, covered 32.5 ft $179/m, covered 35 ft pull-through $169/m, covered 55 ft pull-through $269/m, inside 30 ft $250/m, inside 50 ft $400/m, and inside 50 ft with a larger door $450/m. The page does not write "per month" next to those amounts. No reusable photo of this lot was found.
+    sources:
+      - url: https://oasisrvboatstorage.com/
+        title: Oasis RV Boat Storage
+    last_verified: "2026-12-01"
+
+  - slug: shell-road-georgetown
+    name: Shell Road RV & Boat Storage
+    street: 3700 Shell Rd
+    city: Georgetown
+    state_code: TX
+    postal_code: "78628"
+    lat: null
+    lng: null
+    phone: "(512) 468-7524"
+    website: https://www.shellroadstorage.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Uncovered 25 ft is $70 per month. Uncovered 32 ft is $75 per month. Uncovered 45 ft is $85 per month. Uncovered 50 ft is $90 per month. Covered 30 by 10 is $120 per month. Covered 30 by 12.5 is $145 per month. Covered 32 by 12.5 is $150 per month. Covered 40 by 12.5 is $160 per month. Covered 40 by 12.5 pull-through is $165 per month. Covered 45 by 12.5 is $170 per month. Covered 48 by 12.5 is $175 per month."
+    billing_term: null
+    waitlist: "Covered sizes on the rent page are marked Waiting List."
+    notes: >-
+      The rent page lists uncovered and covered boat and RV spaces at 3700 Shell Rd. Covered sizes are marked Waiting List. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.shellroadstorage.com/pages/rent
+        title: Shell Road RV & Boat Storage rent page
+    last_verified: "2026-12-01"
+
+  - slug: georgetown-rv-boat-meda
+    name: Georgetown RV & Boat Storage
+    street: 150 Meda St.
+    city: Georgetown
+    state_code: TX
+    postal_code: "78626"
+    lat: null
+    lng: null
+    phone: "(512) 865-7740"
+    website: https://www.gtownrvandboat.com/
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    access_hours: "Office: Mon-Sat 9:00 AM - 5:00 PM"
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The page says renters have 24-hour access to their belongings. It also lists drive-up access, an air compressor on site, water on site, and security fencing. Office hours are Monday through Saturday, 9:00 AM to 5:00 PM. No monthly rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.gtownrvandboat.com/
+        title: Georgetown RV & Boat Storage
+    last_verified: "2026-12-01"
+
+  - slug: uparkit-leander
+    name: U-Park-It Boat & RV Storage
+    street: 1725 County Rd 269
+    city: Leander
+    state_code: TX
+    postal_code: "78641"
+    lat: null
+    lng: null
+    phone: "(512) 260-9613"
+    website: https://www.uparkitstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The page says the lot at 1725 County Rd 269 offers covered and outdoor boat and RV storage, with 24-hour access and wide aisles. It says the facility includes 90 storage spots. No monthly rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.uparkitstorage.com/
+        title: U-Park-It Boat and RV Storage
+    last_verified: "2026-12-01"
+
+  - slug: recnation-leander-2243
+    name: RecNation RV & Boat Storage
+    street: 8748 Ranch to Market Rd 2243
+    city: Leander
+    state_code: TX
+    postal_code: "78641"
+    lat: null
+    lng: null
+    phone: "(512) 567-0502"
+    website: https://www.recnationstorage.com/storage-facility/tx/leander/8748-rm-2243/
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "24 Hours"
+    price_notes: "Uncovered outdoor storage starts at $103/month."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The facility page lists outdoor, covered, and enclosed boat and RV storage at this address, with 24-hour access, remote gate access, and 24/7 security cameras. It says electrical power is available in-unit. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/storage-facility/tx/leander/8748-rm-2243/
+        title: RecNation Leander facility page
+    last_verified: "2026-12-01"
+
+  - slug: indigo-cedar-park
+    name: Indigo Storage
+    street: 4300 E. Whitestone blvd
+    city: Cedar Park
+    state_code: TX
+    postal_code: "78613"
+    lat: null
+    lng: null
+    phone: null
+    website: https://www.indigostoragetx.com/
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: null
+    billing_term: null
+    waitlist: "The page says to get on the waiting list."
+    notes: >-
+      The page offers boat, RV, and trailer storage at 4300 E. Whitestone Blvd and says uncovered parking is the only type, with no plans for covered parking. It lists digital video surveillance and drive-up access. Office hours are by appointment. No monthly rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.indigostoragetx.com/
+        title: Indigo Storage
+    last_verified: "2026-12-01"
+
+  - slug: sentry-kyle
+    name: Sentry RV & Boat Storage
+    street: 231 Graef Rd
+    city: Kyle
+    state_code: TX
+    postal_code: "78640"
+    lat: null
+    lng: null
+    phone: "(512) 983-6617"
+    website: https://www.sentryrvstorage.com/
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    access_hours: "Office: Mon-Fri 9:00 AM - 5:00 PM; Sat 9:00 AM - 12:00 PM"
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The page lists 24-hour access, onsite security, digital video surveillance, and LED parking-lot lights for boat and RV storage at 231 Graef Rd. It shows small units at $65, medium units at $85, and large units at $120, without stating the billing period. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.sentryrvstorage.com/
+        title: Sentry RV & Boat Storage
+    last_verified: "2026-12-01"
+
+  - slug: aaa-pflugerville-685
+    name: AAA Storage
+    street: 445 FM 685
+    city: Pflugerville
+    state_code: TX
+    postal_code: "78660"
+    lat: null
+    lng: null
+    phone: null
+    website: https://www.aaastoragetx.com/locations/pflugerville-tx-78660
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    billing_term: month-to-month
+    waitlist: null
+    fees:
+      admin: "A one-time $20 admin fee."
+    notes: >-
+      The Pflugerville location page lists boat storage and RV storage, outdoor vehicle storage, 24/7 security cameras, and secure gate access at 445 FM 685. It says rentals are month-to-month, with no deposit and no mandatory insurance. The company boat and RV page says 24/7 access is available. No monthly vehicle rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.aaastoragetx.com/locations/pflugerville-tx-78660
+        title: AAA Storage Pflugerville
+      - url: https://www.aaastoragetx.com/boat-rv-storage
+        title: AAA Storage boat and RV storage
+    last_verified: "2026-12-01"
+
+  - slug: aaa-round-rock-sunrise
+    name: AAA Storage
+    street: 3501 Sunrise Rd
+    city: Round Rock
+    state_code: TX
+    postal_code: "78665"
+    lat: null
+    lng: null
+    phone: null
+    website: https://www.aaastoragetx.com/locations/round-rock-tx-78665
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    access_hours: "Standard access 6am-9pm"
+    price_notes: null
+    billing_term: month-to-month
+    waitlist: null
+    fees:
+      admin: "A one-time $20 admin fee."
+    notes: >-
+      The Round Rock location page lists RV storage and boat storage at 3501 Sunrise Rd. It says standard access is 6am to 9pm and that a 24/7 access upgrade is available on request. Rentals are month-to-month, with no deposit and no mandatory insurance. No monthly vehicle rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.aaastoragetx.com/locations/round-rock-tx-78665
+        title: AAA Storage Round Rock
+    last_verified: "2026-12-01"
+
+  - slug: riviera-marina-leander
+    name: Riviera Marina
+    street: 14297 FM 2769
+    city: Leander
+    state_code: TX
+    postal_code: "78641"
+    lat: null
+    lng: null
+    phone: "(512) 250-8321"
+    website: https://www.rivieramarina.com/dry-stack-boat-storage/
+    vehicles: [boat]
+    storage_types: []
+    max_length_ft: 29
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    access_hours: "Launch hours 8am to 5pm year round"
+    price_notes: "Dry-stack storage paid monthly is $225.00 for a boat up to 19 feet, $235.00 for 20 to 22 feet, $280.00 for 23 feet, $320.00 for 24 feet, $340.00 for 25 feet, $360.00 for 26 feet, and $400.00 for 27 to 29 feet. Trailer storage paid monthly is $95.00. Personal watercraft storage paid monthly is $225.00."
+    billing_term: null
+    waitlist: null
+    fees:
+      deposit: "A deposit equal to one month rent is required."
+    notes: >-
+      The dry-stack page prints monthly rates by boat length, measured from the bow pulpit to the swim platform, and a separate monthly rate for trailer storage. Boats up to 22 feet add $25 with the tower up. Launch hours are 8am to 5pm year round, with one launch per day. The page says annual leases are required on all slips. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.rivieramarina.com/dry-stack-boat-storage/
+        title: Riviera Marina dry-stack storage
+    last_verified: "2026-12-01"
+
+  - slug: highland-lakes-marina-volente
+    name: Highland Lakes Marina
+    street: 16120 Wharf Cove
+    city: Volente
+    state_code: TX
+    postal_code: "78641"
+    lat: null
+    lng: null
+    phone: "(512) 258-9662"
+    website: https://atx-marina.com/services-pricing/
+    vehicles: [boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Drystack boat storage is $240 per month for a boat up to 27 feet. Uncovered land storage for a boat is $200 per month. A jet ski on a single trailer is $100 per month and a double trailer is $125 per month. Boat trailer storage is $50 per month."
+    billing_term: null
+    waitlist: null
+    fees:
+      deposit: "Drystack storage requires one month deposit at move-in. Land boat and jet ski storage require a two-month deposit at move-in."
+    notes: >-
+      The pricing page lists drystack boat storage, uncovered land storage for boats and jet skis, and boat trailer storage at 16120 Wharf Cove. Boat length for drystack is measured from bow to swim platform. A separate full-hookup RV lease on the same page is a monthly site rental, not storage. No reusable photo of this lot was found.
+    sources:
+      - url: https://atx-marina.com/services-pricing/
+        title: Highland Lakes Marina services and pricing
+    last_verified: "2026-12-01"

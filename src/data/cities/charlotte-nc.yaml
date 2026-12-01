@@ -6,8 +6,8 @@ state_code: NC
 metro: Charlotte
 summary: >-
   These facilities publish an RV or boat storage page in Charlotte or nearby
-  Concord, Huntersville, Matthews, or Gastonia. Each card uses only what that
-  page states.
+  Concord, Huntersville, Matthews, Gastonia, Denver, or Cornelius. Each card
+  uses only what that page states.
 sparefoot_slug: Charlotte-NC
 neighbor_path: north-carolina/charlotte
 sparefoot_note: null
@@ -705,3 +705,66 @@ listings:
       - url: "https://www.uhaul.com/Locations/Self-Storage-near-Huntersville-NC-28078/1031382"
         title: Huntersville Mini Storage location page
     last_verified: "2026-11-26"
+
+  - slug: store-my-boat-denver
+    name: Store My Boat
+    street: 4350 N NC 16 Business Hwy
+    city: Denver
+    state_code: NC
+    postal_code: "28037"
+    lat: null
+    lng: null
+    phone: "(704) 737-2122"
+    website: https://www.storemyboatlkn.com/
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The site describes enclosed, covered, and uncovered boat and RV storage in Denver, with 24-hour exterior video surveillance and 24-hour gated access using individual passcodes. Enclosed doors are 11 feet wide and 12 to 14 feet tall. The contact page prints 4350 N NC 16 Business Hwy. No monthly rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.storemyboatlkn.com/
+        title: Store My Boat
+      - url: https://www.storemyboatlkn.com/contact
+        title: Store My Boat contact page
+    last_verified: "2026-12-01"
+
+  - slug: safe-harbor-kings-point
+    name: Safe Harbor Kings Point
+    street: 18020 Kings Point Dr
+    city: Cornelius
+    state_code: NC
+    postal_code: "28031"
+    lat: null
+    lng: null
+    phone: "(704) 892-3223"
+    website: https://safeharbor.com/locations/safe-harbor-kings-point/
+    vehicles: [boat]
+    storage_types: [open]
+    max_length_ft: 30
+    clearance_ft: 12
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    access_hours: "Mon-Sun 9:00 am - 5:00 pm"
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The marina page lists dry storage for boats 16 to 30 feet, with a 12-foot height limit, a 9-foot beam limit, and a 6-ton weight limit. Dry-storage options named on the page are in-and-out rack and outdoor open, with valet launch and haul. No monthly dry-storage rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://safeharbor.com/locations/safe-harbor-kings-point/
+        title: Safe Harbor Kings Point
+    last_verified: "2026-12-01"

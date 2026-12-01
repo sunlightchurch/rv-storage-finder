@@ -6,8 +6,8 @@ state_code: TX
 metro: San Antonio
 summary: >-
   These facilities publish an RV or boat storage page in San Antonio or nearby
-  Selma, Schertz, New Braunfels, Boerne, or Converse. Each card uses only what
-  that page states.
+  Selma, Schertz, New Braunfels, Boerne, Converse, Helotes, or Canyon Lake.
+  Each card uses only what that page states.
 sparefoot_slug: San-Antonio-TX
 neighbor_path: texas/san-antonio
 sparefoot_note: null
@@ -819,3 +819,123 @@ listings:
       - url: "https://www.uhaul.com/Locations/Self-Storage-near-San-Antonio-TX-78244/744069"
         title: "U-Haul Moving & Storage of Woodlake location page"
     last_verified: "2026-11-20"
+
+  - slug: class-a-new-braunfels
+    name: Class A Boat & RV Storage
+    street: 276 Purgatory Rd
+    city: New Braunfels
+    state_code: TX
+    postal_code: "78132"
+    lat: null
+    lng: null
+    phone: "(830) 660-1815"
+    website: https://www.classaboatandrvstorage.com/
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: true
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The page places covered and enclosed boat and RV storage at 276 Purgatory Rd, with open-air spaces, 20-amp power, a dump station, on-site cameras, and individual codes for entry at any hour. It says the lot fits ski boats through Class A motorhomes of 40 feet and up. A first-month discount is advertised, and no regular monthly rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.classaboatandrvstorage.com/
+        title: Class A Boat and RV Storage
+    last_verified: "2026-12-01"
+
+  - slug: toy-box-ranch-new-braunfels
+    name: Toy Box Ranch Storage
+    street: 10000 Hwy 46 West
+    city: New Braunfels
+    state_code: TX
+    postal_code: "78132"
+    lat: null
+    lng: null
+    phone: "(830) 947-5891"
+    website: https://www.toyboxranch.com/
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The page lists indoor and outdoor boat and RV parking at 10000 Hwy 46 West, and describes enclosed parking with 24-hour video surveillance, lighting inside every stall, perimeter fencing, and coded gate entry. No monthly rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.toyboxranch.com/
+        title: Toy Box Ranch Storage
+    last_verified: "2026-12-01"
+
+  - slug: recnation-canyon-lake
+    name: RecNation RV & Boat Storage
+    street: 9320 FM 306
+    city: Canyon Lake
+    state_code: TX
+    postal_code: "78132"
+    lat: null
+    lng: null
+    phone: "(830) 964-3065"
+    website: https://www.recnationstorage.com/storage-facility/tx/canyon-lake/9320-fm-306/
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: true
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: "Covered canopy parking starts around $125/month, and fully enclosed units with concrete floors start around $250/month."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The facility page lists outdoor, covered, and fully enclosed boat and RV storage at 9320 FM 306, with 24/7 access, a remote gate, 24/7 security cameras, power at the facility, and an RV dump station. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/storage-facility/tx/canyon-lake/9320-fm-306/
+        title: RecNation Canyon Lake facility page
+    last_verified: "2026-12-01"
+
+  - slug: timshel-helotes
+    name: Timshel Properties
+    street: 15755 Dent Lane #2
+    city: Helotes
+    state_code: TX
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(210) 446-7510"
+    website: https://www.parkingbytimshel.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "20-foot parking is $120.00 per month. 30-foot parking is $140.00 per month. 40-foot parking is $150.00 per month. Custom parking is $100 per month."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page lists RV, boat, trailer, and vehicle parking at 15755 Dent Lane #2 in Helotes. The same page also shows a 30 percent discount price beside the 20-, 30-, and 40-foot spaces. The rates above are the undiscounted monthly prices. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.parkingbytimshel.com/pages/rent
+        title: Timshel Properties rent page
+    last_verified: "2026-12-01"
