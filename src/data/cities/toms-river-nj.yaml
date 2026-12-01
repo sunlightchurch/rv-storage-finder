@@ -5,7 +5,9 @@ state: New Jersey
 state_code: NJ
 metro: Toms River
 summary: >-
-  U-Haul on Route 9 publishes RV, boat, and vehicle storage in Toms River. The page does not print a vehicle rate.
+  U-Haul on Route 9 publishes RV, boat, and vehicle storage in Toms River.
+  Tilton Self Storage publishes boat and RV parking in Egg Harbor Township.
+  Neither page prints a vehicle rate.
 sparefoot_slug: Toms-River-NJ
 neighbor_path: new-jersey/toms-river
 sparefoot_note: null
@@ -39,4 +41,33 @@ listings:
     sources:
       - url: https://www.uhaul.com/Locations/Self-Storage-near-Toms-River-NJ-08755/925032/
         title: "U-Haul at Route 9"
+    last_verified: "2026-12-01"
+
+  - slug: tilton-egg-harbor
+    name: "Tilton Self Storage"
+    street: "2598 Tilton Road"
+    city: "Egg Harbor Township"
+    state_code: NJ
+    postal_code: "08234"
+    lat: null
+    lng: null
+    phone: "(609) 641-0060"
+    website: "https://www.tiltonstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The page offers vehicle parking and boat and RV storage at 2598 Tilton Road, Egg Harbor Township. The monthly figures on the page are for household drive-up units and are written as starting prices for furniture and boxes, so they are not a boat or RV rate.
+    sources:
+      - url: https://www.tiltonstorage.com/
+        title: "Tilton Self Storage"
     last_verified: "2026-12-01"

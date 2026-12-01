@@ -6,7 +6,7 @@ state_code: AL
 metro: Huntsville
 summary: >-
   These facilities publish RV or boat storage in Huntsville, Owens Cross
-  Roads, and Laceys Spring. Each card keeps the city printed on that page.
+  Roads, Laceys Spring, and Tanner. Each card keeps the city printed on that page.
   Ditto Landing's dry-storage rates are separate from its campground rates.
 sparefoot_slug: Huntsville-AL
 neighbor_path: alabama/huntsville
@@ -153,3 +153,61 @@ listings:
       - url: https://www.dittolanding.org/rates
         title: Ditto Landing rental rates
     last_verified: "2026-11-30"
+
+  - slug: mm-tanner-hwy-31
+    name: "M & M Boat and RV Storage"
+    street: "10816 Hwy 31"
+    city: "Tanner"
+    state_code: AL
+    postal_code: "35671"
+    lat: null
+    lng: null
+    phone: "(256) 651-1707"
+    website: "https://www.mmboatandrvstorage.com/locations/best-boat-and-rv-storage-huntsville-al"
+    vehicles: [rv, boat]
+    storage_types: [covered]
+    max_length_ft: 42
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: "A covered slip, 12 to 15 feet wide and 42 feet deep, is $110 a month."
+    waitlist: null
+    notes: >-
+      The page lists this Tanner lot and a second lot at 11903 Escue Dr. It prints one covered-slip rate and says the lots have 24-hour access, a fence, drive-up access, and 110-volt plug-in power. The page headline says Huntsville. The street addresses are in Tanner.
+    sources:
+      - url: https://www.mmboatandrvstorage.com/locations/best-boat-and-rv-storage-huntsville-al
+        title: "M & M Boat and RV Storage"
+    last_verified: "2026-12-01"
+
+  - slug: mm-tanner-escue
+    name: "M & M Boat and RV Storage"
+    street: "11903 Escue Dr"
+    city: "Tanner"
+    state_code: AL
+    postal_code: "35671"
+    lat: null
+    lng: null
+    phone: "(256) 651-1707"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [covered]
+    max_length_ft: 42
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: "A covered slip, 12 to 15 feet wide and 42 feet deep, is $110 a month."
+    waitlist: null
+    notes: >-
+      The same page lists 11903 Escue Dr, Tanner, with 10816 Hwy 31. It prints one covered-slip rate for the two Tanner lots and does not say the rate differs by street. The page says 24-hour access, a fence, drive-up access, and 110-volt plug-in power.
+    sources:
+      - url: https://www.mmboatandrvstorage.com/locations/best-boat-and-rv-storage-huntsville-al
+        title: "M & M Boat and RV Storage"
+    last_verified: "2026-12-01"

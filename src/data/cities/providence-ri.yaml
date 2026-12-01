@@ -5,7 +5,7 @@ state: Rhode Island
 state_code: RI
 metro: Providence
 summary: >-
-  Compass Self Storage on Branch Avenue publishes uncovered parking for boats and RVs in Providence. The page does not print a vehicle rate.
+  Compass Self Storage publishes RV and boat parking on Branch Avenue in Providence and on George Washington Highway in Smithfield. Wickford Shipyard publishes winter boat storage in Wickford. Smithfield Mini Storage publishes RV and boat storage in Greenville. These added pages do not print a vehicle rate.
 sparefoot_slug: Providence-RI
 neighbor_path: rhode-island/providence
 sparefoot_note: null
@@ -39,4 +39,93 @@ listings:
     sources:
       - url: https://www.compassselfstorage.com/self-storage/ri/providence/branch-avenue/
         title: "Compass on Branch Avenue"
+    last_verified: "2026-12-01"
+
+  - slug: wickford-shipyard
+    name: "Wickford Shipyard"
+    street: "125 Steamboat Avenue"
+    city: "Wickford"
+    state_code: RI
+    postal_code: "02852"
+    lat: null
+    lng: null
+    phone: "(401) 294-3361"
+    website: "https://wickfordshipyardinc.com/"
+    vehicles: [boat]
+    storage_types: [enclosed, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Winter boat storage is offered indoors and outdoors at 125 Steamboat Avenue, Wickford. Summer docking is wet-slip marina space, not land storage. No monthly rate is printed.
+    sources:
+      - url: https://wickfordshipyardinc.com/
+        title: "Wickford Shipyard"
+    last_verified: "2026-12-01"
+
+  - slug: smithfield-mini-greenville
+    name: "Smithfield Mini Storage"
+    street: "6 Lark Industrial Parkway"
+    city: "Greenville"
+    state_code: RI
+    postal_code: "02828"
+    lat: null
+    lng: null
+    phone: "(401) 949-7900"
+    website: "https://www.smithfieldministorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    access_hours: "Office Monday-Friday 10:00 AM-3:00 PM. Saturday and Sunday by appointment."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Greenville page lists RV storage and boat storage, with indoor and outdoor parking, gated access, and digital video surveillance. This is Greenville, Rhode Island, not Greenville in another state. No rate is printed.
+    sources:
+      - url: https://www.smithfieldministorage.com/
+        title: "Smithfield Mini Storage"
+    last_verified: "2026-12-01"
+
+  - slug: compass-smithfield
+    name: "Compass Self Storage"
+    street: "400 George Washington Highway"
+    city: "Smithfield"
+    state_code: RI
+    postal_code: "02917"
+    lat: null
+    lng: null
+    phone: "(401) 740-3779"
+    website: "https://www.compassselfstorage.com/self-storage/ri/george-washington-highway/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Gate access 6:00 AM-10:00 PM, seven days a week. Office Monday-Saturday 9:00 AM-5:00 PM and Sunday 10:00 AM-2:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Smithfield page offers indoor vehicle units up to 20 by 50 feet and outdoor parking from 8 by 20 feet to 28 by 30 feet for RVs, boats, and trailers. It says rates are monthly and does not print a dollar amount. This is Smithfield, Rhode Island.
+    sources:
+      - url: https://www.compassselfstorage.com/self-storage/ri/george-washington-highway/
+        title: "Compass Self Storage Smithfield"
     last_verified: "2026-12-01"

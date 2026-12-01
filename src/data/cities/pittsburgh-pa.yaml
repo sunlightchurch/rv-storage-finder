@@ -5,7 +5,7 @@ state: Pennsylvania
 state_code: PA
 metro: Pittsburgh
 summary: >-
-  These STORExpress locations publish RV or boat parking in the Pittsburgh area. Each card uses the city printed for that address. None of these location pages prints a vehicle rate.
+  These STORExpress locations publish RV or boat parking in the Pittsburgh area. Storage Point publishes RV and boat parking in Portersville. Each card uses the city printed for that address. None of these pages prints a vehicle rate.
 sparefoot_slug: Pittsburgh-PA
 neighbor_path: pennsylvania/pittsburgh
 sparefoot_note: null
@@ -358,4 +358,34 @@ listings:
     sources:
       - url: https://www.storexpressselfstorage.com/locations/pittsburgh-pa-15221
         title: "STORExpress Forest Hills"
+    last_verified: "2026-12-01"
+
+  - slug: storage-point-portersville
+    name: "Storage Point"
+    street: "122 Fisher Rd"
+    city: "Portersville"
+    state_code: PA
+    postal_code: "16051"
+    lat: null
+    lng: null
+    phone: "(724) 368-8821"
+    website: "https://www.thestorageadvantage.com/storage-units/pennsylvania/portersville/storage-point/fisher-rd"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access 6:00 AM-10:00 PM. Call center 8:00 AM-8:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Fisher Road page lists RV, car, and boat parking at 122 Fisher Rd, Portersville, with a code gate, a security fence, and security cameras. No vehicle rate is printed.
+    sources:
+      - url: https://www.thestorageadvantage.com/storage-units/pennsylvania/portersville/storage-point/fisher-rd
+        title: "Storage Point on Fisher Road"
     last_verified: "2026-12-01"

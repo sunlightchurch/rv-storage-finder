@@ -8,7 +8,8 @@ metro: Charleston
 summary: >-
   These facilities publish an RV or boat storage page and are in Charleston or
   nearby, including Mount Pleasant, Summerville, North Charleston, Johns Island,
-  and Goose Creek. Each card uses only what that page states.
+  and Goose Creek. Beach City Boat and RV Storage is in Hilton Head Island, on
+  its own card. Each card uses only what that page states.
 sparefoot_slug: Charleston-SC
 neighbor_path: south-carolina/charleston
 sparefoot_note: null
@@ -337,3 +338,33 @@ listings:
       - url: https://starsandstripesstorage.com/
         title: Official website
     last_verified: "2026-11-20"
+
+  - slug: beach-city-hilton-head
+    name: "Beach City Boat and RV Storage"
+    street: "11 Finch St."
+    city: "Hilton Head Island"
+    state_code: SC
+    postal_code: "29926"
+    lat: null
+    lng: null
+    phone: "(843) 686-6929"
+    website: "https://hiltonheadstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: true
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: "A 14 by 25 foot space is $150 per month. A 15 by 30 foot space is $200 per month."
+    billing_detail: "Weekly, monthly, or yearly leases. A yearly lease is 10 percent off the monthly price."
+    waitlist: null
+    notes: >-
+      Boat and RV storage at 11 Finch St., Hilton Head Island. The page says the lot has eleven cameras, a secure gate, and a boat and RV wash area. It does not say whether the spaces are covered, enclosed, or open. The 10 percent yearly discount is not the monthly rate. This is Hilton Head Island, South Carolina, not a Charleston neighborhood.
+    sources:
+      - url: https://hiltonheadstorage.com/
+        title: "Beach City Boat and RV Storage"
+    last_verified: "2026-12-01"

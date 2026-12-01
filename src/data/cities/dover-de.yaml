@@ -5,7 +5,7 @@ state: Delaware
 state_code: DE
 metro: Dover
 summary: >-
-  Air Base Mini Storage publishes RV and boat storage on South State Street in Dover. The page does not print a vehicle rate.
+  Air Base Mini Storage publishes RV and boat storage on South State Street in Dover. Cast-Away, Henlopen Storage, and RT.9 Boat & RV Storage publish boat and RV storage in Lewes. This page is Dover, Delaware, not Dover, Pennsylvania.
 sparefoot_slug: Dover-DE
 neighbor_path: delaware/dover
 sparefoot_note: null
@@ -39,4 +39,95 @@ listings:
     sources:
       - url: https://www.airbaseministorage.com/faq/
         title: "FAQ"
+    last_verified: "2026-12-01"
+
+  - slug: cast-away-lewes
+    name: "Cast-Away Outdoor RV & Boat Storage"
+    street: "34390 Postal Ln"
+    city: "Lewes"
+    state_code: DE
+    postal_code: "19958"
+    lat: null
+    lng: null
+    phone: "(302) 448-9800"
+    website: "https://www.castawaystoragede.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Dawn to dusk. The office is by appointment."
+    price_notes: "A flat rate of $75 per month for boats, RVs, and recreational watersports vehicles up to 40 feet."
+    billing_term: month-to-month
+    billing_detail: "Daily storage is also offered at $15 per day. Rigs over 40 feet are a custom quote."
+    waitlist: null
+    notes: >-
+      Outdoor lot at 34390 Postal Ln, Lewes, Delaware. The page says the lot is fenced and gated, with a coded gate and cameras that record around the clock. Customer access is dawn to dusk, not 24 hours.
+    sources:
+      - url: https://www.castawaystoragede.com/
+        title: "Cast-Away Outdoor RV and Boat Storage"
+    last_verified: "2026-12-01"
+
+  - slug: henlopen-lewes
+    name: "Henlopen Storage"
+    street: "32172 Janice Road"
+    city: "Lewes"
+    state_code: DE
+    postal_code: "19958"
+    lat: null
+    lng: null
+    phone: "(302) 644-4204"
+    website: "https://www.henlopenstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: 42
+    clearance_ft: 14
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate 5:00 AM-11:00 PM, seven days. Office 10:00 AM-3:00 PM Monday-Friday."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat, RV, and camper storage at 32172 Janice Road, Lewes, including units up to 42 feet and RV, car, and boat parking. The page says most units are 14 feet high at the center, with a computerized gate and video surveillance. No vehicle rate is printed. The mailing address on the page is P.O. Box 10, Nassau, DE 19969.
+    sources:
+      - url: https://www.henlopenstorage.com/
+        title: "Henlopen Storage"
+    last_verified: "2026-12-01"
+
+  - slug: rt9-lewes
+    name: "RT.9 Boat & RV Storage"
+    street: "32305 Lewes Georgetown Hwy"
+    city: "Lewes"
+    state_code: DE
+    postal_code: "19958"
+    lat: null
+    lng: null
+    phone: "(302) 200-7663"
+    website: "https://www.rt9boatandrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Climate-controlled pull-through units for RVs and boats at 32305 Lewes Georgetown Hwy, Lewes. The page says the facility has 24/7 security monitoring. It does not say customers can enter at all hours, and it does not print a rate.
+    sources:
+      - url: https://www.rt9boatandrvstorage.com/
+        title: "RT.9 Boat and RV Storage"
     last_verified: "2026-12-01"

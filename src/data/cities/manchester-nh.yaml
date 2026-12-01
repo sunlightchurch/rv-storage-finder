@@ -5,7 +5,7 @@ state: New Hampshire
 state_code: NH
 metro: Manchester
 summary: >-
-  NH Self Storage publishes indoor and outdoor vehicle storage for RVs and boats. The climate-controlled rate is per linear foot. Cards use the city printed for each address.
+  NH Self Storage publishes indoor and outdoor vehicle storage for RVs and boats. The climate-controlled rate is per linear foot. Nashua Marine prints monthly summer boat storage in Nashua. Cards use the city printed for each address.
 sparefoot_slug: Manchester-NH
 neighbor_path: new-hampshire/manchester
 sparefoot_note: null
@@ -134,4 +134,35 @@ listings:
         title: "Meredith location"
       - url: https://www.nhselfstorage.com/vehicle-rv-boat-storage
         title: "Vehicle, RV, and boat storage"
+    last_verified: "2026-12-01"
+
+  - slug: nashua-marine
+    name: "Nashua Marine"
+    street: "16 Progress Ave."
+    city: "Nashua"
+    state_code: NH
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(603) 880-0251"
+    website: "https://nashuamarine.com/storage.html"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: "Summer boat storage is $85.00 a month up to 20 feet, and $100.00 a month from 20.5 feet to 27 feet."
+    billing_term: month-to-month
+    billing_detail: "The monthly figures are summer boat storage, month to month, in a gated yard."
+    waitlist: null
+    notes: >-
+      The page title also names RV and automobile storage at 16 Progress Ave., Nashua. Winter boat storage is a package: $1000 flat for boats 20 feet and under, and $50 per foot above 20 feet, with winterizing and shrink wrap. That package is not a monthly rate. The page does not print a ZIP code.
+    sources:
+      - url: https://nashuamarine.com/storage.html
+        title: "Boat, RV, and automobile storage"
     last_verified: "2026-12-01"

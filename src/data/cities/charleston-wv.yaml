@@ -5,7 +5,7 @@ state: West Virginia
 state_code: WV
 metro: Charleston
 summary: >-
-  BRI Storage publishes covered parking for RVs and boats at two Charleston addresses. The page says to call for a price.
+  BRI Storage publishes covered parking for RVs and boats at two Charleston addresses. USA Storage Solutions publishes outdoor RV and boat parking in Cross Lanes. The BRI page says to call for a price.
 sparefoot_slug: Charleston-WV
 neighbor_path: west-virginia/charleston
 sparefoot_note: null
@@ -67,4 +67,34 @@ listings:
     sources:
       - url: https://bristorage.com/rv-boat-storage/
         title: "BRI RV and boat storage"
+    last_verified: "2026-12-01"
+
+  - slug: usa-cross-lanes
+    name: "USA Storage Solutions"
+    street: "5217 Frontier Dr"
+    city: "Cross Lanes"
+    state_code: WV
+    postal_code: "25313"
+    lat: null
+    lng: null
+    phone: "(304) 220-3136"
+    website: "https://www.usastoragesolutions.com/pages/rv-boat-storage-cross-lanes"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 30
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Gate access 6:00 AM-9:00 PM daily. There is no on-site office."
+    price_notes: "An uncovered 12 by 30 foot RV, boat, or camper parking spot is $89 a month."
+    waitlist: null
+    notes: >-
+      Outdoor uncovered parking for boats, RVs, campers, and trailers at 5217 Frontier Dr, Cross Lanes. The page says all RV and boat storage here is uncovered. The page title advertises 50 percent off the first two months. The RV parking line prints $89 a month and does not show a second price. Household units on the same page show a higher amount and a half-off amount. A footer label says Beulaville; the street on this page is in Cross Lanes, West Virginia.
+    sources:
+      - url: https://www.usastoragesolutions.com/pages/rv-boat-storage-cross-lanes
+        title: "RV and boat storage in Cross Lanes"
     last_verified: "2026-12-01"

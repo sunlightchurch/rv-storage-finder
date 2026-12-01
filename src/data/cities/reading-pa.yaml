@@ -6,7 +6,8 @@ state_code: PA
 metro: Reading
 summary: >-
   Heritage RV Storage prints monthly indoor rates that apply at its Leesport
-  and Lenhartsville buildings. Each card uses the street printed for that lot.
+  and Lenhartsville buildings. Stuff-A-Lot publishes outdoor boat and RV parking
+  in Allentown and does not print a dollar rate. Each card uses the street printed for that lot.
 sparefoot_slug: Reading-PA
 neighbor_path: pennsylvania/reading
 sparefoot_note: null
@@ -97,4 +98,35 @@ listings:
         title: Heritage RV Storage homepage
       - url: https://heritagervstorage.com/pricing
         title: Pricing page
+    last_verified: "2026-12-01"
+
+  - slug: stuff-a-lot-allentown
+    name: "Stuff-A-Lot"
+    street: "1038 Sherman Street"
+    city: "Allentown"
+    state_code: PA
+    postal_code: "18109"
+    lat: null
+    lng: null
+    phone: "(610) 972-8841"
+    website: "https://stuff-a-lot.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 53
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    billing_term: month-to-month
+    billing_detail: "Boats can be stored month to month."
+    waitlist: null
+    notes: >-
+      Outdoor lot at 1038 Sherman Street, Allentown, for boats, motorhomes up to 45 feet, and trailers up to 53 feet. The page says the lot is open 24 hours, gated, lighted, and camera-secured. No dollar rate is printed.
+    sources:
+      - url: https://stuff-a-lot.com/
+        title: "Stuff-A-Lot"
     last_verified: "2026-12-01"

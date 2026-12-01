@@ -6,7 +6,9 @@ state_code: MD
 metro: Salisbury
 summary: >-
   Saltwater Storage and Storage Station each publish outdoor parking for
-  boats and RVs in Salisbury. Neither page prints a rate for a specific space.
+  boats and RVs in Salisbury. USA Storage Solutions publishes outdoor vehicle
+  parking in Greensboro, Maryland, not Greensboro, North Carolina. Salisbury
+  on this page is Maryland, not Massachusetts.
 sparefoot_slug: Salisbury-MD
 neighbor_path: maryland/salisbury
 sparefoot_note: null
@@ -69,4 +71,35 @@ listings:
     sources:
       - url: https://www.storagestationsby.com/
         title: Storage Station homepage
+    last_verified: "2026-12-01"
+
+  - slug: usa-greensboro-md
+    name: "USA Storage Solutions"
+    street: "301 Wheeler Dr"
+    city: "Greensboro"
+    state_code: MD
+    postal_code: "21639"
+    lat: null
+    lng: null
+    phone: "(443) 448-3080"
+    website: "https://www.usastoragesolutions.com/pages/vehicle-storage-greensboro"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 30
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Gate access 6:00 AM-9:00 PM daily."
+    price_notes: "A 12 by 20 foot RV parking space is $59 a month. A 12 by 30 foot space is $79 a month."
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      Outdoor parking for cars, trucks, boats, and RVs at 301 Wheeler Dr, Greensboro, MD 21639. This is Greensboro, Maryland, in Caroline County, not Greensboro, North Carolina. The page title says rates as low as $49 a month. The RV parking lines print $59 and $79 a month. A footer label says Beulaville; the street on this page is in Greensboro, Maryland. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.usastoragesolutions.com/pages/vehicle-storage-greensboro
+        title: "Vehicle storage in Greensboro, Maryland"
     last_verified: "2026-12-01"
