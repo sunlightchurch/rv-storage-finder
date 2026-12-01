@@ -468,3 +468,34 @@ listings:
     - url: https://www.usastoragesolutions.com/pages/warrenton
       title: "USA Storage Solutions Warrenton"
   last_verified: "2026-12-01"
+
+- slug: summit-gun-club
+  name: "Summit Self Storage"
+  street: "2955 Gun Club Rd"
+  city: "Augusta"
+  state_code: GA
+  postal_code: "30907"
+  lat: null
+  lng: null
+  phone: "(706) 664-0101"
+  website: "https://storeitatsummit.com/self-storage/augusta-ga-30907/"
+  vehicles: [rv, boat]
+  storage_types: [open]
+  max_length_ft: null
+  clearance_ft: null
+  power_hookups: null
+  dump_station: null
+  wash_station: null
+  gated: true
+  cameras: true
+  access_24h: false
+  access_hours: "Access Monday-Sunday 6:00 AM-10:00 PM. Office Monday-Friday 9:30 AM-5:30 PM and Saturday 9:00 AM-2:00 PM. Closed Sunday."
+  price_notes: null
+  billing_term: month-to-month
+  waitlist: null
+  notes: >-
+    Outdoor parking including boats and RVs at 2955 Gun Club Rd, Augusta. The page says the lot is gated and fenced, with keypad access and recording cameras, and that leases are month to month. No vehicle rate is printed.
+  sources:
+    - url: https://storeitatsummit.com/self-storage/augusta-ga-30907/
+      title: "Summit Self Storage Augusta"
+  last_verified: "2026-12-01"

@@ -55686,5 +55686,65 @@
         "1024": "facility-photos/two-oaks-haughton-sat-800.webp"
       }
     }
+  ],
+  "snapbox-goodman": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/snapbox-goodman-sat-640.webp",
+        "1024": "facility-photos/snapbox-goodman-sat-800.webp"
+      }
+    }
+  ],
+  "apple-bankhead": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/apple-bankhead-sat-640.webp",
+        "1024": "facility-photos/apple-bankhead-sat-800.webp"
+      }
+    }
+  ],
+  "smart-hwy11-social-circle": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/smart-hwy11-social-circle-sat-640.webp",
+        "1024": "facility-photos/smart-hwy11-social-circle-sat-800.webp"
+      }
+    }
+  ],
+  "summit-gun-club": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/summit-gun-club-sat-640.webp",
+        "1024": "facility-photos/summit-gun-club-sat-800.webp"
+      }
+    }
   ]
 }
