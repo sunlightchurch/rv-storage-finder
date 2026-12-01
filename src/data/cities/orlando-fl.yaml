@@ -728,3 +728,65 @@ listings:
       - url: https://christmasstorage.net/
         title: "Christmas RV and Boat Storage"
     last_verified: "2026-12-01"
+
+  - slug: us-storage-narcoossee
+    name: "US Storage Centers"
+    street: "6707 Narcoossee Road"
+    city: "Orlando"
+    state_code: FL
+    postal_code: "32822"
+    lat: null
+    lng: null
+    phone: "(407) 990-1456"
+    website: "https://www.usstoragecenters.com/storage-units/fl/orlando/6707-narcoossee-rd"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    access_hours: "The page does not print gate hours."
+    price_notes: null
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      The location page says RV storage, boat parking, and vehicle parking are available at 6707 Narcoossee Road, with an electronic gate and video recording. Rentals are month to month. No parking rate is printed.
+    sources:
+      - url: https://www.usstoragecenters.com/storage-units/fl/orlando/6707-narcoossee-rd
+        title: "US Storage Centers on Narcoossee Road"
+    last_verified: "2026-12-01"
+
+  - slug: us-storage-aloma
+    name: "US Storage Centers"
+    street: "7000 Aloma Ave"
+    city: "Winter Park"
+    state_code: FL
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: "https://www.usstoragecenters.com/storage-units/fl/orlando"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    access_hours: "The Orlando page does not print gate hours for this lot."
+    price_notes: null
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      The Orlando locations page says the Winter Park facility at 7000 Aloma Ave has 63 parking spaces for RVs, boats, and cars, in 25-foot and 34-foot lengths. It does not print a rate, a phone number, or a ZIP code for this lot. This is Winter Park, not Orlando. The same page says the two Orlando-city facilities do not offer vehicle parking.
+    sources:
+      - url: https://www.usstoragecenters.com/storage-units/fl/orlando
+        title: "US Storage Centers Orlando locations"
+    last_verified: "2026-12-01"
