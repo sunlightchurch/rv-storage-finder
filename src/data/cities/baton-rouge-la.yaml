@@ -5,8 +5,9 @@ state: Louisiana
 state_code: LA
 metro: Baton Rouge
 summary: >-
-  These facilities publish RV or boat storage in Baton Rouge, Shreveport, or
-  Bossier City. Store Safe, College Drive, Westside, and Park 'N Place do not
+  These facilities publish RV or boat storage in Baton Rouge, Prairieville,
+  Shreveport, Bossier City, or Haughton. Store Safe, College Drive, Westside,
+  Park 'N Place, A Storage 4 You, Big John's Landing, and Two Oaks do not
   print a vehicle rate. ProLocker and Cloverland do.
 sparefoot_slug: Baton-Rouge-LA
 neighbor_path: louisiana/baton-rouge
@@ -238,4 +239,97 @@ listings:
     sources:
       - url: https://www.parknplacestorage.com/
         title: "Park 'N Place RV and Boat Storage"
+    last_verified: "2026-12-01"
+
+  - slug: a-storage-4-you
+    name: "A Storage 4 You"
+    street: "38247 LA-42"
+    city: "Prairieville"
+    state_code: LA
+    postal_code: "70769"
+    lat: null
+    lng: null
+    phone: "(225) 673-8387"
+    website: "https://www.astorageforyou.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: false
+    access_hours: "Access Monday-Sunday 6:00 AM-10:00 PM. Office Monday-Saturday 10:00 AM-4:00 PM. Closed Sunday."
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      Boat and RV storage at 38247 LA-42, Prairieville, with video cameras. No vehicle rate is printed. This is Prairieville, not Baton Rouge.
+    sources:
+      - url: https://www.astorageforyou.com/
+        title: "A Storage 4 You"
+    last_verified: "2026-12-01"
+
+  - slug: big-johns-landing
+    name: "Big John's Landing"
+    street: "43002 Highway 42 #B"
+    city: "Prairieville"
+    state_code: LA
+    postal_code: "70769"
+    lat: null
+    lng: null
+    phone: "(225) 622-0101"
+    website: "https://bigjohnslanding.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    access_hours: "Key card access 24 hours. Office Monday-Friday 7:00 AM-5:00 PM."
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      Gated boat and RV storage at 43002 Highway 42 #B, Prairieville, with a private boat ramp. No rate is printed. This is Prairieville, not Baton Rouge.
+    sources:
+      - url: https://bigjohnslanding.com/
+        title: "Big John's Landing"
+    last_verified: "2026-12-01"
+
+  - slug: two-oaks-haughton
+    name: "Two Oaks Storage"
+    street: "5150 HWY 80"
+    city: "Haughton"
+    state_code: LA
+    postal_code: "71037"
+    lat: null
+    lng: null
+    phone: "(318) 615-3158"
+    website: "https://twooaksstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    access_hours: "Boat and RV access 24 hours. Indoor unit access 7:00 AM-9:00 PM. Office Monday-Friday 10:00 AM-5:00 PM. Weekends by appointment."
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      Outdoor boat and RV storage at 5150 HWY 80, Haughton, with 30-amp and 50-amp hookups and 24-hour access. Indoor climate-controlled units are separate. No rate is printed. This is Haughton, not Baton Rouge.
+    sources:
+      - url: https://twooaksstorage.com/
+        title: "Two Oaks Storage"
     last_verified: "2026-12-01"
