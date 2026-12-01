@@ -5,8 +5,8 @@ state: North Carolina
 state_code: NC
 metro: Raleigh
 summary: >-
-  These facilities publish an RV or boat storage page at a Raleigh address. Each card uses
-  only what that page states.
+  These facilities publish an RV or boat storage page in Raleigh or nearby
+  Wake Forest or Fuquay-Varina. Each card uses only what that page states.
 sparefoot_slug: Raleigh-NC
 neighbor_path: north-carolina/raleigh
 sparefoot_note: Cary addresses are on the Cary page.
@@ -175,3 +175,74 @@ listings:
     - url: "https://www.uhaul.com/Locations/Self-Storage-near-Raleigh-NC-27604/782068"
       title: "U-Haul Moving & Storage at Capital Blvd location page"
   last_verified: "2026-11-20"
+
+- slug: gilcrest-wake-forest
+  name: Gilcrest Farm Boat and RV Storage
+  street: 1476 Gilcrest Farm Rd
+  city: Wake Forest
+  state_code: NC
+  postal_code: "27587"
+  lat: null
+  lng: null
+  phone: "(252) 765-4117"
+  website: https://www.gcfboatandrv.com/1476-gilcrest-farm-rd-wake-forest-nc-27587
+  vehicles:
+  - rv
+  - boat
+  storage_types:
+  - open
+  max_length_ft: 50
+  clearance_ft: null
+  power_hookups: null
+  dump_station: null
+  wash_station: null
+  gated: true
+  cameras: true
+  access_24h: false
+  access_hours: "Access 6:00 AM - 10:00 PM daily. Office Mon-Fri 8:00 AM - 5:00 PM."
+  price_notes: "A 25-foot unit is $59.00 per month. A 30-foot unit is $69.00 per month. A 40-foot unit is $89.00 per month. A 50-foot unit is $99.00 per month."
+  billing_term: month-to-month
+  waitlist: null
+  fees:
+    admin: "A $35.00 one-time set up fee."
+  notes: >-
+    The location page lists uncovered outdoor RV, car, and boat parking at 1476 Gilcrest Farm Rd, with a fence, a personal gate code, and security cameras. Paying 12 months in advance is advertised with a 13th month free. No reusable photo of this lot was found.
+  sources:
+    - url: https://www.gcfboatandrv.com/1476-gilcrest-farm-rd-wake-forest-nc-27587
+      title: Gilcrest Farm Boat and RV Storage
+  last_verified: "2026-12-01"
+
+- slug: baucom-fuquay-varina
+  name: Baucom Plaza vehicle storage
+  street: 31 Davella Dr
+  city: Fuquay-Varina
+  state_code: NC
+  postal_code: "27526"
+  lat: null
+  lng: null
+  phone: "(910) 463-9756"
+  website: https://baucomplaza.com/vehicle-storage/
+  vehicles:
+  - rv
+  - boat
+  storage_types:
+  - open
+  - covered
+  - enclosed
+  max_length_ft: null
+  clearance_ft: null
+  power_hookups: null
+  dump_station: null
+  wash_station: null
+  gated: null
+  cameras: null
+  access_24h: null
+  price_notes: "A 13 by 30 gravel space is $75 per month. A 13 by 40 gravel space is $85 per month. A 13 by 30 asphalt space is $85 per month. A 13 by 40 asphalt space is $95 per month. A 13 by 30 canopy is $200 per month. A 13 by 40 canopy is $225 per month. A 13 by 70 canopy is $300 per month. A 13 by 40 enclosed space is $375 per month. A 13 by 50 enclosed space is $425 per month."
+  billing_term: null
+  waitlist: null
+  notes: >-
+    The vehicle-storage page lists enclosed, canopy, and open boat and RV spaces at 31 Davella Dr and prints a cash price and a higher card price for each size. The rates above are the cash prices. The page says enclosed and canopy spaces have electric access. A free month is offered with a minimum three-month rental. No reusable photo of this lot was found.
+  sources:
+    - url: https://baucomplaza.com/vehicle-storage/
+      title: Baucom Plaza vehicle storage
+  last_verified: "2026-12-01"
