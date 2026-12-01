@@ -6,7 +6,7 @@ state_code: MO
 metro: Kansas City
 summary: >-
   These facilities publish RV or boat storage in Kansas City or nearby
-  Smithville, Trimble, or Odessa. Each card uses only what that page states.
+  Smithville, Trimble, Odessa, or Wheatland. Each card uses only what that page states.
 sparefoot_slug: Kansas-City-MO
 neighbor_path: missouri/kansas-city
 sparefoot_note: null
@@ -133,4 +133,34 @@ listings:
     sources:
       - url: https://www.motorhaven74.com/
         title: Motor Haven
+    last_verified: "2026-12-01"
+
+  - slug: stillwater-wheatland
+    name: Stillwater Storage
+    street: 18748 co rd 270
+    city: Wheatland
+    state_code: MO
+    postal_code: "65779"
+    lat: null
+    lng: null
+    phone: "(417) 425-2262"
+    website: https://www.stillwaterstoragemo.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: 48
+    clearance_ft: 14
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Uncovered outdoor parking of 40 by 12 is $50 per month. A 26 by 12 space is $120 per month. A 30 by 12 space is $145 per month. Camper storage of 36 by 14 is $175 per month. Large boat or RV storage of 48 by 14 is $250 per month."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page lists those boat, camper, and RV spaces at 18748 co rd 270. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.stillwaterstoragemo.com/pages/rent
+        title: Stillwater Storage rent page
     last_verified: "2026-12-01"

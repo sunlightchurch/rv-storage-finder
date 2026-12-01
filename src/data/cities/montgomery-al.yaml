@@ -5,8 +5,8 @@ state: Alabama
 state_code: AL
 metro: Montgomery
 summary: >-
-  These facilities publish RV or boat storage in Montgomery or Dothan. Each
-  card uses only what that page states.
+  These facilities publish RV or boat storage in Montgomery, Dothan, Alexander
+  City, or Jackson's Gap. Each card uses only what that page states.
 sparefoot_slug: Montgomery-AL
 neighbor_path: alabama/montgomery
 sparefoot_note: null
@@ -265,4 +265,64 @@ listings:
     sources:
       - url: https://www.dothanboatrvstorage.com/pages/rent
         title: Dothan Boat and RV Storage rent page
+    last_verified: "2026-12-01"
+
+  - slug: alex-city-boat-storage
+    name: Alex City Boat Storage
+    street: 10634 US-280
+    city: "Jackson's Gap"
+    state_code: AL
+    postal_code: "36861"
+    lat: null
+    lng: null
+    phone: "(256) 215-3474"
+    website: https://www.alexcityboatstorage.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: 50
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Uncovered outdoor storage of 40 by 15 is $85 per month. Enclosed boat storage is $185 per month for 35 feet without power, $200 per month for 35 feet with power, $210 per month for 40 feet without power, and $225 per month for 40 feet with power."
+    billing_term: null
+    waitlist: "The 35-foot enclosed space without power is marked Waiting List."
+    notes: >-
+      The rent page lists this storage at 10634 US-280. Covered wet slips are a separate address on River Ridge Road and are not this lot. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.alexcityboatstorage.com/pages/rent
+        title: Alex City Boat Storage rent page
+    last_verified: "2026-12-01"
+
+  - slug: willow-tree-alexander-city
+    name: Willow Tree Boat and RV Storage
+    street: 9506 Elkahatchee Rd
+    city: Alexander City
+    state_code: AL
+    postal_code: "35010"
+    lat: null
+    lng: null
+    phone: null
+    website: https://www.willowtreeboatandrvstorage.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 80
+    clearance_ft: 16
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Boat storage of 14 by 40 is $175.00 per month. Drive-through RV and large-boat storage of 16 by 80 is $350.00 per month."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page lists those one-month prices at 9506 Elkahatchee Rd. Paying twelve months ahead is a lower monthly figure, and that prepaid price is not the one-month rate. Units have a light and an outlet. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.willowtreeboatandrvstorage.com/pages/rent
+        title: Willow Tree Boat and RV Storage rent page
     last_verified: "2026-12-01"

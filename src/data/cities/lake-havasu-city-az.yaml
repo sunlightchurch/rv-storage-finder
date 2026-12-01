@@ -340,3 +340,33 @@ listings:
       - url: https://www.southendstorage.com/rv-storage-boat-storage-lake-havasu-arizona
         title: Boat and RV storage page
     last_verified: "2026-11-18"
+
+  - slug: havasu-superior-storage
+    name: Havasu Superior Storage
+    street: 4622 N. London Bridge Rd
+    city: Lake Havasu City
+    state_code: AZ
+    postal_code: "86404"
+    lat: null
+    lng: null
+    phone: "(928) 764-1769"
+    website: https://www.havasusuperiorstorage.com/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: 50
+    clearance_ft: 18
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Outside RV, boat, and vehicle parking is $95 per month for 12 by 30, $115 per month for 12 by 40, and $125 per month for 15 by 50. Enclosed spaces run from $270 per month for 14 by 25 to $390 per month for 14 by 50."
+    billing_term: null
+    waitlist: null
+    notes: >-
+      The rent page lists those RV, boat, and vehicle spaces at 4622 N. London Bridge Rd. Office hours are Monday through Friday, 8:00 AM to 4:00 PM. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.havasusuperiorstorage.com/pages/rent
+        title: Havasu Superior Storage rent page
+    last_verified: "2026-12-01"
