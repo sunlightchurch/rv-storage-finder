@@ -1,0 +1,41 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: felton-de
+city: Felton
+state: Delaware
+state_code: DE
+metro: Dover
+summary: >-
+  East Coast RV & Boat Storage publishes outdoor storage on South DuPont Highway in Felton. The page does not print a rate or a ZIP code.
+sparefoot_slug: Felton-DE
+neighbor_path: delaware/felton
+sparefoot_note: null
+photo: felton
+listings:
+  - slug: east-coast-rv-felton
+    name: "East Coast RV & Boat Storage"
+    street: "7873 South DuPont Highway"
+    city: "Felton"
+    state_code: DE
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(302) 223-9602"
+    website: "https://www.eastcoastrvboatstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Storage for RVs, boats, and work trailers in Kent County. The page says access is 24 hours and video surveillance is ongoing. No ZIP code and no rate are printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.eastcoastrvboatstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"

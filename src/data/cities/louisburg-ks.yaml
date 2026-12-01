@@ -1,0 +1,43 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: louisburg-ks
+city: Louisburg
+state: Kansas
+state_code: KS
+metro: Kansas City
+summary: >-
+  Heartland publishes enclosed dry storage for RVs and boats in Louisburg, south of the Kansas City area. The page does not print a rate.
+sparefoot_slug: Louisburg-KS
+neighbor_path: kansas/louisburg
+sparefoot_note: null
+photo: louisburg
+listings:
+  - slug: heartland-rv-marine
+    name: "Heartland RV & Marine Storage"
+    street: "10153 W 271st St"
+    city: "Louisburg"
+    state_code: KS
+    postal_code: "66053"
+    lat: null
+    lng: null
+    phone: "(913) 515-1901"
+    website: "https://www.heartlandstorageks.com/kansas-city"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    access_hours: "Access 24 hours. Office Monday-Friday 8:00 AM-5:00 PM, Saturday 10:00 AM-2:00 PM. Sunday office closed."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Enclosed dry units for RVs, boats, and trailers. The page says the buildings are not climate controlled. The lot is gated and lighted. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.heartlandstorageks.com/kansas-city
+        title: "Heartland near Kansas City"
+    last_verified: "2026-12-01"

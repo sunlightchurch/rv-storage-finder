@@ -1,0 +1,41 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: florence-ky
+city: Florence
+state: Kentucky
+state_code: KY
+metro: Cincinnati
+summary: >-
+  Florence Executive Boat and RV Storage publishes covered and uncovered parking on Dixie Highway in Florence. Dixie Boat and RV Storage in Louisville still does not resolve. This page does not print a rate.
+sparefoot_slug: Florence-KY
+neighbor_path: kentucky/florence
+sparefoot_note: null
+photo: florence
+listings:
+  - slug: florence-executive-boat-rv
+    name: "Florence Executive Boat and RV Storage"
+    street: "8435 Dixie Hwy"
+    city: "Florence"
+    state_code: KY
+    postal_code: "41042"
+    lat: null
+    lng: null
+    phone: "(859) 228-7600"
+    website: "https://www.florenceexecutiveboatandrv.com/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered and uncovered parking for boats, RVs, and other vehicles. The page mentions optional electric charging. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.florenceexecutiveboatandrv.com/
+        title: "Official website"
+    last_verified: "2026-12-01"

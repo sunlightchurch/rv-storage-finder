@@ -1,0 +1,41 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: east-granby-ct
+city: East Granby
+state: Connecticut
+state_code: CT
+metro: Hartford
+summary: >-
+  Z Airport Parking publishes outdoor storage for boats, RVs, and trailers in East Granby, near Hartford. The page prints a weekly rate and a monthly rate.
+sparefoot_slug: East-Granby-CT
+neighbor_path: connecticut/east-granby
+sparefoot_note: null
+photo: east-granby
+listings:
+  - slug: z-airport-parking-east-granby
+    name: "Z Airport Parking"
+    street: "3 International Dr"
+    city: "East Granby"
+    state_code: CT
+    postal_code: "06026"
+    lat: null
+    lng: null
+    phone: "(860) 653-7667"
+    website: "https://www.zairportparking.com/large-vehicle-storage/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: "$50 per week. $150 per month."
+    waitlist: null
+    notes: >-
+      Outdoor storage for boats, RVs, trailers, and large trucks. The page says the lot is fenced, lighted, and monitored 24/7. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.zairportparking.com/large-vehicle-storage/
+        title: "Large vehicle storage"
+    last_verified: "2026-12-01"

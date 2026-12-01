@@ -1,0 +1,253 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: des-moines-ia
+city: Des Moines
+state: Iowa
+state_code: IA
+metro: Des Moines
+summary: >-
+  These facilities publish RV or boat storage in Des Moines and nearby Johnston, Pleasant Hill, Carlisle, and Adel. None of the pages prints a monthly vehicle rate.
+sparefoot_slug: Des-Moines-IA
+neighbor_path: iowa/des-moines
+sparefoot_note: null
+photo: des-moines
+listings:
+  - slug: signature-sw-22nd
+    name: "Signature Self Storage"
+    street: "7900 SW 22nd St"
+    city: "Des Moines"
+    state_code: IA
+    postal_code: "50321"
+    lat: null
+    lng: null
+    phone: "(844) 348-3253"
+    website: "https://www.signaturestorage.com/self-storage/ia/des-moines/sw-22nd-st/rv-boat-storage"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Access 6:00 AM-10:00 PM daily. Office Monday-Saturday 8:00 AM-6:00 PM. Sunday office closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      RV and boat storage. The page says there is no deposit and no admin fee. No vehicle rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.signaturestorage.com/self-storage/ia/des-moines/sw-22nd-st/rv-boat-storage
+        title: "Signature RV and boat storage"
+    last_verified: "2026-12-01"
+
+  - slug: highline-ne-14th
+    name: "Highline Storage"
+    street: "6210 NE 14th St"
+    city: "Des Moines"
+    state_code: IA
+    postal_code: "50313"
+    lat: null
+    lng: null
+    phone: "(515) 303-2650"
+    website: "https://www.highlinestorage.com/locations/ne-14th-st-6210"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Gate open 24 hours. Office Monday-Friday 8:30 AM-5:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor boat and RV storage and outdoor uncovered parking. The company boat and RV page also lists this street. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.highlinestorage.com/locations/ne-14th-st-6210
+        title: "Highline on NE 14th Street"
+      - url: https://www.highlinestorage.com/boat-rv-storage
+        title: "Highline boat and RV storage"
+    last_verified: "2026-12-01"
+
+  - slug: highline-johnston
+    name: "Highline Storage"
+    street: "6006 NW Beaver Dr"
+    city: "Johnston"
+    state_code: IA
+    postal_code: "50131"
+    lat: null
+    lng: null
+    phone: "(515) 758-9105"
+    website: "https://www.highlinestorage.com/locations/johnston-ia-50131"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    access_hours: "Gate open 24 hours. Office Monday-Friday 8:30 AM-5:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat and RV storage. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.highlinestorage.com/locations/johnston-ia-50131
+        title: "Highline Johnston"
+      - url: https://www.highlinestorage.com/boat-rv-storage
+        title: "Highline boat and RV storage"
+    last_verified: "2026-12-01"
+
+  - slug: highline-pleasant-hill
+    name: "Highline Storage"
+    street: "5620 NE 12th Ave"
+    city: "Pleasant Hill"
+    state_code: IA
+    postal_code: "50327"
+    lat: null
+    lng: null
+    phone: "(515) 599-3316"
+    website: "https://www.highlinestorage.com/locations/pleasant-hill-ia-50327"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor storage for boats, RVs, campers, toy haulers, and ATVs. The page says the lot is gated and fenced, with 24/7 access. Office hours are by appointment. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.highlinestorage.com/locations/pleasant-hill-ia-50327
+        title: "Highline Pleasant Hill"
+    last_verified: "2026-12-01"
+
+  - slug: three-rivers-carlisle
+    name: "Three Rivers RV Storage"
+    street: "400 Jefferson Street"
+    city: "Carlisle"
+    state_code: IA
+    postal_code: "50047"
+    lat: null
+    lng: null
+    phone: "(515) 822-1362"
+    website: "https://www.threeriversrvstorage.com/contact-us"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor-style lot for RVs, motorhomes, boats, campers, and trailers. Access is 24 hours. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.threeriversrvstorage.com/contact-us
+        title: "Three Rivers contact"
+    last_verified: "2026-12-01"
+
+  - slug: beaver-ave-storage-johnston
+    name: "Beaver Ave Storage"
+    street: "5185 NW Beaver Drive"
+    city: "Johnston"
+    state_code: IA
+    postal_code: "50131"
+    lat: null
+    lng: null
+    phone: "(515) 207-6569"
+    website: "https://www.kohlesandbach.com/des-moines-boat-rv-and-camper-storage/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    access_hours: "Storage access 24 hours. The heating company office is Monday-Friday 8:00 AM-5:00 PM at (515) 278-2900."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Numbered outdoor spaces for boats, campers, and RVs on the Kohles and Bach property. The page says to call for monthly rates and does not print them. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.kohlesandbach.com/des-moines-boat-rv-and-camper-storage/
+        title: "Beaver Ave boat and RV storage"
+    last_verified: "2026-12-01"
+
+  - slug: bmac-nw-2nd
+    name: "b.Mac's Self Storage"
+    street: "5652 NW 2nd St"
+    city: "Des Moines"
+    state_code: IA
+    postal_code: "50313"
+    lat: null
+    lng: null
+    phone: "(515) 454-5433"
+    website: "https://www.bmacselfstorage.com/storage-types/rv-car-boat-storage/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 30
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor drive-up units from 10 by 25 feet to 14 by 30 feet for cars, boats, trailers, and RVs. No dollar rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.bmacselfstorage.com/storage-types/rv-car-boat-storage/
+        title: "b.Mac's vehicle storage"
+    last_verified: "2026-12-01"
+
+  - slug: westside-outdoor-adel
+    name: "Westside Outdoor Storage"
+    street: "28901 R Avenue"
+    city: "Adel"
+    state_code: IA
+    postal_code: "50003"
+    lat: null
+    lng: null
+    phone: "(515) 219-1250"
+    website: "https://www.westsideoutdoorstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor storage for RVs, motorhomes, boats, and trailers between Waukee and Adel. Access is described as 24-hour. No rate is printed on the home page. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.westsideoutdoorstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"

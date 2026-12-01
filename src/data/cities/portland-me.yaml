@@ -1,0 +1,42 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: portland-me
+city: Portland
+state: Maine
+state_code: ME
+metro: Portland
+summary: >-
+  Portland Motor Club publishes heated indoor storage for boats and RVs. The rate is per foot and also says per month.
+sparefoot_slug: Portland-ME
+neighbor_path: maine/portland-me
+sparefoot_note: null
+photo: portland-me
+listings:
+  - slug: portland-motor-club-indoor
+    name: "Portland Motor Club"
+    street: "293 Presumpscot Street"
+    city: "Portland"
+    state_code: ME
+    postal_code: "04103"
+    lat: null
+    lng: null
+    phone: "(207) 775-1770"
+    website: "https://portlandmotorclub.com/portland-maine-motor-vehicle-club-for-safe-and-secure-storage/portland-indoor-boat-rv-storage/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: false
+    billing_detail: "Indoor boat and RV storage requires a 5 month minimum. Access is by appointment."
+    price_notes: "$17 per foot, per month."
+    waitlist: null
+    notes: >-
+      Heated indoor storage for trailered boats, campers, RVs, and travel trailers. The storage paragraph gives 293 Presumpscot Street. A directions block also prints 275 Presumpscot Avenue, Portland, ME 04103. The building is monitored 24/7. Motorcycles are not accepted. No reusable photo of this lot was found.
+    sources:
+      - url: https://portlandmotorclub.com/portland-maine-motor-vehicle-club-for-safe-and-secure-storage/portland-indoor-boat-rv-storage/
+        title: "Indoor boat and RV storage"
+    last_verified: "2026-12-01"

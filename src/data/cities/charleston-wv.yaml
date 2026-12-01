@@ -1,0 +1,70 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: charleston-wv
+city: Charleston
+state: West Virginia
+state_code: WV
+metro: Charleston
+summary: >-
+  BRI Storage publishes covered parking for RVs and boats at two Charleston addresses. The page says to call for a price.
+sparefoot_slug: Charleston-WV
+neighbor_path: west-virginia/charleston
+sparefoot_note: null
+photo: charleston-wv
+listings:
+  - slug: bri-washington-st
+    name: "BRI Storage"
+    street: "4186 Washington St. West"
+    city: "Charleston"
+    state_code: WV
+    postal_code: "25312"
+    lat: null
+    lng: null
+    phone: "(304) 320-0442"
+    website: "https://bristorage.com/rv-boat-storage/"
+    vehicles: [rv, boat]
+    storage_types: [covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered spaces for RVs, campers, boats on trailers, and other trailers. The page says electrical and water hookups are provided. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://bristorage.com/rv-boat-storage/
+        title: "BRI RV and boat storage"
+    last_verified: "2026-12-01"
+
+  - slug: bri-iron-horse
+    name: "BRI Storage"
+    street: "135 Iron Horse Dr."
+    city: "Charleston"
+    state_code: WV
+    postal_code: "25313"
+    lat: null
+    lng: null
+    phone: "(304) 320-0442"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The same page lists covered RV and boat spaces at this second Charleston address, with electrical and water hookups. No separate rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://bristorage.com/rv-boat-storage/
+        title: "BRI RV and boat storage"
+    last_verified: "2026-12-01"

@@ -4785,6 +4785,351 @@
   license_url: https://creativecommons.org/licenses/by-sa/4.0
   credit_required: true
 
+- id: connecticut
+  role: state
+  alt: "Sunrise in Hartford, Connecticut"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/connecticut-640.webp
+    "960": photos/connecticut-960.webp
+    "1280": photos/connecticut-1280.webp
+  author: "Paul Danese"
+  source_url: "https://commons.wikimedia.org/wiki/File:20191016_hartford_sunrise_from_goodwin_dock_9UV2622.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: massachusetts
+  role: state
+  alt: "Massachusetts State House in Boston"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/massachusetts-640.webp
+    "960": photos/massachusetts-960.webp
+    "1280": photos/massachusetts-1280.webp
+  author: "Ajay Suresh from New York, NY, USA"
+  source_url: "https://commons.wikimedia.org/wiki/File:Boston_-Massachusetts_State_House_(48718911666).jpg"
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  credit_required: true
+
+- id: iowa
+  role: state
+  alt: "Iowa State Capitol in Des Moines"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/iowa-640.webp
+    "960": photos/iowa-960.webp
+    "1280": photos/iowa-1280.webp
+  author: "Carol M. Highsmith"
+  source_url: "https://commons.wikimedia.org/wiki/File:Capitol_building,_Des_Moines,_Iowa.jpg"
+  license: Public domain
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  credit_required: false
+
+- id: kansas
+  role: state
+  alt: "Dome of the Kansas State Capitol in Topeka"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/kansas-640.webp
+    "960": photos/kansas-960.webp
+    "1280": photos/kansas-1280.webp
+  author: "w_lemay"
+  source_url: "https://commons.wikimedia.org/wiki/File:Dome,_Kansas_State_Capitol,_8th_Avenue_and_Van_Buren_Street,_Topeka,_KS.jpg"
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  credit_required: true
+
+- id: maine
+  role: state
+  alt: "Dome of the Maine State House in Augusta"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/maine-640.webp
+    "960": photos/maine-960.webp
+    "1280": photos/maine-1280.webp
+  author: "w_lemay"
+  source_url: "https://commons.wikimedia.org/wiki/File:Dome,_Maine_State_House,_State_Street_and_Capitol_Street,_Augusta,_ME.jpg"
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  credit_required: true
+
+- id: new-hampshire
+  role: state
+  alt: "New Hampshire State House in Concord"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/new-hampshire-640.webp
+    "960": photos/new-hampshire-960.webp
+    "1280": photos/new-hampshire-1280.webp
+  author: "Quintin Soloviev"
+  source_url: "https://commons.wikimedia.org/wiki/File:New_Hampshire_State_House.jpg"
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  credit_required: true
+
+- id: nebraska
+  role: state
+  alt: "Nebraska State Capitol in Lincoln"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/nebraska-640.webp
+    "960": photos/nebraska-960.webp
+    "1280": photos/nebraska-1280.webp
+  author: "w_lemay"
+  source_url: "https://commons.wikimedia.org/wiki/File:Lincoln_Monument,_Nebraska_State_Capitol,_13th_Street,_Lincoln,_NE.jpg"
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  credit_required: true
+
+- id: rhode-island
+  role: state
+  alt: "Rhode Island State House in Providence"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/rhode-island-640.webp
+    "960": photos/rhode-island-960.webp
+    "1280": photos/rhode-island-1280.webp
+  author: "Kenneth C. Zirkel"
+  source_url: "https://commons.wikimedia.org/wiki/File:2023_Rhode_Island_State_House_Christmas_Tree.jpg"
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  credit_required: true
+
+- id: delaware
+  role: state
+  alt: "Legislative Hall in Dover, Delaware"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/delaware-640.webp
+    "960": photos/delaware-960.webp
+    "1280": photos/delaware-1280.webp
+  author: "Adavyd"
+  source_url: "https://commons.wikimedia.org/wiki/File:Delaware_Legislative_Hall_Dover_DSC_3463_ad.JPG"
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+
+- id: west-virginia
+  role: state
+  alt: "West Virginia State Capitol dome in Charleston"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/west-virginia-640.webp
+    "960": photos/west-virginia-960.webp
+    "1280": photos/west-virginia-1280.webp
+  author: "Daniel G Rego"
+  source_url: "https://commons.wikimedia.org/wiki/File:The_West_Virginia_State_Capitol_building_-_Dome.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: east-granby
+  role: city
+  alt: "East Granby Historical Society in East Granby, Connecticut"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/east-granby-640.webp
+    "960": photos/east-granby-960.webp
+    "1280": photos/east-granby-1280.webp
+  author: "John Phelan"
+  source_url: "https://commons.wikimedia.org/wiki/File:East_Granby_Historical_Society,_East_Granby_CT.jpg"
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  credit_required: true
+
+- id: boston
+  role: city
+  alt: "Boston skyline from East Boston"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/boston-640.webp
+    "960": photos/boston-960.webp
+    "1280": photos/boston-1280.webp
+  author: "King of Hearts"
+  source_url: "https://commons.wikimedia.org/wiki/File:Boston_skyline_from_East_Boston_November_2016_panorama_1.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: south-dartmouth
+  role: city
+  alt: "Houses on Elm Street in Dartmouth, Massachusetts"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/south-dartmouth-640.webp
+    "960": photos/south-dartmouth-960.webp
+    "1280": photos/south-dartmouth-1280.webp
+  author: "Magicpiano"
+  source_url: "https://commons.wikimedia.org/wiki/File:DartmouthMA_ElmStreetHouses.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: des-moines
+  role: city
+  alt: "Des Moines, Iowa skyline"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/des-moines-640.webp
+    "960": photos/des-moines-960.webp
+    "1280": photos/des-moines-1280.webp
+  author: "Patrick Hawks"
+  source_url: "https://commons.wikimedia.org/wiki/File:Des_Moines,_Iowa_skyline_after_Dark_-_pathawks.jpg"
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  credit_required: true
+
+- id: wichita
+  role: city
+  alt: "Wichita, Kansas skyline"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/wichita-640.webp
+    "960": photos/wichita-960.webp
+    "1280": photos/wichita-1280.webp
+  author: "Quintin Soloviev"
+  source_url: "https://commons.wikimedia.org/wiki/File:Wichita,_Kansas_skyline.jpg"
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  credit_required: true
+
+- id: louisburg
+  role: city
+  alt: "Aquatic center in Louisburg, Kansas"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/louisburg-640.webp
+    "960": photos/louisburg-960.webp
+    "1280": photos/louisburg-1280.webp
+  author: "Mced1102"
+  source_url: "https://commons.wikimedia.org/wiki/File:Aquatic_Center-Louisburg.JPG"
+  license: CC BY 3.0
+  license_url: https://creativecommons.org/licenses/by/3.0
+  credit_required: true
+
+- id: portland-me
+  role: city
+  alt: "Portland, Maine skyline"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/portland-me-640.webp
+    "960": photos/portland-me-960.webp
+    "1280": photos/portland-me-1280.webp
+  author: "Quintin Soloviev"
+  source_url: "https://commons.wikimedia.org/wiki/File:Portland,_Maine_skyline.jpg"
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  credit_required: true
+
+- id: manchester-nh
+  role: city
+  alt: "Manchester, New Hampshire skyline"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/manchester-nh-640.webp
+    "960": photos/manchester-nh-960.webp
+    "1280": photos/manchester-nh-1280.webp
+  author: "Quintin Soloviev"
+  source_url: "https://commons.wikimedia.org/wiki/File:Manchester,_New_Hampshire_skyline.jpg"
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  credit_required: true
+
+- id: omaha
+  role: city
+  alt: "Omaha, Nebraska skyline"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/omaha-640.webp
+    "960": photos/omaha-960.webp
+    "1280": photos/omaha-1280.webp
+  author: "JNOJ1423"
+  source_url: "https://commons.wikimedia.org/wiki/File:City_of_Omaha,_Nebraska_Skyline_on_Gene_Leahy_Mall.jpg"
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit_required: false
+
+- id: providence
+  role: city
+  alt: "Providence, Rhode Island skyline"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/providence-640.webp
+    "960": photos/providence-960.webp
+    "1280": photos/providence-1280.webp
+  author: "Kenneth C. Zirkel"
+  source_url: "https://commons.wikimedia.org/wiki/File:Providence_Rhode_Island_skyline_2017.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: felton
+  role: city
+  alt: "Main Street in Felton, Delaware"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/felton-640.webp
+    "960": photos/felton-960.webp
+    "1280": photos/felton-1280.webp
+  author: "RevelationDirect"
+  source_url: "https://commons.wikimedia.org/wiki/File:Felton,_Delaware_Main_Street_2015_-_Felton_Historic_District.jpg"
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+
+- id: charleston-wv
+  role: city
+  alt: "Charleston, West Virginia"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/charleston-wv-640.webp
+    "960": photos/charleston-wv-960.webp
+    "1280": photos/charleston-wv-1280.webp
+  author: "WeaponizingArchitecture"
+  source_url: "https://commons.wikimedia.org/wiki/File:Charleston,_West_Virginia_(2023).jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
+- id: florence
+  role: city
+  alt: "Welcome sign in Florence, Kentucky"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/florence-640.webp
+    "960": photos/florence-960.webp
+    "1280": photos/florence-1280.webp
+  author: "Sixflashphoto"
+  source_url: "https://commons.wikimedia.org/wiki/File:Welcome_sign_to_Florence,_Kentucky.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+
 - id: life-rv-coast
   role: generic
   alt: A motorhome parked above the coast at sunset, not a storage facility

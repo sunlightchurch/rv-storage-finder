@@ -1,0 +1,137 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: manchester-nh
+city: Manchester
+state: New Hampshire
+state_code: NH
+metro: Manchester
+summary: >-
+  NH Self Storage publishes indoor and outdoor vehicle storage for RVs and boats. The climate-controlled rate is per linear foot. Cards use the city printed for each address.
+sparefoot_slug: Manchester-NH
+neighbor_path: new-hampshire/manchester
+sparefoot_note: null
+photo: manchester-nh
+listings:
+  - slug: nh-self-storage-hooksett
+    name: "NH Self Storage"
+    street: "101 West River Road"
+    city: "Hooksett"
+    state_code: NH
+    postal_code: "03106"
+    lat: null
+    lng: null
+    phone: "(603) 626-8870"
+    website: "https://www.nhselfstorage.com/hooksett"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: false
+    access_hours: "Storage access 7:00 AM-7:00 PM daily. Office Monday-Friday 9:00 AM-5:00 PM. Saturday by appointment. Sunday office closed."
+    price_notes: "Climate-controlled vehicle storage is $15 per linear foot."
+    waitlist: null
+    notes: >-
+      Indoor climate-controlled vehicle storage and outside parking. The vehicle page says staff park the vehicle. Cameras and a fire alarm are described for the vehicle building. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.nhselfstorage.com/hooksett
+        title: "Hooksett location"
+      - url: https://www.nhselfstorage.com/vehicle-rv-boat-storage
+        title: "Vehicle, RV, and boat storage"
+    last_verified: "2026-12-01"
+
+  - slug: nh-self-storage-manchester
+    name: "NH Self Storage"
+    street: "2200 Front Street"
+    city: "Manchester"
+    state_code: NH
+    postal_code: "03102"
+    lat: null
+    lng: null
+    phone: "(603) 626-8870"
+    website: "https://www.nhselfstorage.com/manchester"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The vehicle page lists outside parking here for RVs and boats. The location page says there are outside parking spaces on Front Street. No separate rate is printed for those spaces. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.nhselfstorage.com/manchester
+        title: "Manchester location"
+      - url: https://www.nhselfstorage.com/vehicle-rv-boat-storage
+        title: "Vehicle, RV, and boat storage"
+    last_verified: "2026-12-01"
+
+  - slug: nh-self-storage-gilford
+    name: "NH Self Storage"
+    street: "10 Gilford East Drive"
+    city: "Gilford"
+    state_code: NH
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(603) 626-8870"
+    website: "https://www.nhselfstorage.com/gilford"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Climate-controlled vehicle storage is $15 per linear foot. The Gilford location also prints $100 for under 24 feet, $140 for 25 to 40 feet, and $165 for over 40 feet."
+    waitlist: null
+    notes: >-
+      Outside parking and a building with oversized doors, near Lake Winnipesaukee. The page does not say whether the Gilford dollar figures are monthly. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.nhselfstorage.com/gilford
+        title: "Gilford location"
+      - url: https://www.nhselfstorage.com/vehicle-rv-boat-storage
+        title: "Vehicle, RV, and boat storage"
+    last_verified: "2026-12-01"
+
+  - slug: nh-self-storage-meredith
+    name: "NH Self Storage"
+    street: "16 Enterprise Court"
+    city: "Meredith"
+    state_code: NH
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(603) 626-8870"
+    website: "https://www.nhselfstorage.com/meredith"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Climate-controlled vehicle storage is $15 per linear foot."
+    waitlist: null
+    notes: >-
+      The vehicle page includes Meredith among the facilities with climate-controlled vehicle storage and outside parking. The location page says there is a large outside area near Lake Winnipesaukee. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.nhselfstorage.com/meredith
+        title: "Meredith location"
+      - url: https://www.nhselfstorage.com/vehicle-rv-boat-storage
+        title: "Vehicle, RV, and boat storage"
+    last_verified: "2026-12-01"
