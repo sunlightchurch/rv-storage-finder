@@ -1,0 +1,194 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: baltimore-md
+city: Baltimore
+state: Maryland
+state_code: MD
+metro: Baltimore
+summary: >-
+  These facilities publish RV or boat storage in Baltimore and Glen Burnie. Charm City prints a monthly space rate. The others do not print a vehicle rate.
+sparefoot_slug: Baltimore-MD
+neighbor_path: maryland/baltimore
+sparefoot_note: null
+photo: baltimore
+listings:
+  - slug: charm-city-storage
+    name: "Charm City Storage"
+    street: "1818 Willow Spring Road"
+    city: "Baltimore"
+    state_code: MD
+    postal_code: "21222"
+    lat: null
+    lng: null
+    phone: "(443) 469-9371"
+    website: "https://charmcitystorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    access_hours: "Access 24 hours. Office Monday-Friday 8:00 AM-4:00 PM."
+    billing_term: month-to-month
+    price_notes: "$99 per month per space."
+    waitlist: null
+    notes: >-
+      Storage for boats, RVs, trailers, and vehicles, with video surveillance and a dumpster. No reusable photo of this lot was found.
+    sources:
+      - url: https://charmcitystorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: clinton-street-marina
+    name: "Clinton Street Marina"
+    street: "1800 S. Clinton St"
+    city: "Baltimore"
+    state_code: MD
+    postal_code: "21224"
+    lat: null
+    lng: null
+    phone: "(410) 861-4188"
+    website: "https://www.clintonstreetmarina.com/"
+    vehicles: [boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    access_hours: "Monday-Friday 9:00 AM-4:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Land storage for boats, with an 80-ton travel lift listed up to 90 feet and a 24-foot beam. The page also lists haul-out, a fuel pier, and pump-out. No storage rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.clintonstreetmarina.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: bwi-storage-glen-burnie
+    name: "BWI Storage"
+    street: "7362 Baltimore Annapolis Blvd"
+    city: "Glen Burnie"
+    state_code: MD
+    postal_code: "21061"
+    lat: null
+    lng: null
+    phone: "(410) 768-4294"
+    website: "https://www.bwiboatrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor and outdoor storage for boats, cars, and RVs. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.bwiboatrvstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: us-storage-belair
+    name: "US Storage Centers"
+    street: "5117 Belair Road"
+    city: "Baltimore"
+    state_code: MD
+    postal_code: "21206"
+    lat: null
+    lng: null
+    phone: "(410) 929-2939"
+    website: "https://www.usstoragecenters.com/storage-units/md/baltimore/5117-belair-rd"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: 30
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access 6:00 AM-10:00 PM. Office 10:00 AM-2:00 PM."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor spaces of 18, 20, and 30 feet for cars, trailers, boats on trailers, and RVs, plus enclosed drive-up bays. The page says there are 38 outdoor spaces, an electronic gate, and video recording. Promotional indoor-unit prices are not the vehicle rate. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.usstoragecenters.com/storage-units/md/baltimore/5117-belair-rd
+        title: "US Storage Centers on Belair Road"
+    last_verified: "2026-12-01"
+
+  - slug: self-storage-plus-interstate
+    name: "Self Storage Plus"
+    street: "1100 Interstate Avenue"
+    city: "Baltimore"
+    state_code: MD
+    postal_code: "21224"
+    lat: null
+    lng: null
+    phone: "(410) 633-7111"
+    website: "https://www.selfstorageplus.com/storage-facilities/md/baltimore/1100-interstate-ave-storage-units/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: false
+    access_hours: "Access 6:00 AM-10:00 PM daily. Office Monday-Friday 10:00 AM-5:00 PM, Saturday 9:00 AM-5:00 PM. Sunday office closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The page offers RV storage and boat storage, and says video is recorded. No vehicle rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.selfstorageplus.com/storage-facilities/md/baltimore/1100-interstate-ave-storage-units/
+        title: "Self Storage Plus on Interstate Avenue"
+    last_verified: "2026-12-01"
+
+  - slug: prime-storage-wilkens
+    name: "Prime Storage"
+    street: "3500 Wilkens Avenue"
+    city: "Baltimore"
+    state_code: MD
+    postal_code: "21229"
+    lat: null
+    lng: null
+    phone: "(410) 644-0220"
+    website: "https://primestorage.com/locations/md/baltimore/MD04/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Access 6:00 AM-10:00 PM daily. Office Monday-Friday 10:00 AM-6:00 PM, Saturday 10:00 AM-4:00 PM. Sunday office closed."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The location page lists boat storage and RV storage among the facility features. A starting rate of $7 a month is printed and is not labeled as a vehicle space. The page also prints (410) 431-3709. No reusable photo of this lot was found.
+    sources:
+      - url: https://primestorage.com/locations/md/baltimore/MD04/
+        title: "Prime Storage on Wilkens Avenue"
+    last_verified: "2026-12-01"

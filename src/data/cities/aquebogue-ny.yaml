@@ -1,0 +1,42 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: aquebogue-ny
+city: Aquebogue
+state: New York
+state_code: NY
+metro: Long Island
+summary: >-
+  Aquebogue Boat and Storage publishes outdoor storage for boats and motorhomes on Meeting House Creek Road. The home page does not print a rate.
+sparefoot_slug: Aquebogue-NY
+neighbor_path: new-york/aquebogue
+sparefoot_note: null
+photo: aquebogue
+listings:
+  - slug: aquebogue-boat-and-storage
+    name: "Aquebogue Boat and Storage"
+    street: "292 Meeting House Creek Rd"
+    city: "Aquebogue"
+    state_code: NY
+    postal_code: "11931"
+    lat: null
+    lng: null
+    phone: "(631) 722-1221"
+    website: "https://aquebogueboatstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Monday-Saturday 8:00 AM-5:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      A four-acre fenced outdoor lot for boats, jet skis, motorhomes, and travel trailers, just off Route 25. No rate is printed on the home page. No reusable photo of this lot was found.
+    sources:
+      - url: https://aquebogueboatstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"

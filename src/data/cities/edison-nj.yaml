@@ -1,0 +1,42 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: edison-nj
+city: Edison
+state: New Jersey
+state_code: NJ
+metro: Edison
+summary: >-
+  Edison Lock-Up publishes parking for boats, RVs, and other vehicles. The page does not print a vehicle rate.
+sparefoot_slug: Edison-NJ
+neighbor_path: new-jersey/edison
+sparefoot_note: null
+photo: edison
+listings:
+  - slug: edison-lock-up
+    name: "Edison Lock-Up"
+    street: "724 Old Post Rd"
+    city: "Edison"
+    state_code: NJ
+    postal_code: "08817"
+    lat: null
+    lng: null
+    phone: "(732) 494-4850"
+    website: "https://www.edisonlockup.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access 6:00 AM-10:00 PM daily. Office Monday-Friday 8:00 AM-5:00 PM, Saturday 9:00 AM-3:00 PM. Sunday office closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Drive-up parking for boats, RVs, and other vehicles. The page says the lot is enclosed and gated, with video surveillance. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.edisonlockup.com/
+        title: "Official website"
+    last_verified: "2026-12-01"

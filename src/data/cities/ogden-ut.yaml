@@ -1,0 +1,42 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: ogden-ut
+city: Ogden
+state: Utah
+state_code: UT
+metro: Ogden
+summary: >-
+  FlexWorks publishes RV, boat, and auto storage at 1355 West 3300 South in Ogden. The page does not print a vehicle rate.
+sparefoot_slug: Ogden-UT
+neighbor_path: utah/ogden
+sparefoot_note: null
+photo: ogden
+listings:
+  - slug: flexworks-ogden
+    name: "FlexWorks Ogden"
+    street: "1355 W 3300 S"
+    city: "Ogden"
+    state_code: UT
+    postal_code: "84401"
+    lat: null
+    lng: null
+    phone: "(801) 528-1372"
+    website: "https://www.storageetc.com/self-storage/ut/ogden/w-3300-s/rv-boat-auto-storage"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Access 6:00 AM-9:00 PM daily. Office Monday-Friday 9:00 AM-5:00 PM by appointment. Saturday and Sunday office closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Parking for RVs, boats, and autos near Ogden Hinckley Airport. No rate is printed on this page. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.storageetc.com/self-storage/ut/ogden/w-3300-s/rv-boat-auto-storage
+        title: "FlexWorks Ogden RV, boat, and auto storage"
+    last_verified: "2026-12-01"

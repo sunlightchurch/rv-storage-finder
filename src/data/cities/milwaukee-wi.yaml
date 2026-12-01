@@ -1,0 +1,192 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: milwaukee-wi
+city: Milwaukee
+state: Wisconsin
+state_code: WI
+metro: Milwaukee
+summary: >-
+  These facilities publish RV or boat storage in Milwaukee, South Milwaukee, Pewaukee, and Kenosha. Hansen prints a starting monthly rate.
+sparefoot_slug: Milwaukee-WI
+neighbor_path: wisconsin/milwaukee
+sparefoot_note: null
+photo: milwaukee
+listings:
+  - slug: humboldt-storage-milwaukee
+    name: "Humboldt Storage"
+    street: "1001 East Chambers Street"
+    city: "Milwaukee"
+    state_code: WI
+    postal_code: "53212"
+    lat: null
+    lng: null
+    phone: "(414) 420-0309"
+    website: "https://www.humboldtstoragemke.com/1001-east-chambers-street-milwaukee-wi-53212"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    access_hours: "Access 24 hours. Office Monday-Friday 10:00 AM-4:00 PM by appointment. Saturday and Sunday office closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor boat parking and outdoor spots for RVs. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.humboldtstoragemke.com/1001-east-chambers-street-milwaukee-wi-53212
+        title: "Humboldt Storage"
+    last_verified: "2026-12-01"
+
+  - slug: hansen-auto-boat-rv
+    name: "Hansen Auto/Boat/RV Storage"
+    street: "412 S. Water Street"
+    city: "Milwaukee"
+    state_code: WI
+    postal_code: "53204"
+    lat: null
+    lng: null
+    phone: "(414) 777-1877"
+    website: "https://www.hansenstorage.com/19/Auto-Boat-RV-Storage"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: "Storage rates start at $122 per month."
+    waitlist: null
+    notes: >-
+      Indoor parking for autos, trucks, boats on trailers, and RVs, with access described as 24/7/365. The page also prints (414) 476-9221 and (800) 968-9221 extension 132. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.hansenstorage.com/19/Auto-Boat-RV-Storage
+        title: "Hansen auto, boat, and RV storage"
+    last_verified: "2026-12-01"
+
+  - slug: publik-parking-south-milwaukee
+    name: "Publik Parking Storage"
+    street: "1601 North Chicago Avenue"
+    city: "South Milwaukee"
+    state_code: WI
+    postal_code: "53172"
+    lat: null
+    lng: null
+    phone: "(414) 768-8940"
+    website: "https://publikparkingstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor and outdoor storage for autos, boats, and RVs, with repair on site. The page shows hours of 8:00 AM to 4:00 PM for the day it was opened and does not print a weekly schedule or a rate. No reusable photo of this lot was found.
+    sources:
+      - url: https://publikparkingstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: centerpointe-milwaukee
+    name: "CenterPointe Marine"
+    street: "700 S Water Street"
+    city: "Milwaukee"
+    state_code: WI
+    postal_code: "53204"
+    lat: null
+    lng: null
+    phone: "(414) 273-0711"
+    website: "https://www.centerpointemarine.com/boat-storage-milwaukee-pewaukee-kenosha-door-county-wi"
+    vehicles: [boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    access_hours: "Monday-Friday 8:00 AM-4:30 PM. Saturday yard hours 8:00 AM-12:00 PM. Sunday closed."
+    fees:
+      deposit: "$500, with the storage balance due by haul-out."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor or outdoor winter storage for boats and yachts. The price includes haul and launch. No storage rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.centerpointemarine.com/boat-storage-milwaukee-pewaukee-kenosha-door-county-wi
+        title: "CenterPointe storage"
+      - url: https://www.centerpointemarine.com/contact-us-boat-dealer-sales-service-parts-storage-slips-milwaukee-pewaukee-kenosha-door-county-wi
+        title: "Contact"
+    last_verified: "2026-12-01"
+
+  - slug: centerpointe-pewaukee
+    name: "CenterPointe Marine"
+    street: "400 Sussex Street"
+    city: "Pewaukee"
+    state_code: WI
+    postal_code: "53072"
+    lat: null
+    lng: null
+    phone: "(262) 333-0700"
+    website: null
+    vehicles: [boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The contact page lists storage at this Pewaukee sales and service address. It does not describe cover or print a rate for this address. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.centerpointemarine.com/contact-us-boat-dealer-sales-service-parts-storage-slips-milwaukee-pewaukee-kenosha-door-county-wi
+        title: "CenterPointe locations"
+    last_verified: "2026-12-01"
+
+  - slug: centerpointe-kenosha
+    name: "CenterPointe Marine"
+    street: "21 56th Street"
+    city: "Kenosha"
+    state_code: WI
+    postal_code: "53140"
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The contact page lists indoor and outdoor storage at this Kenosha address. It does not print a phone or a rate for this address. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.centerpointemarine.com/contact-us-boat-dealer-sales-service-parts-storage-slips-milwaukee-pewaukee-kenosha-door-county-wi
+        title: "CenterPointe locations"
+    last_verified: "2026-12-01"

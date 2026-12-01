@@ -1,0 +1,43 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: hattiesburg-ms
+city: Hattiesburg
+state: Mississippi
+state_code: MS
+metro: Hattiesburg
+summary: >-
+  Out of Sight prints a street in Purvis, next to Hattiesburg, on its RV storage site. The page does not print a rate or a ZIP code.
+sparefoot_slug: Hattiesburg-MS
+neighbor_path: mississippi/hattiesburg
+sparefoot_note: null
+photo: hattiesburg
+listings:
+  - slug: out-of-sight-purvis
+    name: "Out of Sight"
+    street: "38 Magnolia Circle"
+    city: "Purvis"
+    state_code: MS
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(601) 909-2479"
+    website: "https://www.outofsightrv.com/"
+    vehicles: [rv]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The site footer prints this street in Purvis with the address used for OutOfSightRV@gmail.com. The page does not describe cover, a gate, or a rate, and it does not print a ZIP code. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.outofsightrv.com/
+        title: "Official website"
+      - url: https://www.outofsightrv.com/contact
+        title: "Contact"
+    last_verified: "2026-12-01"

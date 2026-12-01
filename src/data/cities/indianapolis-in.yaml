@@ -1,0 +1,160 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: indianapolis-in
+city: Indianapolis
+state: Indiana
+state_code: IN
+metro: Indianapolis
+summary: >-
+  These facilities publish RV or boat storage in Indianapolis and Noblesville. Just Add Water prints seasonal boat prices, not a monthly rate.
+sparefoot_slug: Indianapolis-IN
+neighbor_path: indiana/indianapolis
+sparefoot_note: null
+photo: indianapolis
+listings:
+  - slug: guardian-rv-olivia
+    name: "Guardian RV Storage"
+    street: "6425 Olivia Ln"
+    city: "Indianapolis"
+    state_code: IN
+    postal_code: "46226"
+    lat: null
+    lng: null
+    phone: "(317) 350-1188"
+    website: "https://www.thestorageadvantage.com/storage-units/indiana/indianapolis/guardian-rv/olivia-ln"
+    vehicles: [rv, boat]
+    storage_types: [covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    access_hours: "Access 24/7. Call center 8:00 AM-8:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor heated bays, covered parking, and enclosed storage for RVs, boats, and trailers. The page says the facility is managed by ModBox Storage. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.thestorageadvantage.com/storage-units/indiana/indianapolis/guardian-rv/olivia-ln
+        title: "Guardian RV on Olivia Lane"
+    last_verified: "2026-12-01"
+
+  - slug: indy-store-southport
+    name: "Indy Store"
+    street: "3006 W Southport Rd"
+    city: "Indianapolis"
+    state_code: IN
+    postal_code: "46217"
+    lat: null
+    lng: null
+    phone: "(317) 888-5362"
+    website: "https://indystore.net/locations/indoor-storage-car-boat-rv-indianapolis/"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "5:30 AM-11:00 PM daily."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor and outdoor storage for cars, boats, and RVs. New units are 50 feet deep and 15 feet wide, and the page lists a 50-amp RV connection, electric, and water. The lot is fenced and gated, with cameras. A manager is described as on site 24/7. The Trafalgar address on the same page is not marked for boat or RV storage. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://indystore.net/locations/indoor-storage-car-boat-rv-indianapolis/
+        title: "Indy Store Indianapolis"
+    last_verified: "2026-12-01"
+
+  - slug: just-add-water-boats
+    name: "Just Add Water Boats"
+    street: "234 South Franklin Road"
+    city: "Indianapolis"
+    state_code: IN
+    postal_code: "46219"
+    lat: null
+    lng: null
+    phone: "(317) 352-1656"
+    website: "https://www.justaddwaterboats.com/winterization-and-storage"
+    vehicles: [boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    access_hours: "Sales Monday-Friday 8:30 AM-5:30 PM, Saturday 9:00 AM-4:00 PM. Service Monday-Friday 8:00 AM-5:30 PM, Saturday 9:00 AM-4:00 PM."
+    price_notes: "Indoor winter storage from October 15 to April 15 is $895 for a 16-foot boat and $1,525 for a 30-foot boat. The page prints a figure for each length in between. Outdoor storage with shrinkwrap is $35 per foot."
+    waitlist: null
+    notes: >-
+      Seasonal boat storage, paid in full at drop-off, plus tax and an environmental charge. Boats must be winterized. Insurance is required. A boat not picked up by May 1 is $10 a day unless other arrangements are made. The prices are for the winter season, not a monthly rate. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.justaddwaterboats.com/winterization-and-storage
+        title: "Winterization and storage"
+    last_verified: "2026-12-01"
+
+  - slug: marion-county-fairgrounds-storage
+    name: "Marion County Fairgrounds"
+    street: "7300 E. Troy Ave."
+    city: "Indianapolis"
+    state_code: IN
+    postal_code: "46239"
+    lat: null
+    lng: null
+    phone: "(317) 353-2444"
+    website: "https://marioncountyfair.org/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The fairgrounds page offers winter storage for a boat, RV, or trailer and says the reservation form is live. Camping is listed separately and is not this storage. No storage rate is printed. Mail goes to P.O. Box 39225, Indianapolis, IN 46239. No reusable photo of this lot was found.
+    sources:
+      - url: https://marioncountyfair.org/
+        title: "Marion County Fair"
+    last_verified: "2026-12-01"
+
+  - slug: storagemart-noblesville-cumberland
+    name: "StorageMart"
+    street: "15220 Cumberland Rd"
+    city: "Noblesville"
+    state_code: IN
+    postal_code: "46060"
+    lat: null
+    lng: null
+    phone: null
+    website: "https://www.storage-mart.com/indianapolis/rv-storage"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Indianapolis RV storage page marks this Noblesville address as boat and RV parking. Other addresses on that page are marked car parking and are not listed. A starting rate on the page is not labeled as the boat or RV price. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.storage-mart.com/indianapolis/rv-storage
+        title: "StorageMart Indianapolis RV storage"
+    last_verified: "2026-12-01"

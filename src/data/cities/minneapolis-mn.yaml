@@ -1,0 +1,339 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: minneapolis-mn
+city: Minneapolis
+state: Minnesota
+state_code: MN
+metro: Minneapolis-St. Paul
+summary: >-
+  These facilities publish RV or boat storage in Minneapolis, St. Paul, and nearby suburbs. Mini Mall prices a space by the four-week period. The others do not print a monthly vehicle rate.
+sparefoot_slug: Minneapolis-MN
+neighbor_path: minnesota/minneapolis
+sparefoot_note: null
+photo: minneapolis
+listings:
+  - slug: acorn-northeast-minneapolis
+    name: "Acorn Mini Storage"
+    street: "2547 5th St. NE"
+    city: "Minneapolis"
+    state_code: MN
+    postal_code: "55418"
+    lat: null
+    lng: null
+    phone: "(612) 314-3244"
+    website: "https://www.acornministorage.com/self-storage-facilities/minneapolis-2547-5th-st-ne-storage-units/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access 6:00 AM-10:00 PM daily. Office Monday-Friday 10:00 AM-6:00 PM, Saturday 9:00 AM-4:00 PM. Sunday office closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor parking for boats and RVs. The page says the lot is lighted and fenced, with a computerized gate and video recording. It also prints (612) 788-5115. No vehicle rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.acornministorage.com/self-storage-facilities/minneapolis-2547-5th-st-ne-storage-units/
+        title: "Acorn on 5th Street Northeast"
+    last_verified: "2026-12-01"
+
+  - slug: acorn-bloomington
+    name: "Acorn Mini Storage"
+    street: "9100 W. Bloomington Freeway"
+    city: "Bloomington"
+    state_code: MN
+    postal_code: "55431"
+    lat: null
+    lng: null
+    phone: null
+    website: "https://www.acornministorage.com/rv-boat-vehicle-storage/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "6:00 AM-10:00 PM daily."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The company page lists this address under outdoor parking for RVs, autos, trucks, boats, and trailers, inside a fenced lot with a computer-controlled gate. No phone or rate is printed for this address. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.acornministorage.com/rv-boat-vehicle-storage/
+        title: "Acorn RV, boat, and vehicle storage"
+    last_verified: "2026-12-01"
+
+  - slug: acorn-brooklyn-park-83rd
+    name: "Acorn Mini Storage"
+    street: "4224 83rd Ave N."
+    city: "Brooklyn Park"
+    state_code: MN
+    postal_code: "55443"
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "6:00 AM-10:00 PM daily."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The company page lists this address under outdoor parking for RVs, autos, trucks, boats, and trailers, inside a fenced lot with a computer-controlled gate. No phone or rate is printed for this address. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.acornministorage.com/rv-boat-vehicle-storage/
+        title: "Acorn RV, boat, and vehicle storage"
+    last_verified: "2026-12-01"
+
+  - slug: acorn-chaska
+    name: "Acorn Mini Storage"
+    street: "149 N Jonathan Blvd"
+    city: "Chaska"
+    state_code: MN
+    postal_code: "55318"
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "6:00 AM-10:00 PM daily."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The company page lists this address under outdoor parking for RVs, autos, trucks, boats, and trailers, inside a fenced lot with a computer-controlled gate. No phone or rate is printed for this address. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.acornministorage.com/rv-boat-vehicle-storage/
+        title: "Acorn RV, boat, and vehicle storage"
+    last_verified: "2026-12-01"
+
+  - slug: acorn-cottage-grove
+    name: "Acorn Mini Storage"
+    street: "8625 W Point Douglas Rd S"
+    city: "Cottage Grove"
+    state_code: MN
+    postal_code: "55016"
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "6:00 AM-10:00 PM daily."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The company page lists this address under outdoor parking for RVs, autos, trucks, boats, and trailers, inside a fenced lot with a computer-controlled gate. No phone or rate is printed for this address. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.acornministorage.com/rv-boat-vehicle-storage/
+        title: "Acorn RV, boat, and vehicle storage"
+    last_verified: "2026-12-01"
+
+  - slug: acorn-inver-grove
+    name: "Acorn Mini Storage"
+    street: "5000 Babcock Trail"
+    city: "Inver Grove Heights"
+    state_code: MN
+    postal_code: "55077"
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "6:00 AM-10:00 PM daily."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The company page lists this address under outdoor parking for RVs, autos, trucks, boats, and trailers, inside a fenced lot with a computer-controlled gate. No phone or rate is printed for this address. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.acornministorage.com/rv-boat-vehicle-storage/
+        title: "Acorn RV, boat, and vehicle storage"
+    last_verified: "2026-12-01"
+
+  - slug: acorn-maplewood
+    name: "Acorn Mini Storage"
+    street: "2457 Maplewood Drive"
+    city: "Maplewood"
+    state_code: MN
+    postal_code: "55109"
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "6:00 AM-10:00 PM daily."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The company page lists this address under outdoor parking for RVs, autos, trucks, boats, and trailers, inside a fenced lot with a computer-controlled gate. No phone or rate is printed for this address. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.acornministorage.com/rv-boat-vehicle-storage/
+        title: "Acorn RV, boat, and vehicle storage"
+    last_verified: "2026-12-01"
+
+  - slug: seventh-street-storage-st-paul
+    name: "7th Street Storage"
+    street: "2060 7th Street W"
+    city: "St. Paul"
+    state_code: MN
+    postal_code: "55116"
+    lat: null
+    lng: null
+    phone: "(651) 419-1875"
+    website: "https://www.7thstreetstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: "Prices start at $75. The page does not say whether that figure is monthly."
+    waitlist: null
+    notes: >-
+      Uncovered outdoor spaces for long-term RV, boat, trailer, and vehicle storage. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.7thstreetstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: mini-mall-harriet
+    name: "Mini Mall Storage"
+    street: "2845 Harriet Avenue"
+    city: "Minneapolis"
+    state_code: MN
+    postal_code: "55408"
+    lat: null
+    lng: null
+    phone: "(952) 266-7500"
+    website: "https://minimallstorage.com/storage-units/minnesota/minneapolis/harriet-avenue"
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: "A 25-foot uncovered parking space is $79.99 for 4 weeks. A higher figure of $119.99 for 4 weeks is also printed."
+    waitlist: null
+    notes: >-
+      Outdoor and covered parking for cars, RVs, boats, and trailers. The page lists a code gate, a fence, and video surveillance. The parking price is stated for four weeks, not as a monthly rate. No reusable photo of this lot was found.
+    sources:
+      - url: https://minimallstorage.com/storage-units/minnesota/minneapolis/harriet-avenue
+        title: "Mini Mall Storage on Harriet Avenue"
+    last_verified: "2026-12-01"
+
+  - slug: us-storage-vandalia
+    name: "US Storage Centers"
+    street: "606 Vandalia Street"
+    city: "St. Paul"
+    state_code: MN
+    postal_code: "55114"
+    lat: null
+    lng: null
+    phone: "(651) 424-0870"
+    website: "https://www.usstoragecenters.com/storage-units/mn/st-paul/606-vandalia-st"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access 6:00 AM-11:00 PM. Office 9:30 AM-6:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor parking for cars, boats, trailers, and RVs. The page says the gate is electronic and video is recorded. It does not print a vehicle rate. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.usstoragecenters.com/storage-units/mn/st-paul/606-vandalia-st
+        title: "US Storage Centers on Vandalia Street"
+    last_verified: "2026-12-01"
+
+  - slug: five-star-marshall
+    name: "Five Star Storage"
+    street: "1500 Marshall Avenue"
+    city: "St. Paul"
+    state_code: MN
+    postal_code: "55104"
+    lat: null
+    lng: null
+    phone: "(651) 645-5072"
+    website: "https://www.fivestarstorage.biz/storage-locations/mn/st-paul/1500-marshall-ave"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor boat and vehicle storage and outdoor parking. The page says this location has dedicated boat and RV storage and video surveillance. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.fivestarstorage.biz/storage-locations/mn/st-paul/1500-marshall-ave
+        title: "Five Star Storage on Marshall Avenue"
+    last_verified: "2026-12-01"
