@@ -1,0 +1,42 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: opelika-al
+city: Opelika
+state: Alabama
+state_code: AL
+metro: Opelika
+summary: >-
+  FreeUp Storage publishes outdoor parking for boats and RVs on Columbus Parkway in Opelika. The page does not print a parking rate.
+sparefoot_slug: Opelika-AL
+neighbor_path: alabama/opelika
+sparefoot_note: null
+photo: opelika
+listings:
+  - slug: freeup-columbus-opelika
+    name: "FreeUp Storage"
+    street: "710 Columbus Parkway"
+    city: "Opelika"
+    state_code: AL
+    postal_code: "36801"
+    lat: null
+    lng: null
+    phone: "(334) 946-4081"
+    website: "https://www.freeupstorage.com/self-storage/alabama/opelika/710-columbus-pkwy"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access 6:00 AM-10:00 PM daily. Office Monday-Friday 7:00 AM-7:00 PM, Saturday 10:00 AM-6:00 PM, Sunday closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Paved outdoor parking for boats and RVs at 710 Columbus Parkway, in 10 by 25, 10 by 45, and 12 by 50 spaces. The lot is fenced and gated, with cameras. Unit prices that start at $32 a month are not a parking rate.
+    sources:
+      - url: https://www.freeupstorage.com/self-storage/alabama/opelika/710-columbus-pkwy
+        title: "FreeUp Storage Opelika"
+    last_verified: "2026-12-01"

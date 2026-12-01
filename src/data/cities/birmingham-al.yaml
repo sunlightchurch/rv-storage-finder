@@ -5,9 +5,9 @@ state: Alabama
 state_code: AL
 metro: Birmingham
 summary: >-
-  These facilities publish RV or boat storage in Birmingham. Westgate prints
+  These facilities publish RV or boat storage in Birmingham or Chelsea. Westgate prints
   dollar amounts without a billing period. Vulcan's only printed dollar amount
-  is an optional access fee, not a space rate.
+  is an optional access fee, not a space rate. Chelsea Mini Storage does not print a rate.
 sparefoot_slug: Birmingham-AL
 neighbor_path: alabama/birmingham
 sparefoot_note: null
@@ -122,3 +122,33 @@ listings:
       - url: https://www.westgatestorage-al.com/boat-rv-vehicle-indoor-outdoor-rental-space/
         title: Westgate boat and RV storage
     last_verified: "2026-11-30"
+
+  - slug: chelsea-mini-storage
+    name: "Chelsea Mini Storage"
+    street: "759 Co Rd 39"
+    city: "Chelsea"
+    state_code: AL
+    postal_code: "35043"
+    lat: null
+    lng: null
+    phone: "(205) 981-1777"
+    website: "https://www.chelseaministorageal.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    access_hours: "Sunday 12:00 PM-4:00 PM. Monday-Saturday 7:30 AM-6:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Chelsea page lists RV storage, boat storage, boat parking, camper storage, and trailer parking at 759 Co Rd 39. No rate is printed.
+    sources:
+      - url: https://www.chelseaministorageal.com/
+        title: "Chelsea Mini Storage"
+    last_verified: "2026-12-01"

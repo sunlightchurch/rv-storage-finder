@@ -1,0 +1,99 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: anderson-sc
+city: Anderson
+state: South Carolina
+state_code: SC
+metro: Anderson
+summary: >-
+  Midgard publishes uncovered RV and boat parking on Hopewell Road in Anderson. Gold Corner publishes boat, trailer, and RV storage in Townville and Fair Play. Gold Corner's outdoor prices are a range. The Townville page prints $100 a month for one indoor size.
+sparefoot_slug: Anderson-SC
+neighbor_path: south-carolina/anderson
+sparefoot_note: null
+photo: anderson
+listings:
+  - slug: midgard-hopewell
+    name: "Midgard Self Storage"
+    street: "3508 Hopewell Rd"
+    city: "Anderson"
+    state_code: SC
+    postal_code: "29621"
+    lat: null
+    lng: null
+    phone: "(864) 226-7867"
+    website: "https://www.midgardselfstorage.com/south-carolina/anderson/hopewell-rd"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Uncovered parking for RVs, boats, trailers, and trucks at 3508 Hopewell Rd. The lot has a keypad gate and cameras. No parking rate is printed.
+    sources:
+      - url: https://www.midgardselfstorage.com/south-carolina/anderson/hopewell-rd
+        title: "Midgard Self Storage Anderson"
+    last_verified: "2026-12-01"
+
+  - slug: gold-corner-townville
+    name: "Gold Corner Storage"
+    street: "6224 South Carolina Highway 24"
+    city: "Townville"
+    state_code: SC
+    postal_code: "29689"
+    lat: null
+    lng: null
+    phone: "(864) 324-4521"
+    website: "https://goldcornerstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed, covered, open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: "A 10 by 18 ft indoor unit is $100 a month."
+    waitlist: null
+    notes: >-
+      Enclosed units and outdoor covered and uncovered parking for boats, trailers, and RVs at 6224 South Carolina Highway 24. Larger enclosed sizes are listed as $150 to $250 a month, and outdoor parking as $50 to $150 a month. Those are ranges. Roof-only buildings fit 40-foot boats, trailers, and RVs. The lot is fenced with an electronic gate. Larger Townville units have electrical access.
+    sources:
+      - url: https://goldcornerstorage.com/
+        title: "Gold Corner Storage"
+    last_verified: "2026-12-01"
+
+  - slug: gold-corner-fair-play
+    name: "Gold Corner Storage"
+    street: "209 Rock Hill Rd"
+    city: "Fair Play"
+    state_code: SC
+    postal_code: "29643"
+    lat: null
+    lng: null
+    phone: "(864) 324-4521"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [enclosed, covered, open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: false
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The same page lists boat, trailer, and RV storage at 209 Rock Hill Rd in Fair Play. Fair Play units are 10 by 30 with no electrical access. Outdoor parking is listed as $50 to $150 a month, a range rather than one size rate.
+    sources:
+      - url: https://goldcornerstorage.com/
+        title: "Gold Corner Storage"
+    last_verified: "2026-12-01"
