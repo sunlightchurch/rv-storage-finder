@@ -56001,5 +56001,260 @@
         "1024": "facility-photos/wye-jellystone-sat-800.webp"
       }
     }
+  ],
+  "parkway-wakarusa": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/parkway-wakarusa-sat-640.webp",
+        "1024": "facility-photos/parkway-wakarusa-sat-800.webp"
+      }
+    }
+  ],
+  "freestate-franklin": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/freestate-franklin-sat-640.webp",
+        "1024": "facility-photos/freestate-franklin-sat-800.webp"
+      }
+    }
+  ],
+  "ustor-northwest-wichita": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/ustor-northwest-wichita-sat-640.webp",
+        "1024": "facility-photos/ustor-northwest-wichita-sat-800.webp"
+      }
+    }
+  ],
+  "megastorage-79th": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/megastorage-79th-sat-640.webp",
+        "1024": "facility-photos/megastorage-79th-sat-800.webp"
+      }
+    }
+  ],
+  "megastorage-meadow-view": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/megastorage-meadow-view-sat-640.webp",
+        "1024": "facility-photos/megastorage-meadow-view-sat-800.webp"
+      }
+    }
+  ],
+  "stortropolis-millridge": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/stortropolis-millridge-sat-640.webp",
+        "1024": "facility-photos/stortropolis-millridge-sat-800.webp"
+      }
+    }
+  ],
+  "smart-storage-maurer": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/smart-storage-maurer-sat-640.webp",
+        "1024": "facility-photos/smart-storage-maurer-sat-800.webp"
+      }
+    }
+  ],
+  "megastorage-lees-summit": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/megastorage-lees-summit-sat-640.webp",
+        "1024": "facility-photos/megastorage-lees-summit-sat-800.webp"
+      }
+    }
+  ],
+  "expressway-storehouse": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/expressway-storehouse-sat-640.webp",
+        "1024": "facility-photos/expressway-storehouse-sat-800.webp"
+      }
+    }
+  ],
+  "farwest-stevensville": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/farwest-stevensville-sat-640.webp",
+        "1024": "facility-photos/farwest-stevensville-sat-800.webp"
+      }
+    }
+  ],
+  "montana-secure-st-regis": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/montana-secure-st-regis-sat-640.webp",
+        "1024": "facility-photos/montana-secure-st-regis-sat-800.webp"
+      }
+    }
+  ],
+  "mss-rowan": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/mss-rowan-sat-640.webp",
+        "1024": "facility-photos/mss-rowan-sat-800.webp"
+      }
+    }
+  ],
+  "bozeman-mandeville": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/bozeman-mandeville-sat-640.webp",
+        "1024": "facility-photos/bozeman-mandeville-sat-800.webp"
+      }
+    }
+  ],
+  "bozeman-nelson": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/bozeman-nelson-sat-640.webp",
+        "1024": "facility-photos/bozeman-nelson-sat-800.webp"
+      }
+    }
+  ],
+  "grant-creek-michael": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/grant-creek-michael-sat-640.webp",
+        "1024": "facility-photos/grant-creek-michael-sat-800.webp"
+      }
+    }
+  ],
+  "acme-countryside": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/acme-countryside-sat-640.webp",
+        "1024": "facility-photos/acme-countryside-sat-800.webp"
+      }
+    }
+  ],
+  "sroa-hwy10-missoula": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/sroa-hwy10-missoula-sat-640.webp",
+        "1024": "facility-photos/sroa-hwy10-missoula-sat-800.webp"
+      }
+    }
   ]
 }

@@ -1,0 +1,43 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: lenexa-ks
+city: Lenexa
+state: Kansas
+state_code: KS
+metro: Kansas City
+summary: >-
+  Smart Storage publishes covered parking for boats, trailers, and RVs on Maurer Road in Lenexa. The page does not print a parking rate.
+sparefoot_slug: Lenexa-KS
+neighbor_path: kansas/lenexa
+sparefoot_note: null
+photo: lenexa
+listings:
+  - slug: smart-storage-maurer
+    name: "Smart Storage"
+    street: "8600 Maurer Road"
+    city: "Lenexa"
+    state_code: KS
+    postal_code: "66219"
+    lat: null
+    lng: null
+    phone: "(913) 372-3366"
+    website: "https://www.absolutemgmt.com/storage-locations/ks/lenexa/8600-maurer-road-smart-storage-lenexa/"
+    vehicles: [rv, boat]
+    storage_types: [covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Tenant access 6:00 AM-10:00 PM daily. Office Tuesday-Friday 9:00 AM-5:30 PM, Saturday 9:00 AM-3:00 PM. Closed Sunday and Monday."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered parking at 8600 Maurer Road for a car, boat, trailer, or RV. Staff confirm fit before a rental. The building is gated, with cameras. No parking rate is printed.
+    sources:
+      - url: https://www.absolutemgmt.com/storage-locations/ks/lenexa/8600-maurer-road-smart-storage-lenexa/
+        title: "Smart Storage Lenexa"
+    last_verified: "2026-12-01"

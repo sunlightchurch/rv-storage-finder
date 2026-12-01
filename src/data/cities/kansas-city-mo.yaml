@@ -6,7 +6,7 @@ state_code: MO
 metro: Kansas City
 summary: >-
   These facilities publish RV or boat storage in Kansas City or nearby
-  Smithville, Trimble, Odessa, or Wheatland. Each card uses only what that page states.
+  Smithville, Trimble, Odessa, Wheatland, or Lee's Summit. MegaStorage in Lee's Summit prints monthly unit rates.
 sparefoot_slug: Kansas-City-MO
 neighbor_path: missouri/kansas-city
 sparefoot_note: null
@@ -163,4 +163,38 @@ listings:
     sources:
       - url: https://www.stillwaterstoragemo.com/pages/rent
         title: Stillwater Storage rent page
+    last_verified: "2026-12-01"
+
+  - slug: megastorage-lees-summit
+    name: "MegaStorage Lee's Summit"
+    street: "520 NE Town Centre Dr"
+    city: "Lee's Summit"
+    state_code: MO
+    postal_code: "64064"
+    lat: null
+    lng: null
+    phone: "(913) 214-2154"
+    website: "https://www.megastoragekansascity.com/pages/LeesSummit"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 65
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    access_hours: "24-hour access. Office by appointment."
+    billing_term: month-to-month
+    fees:
+      deposit: "Reservation deposit equals one month of rent and is credited on the first invoice."
+      lock_or_insurance: "Proof of insurance is required."
+    price_notes: "A 30 by 14 ft unit is $462 a month. A 35 by 14 ft unit is $539 a month. A 40 by 14 ft unit with a 30-amp RV outlet is $616 a month. A 50 by 17 ft unit with a 30-amp RV outlet is $899.30 a month."
+    waitlist: null
+    notes: >-
+      Enclosed RV, boat, automobile, and contractor units. Doors are 12 ft wide and 14 ft tall, and larger units add a 30-amp RV outlet. The company page prints this lot at 520 NE Town Centre Dr, Lee's Summit. A first-month dollar promotion is not the unit rate.
+    sources:
+      - url: https://www.megastoragekansascity.com/pages/LeesSummit
+        title: "MegaStorage Lee's Summit"
     last_verified: "2026-12-01"

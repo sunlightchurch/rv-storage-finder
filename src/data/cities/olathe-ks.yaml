@@ -1,0 +1,42 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: olathe-ks
+city: Olathe
+state: Kansas
+state_code: KS
+metro: Kansas City
+summary: >-
+  StorTropolis publishes indoor parking for RVs and boats on North Millridge Street in Olathe. The page does not print a monthly rate.
+sparefoot_slug: Olathe-KS
+neighbor_path: kansas/olathe
+sparefoot_note: null
+photo: olathe
+listings:
+  - slug: stortropolis-millridge
+    name: "StorTropolis"
+    street: "601 N Millridge St"
+    city: "Olathe"
+    state_code: KS
+    postal_code: "66061"
+    lat: null
+    lng: null
+    phone: "(913) 600-7055"
+    website: "https://www.stortropolis.com/location/USA/KS/Olathe/stortropolis-olathe/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access 6:00 AM-10:00 PM every day."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor parking for RVs, boats, and vehicles in drive-up units at 601 N Millridge St. The lot is gated, with keypad access and recording cameras. No monthly rate is printed.
+    sources:
+      - url: https://www.stortropolis.com/location/USA/KS/Olathe/stortropolis-olathe/
+        title: "StorTropolis Olathe"
+    last_verified: "2026-12-01"

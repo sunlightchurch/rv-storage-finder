@@ -5,7 +5,7 @@ state: Montana
 state_code: MT
 metro: Missoula
 summary: >-
-  These facilities publish RV or boat storage in Missoula, Lolo, Florence, or Elmo. Falcon's $45 figure is shown next to See Units, so it is not posted as a regular rate. The other new pages do not print a vehicle rate.
+  These facilities publish RV or boat storage in Missoula, Lolo, Florence, Stevensville, St. Regis, or Elmo. Montana Secure Storage prints outdoor and canopy monthly rates. Falcon's $45 figure is shown next to See Units, so it is not posted as a regular rate.
 sparefoot_slug: Missoula-MT
 neighbor_path: montana/missoula
 sparefoot_note: null
@@ -249,4 +249,184 @@ listings:
     sources:
       - url: https://missoulaboatandrvstorage.storageunitsoftware.com/
         title: "Missoula Boat & RV Storage"
+    last_verified: "2026-12-01"
+
+  - slug: expressway-storehouse
+    name: "Expressway Self Storage"
+    street: "4949 Storehouse Way"
+    city: "Missoula"
+    state_code: MT
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(406) 728-6565"
+    website: "https://www.expresswayselfstorage.info/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Office Monday-Friday 9:00 AM-5:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor and outdoor RV and vehicle parking, plus covered RV parking, at 4949 Storehouse Way. The page also stores boats. The lot is fenced and gated, with cameras, and access is 24 hours. Prices are call-for-price. No ZIP code is printed.
+    sources:
+      - url: https://www.expresswayselfstorage.info/
+        title: "Expressway Self Storage"
+    last_verified: "2026-12-01"
+
+  - slug: farwest-stevensville
+    name: "Far West Mini Storage"
+    street: "4094 US 93 S"
+    city: "Stevensville"
+    state_code: MT
+    postal_code: "59870"
+    lat: null
+    lng: null
+    phone: "(406) 625-8555"
+    website: "https://www.farwestministorage.com/"
+    vehicles: [boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    access_hours: "Drive-up units are open 24 hours. Climate-controlled units are 7:00 AM-8:00 PM. Office Monday-Friday 9:00 AM-5:30 PM, Saturday 9:00 AM-1:00 PM, Sunday closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Enclosed boat and small-vehicle storage at 4094 US 93 S, Stevensville. The lot is fenced and gated, with cameras. No boat rate is printed.
+    sources:
+      - url: https://www.farwestministorage.com/
+        title: "Far West Mini Storage"
+    last_verified: "2026-12-01"
+
+  - slug: montana-secure-st-regis
+    name: "Montana Secure Storage"
+    street: "612 MT HWY-135 S"
+    city: "St. Regis"
+    state_code: MT
+    postal_code: "59866"
+    lat: null
+    lng: null
+    phone: "(406) 649-2553"
+    website: "https://montanasecurestorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "6:00 AM-10:00 PM every day."
+    fees:
+      deposit: "No deposit."
+    price_notes: "Outdoor RV and boat parking is $50 a month. A 30 ft canopy stall is $110 a month. A 40 ft canopy stall is $130 a month."
+    waitlist: null
+    notes: >-
+      Outdoor parking for RVs and boats, plus canopy stalls, at 612 MT HWY-135 S in St. Regis. The lot is monitored and has a controlled gate. Vehicles must be running, registered, and insured.
+    sources:
+      - url: https://montanasecurestorage.com/
+        title: "Montana Secure Storage"
+    last_verified: "2026-12-01"
+
+  - slug: mss-rowan
+    name: "Modern Storage Solutions"
+    street: "5888 Rowan Rd"
+    city: "Florence"
+    state_code: MT
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(406) 544-4541"
+    website: "https://www.mss-mt.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 45
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor pull-through parking for trailers, boats, and RVs at 5888 Rowan Rd in Florence, with 24-hour access and cameras. Unit sizes run from 10 by 10 to 10 by 45. No rate and no ZIP code are printed.
+    sources:
+      - url: https://www.mss-mt.com/
+        title: "Modern Storage Solutions"
+    last_verified: "2026-12-01"
+
+  - slug: grant-creek-michael
+    name: "Grant Creek Self Storage"
+    street: "2405 Michael Road"
+    city: "Missoula"
+    state_code: MT
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(406) 540-6468"
+    website: "https://www.grantcreekstorage.com"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor parking for boats, RVs, and campers at 2405 Michael Road. The lot is fenced, with a coded gate, lights, and cameras. A half-off offer on the first two months is a promotion, and no regular rate is printed. No ZIP code is printed.
+    sources:
+      - url: https://www.grantcreekstorage.com
+        title: "Grant Creek Self Storage"
+    last_verified: "2026-12-01"
+
+  - slug: sroa-hwy10-missoula
+    name: "Storage Rentals of America"
+    street: "6385 US Hwy 10 W"
+    city: "Missoula"
+    state_code: MT
+    postal_code: "59808"
+    lat: null
+    lng: null
+    phone: "(406) 303-4164"
+    website: "https://www.sroa.com/find-storage/montana/missoula/missoula-6385-us-hwy-10-w"
+    vehicles: [rv, boat]
+    storage_types: [covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat, RV, and trailer storage at 6385 US Hwy 10 W, Missoula. The page lists covered parking spaces and a 30 percent discount for the first three months. No regular RV stall rate is printed. The office for this lot is at 4101 US-93.
+    sources:
+      - url: https://www.sroa.com/find-storage/montana/missoula/missoula-6385-us-hwy-10-w
+        title: "Storage Rentals of America on US Hwy 10"
     last_verified: "2026-12-01"

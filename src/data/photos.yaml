@@ -6499,3 +6499,59 @@
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0
   credit_required: true
+- id: lawrence
+  role: city
+  alt: "Lawrence, Kansas skyline"
+  width: 1280
+  height: 960
+  files:
+    "640": photos/lawrence-640.webp
+    "960": photos/lawrence-960.webp
+    "1280": photos/lawrence-1280.webp
+  author: "Ian Ballinger"
+  source_url: https://commons.wikimedia.org/wiki/File:Lawrence,_Kansas_skyline_2018.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: shawnee
+  role: city
+  alt: "Johnson County Museum entrance sign in Shawnee, Kansas"
+  width: 1280
+  height: 960
+  files:
+    "640": photos/shawnee-640.webp
+    "960": photos/shawnee-960.webp
+    "1280": photos/shawnee-1280.webp
+  author: "Brylie"
+  source_url: https://commons.wikimedia.org/wiki/File:Johnson_County_Museum_of_History_Entry_sign,_Shawnee,_Kansas,_USA.jpg
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+- id: olathe
+  role: city
+  alt: "Johnson County Courthouse in Olathe, Kansas"
+  width: 1280
+  height: 698
+  files:
+    "640": photos/olathe-640.webp
+    "960": photos/olathe-960.webp
+    "1280": photos/olathe-1280.webp
+  author: "Ichabod"
+  source_url: https://commons.wikimedia.org/wiki/File:Johnson_county_kansas_courthouse_2009.jpg
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+- id: lenexa
+  role: city
+  alt: "Lenexa City Center"
+  width: 1280
+  height: 720
+  files:
+    "640": photos/lenexa-640.webp
+    "960": photos/lenexa-960.webp
+    "1280": photos/lenexa-1280.webp
+  author: "Kelseyneth"
+  source_url: https://commons.wikimedia.org/wiki/File:Lenexa_City_Center.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
