@@ -5,7 +5,7 @@ state: Nevada
 state_code: NV
 metro: Las Vegas
 summary: These facilities publish an RV or boat storage page in Las Vegas, Henderson, North Las Vegas,
-  or Boulder City. Each card uses only what that page states.
+  Boulder City, or Mesquite. Each card uses only what that page states.
 sparefoot_slug: Las-Vegas-NV
 neighbor_path: nevada/las-vegas
 sparefoot_note: This link opens Las Vegas results. Several verified lots are in Henderson, North Las Vegas,
@@ -1097,4 +1097,156 @@ listings:
   sources:
     - url: https://www.usstoragecenters.com/storage-units/nv/las-vegas/4180-boulder-hwy
       title: "US Storage Centers on Boulder Highway"
+  last_verified: "2026-12-01"
+
+- slug: canyon-road-boulder
+  name: "Canyon Road Self Storage"
+  street: "704 Canyon Rd"
+  city: "Boulder City"
+  state_code: NV
+  postal_code: "89005"
+  lat: null
+  lng: null
+  phone: "(702) 294-5025"
+  website: "http://www.canyonroadstorage.com/"
+  vehicles: [rv, boat]
+  storage_types: [enclosed]
+  max_length_ft: null
+  clearance_ft: null
+  power_hookups: null
+  dump_station: null
+  wash_station: null
+  gated: true
+  cameras: true
+  access_24h: null
+  price_notes: null
+  billing_term: null
+  waitlist: null
+  notes: >-
+    Enclosed RV storage and RV, car, and boat storage at 704 Canyon Rd, Boulder City. The page says the lot is gated and has 24-hour security cameras. The printed unit prices are household starting rates and a multi-month discount, not a vehicle rate. This is Boulder City.
+  sources:
+    - url: http://www.canyonroadstorage.com/
+      title: "Canyon Road Self Storage"
+  last_verified: "2026-12-01"
+
+- slug: henderson-rv-blvd
+  name: "Henderson RV"
+  street: "13001 S. Las Vegas Blvd."
+  city: "Henderson"
+  state_code: NV
+  postal_code: "89044"
+  lat: null
+  lng: null
+  phone: "(702) 407-1222"
+  website: "https://hendersonrv.com/"
+  vehicles: [rv]
+  storage_types: []
+  max_length_ft: null
+  clearance_ft: null
+  power_hookups: null
+  dump_station: null
+  wash_station: null
+  gated: null
+  cameras: null
+  access_24h: null
+  access_hours: "Office Monday-Friday 8:00 AM-5:00 PM. Closed Saturday and Sunday."
+  price_notes: null
+  billing_term: null
+  waitlist: null
+  notes: >-
+    The dealer page offers RV storage at 13001 S. Las Vegas Blvd. and says to call for a storage quote. The header prints Las Vegas with ZIP 89044, which is Henderson. No rate is printed. Office hours are Monday through Friday.
+  sources:
+    - url: https://hendersonrv.com/
+      title: "Henderson RV"
+  last_verified: "2026-12-01"
+
+- slug: durango-blue-diamond
+  name: "Storage Durango Blue Diamond"
+  street: "9125 S Durango Dr."
+  city: "Las Vegas"
+  state_code: NV
+  postal_code: "89113"
+  lat: null
+  lng: null
+  phone: "(702) 361-3304"
+  website: "https://storagedurangobluediamond.com/"
+  vehicles: [rv]
+  storage_types: []
+  max_length_ft: null
+  clearance_ft: null
+  power_hookups: null
+  dump_station: null
+  wash_station: null
+  gated: true
+  cameras: null
+  access_24h: null
+  access_hours: "Office 8:00 AM-6:00 PM."
+  price_notes: null
+  billing_term: null
+  waitlist: null
+  notes: >-
+    The page offers RV spots at 9125 S Durango Dr., Las Vegas, with personalized gate codes. Boat storage appears in the site menu and is not stated for this lot. No rate is printed.
+  sources:
+    - url: https://storagedurangobluediamond.com/
+      title: "Storage Durango Blue Diamond"
+  last_verified: "2026-12-01"
+
+- slug: max-security-charleston
+  name: "Maximum Security Self Storage"
+  street: "8100 W Charleston Blvd"
+  city: "Las Vegas"
+  state_code: NV
+  postal_code: ""
+  lat: null
+  lng: null
+  phone: "(702) 459-7867"
+  website: "https://www.maxstoragelv.com"
+  vehicles: [rv]
+  storage_types: [open]
+  max_length_ft: null
+  clearance_ft: null
+  power_hookups: null
+  dump_station: null
+  wash_station: null
+  gated: null
+  cameras: null
+  access_24h: null
+  price_notes: null
+  billing_term: null
+  waitlist: null
+  notes: >-
+    Outdoor RV parking at 8100 W Charleston Blvd in Las Vegas. The page does not print a ZIP code or a parking rate.
+  sources:
+    - url: https://www.maxstoragelv.com
+      title: "Maximum Security Self Storage"
+  last_verified: "2026-12-01"
+
+- slug: smart-aztec-mesquite
+  name: "Smart Storage"
+  street: "761 Aztec Circle"
+  city: "Mesquite"
+  state_code: NV
+  postal_code: "89027"
+  lat: null
+  lng: null
+  phone: "(702) 377-8400"
+  website: "https://smartstoragenv.storageunitsoftware.com/"
+  vehicles: [rv, boat]
+  storage_types: [open]
+  max_length_ft: null
+  clearance_ft: null
+  power_hookups: null
+  dump_station: null
+  wash_station: null
+  gated: null
+  cameras: true
+  access_24h: true
+  price_notes: null
+  billing_term: null
+  waitlist: null
+  notes: >-
+    RV, boat, and automobile storage at 761 Aztec Circle, Mesquite, with 24-hour access and digital video surveillance. Uncovered parking is shown at $50 next to a unit list, so that figure is not used as a confirmed space rate. This is Mesquite.
+  sources:
+    - url: https://smartstoragenv.storageunitsoftware.com/
+      title: "Smart Storage Mesquite"
   last_verified: "2026-12-01"

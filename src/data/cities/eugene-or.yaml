@@ -5,7 +5,7 @@ state: Oregon
 state_code: OR
 metro: Eugene
 summary: >-
-  Eugene RV & Boat Storage and Stor-A-Coach publish RV and boat storage in Eugene. Neither page prints a rate.
+  Eugene RV & Boat Storage, Stor-A-Coach, Highway 99, and Springfield RV and Boat Storage publish RV and boat storage. None of these pages print a monthly vehicle rate.
 sparefoot_slug: Eugene-OR
 neighbor_path: oregon/eugene
 sparefoot_note: null
@@ -68,4 +68,65 @@ listings:
     sources:
       - url: https://storacoach.com/
         title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: hwy99-rv-toy
+    name: "HWY99 RV & Toy Storage"
+    street: "90801 Highway 99 North"
+    city: "Eugene"
+    state_code: OR
+    postal_code: "97402"
+    lat: null
+    lng: null
+    phone: "(541) 221-5185"
+    website: "https://hwy99rvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      Fully enclosed and outdoor storage for RVs, vehicles, and boats at 90801 Highway 99 North, Eugene. No rate is printed.
+    sources:
+      - url: https://hwy99rvstorage.com/
+        title: "HWY99 RV and Toy Storage"
+    last_verified: "2026-12-01"
+
+  - slug: springfield-mohawk
+    name: "Springfield RV and Boat Storage"
+    street: "89151 Old Mohawk Rd"
+    city: "Springfield"
+    state_code: OR
+    postal_code: "97478"
+    lat: null
+    lng: null
+    phone: "(844) 419-1473"
+    website: "http://www.springfieldrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: false
+    access_hours: "Access Monday-Sunday 6:30 AM-9:45 PM. Office Tuesday-Saturday 10:00 AM-4:00 PM. Closed Sunday and Monday."
+    price_notes: null
+    billing_term: null
+    waitlist: null
+    notes: >-
+      RV and boat storage at 89151 Old Mohawk Rd, Springfield, with security cameras. A first month free when paying for a year is a prepaid special, not a monthly rate. This is Springfield, not Eugene.
+    sources:
+      - url: http://www.springfieldrvstorage.com/
+        title: "Springfield RV and Boat Storage"
     last_verified: "2026-12-01"
