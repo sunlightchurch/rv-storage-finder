@@ -5,8 +5,8 @@ state: Idaho
 state_code: ID
 metro: Boise
 summary: >-
-  These facilities publish RV or boat storage in Boise. Rocket Storage prints
-  monthly ranges. The others do not print a regular rate.
+  These facilities publish RV or boat storage in Boise or Caldwell. Rocket Storage prints
+  monthly ranges. Stor-It on Chicago Street in Caldwell does not print a parking rate. The others do not print a regular rate.
 sparefoot_slug: Boise-ID
 neighbor_path: idaho/boise
 sparefoot_note: null
@@ -293,4 +293,37 @@ listings:
     sources:
       - url: https://accessministorage.com/sizes-rates/boat-rv-parking/
         title: "Access Mini Storage boat and RV parking"
+    last_verified: "2026-12-01"
+
+  - slug: storit-chicago-caldwell
+    name: "Stor-It Self Storage"
+    street: "2412 East Chicago Street"
+    city: "Caldwell"
+    state_code: ID
+    postal_code: "83605"
+    lat: null
+    lng: null
+    phone: "(208) 455-2445"
+    website: "https://www.stor-it.com/location/USA/ID/Caldwell/stor-it-chicago-st/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    access_hours: "Gate access 24/7. Office Monday-Friday 9:00 AM-5:00 PM, Saturday 9:00 AM-4:00 PM, Sunday closed."
+    billing_term: month-to-month
+    fees:
+      deposit: "No deposit."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Uncovered outdoor parking for cars, trucks, boats, trailers, and RVs at 2412 East Chicago Street. No parking rate is printed.
+    sources:
+      - url: https://www.stor-it.com/location/USA/ID/Caldwell/stor-it-chicago-st/
+        title: "Stor-It on Chicago Street"
     last_verified: "2026-12-01"

@@ -6555,3 +6555,59 @@
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0
   credit_required: true
+- id: sandpoint
+  role: city
+  alt: "Sandpoint, Idaho from Schweitzer"
+  width: 1280
+  height: 960
+  files:
+    "640": photos/sandpoint-640.webp
+    "960": photos/sandpoint-960.webp
+    "1280": photos/sandpoint-1280.webp
+  author: "Alvin Feng"
+  source_url: https://commons.wikimedia.org/wiki/File:Sandpoint_Idaho_from_Schweitzer.jpg
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  credit_required: true
+- id: twin-falls
+  role: city
+  alt: "Perrine Bridge in Twin Falls, Idaho"
+  width: 1280
+  height: 960
+  files:
+    "640": photos/twin-falls-640.webp
+    "960": photos/twin-falls-960.webp
+    "1280": photos/twin-falls-1280.webp
+  author: "Parkerjh"
+  source_url: "https://commons.wikimedia.org/wiki/File:Perrine_Bridge,_Twin_Falls,_ID.jpg"
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+- id: grinnell
+  role: city
+  alt: "Downtown Grinnell, Iowa"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/grinnell-640.webp
+    "960": photos/grinnell-960.webp
+    "1280": photos/grinnell-1280.webp
+  author: "Aaron Tait"
+  source_url: https://commons.wikimedia.org/wiki/File:Grinnell_Iowa_-_downtown.jpg
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  credit_required: true
+- id: driggs
+  role: city
+  alt: "Driggs, Idaho"
+  width: 800
+  height: 360
+  files:
+    "640": photos/driggs-640.webp
+    "960": photos/driggs-960.webp
+    "1280": photos/driggs-1280.webp
+  author: "Michael Lemmon"
+  source_url: https://commons.wikimedia.org/wiki/File:Driggs,_Idaho_by_tetraconz.jpeg
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  credit_required: true

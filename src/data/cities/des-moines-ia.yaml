@@ -5,7 +5,7 @@ state: Iowa
 state_code: IA
 metro: Des Moines
 summary: >-
-  These facilities publish RV or boat storage in Des Moines, nearby suburbs, Iowa City, Fairfax, Tipton, and Stanwood. Each card uses only what that page states.
+  These facilities publish RV or boat storage in Des Moines, nearby suburbs, Iowa City, Fairfax, Tipton, Stanwood, and Carlisle. Freedom Self Storage in Carlisle does not print a boat rate.
 sparefoot_slug: Des-Moines-IA
 neighbor_path: iowa/des-moines
 sparefoot_note: null
@@ -382,4 +382,33 @@ listings:
     sources:
       - url: https://www.naturebaystorage.com/outdoor-storage
         title: Outdoor storage page
+    last_verified: "2026-12-01"
+
+  - slug: freedom-gateway-carlisle
+    name: "Freedom Self Storage"
+    street: "3000 Gateway Drive"
+    city: "Carlisle"
+    state_code: IA
+    postal_code: "50047"
+    lat: null
+    lng: null
+    phone: "(515) 809-1018"
+    website: "https://freedomselfstoragecarlisle.com/"
+    vehicles: [boat]
+    storage_types: []
+    max_length_ft: 30
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat storage in a 12 by 30 ft unit at 3000 Gateway Drive, Carlisle, with 24/7 access. Contractor units and household units are listed separately. No boat rate is printed.
+    sources:
+      - url: https://freedomselfstoragecarlisle.com/
+        title: "Freedom Self Storage Carlisle"
     last_verified: "2026-12-01"

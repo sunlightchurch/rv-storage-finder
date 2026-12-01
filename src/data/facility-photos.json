@@ -56256,5 +56256,155 @@
         "1024": "facility-photos/sroa-hwy10-missoula-sat-800.webp"
       }
     }
+  ],
+  "ardent-10th": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/ardent-10th-sat-640.webp",
+        "1024": "facility-photos/ardent-10th-sat-800.webp"
+      }
+    }
+  ],
+  "storage-units-dickinson": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/storage-units-dickinson-sat-640.webp",
+        "1024": "facility-photos/storage-units-dickinson-sat-800.webp"
+      }
+    }
+  ],
+  "samuels-storage": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/samuels-storage-sat-640.webp",
+        "1024": "facility-photos/samuels-storage-sat-800.webp"
+      }
+    }
+  ],
+  "sj-blake": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/sj-blake-sat-640.webp",
+        "1024": "facility-photos/sj-blake-sat-800.webp"
+      }
+    }
+  ],
+  "storit-chicago-caldwell": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/storit-chicago-caldwell-sat-640.webp",
+        "1024": "facility-photos/storit-chicago-caldwell-sat-800.webp"
+      }
+    }
+  ],
+  "teton-valley-driggs": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/teton-valley-driggs-sat-640.webp",
+        "1024": "facility-photos/teton-valley-driggs-sat-800.webp"
+      }
+    }
+  ],
+  "teton-valley-3rd": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/teton-valley-3rd-sat-640.webp",
+        "1024": "facility-photos/teton-valley-3rd-sat-800.webp"
+      }
+    }
+  ],
+  "teton-valley-main": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/teton-valley-main-sat-640.webp",
+        "1024": "facility-photos/teton-valley-main-sat-800.webp"
+      }
+    }
+  ],
+  "grinnell-6th": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/grinnell-6th-sat-640.webp",
+        "1024": "facility-photos/grinnell-6th-sat-800.webp"
+      }
+    }
+  ],
+  "freedom-gateway-carlisle": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/freedom-gateway-carlisle-sat-640.webp",
+        "1024": "facility-photos/freedom-gateway-carlisle-sat-800.webp"
+      }
+    }
   ]
 }

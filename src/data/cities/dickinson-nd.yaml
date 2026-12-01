@@ -5,7 +5,7 @@ state: North Dakota
 state_code: ND
 metro: Dickinson
 summary: >-
-  Zip Storage publishes RV and boat parking on Livestock Lane in Dickinson. The page does not print a regular rate.
+  Zip Storage, Ardent, and Storage Units of Dickinson publish RV or boat storage in Dickinson. None of the pages print a regular monthly rate.
 sparefoot_slug: Dickinson-ND
 neighbor_path: north-dakota/dickinson
 sparefoot_note: null
@@ -39,4 +39,64 @@ listings:
     sources:
       - url: https://www.zipstorageunits.com/
         title: "Zip Storage locations"
+    last_verified: "2026-12-01"
+
+  - slug: ardent-10th
+    name: "Ardent"
+    street: "1545 10th Ave E"
+    city: "Dickinson"
+    state_code: ND
+    postal_code: "58601"
+    lat: null
+    lng: null
+    phone: "(701) 690-3702"
+    website: "https://www.ardentdakota.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    access_hours: "Office Monday-Friday 9:00 AM-5:00 PM. Saturday and Sunday closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Camper, RV, boat, and trailer storage at 1545 10th Ave E, with 24-hour access. No rate is printed.
+    sources:
+      - url: https://www.ardentdakota.com/
+        title: "Ardent"
+    last_verified: "2026-12-01"
+
+  - slug: storage-units-dickinson
+    name: "Storage Units of Dickinson"
+    street: "11080 32nd Street Southwest"
+    city: "Dickinson"
+    state_code: ND
+    postal_code: "58601"
+    lat: null
+    lng: null
+    phone: "(701) 690-5512"
+    website: "https://www.storageofdickinson.com/"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor heated units and outdoor parking for boats, RVs, and autos at 11080 32nd Street Southwest. The lot is fenced, with a keypad gate and cameras, and access is 24 hours. A free third month on select units is a promotion, not a monthly rate.
+    sources:
+      - url: https://www.storageofdickinson.com/
+        title: "Storage Units of Dickinson"
     last_verified: "2026-12-01"

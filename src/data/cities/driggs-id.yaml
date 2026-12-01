@@ -1,0 +1,99 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: driggs-id
+city: Driggs
+state: Idaho
+state_code: ID
+metro: Teton Valley
+summary: >-
+  Teton Valley Storage publishes RV, boat, and trailer parking in Driggs and Tetonia. Outdoor parking is in Driggs and covered spaces are in Tetonia. The page does not print a rate.
+sparefoot_slug: Driggs-ID
+neighbor_path: idaho/driggs
+sparefoot_note: null
+photo: driggs
+listings:
+  - slug: teton-valley-driggs
+    name: "Teton Valley Storage"
+    street: "1036 Driggs Centre Dr"
+    city: "Driggs"
+    state_code: ID
+    postal_code: "83422"
+    lat: null
+    lng: null
+    phone: "(208) 298-2460"
+    website: "https://tetonvalleystorage.com"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor RV, boat, and vehicle parking in Driggs. The same page says covered spaces are in Tetonia. Cameras record around the clock. No rate is printed.
+    sources:
+      - url: https://tetonvalleystorage.com
+        title: "Teton Valley Storage"
+    last_verified: "2026-12-01"
+
+  - slug: teton-valley-3rd
+    name: "Teton Valley Storage"
+    street: "6130 S 3rd St"
+    city: "Tetonia"
+    state_code: ID
+    postal_code: "83452"
+    lat: null
+    lng: null
+    phone: "(208) 298-2460"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      One of the two Tetonia lots. The page says covered RV, boat, and vehicle spaces are in Tetonia and prints this street with 6140 S Main St. No rate is printed.
+    sources:
+      - url: https://tetonvalleystorage.com
+        title: "Teton Valley Storage"
+    last_verified: "2026-12-01"
+
+  - slug: teton-valley-main
+    name: "Teton Valley Storage"
+    street: "6140 S Main St"
+    city: "Tetonia"
+    state_code: ID
+    postal_code: "83452"
+    lat: null
+    lng: null
+    phone: "(208) 298-2460"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The other Tetonia lot printed with 6130 S 3rd St. Covered RV, boat, and vehicle spaces are described for Tetonia. No rate is printed.
+    sources:
+      - url: https://tetonvalleystorage.com
+        title: "Teton Valley Storage"
+    last_verified: "2026-12-01"

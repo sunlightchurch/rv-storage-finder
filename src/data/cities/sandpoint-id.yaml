@@ -1,0 +1,41 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: sandpoint-id
+city: Sandpoint
+state: Idaho
+state_code: ID
+metro: Sandpoint
+summary: >-
+  Samuels Storage publishes outdoor RV, boat, and auto parking north of Sandpoint. The $50 figure is shown next to See Units, so it is not a regular rate.
+sparefoot_slug: Sandpoint-ID
+neighbor_path: idaho/sandpoint
+sparefoot_note: null
+photo: sandpoint
+listings:
+  - slug: samuels-storage
+    name: "Samuels Storage"
+    street: "55 Samuels Rd"
+    city: "Sandpoint"
+    state_code: ID
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(208) 263-8685"
+    website: "https://www.samuelsstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor RV, boat, and auto parking at 55 Samuels Rd, north of Sandpoint. Standard units and large units are also listed next to See Units. The outdoor parking figure is $50 next to See Units, so it is not a posted monthly rate. No ZIP code is printed.
+    sources:
+      - url: https://www.samuelsstorage.com/
+        title: "Samuels Storage"
+    last_verified: "2026-12-01"
