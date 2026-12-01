@@ -1,0 +1,72 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: salem-or
+city: Salem
+state: Oregon
+state_code: OR
+metro: Salem
+summary: >-
+  East Salem and South Salem both publish RV and boat storage. Neither home page prints a vehicle rate.
+sparefoot_slug: Salem-OR
+neighbor_path: oregon/salem
+sparefoot_note: null
+photo: salem
+listings:
+  - slug: east-salem-rv-and-boat
+    name: "East Salem RV And Boat Storage"
+    street: "5460 Gaffin Rd SE"
+    city: "Salem"
+    state_code: OR
+    postal_code: "97317"
+    lat: null
+    lng: null
+    phone: "(503) 391-5504"
+    website: "https://www.eastsalemrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate 6:00 AM-10:00 PM daily. Office Tuesday-Saturday 10:00 AM-5:00 PM. Sunday and Monday office closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      RV and boat storage with on-site security and digital video surveillance. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.eastsalemrvstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: south-salem-rv-and-storage
+    name: "South Salem RV & Storage"
+    street: "3736 Kashmir Way SE"
+    city: "Salem"
+    state_code: OR
+    postal_code: "97317"
+    lat: null
+    lng: null
+    phone: "(503) 365-1805"
+    website: "https://www.southsalemrvandstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Enclosed, covered, and exterior parking for RVs, boats, and other vehicles. The page says access is 24 hours a day. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.southsalemrvandstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"

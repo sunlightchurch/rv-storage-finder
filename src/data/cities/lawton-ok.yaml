@@ -1,0 +1,71 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: lawton-ok
+city: Lawton
+state: Oklahoma
+state_code: OK
+metro: Lawton
+summary: >-
+  Land & Water and Storage R Us on Gore Boulevard publish RV and boat storage in Lawton. Neither page prints a vehicle rate. Rogers Lane is not listed because the page says that storage is still being built.
+sparefoot_slug: Lawton-OK
+neighbor_path: oklahoma/lawton
+sparefoot_note: null
+photo: lawton
+listings:
+  - slug: land-and-water-lawton
+    name: "Land & Water RV and Boat Storage"
+    street: "711 NW Buffalo Dr"
+    city: "Lawton"
+    state_code: OK
+    postal_code: "73505"
+    lat: null
+    lng: null
+    phone: "(580) 536-2800"
+    website: "https://lwrbs.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    access_hours: "Wednesday and Friday 12:00 PM-5:00 PM. Other days by appointment. Sunday closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      RV and boat storage just off Cache Road. The page says surveillance runs 24/7. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://lwrbs.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: storage-r-us-gore-lawton
+    name: "Storage R Us"
+    street: "2310 E Gore Blvd"
+    city: "Lawton"
+    state_code: OK
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(580) 357-7113"
+    website: "https://www.storage-r-us.net/boat-rv-vehicle-storage-in-oklahoma/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The company page lists this Lawton address among locations that offer open and covered storage for boats and RVs, with a fence or wall, an electronic gate, and video surveillance. No ZIP code and no rate are printed for this address. The same page says Rogers Lane storage is still being prepared, so that address is not listed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.storage-r-us.net/boat-rv-vehicle-storage-in-oklahoma/
+        title: "Storage R Us boat and RV storage"
+    last_verified: "2026-12-01"

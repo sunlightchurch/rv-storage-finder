@@ -1,0 +1,74 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: columbus-oh
+city: Columbus
+state: Ohio
+state_code: OH
+metro: Columbus
+summary: >-
+  Lee's RV & Boat Storage in Hilliard and Alum Creek Storage in Delaware publish RV and boat storage for the Columbus area. Lee's prints monthly rates. Alum Creek does not.
+sparefoot_slug: Columbus-OH
+neighbor_path: ohio/columbus
+sparefoot_note: null
+photo: columbus-oh
+listings:
+  - slug: lees-rv-and-boat-hilliard
+    name: "Lee's RV & Boat Storage"
+    street: "3790 Scioto Darby Creek Rd"
+    city: "Hilliard"
+    state_code: OH
+    postal_code: "43026"
+    lat: null
+    lng: null
+    phone: "(614) 771-1939"
+    website: "https://leesrvandboatstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: 48
+    clearance_ft: null
+    power_hookups: true
+    dump_station: true
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_detail: "Rates are based on a monthly, quarterly, or biannual lease paid in advance."
+    fees:
+      deposit: "One month, paid once."
+    price_notes: "Storage starts at $55 per month, and the price depends on indoor or outdoor location and vehicle length. A 15 by 48 private bay is $475 per month. A 12.5 by 48 private bay is $425 per month."
+    waitlist: null
+    notes: >-
+      Indoor bays of 25, 35, and 40 feet, plus outdoor parking. The premium indoor bays have 14-foot-high doors, heat, 20-amp power, and a keypad. The page lists a dump station, cameras, a fence, and keypad entry. Ohio sales tax of 7.50 percent is added. No reusable photo of this lot was found.
+    sources:
+      - url: https://leesrvandboatstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: alum-creek-storage-delaware
+    name: "Alum Creek Storage"
+    street: "5744 State Route 37 East"
+    city: "Delaware"
+    state_code: OH
+    postal_code: "43015"
+    lat: null
+    lng: null
+    phone: "(740) 362-0024"
+    website: "https://alumcreekboatandrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    access_hours: "Access 24 hours, 7 days. Office Monday-Friday 8:00 AM-4:00 PM, closed 11:00 AM-12:00 PM."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor and outdoor storage for travel trailers, fifth wheels, motorhomes, boats, and jet skis. The page says the lot is fenced and gated, with numbered spaces and a keypad. Air for tires is an extra charge. No storage rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://alumcreekboatandrvstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"

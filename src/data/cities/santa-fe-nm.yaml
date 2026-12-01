@@ -1,0 +1,73 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: santa-fe-nm
+city: Santa Fe
+state: New Mexico
+state_code: NM
+metro: Santa Fe
+summary: >-
+  These facilities publish RV or boat storage in Santa Fe. Martinez prints a monthly rate. Santa Fe Executive RV Storage does not.
+sparefoot_slug: Santa-Fe-NM
+neighbor_path: new-mexico/santa-fe
+sparefoot_note: null
+photo: santa-fe
+listings:
+  - slug: martinez-outdoor-storage
+    name: "Martinez Outdoor Storage"
+    street: "16 Emblem Rd"
+    city: "Santa Fe"
+    state_code: NM
+    postal_code: "87507"
+    lat: null
+    lng: null
+    phone: "(505) 470-4971"
+    website: "https://www.martinezoutdoorstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate 6:00 AM-8:00 PM daily. Office Monday-Saturday 8:00 AM-6:00 PM. Sunday by appointment."
+    billing_detail: "Three-month minimum."
+    price_notes: "Any size spot is $50/month. The page labels that figure a new-customer special with a locked-in rate."
+    waitlist: null
+    notes: >-
+      Outdoor and limited covered parking for RVs, boats on trailers, and fifth wheels. The lot is fenced, gated, lighted, and has cameras. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.martinezoutdoorstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: santa-fe-executive-rv
+    name: "Santa Fe Executive RV Storage"
+    street: "4517 NM 14"
+    city: "Santa Fe"
+    state_code: NM
+    postal_code: "87508"
+    lat: null
+    lng: null
+    phone: "(505) 404-1466"
+    website: "https://www.aroundthecornerselfstorage.com/4517-nm-14-santa-fe-nm-87508"
+    vehicles: [rv, boat]
+    storage_types: [covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: true
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    access_hours: "Access 24 hours. The office is listed as closed and unmanned."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered parking for boats, RVs, and other vehicles. The page also lists a dump and water station and electric hookups. A second phone, (505) 666-4995, is printed for questions. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.aroundthecornerselfstorage.com/4517-nm-14-santa-fe-nm-87508
+        title: "Santa Fe Executive RV Storage"
+    last_verified: "2026-12-01"

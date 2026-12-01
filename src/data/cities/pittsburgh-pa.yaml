@@ -1,0 +1,361 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: pittsburgh-pa
+city: Pittsburgh
+state: Pennsylvania
+state_code: PA
+metro: Pittsburgh
+summary: >-
+  These STORExpress locations publish RV or boat parking in the Pittsburgh area. Each card uses the city printed for that address. None of these location pages prints a vehicle rate.
+sparefoot_slug: Pittsburgh-PA
+neighbor_path: pennsylvania/pittsburgh
+sparefoot_note: null
+photo: pittsburgh
+listings:
+  - slug: storexpress-ambridge
+    name: "STORExpress Ambridge"
+    street: "500 Perth Drive"
+    city: "Ambridge"
+    state_code: PA
+    postal_code: "15003"
+    lat: null
+    lng: null
+    phone: "(412) 472-7404"
+    website: "https://www.storexpressselfstorage.com/locations/ambridge-pa-15003"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor, fully enclosed, climate-controlled storage for RVs and boats. Temporary office hours are Tuesday through Thursday, 12:00 PM to 5:00 PM. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.storexpressselfstorage.com/locations/ambridge-pa-15003
+        title: "STORExpress Ambridge"
+    last_verified: "2026-12-01"
+
+  - slug: storexpress-slippery-rock
+    name: "STORExpress Slippery Rock"
+    street: "3057 William Flynn Highway"
+    city: "Slippery Rock"
+    state_code: PA
+    postal_code: "16057"
+    lat: null
+    lng: null
+    phone: "(724) 286-4979"
+    website: "https://www.storexpressselfstorage.com/locations/slippery-rock-pa-16057"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat and RV storage in individual spaces, with 24/7 access, recording cameras, and on-site staff. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.storexpressselfstorage.com/locations/slippery-rock-pa-16057
+        title: "STORExpress Slippery Rock"
+    last_verified: "2026-12-01"
+
+  - slug: storexpress-mt-lebanon
+    name: "STORExpress Mt. Lebanon"
+    street: "98 Vanadium Road"
+    city: "Mt. Lebanon"
+    state_code: PA
+    postal_code: "15017"
+    lat: null
+    lng: null
+    phone: "(412) 850-4101"
+    website: "https://www.storexpressselfstorage.com/locations/bridgeville-pa-15017"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Vehicle storage for cars, RVs, boats, and motorcycles. The page title also says Bridgeville. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.storexpressselfstorage.com/locations/bridgeville-pa-15017
+        title: "STORExpress Mt. Lebanon"
+    last_verified: "2026-12-01"
+
+  - slug: storexpress-export
+    name: "STORExpress Murrysville"
+    street: "6335 William Penn Highway"
+    city: "Export"
+    state_code: PA
+    postal_code: "15632"
+    lat: null
+    lng: null
+    phone: "(724) 885-2744"
+    website: "https://www.storexpressselfstorage.com/locations/export-pa-15632"
+    vehicles: [rv]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The page says customers can park a car, RV, or tractor trailer at the gated keypad facility. It calls this the Murrysville location. The canonical address page is Export. Boats are not named. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.storexpressselfstorage.com/locations/export-pa-15632
+        title: "STORExpress Murrysville"
+    last_verified: "2026-12-01"
+
+  - slug: storexpress-etna-hafner
+    name: "STORExpress Etna on Hafner"
+    street: "100 Hafner Avenue"
+    city: "Etna"
+    state_code: PA
+    postal_code: "15223"
+    lat: null
+    lng: null
+    phone: "(412) 899-1800"
+    website: "https://www.storexpressselfstorage.com/locations/hafner-avenue-pittsburgh-pa-15223"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat and RV parking. The page also mentions cameras and on-site staff. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.storexpressselfstorage.com/locations/hafner-avenue-pittsburgh-pa-15223
+        title: "STORExpress Etna on Hafner"
+    last_verified: "2026-12-01"
+
+  - slug: storexpress-mount-pleasant
+    name: "STORExpress Mount Pleasant"
+    street: "55 Wedding Lane"
+    city: "Mount Pleasant"
+    state_code: PA
+    postal_code: "15666"
+    lat: null
+    lng: null
+    phone: "(724) 302-3404"
+    website: "https://www.storexpressselfstorage.com/locations/mount-pleasant-pa-15666"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor vehicle spaces with 24-hour access for cars, RVs, boats, and motorcycles. The page says an RV stored here does not need to be winterized. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.storexpressselfstorage.com/locations/mount-pleasant-pa-15666
+        title: "STORExpress Mount Pleasant"
+    last_verified: "2026-12-01"
+
+  - slug: storexpress-etna-butler
+    name: "STORExpress Etna on Butler"
+    street: "400 Butler Street"
+    city: "Etna"
+    state_code: PA
+    postal_code: "15223"
+    lat: null
+    lng: null
+    phone: "(412) 899-1800"
+    website: "https://www.storexpressselfstorage.com/locations/pittsburgh-pa-15223"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Vehicle spaces with 24/7 access for cars, trucks, vans, boats, and recreational vehicles. The page also says campers, boats, and RVs can be stored here. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.storexpressselfstorage.com/locations/pittsburgh-pa-15223
+        title: "STORExpress Etna on Butler"
+    last_verified: "2026-12-01"
+
+  - slug: storexpress-turtle-creek
+    name: "STORExpress Turtle Creek"
+    street: "1210 Airbrake Avenue"
+    city: "Turtle Creek"
+    state_code: PA
+    postal_code: "15145"
+    lat: null
+    lng: null
+    phone: "(412) 899-1987"
+    website: "https://www.storexpressselfstorage.com/locations/turtle-creek-pa-15145"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor and outdoor storage for boats, RVs, cars, and motorcycles, with a private entry code and 24/7 access. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.storexpressselfstorage.com/locations/turtle-creek-pa-15145
+        title: "STORExpress Turtle Creek"
+    last_verified: "2026-12-01"
+
+  - slug: storexpress-mckees-rocks
+    name: "STORExpress McKees Rocks"
+    street: "24 Furnace Street Extension"
+    city: "McKees Rocks"
+    state_code: PA
+    postal_code: "15136"
+    lat: null
+    lng: null
+    phone: "(412) 900-2096"
+    website: "https://www.storexpressselfstorage.com/locations/mc-kees-rocks-pa-15136"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Vehicle storage for cars, boats, RVs, and motorcycles. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.storexpressselfstorage.com/locations/mc-kees-rocks-pa-15136
+        title: "STORExpress McKees Rocks"
+    last_verified: "2026-12-01"
+
+  - slug: storexpress-new-kensington
+    name: "STORExpress New Kensington"
+    street: "196 Coxcomb Hill Rd"
+    city: "New Kensington"
+    state_code: PA
+    postal_code: "15068"
+    lat: null
+    lng: null
+    phone: "(724) 262-5878"
+    website: "https://www.storexpressselfstorage.com/locations/new-kensington-pa-15068"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Gated parking for an RV, boat, or car, with 24/7 access and security cameras. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.storexpressselfstorage.com/locations/new-kensington-pa-15068
+        title: "STORExpress New Kensington"
+    last_verified: "2026-12-01"
+
+  - slug: storexpress-south-hills
+    name: "STORExpress South Hills"
+    street: "2100 Saw Mill Run Boulevard"
+    city: "Pittsburgh"
+    state_code: PA
+    postal_code: "15210"
+    lat: null
+    lng: null
+    phone: "(412) 536-7625"
+    website: "https://www.storexpressselfstorage.com/locations/pittsburgh-pa-15210"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The location description says this Saw Mill Run Boulevard facility has RV and boat parking. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.storexpressselfstorage.com/locations/pittsburgh-pa-15210
+        title: "STORExpress South Hills"
+    last_verified: "2026-12-01"
+
+  - slug: storexpress-forest-hills
+    name: "STORExpress Forest Hills"
+    street: "1555 Brinton Road"
+    city: "Forest Hills"
+    state_code: PA
+    postal_code: "15221"
+    lat: null
+    lng: null
+    phone: "(412) 593-5352"
+    website: "https://www.storexpressselfstorage.com/locations/pittsburgh-pa-15221"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Vehicle storage for cars, boats, RVs, and motorcycles. Drive-up units are described as having 24/7 access. The page says the facility serves East Pittsburgh. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.storexpressselfstorage.com/locations/pittsburgh-pa-15221
+        title: "STORExpress Forest Hills"
+    last_verified: "2026-12-01"

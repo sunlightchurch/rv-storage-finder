@@ -1,0 +1,71 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: virginia-beach-va
+city: Virginia Beach
+state: Virginia
+state_code: VA
+metro: Virginia Beach
+summary: >-
+  BRB Storage and Collector Car Storage of Virginia publish outdoor or indoor space for boats and RVs in Virginia Beach. Neither page prints a vehicle rate.
+sparefoot_slug: Virginia-Beach-VA
+neighbor_path: virginia/virginia-beach
+sparefoot_note: null
+photo: virginia-beach
+listings:
+  - slug: brb-storage-virginia-beach
+    name: "BRB Storage"
+    street: "588 Central Dr"
+    city: "Virginia Beach"
+    state_code: VA
+    postal_code: "23454"
+    lat: null
+    lng: null
+    phone: "(757) 340-7138"
+    website: "https://www.brbstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 90
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    access_hours: "Office Monday-Friday. The page does not print the office clock times."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor spaces of 20, 30, 40, 60, and 90 feet for boats, RVs, trailers, and other vehicles. The page says the lot is fenced with code access. Bay Legacy Storage, LLC is also printed at this address. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.brbstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: collector-car-storage-virginia-beach
+    name: "Collector Car Storage of Virginia"
+    street: "1441 London Bridge Road"
+    city: "Virginia Beach"
+    state_code: VA
+    postal_code: "23453"
+    lat: null
+    lng: null
+    phone: "(757) 699-4170"
+    website: "https://www.collectorcarstorageva.com/"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: 60
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Dry storage for boats on trailers up to 60 feet, and RV storage in a gated facility. The page says surveillance runs around the clock and some units are climate controlled. No rate is printed on the home page. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.collectorcarstorageva.com/
+        title: "Official website"
+    last_verified: "2026-12-01"

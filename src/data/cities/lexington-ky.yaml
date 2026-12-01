@@ -1,0 +1,43 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: lexington-ky
+city: Lexington
+state: Kentucky
+state_code: KY
+metro: Lexington
+summary: >-
+  Gateway Storage publishes indoor storage for boats and RVs in downtown Lexington. The page does not print a rate.
+sparefoot_slug: Lexington-KY
+neighbor_path: kentucky/lexington
+sparefoot_note: null
+photo: lexington
+listings:
+  - slug: gateway-storage-lexington
+    name: "Gateway Storage"
+    street: "1040 W High St"
+    city: "Lexington"
+    state_code: KY
+    postal_code: "40508"
+    lat: null
+    lng: null
+    phone: "(859) 533-1010"
+    website: "https://gwstorageunits.com/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: true
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Office 9:00 AM-6:00 PM daily. Gate access 9:00 AM-5:00 PM daily."
+    billing_detail: "The page says a 12 month contract, with the last month free."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor climate-controlled bays for boats, RVs, campers, and other vehicles, plus a carport the page says totally covers an RV with a 115-volt hookup. The building is heated and air conditioned. Water is available to wash boats and RVs. Cameras record 24 hours. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://gwstorageunits.com/
+        title: "Official website"
+    last_verified: "2026-12-01"

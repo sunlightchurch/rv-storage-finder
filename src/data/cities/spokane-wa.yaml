@@ -1,0 +1,74 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: spokane-wa
+city: Spokane
+state: Washington
+state_code: WA
+metro: Spokane
+summary: >-
+  Bowdish RV Storage is in Spokane and Airway RV storage is in Spokane Valley. Airway prints monthly outdoor rates. Bowdish does not print a rate.
+sparefoot_slug: Spokane-WA
+neighbor_path: washington/spokane
+sparefoot_note: null
+photo: spokane
+listings:
+  - slug: bowdish-rv-storage
+    name: "Bowdish RV Storage"
+    street: "503 N Bowdish Road"
+    city: "Spokane"
+    state_code: WA
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(509) 596-1516"
+    website: "https://www.bowdishrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: 55
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      A 62-space fenced lot for RVs, boats, cars, campers, and trailers, with spaces from 15 to 55 feet. The page says each renter has a gate code and cameras record 24 hours. No ZIP code and no rate are printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.bowdishrvstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: airway-rv-spokane-valley
+    name: "Airway RV"
+    street: "8022 E Sprague Ave"
+    city: "Spokane Valley"
+    state_code: WA
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(509) 795-2233"
+    website: "https://airwayrv.com/rv-storage/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Storage access Monday-Friday 9:00 AM-5:00 PM and Saturday 9:00 AM-4:00 PM. The page footer also prints Monday-Saturday 9:00 AM-6:00 PM."
+    billing_term: month-to-month
+    fees:
+      deposit: "Equal to one month of storage rent."
+    price_notes: "Outdoor uncovered spaces: 17.5 feet or less $52.50/month, 20 feet $60/month, 30 feet $90/month, and 40 feet or longer $135/month."
+    waitlist: null
+    notes: >-
+      Uncovered gravel parking for RVs and boats at the dealership. The page says the lot is not covered and not heated. Proof of insurance is required. Either party can end the rental with 30 days of written notice. No ZIP code is printed. No reusable photo of this lot was found.
+    sources:
+      - url: https://airwayrv.com/rv-storage/
+        title: "Airway RV storage"
+    last_verified: "2026-12-01"

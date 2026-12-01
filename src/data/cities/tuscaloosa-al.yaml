@@ -1,0 +1,42 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: tuscaloosa-al
+city: Tuscaloosa
+state: Alabama
+state_code: AL
+metro: Tuscaloosa
+summary: >-
+  Warrior Boat & Dry Storage publishes covered and uncovered boat and RV parking in Brookwood, in the Tuscaloosa area. The page prints monthly rates.
+sparefoot_slug: Tuscaloosa-AL
+neighbor_path: alabama/tuscaloosa
+sparefoot_note: null
+photo: tuscaloosa
+listings:
+  - slug: warrior-boat-dry-storage
+    name: "Warrior Boat & Dry Storage"
+    street: "15706 AL-216"
+    city: "Brookwood"
+    state_code: AL
+    postal_code: "35444"
+    lat: null
+    lng: null
+    phone: "(205) 886-9204"
+    website: "https://www.tuscaloosarentalproperty.com/boat-dry-storage"
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "7:00 AM-10:00 PM daily."
+    price_notes: "Covered storage, a 12 by 40 foot space, is $140.00 per month. Uncovered parking for a boat, RV, or trailer is $100.00 per month."
+    waitlist: null
+    notes: >-
+      Covered and uncovered parking in Tuscaloosa County. The page says the lot is gated, cameras record in HD 24/7, and monthly or annual contracts are available. A bathroom and shower were described as under construction, not as open. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.tuscaloosarentalproperty.com/boat-dry-storage
+        title: "Warrior Boat and Dry Storage"
+    last_verified: "2026-12-01"

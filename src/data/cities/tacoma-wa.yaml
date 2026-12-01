@@ -1,0 +1,72 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: tacoma-wa
+city: Tacoma
+state: Washington
+state_code: WA
+metro: Tacoma
+summary: >-
+  Midland and Adventure publish RV and boat storage in Tacoma. Adventure prints monthly parking rates. Midland does not print a rate on its home page.
+sparefoot_slug: Tacoma-WA
+neighbor_path: washington/tacoma
+sparefoot_note: null
+photo: tacoma
+listings:
+  - slug: midland-rv-and-boat-tacoma
+    name: "Midland RV and Boat Storage"
+    street: "9712 10th Ave E"
+    city: "Tacoma"
+    state_code: WA
+    postal_code: "98445"
+    lat: null
+    lng: null
+    phone: "(206) 429-3255"
+    website: "https://midlandboatrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Storage access 6:30 AM-10:00 PM. Office Monday-Thursday 7:00 AM-4:00 PM. Friday, Saturday, and Sunday office closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The home page offers RV, motorhome, and outdoor boat storage. No rate is printed on that page. No reusable photo of this lot was found.
+    sources:
+      - url: https://midlandboatrvstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
+
+  - slug: adventure-rv-storage-tacoma
+    name: "Adventure RV Storage"
+    street: "7807 12th Avenue East"
+    city: "Tacoma"
+    state_code: WA
+    postal_code: "98404"
+    lat: null
+    lng: null
+    phone: "(253) 362-3622"
+    website: "https://adventurervstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Key-card access 6:00 AM-10:00 PM daily. New customers by appointment."
+    price_notes: "12 by 40 feet is $195.00 per month, 12 by 32 feet is $165.00 per month, and 12 by 24 feet is $135.00 per month."
+    waitlist: null
+    notes: >-
+      Outdoor parking for travel trailers, motorhomes, fifth wheels, boats, and trucks. The page says the gate span is 36 feet and cameras overlap the lot. No reusable photo of this lot was found.
+    sources:
+      - url: https://adventurervstorage.com/
+        title: "Official website"
+    last_verified: "2026-12-01"
