@@ -1,0 +1,41 @@
+# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+id: greenville-sc
+city: Greenville
+state: South Carolina
+state_code: SC
+metro: Greenville
+summary: >-
+  Midgard publishes outdoor parking for RVs and boats on West Butler Road in Greenville. The page does not print a parking rate.
+sparefoot_slug: Greenville-SC
+neighbor_path: south-carolina/greenville
+sparefoot_note: null
+photo: greenville-sc
+listings:
+  - slug: midgard-butler
+    name: "Midgard Self Storage"
+    street: "935 West Butler Rd"
+    city: "Greenville"
+    state_code: SC
+    postal_code: "29607"
+    lat: null
+    lng: null
+    phone: "(864) 438-5070"
+    website: "https://www.midgardselfstorage.com/south-carolina/greenville/w-butler-rd"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor parking for RVs, boats, and fleet vehicles at 935 West Butler Rd. The lot has a keypad gate and cameras. No parking rate is printed.
+    sources:
+      - url: https://www.midgardselfstorage.com/south-carolina/greenville/w-butler-rd
+        title: "Midgard Self Storage Greenville"
+    last_verified: "2026-12-01"

@@ -6597,6 +6597,34 @@
   license: CC BY 2.0
   license_url: https://creativecommons.org/licenses/by/2.0
   credit_required: true
+- id: greenville-sc
+  role: city
+  alt: "Downtown Greenville, South Carolina"
+  width: 1280
+  height: 846
+  files:
+    "640": photos/greenville-sc-640.webp
+    "960": photos/greenville-sc-960.webp
+    "1280": photos/greenville-sc-1280.webp
+  author: "Bradley Bormuth"
+  source_url: https://commons.wikimedia.org/wiki/File:KGMU_Greenville_Downtown_001.jpg
+  license: CC BY-SA 3.0 us
+  license_url: https://creativecommons.org/licenses/by-sa/3.0/us/
+  credit_required: true
+- id: anderson
+  role: city
+  alt: "Anderson, South Carolina"
+  width: 1024
+  height: 793
+  files:
+    "640": photos/anderson-640.webp
+    "960": photos/anderson-960.webp
+    "1280": photos/anderson-1280.webp
+  author: "Skywalker195"
+  source_url: https://commons.wikimedia.org/wiki/File:Anderson-South-Carolina-e1277145929610-1024x793.jpg
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
 - id: clifton
   role: city
   alt: "Clifton station on the Main Line in Clifton, New Jersey"

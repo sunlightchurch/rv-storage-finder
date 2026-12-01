@@ -56511,5 +56511,65 @@
         "1024": "facility-photos/sentinel-broadway-pennsville-sat-800.webp"
       }
     }
+  ],
+  "midgard-hopewell": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/midgard-hopewell-sat-640.webp",
+        "1024": "facility-photos/midgard-hopewell-sat-800.webp"
+      }
+    }
+  ],
+  "gold-corner-townville": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/gold-corner-townville-sat-640.webp",
+        "1024": "facility-photos/gold-corner-townville-sat-800.webp"
+      }
+    }
+  ],
+  "gold-corner-fair-play": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/gold-corner-fair-play-sat-640.webp",
+        "1024": "facility-photos/gold-corner-fair-play-sat-800.webp"
+      }
+    }
+  ],
+  "midgard-butler": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/midgard-butler-sat-640.webp",
+        "1024": "facility-photos/midgard-butler-sat-800.webp"
+      }
+    }
   ]
 }
