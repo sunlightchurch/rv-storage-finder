@@ -5,8 +5,8 @@ state: Missouri
 state_code: MO
 metro: Lake of the Ozarks
 summary: >-
-  These facilities publish boat or RV storage around Table Rock Lake and the
-  Lake of the Ozarks. Each card uses only what that page states.
+  These facilities publish boat or RV storage around Table Rock Lake, the
+  Lake of the Ozarks, and Branson. Each card uses only what that page states.
 sparefoot_slug: Lake-Ozark-MO
 neighbor_path: missouri/lake-ozark
 sparefoot_note: null
@@ -140,5 +140,35 @@ listings:
       No dollar rate is printed.
     sources:
       - url: https://als54storage.com/
+        title: Official website
+    last_verified: "2026-12-01"
+
+  - slug: safe-storage-kirbyville
+    name: Safe Storage Solutions
+    street: 150 Harp Lane
+    city: Kirbyville
+    state_code: MO
+    postal_code: "65679"
+    lat: null
+    lng: null
+    phone: "(417) 337-3133"
+    website: https://safestoragellc.com/
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: A 12 by 40 open gravel space for an RV, boat, or trailer is $40 per month.
+    waitlist: null
+    notes: >-
+      The page lists that open lot at 150 Harp Lane, just outside Branson.
+      Household unit prices on the same page are not included.
+    sources:
+      - url: https://safestoragellc.com/
         title: Official website
     last_verified: "2026-12-01"

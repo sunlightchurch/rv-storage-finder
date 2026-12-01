@@ -52397,5 +52397,35 @@
         "1024": "facility-photos/circle-h-rv-park-yakima-sat-800.webp"
       }
     }
+  ],
+  "mills-river-self-storage": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/mills-river-self-storage-sat-640.webp",
+        "1024": "facility-photos/mills-river-self-storage-sat-800.webp"
+      }
+    }
+  ],
+  "tuck-rv-boat-bryson-city": [
+    {
+      "creator": "Esri",
+      "captured_at": "2026-12-01",
+      "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "source_kind": "satellite",
+      "license": "Esri, Maxar, Earthstar Geographics",
+      "width": 800,
+      "height": 500,
+      "files": {
+        "640": "facility-photos/tuck-rv-boat-bryson-city-sat-640.webp",
+        "1024": "facility-photos/tuck-rv-boat-bryson-city-sat-800.webp"
+      }
+    }
   ]
 }
