@@ -134,3 +134,41 @@ listings:
       - url: https://www.highway281storage.com/
         title: Hwy 281 Storage
     last_verified: "2026-12-01"
+
+  - slug: guardian-burnet
+    name: Guardian RV & Boat Storage
+    street: 3050 S Water St
+    city: Burnet
+    state_code: TX
+    postal_code: "78611"
+    lat: null
+    lng: null
+    phone: "(830) 822-4299"
+    website: https://www.iluvtexas.net/pages/rent
+    vehicles: [rv, boat]
+    storage_types: [covered, enclosed, open]
+    max_length_ft: 44
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: >-
+      A covered 35 by 12 space is $119 per month. A covered 40 by 12 space is
+      $129 per month. An enclosed 12 by 26 unit is $172 per month. A double-door
+      41 by 12 unit is $208 per month. An outside 40 by 12 space is $75 per
+      month. An outside 34 by 12 space is $65 per month.
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      The rent page lists boat and RV storage at 3050 S Water St. The
+      enclosed boat and RV units mention a power plug. Outside parking is
+      behind an access-code gate with cameras. A 12 by 44 unit is marked as
+      a starting price and is not listed here. Household closet prices are
+      not listed here.
+    sources:
+      - url: https://www.iluvtexas.net/pages/rent
+        title: Guardian rent page
+    last_verified: "2026-12-01"

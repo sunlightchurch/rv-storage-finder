@@ -172,3 +172,71 @@ listings:
       - url: https://safestoragellc.com/
         title: Official website
     last_verified: "2026-12-01"
+
+  - slug: y-road-marine-linn-creek
+    name: Y-Road Marine
+    street: 683 Crystal Springs Rd
+    city: Linn Creek
+    state_code: MO
+    postal_code: "65052"
+    lat: null
+    lng: null
+    phone: "(573) 346-3696"
+    website: https://www.yroadmarine.com/storage/
+    vehicles: [boat]
+    storage_types: [covered, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: >-
+      Covered storage for a boat, wave runner, or trailer is $75 per month.
+      Outside storage is $50 per month for a boat or boat trailer and $40
+      per month for a wave runner.
+    waitlist: null
+    notes: >-
+      The storage page lists those monthly rates at 683 Crystal Springs Rd.
+      Annual prices paid in full are lower and are not used here. Office
+      hours are Monday through Friday 9am to 5pm and Saturday 9am to 12pm.
+      The page describes boats and personal watercraft, not RVs.
+    sources:
+      - url: https://www.yroadmarine.com/storage/
+        title: Boat and PWC storage page
+    last_verified: "2026-12-01"
+
+  - slug: point-25-eagle-rock
+    name: Point 25 RV & Boat Storage
+    street: 28927 State HWY P
+    city: Eagle Rock
+    state_code: MO
+    postal_code: "65641"
+    lat: null
+    lng: null
+    phone: "(440) 313-2000"
+    website: https://www.pt25rvbs.com/
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 50
+    clearance_ft: 14
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: >-
+      A 14 by 50 enclosed unit is $300 per month. A 14 by 35 enclosed unit is
+      $225 per month. A 6 by 18 unit is $110 per month.
+    waitlist: null
+    notes: >-
+      The homepage lists those enclosed units at 28927 State HWY P, less than
+      a mile from Table Rock Lake, with 24/7 entry. The larger units have
+      14-foot doors and a concrete pad.
+    sources:
+      - url: https://www.pt25rvbs.com/
+        title: Point 25 RV and boat storage
+    last_verified: "2026-12-01"

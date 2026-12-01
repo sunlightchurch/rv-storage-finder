@@ -5,7 +5,7 @@ state: Washington
 state_code: WA
 metro: Spokane
 summary: >-
-  Bowdish RV Storage is in Spokane and Airway RV storage is in Spokane Valley. Airway prints monthly outdoor rates. Bowdish does not print a rate.
+  Bowdish RV Storage is in Spokane, Airway RV storage is in Spokane Valley, and Click It RV lists a lot on Newport Highway. Airway and Click It print monthly rates.
 sparefoot_slug: Spokane-WA
 neighbor_path: washington/spokane
 sparefoot_note: null
@@ -71,4 +71,42 @@ listings:
     sources:
       - url: https://airwayrv.com/rv-storage/
         title: "Airway RV storage"
+    last_verified: "2026-12-01"
+
+  - slug: click-it-spokane
+    name: Click It RV Storage - Spokane
+    street: 10606 N Newport Hwy
+    city: Spokane
+    state_code: WA
+    postal_code: "99218"
+    lat: null
+    lng: null
+    phone: "(509) 468-5001"
+    website: https://www.clickitrv.com/rv-storage
+    vehicles: [rv]
+    storage_types: [open, enclosed]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: >-
+      Outdoor space up to 33 feet is $79 per month. Outdoor space over 33
+      feet is $99 per month. Indoor units are $224 per month for 20 by 12,
+      $274 per month for 30 by 12, $279 per month for 32 by 14, $299 per
+      month for 30 by 14, $325 per month for 40 by 12, $399 per month for 40
+      by 14, and $449 per month for 50 by 14.
+    billing_term: month-to-month
+    waitlist: null
+    notes: >-
+      The storage page lists this Spokane street with Union Gap and Moses
+      Lake and prints one monthly price table. It says indoor units include
+      lights and describes a coded gate. It does not say the table differs
+      by street.
+    sources:
+      - url: https://www.clickitrv.com/rv-storage
+        title: Click It RV storage page
     last_verified: "2026-12-01"
