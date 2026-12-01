@@ -732,3 +732,273 @@ listings:
       - url: "https://www.uhaul.com/Locations/Self-Storage-near-Jacksonville-FL-32210/871027"
         title: "U-Haul Moving & Storage of Oak Hill location page"
     last_verified: "2026-11-20"
+
+  - slug: recnation-argyle-forest
+    name: "RecNation RV & Boat Storage"
+    street: "7610 Argyle Forest Blvd"
+    city: "Jacksonville"
+    state_code: FL
+    postal_code: "32244"
+    lat: null
+    lng: null
+    phone: null
+    website: "https://www.recnationstorage.com/rv-storage/fl/jacksonville/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $140/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run continuously and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/fl/jacksonville/
+        title: "RecNation Jacksonville"
+    last_verified: "2026-12-01"
+
+  - slug: recnation-st-johns-parkway
+    name: "RecNation RV & Boat Storage"
+    street: "2540 St. Johns Parkway"
+    city: "St. Johns"
+    state_code: FL
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $167/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run continuously and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/fl/jacksonville/
+        title: "RecNation Jacksonville"
+    last_verified: "2026-12-01"
+
+  - slug: recnation-old-dixie-11325
+    name: "RecNation RV & Boat Storage"
+    street: "11325 Old Dixie Highway"
+    city: "Ponte Vedra Beach"
+    state_code: FL
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $284/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run continuously and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/fl/jacksonville/
+        title: "RecNation Jacksonville"
+    last_verified: "2026-12-01"
+
+  - slug: recnation-old-dixie-11305
+    name: "RecNation RV & Boat Storage"
+    street: "11305 Old Dixie Highway"
+    city: "Ponte Vedra Beach"
+    state_code: FL
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $239/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run continuously and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/fl/jacksonville/
+        title: "RecNation Jacksonville"
+    last_verified: "2026-12-01"
+
+  - slug: recnation-badger-park
+    name: "RecNation RV & Boat Storage"
+    street: "109 Badger Park Drive"
+    city: "St. Johns"
+    state_code: FL
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $165/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run continuously and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/fl/jacksonville/
+        title: "RecNation Jacksonville"
+    last_verified: "2026-12-01"
+
+  - slug: recnation-longleaf
+    name: "RecNation RV & Boat Storage"
+    street: "8525 Longleaf Pine Parkway"
+    city: "St. Johns"
+    state_code: FL
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $291/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run continuously and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/fl/jacksonville/
+        title: "RecNation Jacksonville"
+    last_verified: "2026-12-01"
+
+  - slug: recnation-yulee
+    name: "RecNation RV & Boat Storage"
+    street: "86075 St. Francis Way"
+    city: "Yulee"
+    state_code: FL
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $118/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run continuously and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/fl/jacksonville/
+        title: "RecNation Jacksonville"
+    last_verified: "2026-12-01"
+
+  - slug: recnation-old-dixie-10525
+    name: "RecNation RV & Boat Storage"
+    street: "10525 Old Dixie Highway"
+    city: "Ponte Vedra Beach"
+    state_code: FL
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $266/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run continuously and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/fl/jacksonville/
+        title: "RecNation Jacksonville"
+    last_verified: "2026-12-01"
+
+  - slug: recnation-star-lane
+    name: "RecNation RV & Boat Storage"
+    street: "83 Star Lane"
+    city: "St. Augustine"
+    state_code: FL
+    postal_code: null
+    lat: null
+    lng: null
+    phone: null
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $86/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run continuously and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/fl/jacksonville/
+        title: "RecNation Jacksonville"
+    last_verified: "2026-12-01"

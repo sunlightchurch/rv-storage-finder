@@ -668,3 +668,33 @@ listings:
       - url: "https://www.storespace.com/storage-locations/florida/storage-units-in-sanford/store-space-3980-e-lake-mary-blvd-sanford-32773"
         title: Store Space Sanford location page
     last_verified: "2026-11-20"
+
+  - slug: recnation-edgewater
+    name: "RecNation RV & Boat Storage"
+    street: "421 Timaquan Trail"
+    city: "Edgewater"
+    state_code: FL
+    postal_code: "32132"
+    lat: null
+    lng: null
+    phone: null
+    website: "https://www.recnationstorage.com/rv-storage/fl/oviedo/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: "RV spaces from $42/month."
+    waitlist: null
+    notes: >-
+      The company page lists this address for RV storage and says most locations also store boats. Cameras run continuously and the gate is remote. 24-hour gate access is available on request. Leases are month-to-month. No reusable photo of this lot was found.
+    sources:
+      - url: https://www.recnationstorage.com/rv-storage/fl/oviedo/
+        title: "RecNation Oviedo"
+    last_verified: "2026-12-01"
