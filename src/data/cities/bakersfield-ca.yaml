@@ -1,0 +1,146 @@
+# Verified against public facility pages on 2026-12-02. See PUBLISHING.md.
+id: bakersfield-ca
+city: Bakersfield
+state: California
+state_code: CA
+metro: Bakersfield
+summary: >-
+  These facilities publish RV or boat storage in Bakersfield. Each card uses
+  only what that page states.
+sparefoot_slug: Bakersfield-CA
+neighbor_path: california/bakersfield
+sparefoot_note: null
+photo: bakersfield
+listings:
+  - slug: derrels-ashe-bakersfield
+    name: Derrel's Mini Storage
+    street: 5000 Ashe Rd
+    city: Bakersfield
+    state_code: CA
+    postal_code: "93313"
+    lat: null
+    lng: null
+    phone: "(661) 834-3172"
+    website: "https://www.derrels.com/storage-units/california/bakersfield/derrels-mini-storage-inc-80392/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: "An uncovered 9 by 18 starts at $55 a month. An uncovered 11 by 35 starts at $100 a month. A covered 12 by 25 starts at $90 a month. An enclosed 13 by 35 starts at $245 a month."
+    waitlist: null
+    notes: >-
+      The Ashe Road page says this location has uncovered, covered, and fully
+      enclosed spaces for an RV, boat, or vehicle, with gated entry and
+      drive-up access. A one-dollar first month on some spaces is a promotion.
+      No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.derrels.com/storage-units/california/bakersfield/derrels-mini-storage-inc-80392/"
+        title: Derrel's Mini Storage on Ashe Road
+    last_verified: "2026-12-02"
+
+  - slug: derrels-panama-bakersfield
+    name: Derrel's Mini Storage
+    street: 9001 Panama Lane
+    city: Bakersfield
+    state_code: CA
+    postal_code: "93311"
+    lat: null
+    lng: null
+    phone: "(661) 397-1641"
+    website: "https://www.derrels.com/storage-units/california/bakersfield/derrels-mini-storage-inc-350055/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: "A covered 12 by 30 starts at $90 a month. A covered 12 by 25 starts at $105 a month. An enclosed 13 by 35 starts at $125 a month."
+    waitlist: null
+    notes: >-
+      The Panama Lane page says the location offers uncovered, covered, and
+      fully enclosed spaces for an RV, boat, trailer, or vehicle, with gated
+      entry. Uncovered sizes on the unit list are shown with an online promo
+      rate, so those figures are not used as the monthly rate. No reusable
+      photo of this lot was found.
+    sources:
+      - url: "https://www.derrels.com/storage-units/california/bakersfield/derrels-mini-storage-inc-350055/"
+        title: Derrel's Mini Storage on Panama Lane
+    last_verified: "2026-12-02"
+
+  - slug: derrels-stockdale-bakersfield
+    name: Derrel's Mini Storage
+    street: 15000 Stockdale Hwy
+    city: Bakersfield
+    state_code: CA
+    postal_code: "93314"
+    lat: null
+    lng: null
+    phone: "(661) 589-0070"
+    website: "https://www.derrels.com/storage-units/california/bakersfield/derrels-mini-storage-inc-350056/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: "An uncovered 12 by 20 starts at $75 a month. An uncovered 12 by 45 starts at $100 a month. A covered 12 by 40 starts at $90 a month."
+    waitlist: null
+    notes: >-
+      The Stockdale Highway page says the location has uncovered, covered, and
+      fully enclosed spaces for an RV, boat, or car, with gated entry and
+      drive-up access. A percent-off promotion is not the monthly rate. No
+      reusable photo of this lot was found.
+    sources:
+      - url: "https://www.derrels.com/storage-units/california/bakersfield/derrels-mini-storage-inc-350056/"
+        title: Derrel's Mini Storage on Stockdale Highway
+    last_verified: "2026-12-02"
+
+  - slug: storquest-white-lane-bakersfield
+    name: StorQuest Self Storage
+    street: 4601 White Ln
+    city: Bakersfield
+    state_code: CA
+    postal_code: "93309"
+    lat: null
+    lng: null
+    phone: "(661) 243-0642"
+    website: "https://www.storquest.com/self-storage/ca/bakersfield/4601-white-lane"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: false
+    access_hours: "Mon-Sat 9:00 am-6:00 pm. Sun 10:00 am-5:00 pm."
+    fees:
+      admin: "$29"
+    price_notes: "The printed vehicle parking space is 10 by 16 at $74 a month."
+    waitlist: null
+    notes: >-
+      The White Lane page says the lot has uncovered outdoor storage for an
+      RV, boat, auto, or motorcycle, and 24-hour digital surveillance. Office
+      and access hours match. The only priced parking space on the list is 10
+      by 16. A lower first-month figure is a promotion. A one-time admin fee
+      is $29. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.storquest.com/self-storage/ca/bakersfield/4601-white-lane"
+        title: StorQuest on White Lane
+    last_verified: "2026-12-02"

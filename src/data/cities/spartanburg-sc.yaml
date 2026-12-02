@@ -1,0 +1,151 @@
+# Verified against public facility pages on 2026-12-02. See PUBLISHING.md.
+id: spartanburg-sc
+city: Spartanburg
+state: South Carolina
+state_code: SC
+metro: Spartanburg
+summary: >-
+  These facilities publish RV or boat storage in Spartanburg. Each card uses
+  only what that page states.
+sparefoot_slug: Spartanburg-SC
+neighbor_path: south-carolina/spartanburg
+sparefoot_note: null
+photo: spartanburg
+listings:
+  - slug: rv-garage-spartanburg
+    name: RV Garage
+    street: 420 Mount Pleasant Road
+    city: Spartanburg
+    state_code: SC
+    postal_code: "29307"
+    lat: null
+    lng: null
+    phone: "(864) 606-4965"
+    website: "https://www.rvgarage.net/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: 50
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: true
+    wash_station: true
+    gated: true
+    cameras: null
+    access_24h: true
+    price_notes: "An enclosed 15 by 50 bay is $595 a month. Outdoor parking, 15 by 50, is $95 a month."
+    waitlist: null
+    notes: >-
+      Indoor RV and boat storage at 420 Mount Pleasant Road. The page says the
+      enclosed bays are insulated, 15 feet wide by 50 feet deep by 14 feet
+      high, with a 14 by 12 automatic door, a 20-amp outlet, and LED lighting.
+      Outdoor spaces are uncovered. The page also lists a dump station, a wash
+      area with water, and 24/7 gate access. It says there are 40 enclosed
+      bays. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.rvgarage.net/"
+        title: RV Garage
+    last_verified: "2026-12-02"
+
+  - slug: a1-john-dodd-spartanburg
+    name: A1 Self Storage
+    street: 115 John Dodd Road
+    city: Spartanburg
+    state_code: SC
+    postal_code: "29303"
+    lat: null
+    lng: null
+    phone: "(864) 486-0088"
+    website: "https://www.a1spartanburg.com/pages/rent-parking"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 45
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    access_hours: "Office Sunday closed. Monday-Friday 9:00 am-9:00 pm. Saturday 10:00 am-6:00 pm."
+    price_notes: "A 10 by 20 outdoor space is $68 a month. An 11 by 35 is $78 a month. A 13 by 45 is $98 a month."
+    waitlist: "The 10 by 20 and the 13 by 45 are on a waiting list."
+    notes: >-
+      Outdoor parking for boats and RVs at 115 John Dodd Road. The page says
+      the spaces are numbered, monitored by cameras, and parked on asphalt
+      millings. It does not state gate hours separately from the office hours.
+      No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.a1spartanburg.com/pages/rent-parking"
+        title: A1 outdoor parking
+    last_verified: "2026-12-02"
+
+  - slug: tyger-river-spartanburg
+    name: Tyger River Boat & RV Storage
+    street: 1835 Nazareth Church Road
+    city: Spartanburg
+    state_code: SC
+    postal_code: "29301"
+    lat: null
+    lng: null
+    phone: "(864) 809-2490"
+    website: "https://tygerriverstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: 60
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: "A covered 40 by 15 is $210 a month. An open 40 by 13 is $85 a month. An open 60 by 15 is $110 a month."
+    waitlist: null
+    notes: >-
+      Boat and RV storage at 1835 Nazareth Church Road. The covered space is
+      three-sided and includes a 20-amp, 120-volt outlet. Open spaces are
+      gravel. Both include a 24-hour key card for the gate and 24/7 cameras.
+      The power outlet is listed on the covered space. A discount for paying
+      a year ahead is not the monthly rate. No reusable photo of this lot was
+      found.
+    sources:
+      - url: "https://tygerriverstorage.com/"
+        title: Tyger River Boat and RV Storage
+      - url: "https://tygerriverstorage.com/contact-us/"
+        title: Tyger River address and phone
+    last_verified: "2026-12-02"
+
+  - slug: devon-hidden-hill-spartanburg
+    name: Devon Self Storage
+    street: 175 Hidden Hill Rd
+    city: Spartanburg
+    state_code: SC
+    postal_code: "29301"
+    lat: null
+    lng: null
+    phone: "(864) 576-4576"
+    website: "https://www.devonselfstorage.com/storage-locations/sc/spartanburg/175-hidden-hill-rd"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Access Monday-Sunday 6:00 am-10:00 pm. Office Monday-Friday 9:30 am-6:00 pm, Saturday 9:00 am-5:00 pm, Sunday closed."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Hidden Hill Road page lists outdoor parking, RV storage, boat
+      storage, and trailer storage, and says the RV area is fully fenced. The
+      feature list says controlled gate or door access, so the gate is not
+      marked separately. Drive-up and indoor units are also listed. No parking
+      rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.devonselfstorage.com/storage-locations/sc/spartanburg/175-hidden-hill-rd"
+        title: Devon Self Storage on Hidden Hill Road
+    last_verified: "2026-12-02"

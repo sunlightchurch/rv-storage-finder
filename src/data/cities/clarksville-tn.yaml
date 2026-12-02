@@ -1,0 +1,187 @@
+# Verified against public facility pages on 2026-12-02. See PUBLISHING.md.
+id: clarksville-tn
+city: Clarksville
+state: Tennessee
+state_code: TN
+metro: Clarksville
+summary: >-
+  These facilities publish RV or boat storage in Clarksville. Each card uses
+  only what that page states.
+sparefoot_slug: Clarksville-TN
+neighbor_path: tennessee/clarksville
+sparefoot_note: null
+photo: clarksville
+listings:
+  - slug: top-storage-ash-ridge
+    name: Top Storage - Purple Heart Parkway
+    street: 1175 Ash Ridge Dr
+    city: Clarksville
+    state_code: TN
+    postal_code: "37042"
+    lat: null
+    lng: null
+    phone: "(931) 919-2848"
+    website: "https://topstorageco.com/storage-purple-heart-pkwy-clarksville-tn/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    access_hours: "6:00 am-10:00 pm, and the page says 24/7 access is available. Customer service Monday-Saturday 8:00 am-7:00 pm, Sunday 9:00 am-5:00 pm."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Clarksville vehicle page lists 1175 Ash Ridge Dr as one of three
+      locations with year-round storage for boats, RVs, and other vehicles.
+      It says the locations have gated access and 24-hour video cameras. It
+      does not say whether the vehicle spaces are covered, enclosed, or open.
+      No monthly rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: "https://topstorageco.com/rv-vehicle-boat-storage-clarksville-tn/"
+        title: Top Storage vehicle storage in Clarksville
+    last_verified: "2026-12-02"
+
+  - slug: top-storage-trenton
+    name: Top Storage - Trenton Road
+    street: 3865 Trenton Rd
+    city: Clarksville
+    state_code: TN
+    postal_code: "37040"
+    lat: null
+    lng: null
+    phone: "(931) 920-0086"
+    website: "https://topstorageco.com/storage-trenton-rd-clarksville-tn/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    access_hours: "6:00 am-10:00 pm, and the page says 24/7 access is available. Customer service Monday-Saturday 8:00 am-7:00 pm, Sunday 9:00 am-5:00 pm."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The same Clarksville vehicle page lists 3865 Trenton Rd as a second
+      location for boats, RVs, and other vehicles, with gated access and
+      24-hour video cameras. It does not say whether the spaces are covered,
+      enclosed, or open. No monthly rate is printed. No reusable photo of
+      this lot was found.
+    sources:
+      - url: "https://topstorageco.com/rv-vehicle-boat-storage-clarksville-tn/"
+        title: Top Storage vehicle storage in Clarksville
+    last_verified: "2026-12-02"
+
+  - slug: top-storage-wilma-rudolph
+    name: Top Storage - Wilma Rudolph Boulevard
+    street: 1902 Wilma Rudolph Blvd
+    city: Clarksville
+    state_code: TN
+    postal_code: "37040"
+    lat: null
+    lng: null
+    phone: "(931) 919-5055"
+    website: "https://topstorageco.com/storage-wilma-rudolph-blvd-clarksville-tn/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    access_hours: "6:00 am-10:00 pm, and the page says 24/7 access is available. Customer service Monday-Saturday 8:00 am-7:00 pm, Sunday 9:00 am-5:00 pm."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The same Clarksville vehicle page lists 1902 Wilma Rudolph Blvd as a
+      third location for boats, RVs, and other vehicles, with gated access and
+      24-hour video cameras. It does not say whether the spaces are covered,
+      enclosed, or open. No monthly rate is printed. No reusable photo of
+      this lot was found.
+    sources:
+      - url: "https://topstorageco.com/rv-vehicle-boat-storage-clarksville-tn/"
+        title: Top Storage vehicle storage in Clarksville
+    last_verified: "2026-12-02"
+
+  - slug: us-storage-guthrie-clarksville
+    name: US Storage Centers
+    street: 4351 Guthrie Highway
+    city: Clarksville
+    state_code: TN
+    postal_code: "37040"
+    lat: null
+    lng: null
+    phone: "(931) 236-1688"
+    website: "https://www.usstoragecenters.com/storage-units/tn/clarksville/4351-guthrie-hwy"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Access 6:00 am-10:00 pm. Office 9:30 am-6:00 pm."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Guthrie Highway page lists RV parking and outdoor parking for RVs,
+      boats, and vehicles, with electronic gated entry. Household unit prices
+      on the same page are not an RV or boat rate. No parking rate is printed.
+      No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.usstoragecenters.com/storage-units/tn/clarksville/4351-guthrie-hwy"
+        title: US Storage Centers on Guthrie Highway
+    last_verified: "2026-12-02"
+
+  - slug: cherry-station-clarksville
+    name: Cherry Station Self Storage
+    street: 2359 Old Russellville Pike
+    city: Clarksville
+    state_code: TN
+    postal_code: "37040"
+    lat: null
+    lng: null
+    phone: "(931) 648-4830"
+    website: "https://cherrystationstorage.com/services/boat-and-rv-parking"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: false
+    access_hours: "Gate access 8:00 am-8:00 pm daily. Customer service Monday-Friday 7:00 am-6:00 pm, Saturday 7:00 am-2:00 pm, Sunday closed."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The boat and RV parking page for 2359 Old Russellville Pike says the
+      facility has 24/7 video surveillance, secure access codes, and a lit
+      lot. It calls the spaces parking and does not say whether they are
+      covered. No monthly rate is printed. No reusable photo of this lot was
+      found.
+    sources:
+      - url: "https://cherrystationstorage.com/services/boat-and-rv-parking"
+        title: Cherry Station boat and RV parking
+    last_verified: "2026-12-02"
