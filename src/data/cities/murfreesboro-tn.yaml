@@ -1,0 +1,151 @@
+# Verified against public facility pages on 2026-12-02. See PUBLISHING.md.
+id: murfreesboro-tn
+city: Murfreesboro
+state: Tennessee
+state_code: TN
+metro: Murfreesboro
+summary: >-
+  These facilities publish RV or boat storage in Murfreesboro. Each card uses
+  only what that page states.
+sparefoot_slug: Murfreesboro-TN
+neighbor_path: tennessee/murfreesboro
+sparefoot_note: null
+photo: murfreesboro
+listings:
+  - slug: smartstop-jefferson-pike
+    name: SmartStop Self Storage
+    street: 851 E Jefferson Pike
+    city: Murfreesboro
+    state_code: TN
+    postal_code: "37130"
+    lat: null
+    lng: null
+    phone: "(615) 893-7003"
+    website: "https://www.gostoreit.com/locations/tennessee/murfreesboro/851-e-jefferson-pike/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 55
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Gate access 6:00 am-10:00 pm, 7 days a week."
+    billing_term: month-to-month
+    price_notes: "A 35-foot vehicle space is $58 a month. A 10 by 40 vehicle space is $67 a month. A 10 by 50 vehicle space is $83 a month. A 10 by 55 vehicle space is $100 a month."
+    waitlist: null
+    notes: >-
+      The Jefferson Pike page calls the facility SmartStop and says it has
+      uncovered outdoor parking on a gated, fenced lot for RVs, boats,
+      campers, and trailers, in spaces from 25 to 55 feet. Rentals are month
+      to month with no deposit. The page also banners a Cyber Week sale of up
+      to 60 percent off, so the unit-list figures are the amounts printed
+      there. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.gostoreit.com/locations/tennessee/murfreesboro/851-e-jefferson-pike/"
+        title: SmartStop on East Jefferson Pike
+    last_verified: "2026-12-02"
+
+  - slug: midgard-cason-lane
+    name: Midgard Self Storage
+    street: 1932 Cason Ln
+    city: Murfreesboro
+    state_code: TN
+    postal_code: "37128"
+    lat: null
+    lng: null
+    phone: "(615) 546-0070"
+    website: "https://www.midgardselfstorage.com/tennessee/murfreesboro/cason-ln"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    access_hours: "Gate 7:00 am-10:00 pm. The page says 24/7 access is available for an additional fee. Office 8:00 am-7:00 pm Monday-Sunday."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Cason Lane page says this Murfreesboro location has uncovered
+      parking for RVs, boats, and trailers, with a gated keypad and 24/7 video
+      surveillance. No parking rate is printed. No reusable photo of this lot
+      was found.
+    sources:
+      - url: "https://www.midgardselfstorage.com/tennessee/murfreesboro/cason-ln"
+        title: Midgard Self Storage on Cason Lane
+    last_verified: "2026-12-02"
+
+  - slug: devon-lascassas-pike
+    name: Devon Self Storage
+    street: 1620 Lascassas Pike
+    city: Murfreesboro
+    state_code: TN
+    postal_code: "37130"
+    lat: null
+    lng: null
+    phone: "(615) 896-6822"
+    website: "https://www.devonselfstorage.com/storage-locations/tn/murfreesboro/1620-lascassas-pike"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Access Monday-Sunday 6:00 am-10:00 pm. Office Monday-Friday 9:30 am-6:00 pm, Saturday 9:00 am-5:00 pm, Sunday closed."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Lascassas Pike page lists outdoor parking, RV storage, boat storage,
+      and trailer storage. The feature list says controlled gate or door
+      access, so the gate is not marked separately. It also says there is no
+      deposit. No parking rate is printed. No reusable photo of this lot was
+      found.
+    sources:
+      - url: "https://www.devonselfstorage.com/storage-locations/tn/murfreesboro/1620-lascassas-pike"
+        title: Devon Self Storage on Lascassas Pike
+    last_verified: "2026-12-02"
+
+  - slug: murfreesboro-storage-franklin
+    name: Murfreesboro Storage
+    street: 8455 Franklin Rd
+    city: Murfreesboro
+    state_code: TN
+    postal_code: "37128"
+    lat: null
+    lng: null
+    phone: "(615) 203-5642"
+    website: "https://www.murfreesborostorage.net/"
+    vehicles: [rv]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: 14
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    access_hours: "Gate access 7 days a week. Extended hours are available upon approval."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Drive-in units at 8455 Franklin Rd for a car, truck, small camper, or
+      RV. The page says some doors are up to 14 feet tall, the lot is fully
+      fenced with an access-controlled gate, and cameras record day and night.
+      It does not mention boat storage. No monthly rate is printed. No
+      reusable photo of this lot was found.
+    sources:
+      - url: "https://www.murfreesborostorage.net/"
+        title: Murfreesboro Storage
+    last_verified: "2026-12-02"

@@ -6681,3 +6681,73 @@
   license: CC BY 2.0
   license_url: https://creativecommons.org/licenses/by/2.0
   credit_required: true
+- id: bakersfield
+  role: city
+  alt: "Bakersfield City Hall and the Hall of Records in downtown Bakersfield"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/bakersfield-640.webp
+    "960": photos/bakersfield-960.webp
+    "1280": photos/bakersfield-1280.webp
+  author: "Bobak Ha'Eri"
+  source_url: https://commons.wikimedia.org/wiki/File:DowntownBakersfield.jpg
+  license: CC BY-SA 2.5
+  license_url: https://creativecommons.org/licenses/by-sa/2.5
+  credit_required: true
+- id: bluffton
+  role: city
+  alt: "The Church of the Cross in Bluffton, South Carolina"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/bluffton-640.webp
+    "960": photos/bluffton-960.webp
+    "1280": photos/bluffton-1280.webp
+  author: "Fritzmann2002"
+  source_url: "https://commons.wikimedia.org/wiki/File:Church_of_the_Cross_in_Bluffton,_SC.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: clarksville
+  role: city
+  alt: "An aerial view of Clarksville, Tennessee, along the Cumberland River"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/clarksville-640.webp
+    "960": photos/clarksville-960.webp
+    "1280": photos/clarksville-1280.webp
+  author: "Pi.1415926535"
+  source_url: "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Clarksville,_Tennessee,_October_2020.JPG"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: spartanburg
+  role: city
+  alt: "An early postcard of the square in Spartanburg, showing the Morgan Monument"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/spartanburg-640.webp
+    "960": photos/spartanburg-960.webp
+    "1280": photos/spartanburg-1280.webp
+  author: "Raphael Tuck & Sons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Spartanburg_-_Central_Square.jpg"
+  license: Public domain
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  credit_required: false
+- id: murfreesboro
+  role: city
+  alt: "The war memorial on the square in Murfreesboro, Tennessee"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/murfreesboro-640.webp
+    "960": photos/murfreesboro-960.webp
+    "1280": photos/murfreesboro-1280.webp
+  author: "Sydney Risner"
+  source_url: "https://commons.wikimedia.org/wiki/File:Murfreesboro_Square_War_Memorial_in_Tennessee.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true

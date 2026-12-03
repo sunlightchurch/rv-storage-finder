@@ -1,0 +1,119 @@
+# Verified against public facility pages on 2026-12-02. See PUBLISHING.md.
+id: bluffton-sc
+city: Bluffton
+state: South Carolina
+state_code: SC
+metro: Hilton Head
+summary: >-
+  These facilities publish RV or boat storage in Bluffton and on Hilton Head
+  Island. Each card uses only what that page states.
+sparefoot_slug: Bluffton-SC
+neighbor_path: south-carolina/bluffton
+sparefoot_note: null
+photo: bluffton
+listings:
+  - slug: matthews-boat-rv-bluffton
+    name: Matthews Boat and RV Storage
+    street: 48 Cecil Reynolds Dr
+    city: Bluffton
+    state_code: SC
+    postal_code: "29910"
+    lat: null
+    lng: null
+    phone: "(843) 645-2210"
+    website: "https://matthewsboatandrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: true
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Access is 24/7. Office Monday-Friday 8:00 am-5:00 pm. Saturday and Sunday by appointment."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor storage for boats, RVs, trailers, and automobiles at 48 Cecil
+      Reynolds Dr. The about page says the lot is fenced and gated, with
+      surveillance cameras, night lighting, 24/7 electronic entry, and a
+      wash-down area. No monthly rate is printed. No reusable photo of this
+      lot was found.
+    sources:
+      - url: "https://matthewsboatandrvstorage.com/"
+        title: Matthews Boat and RV Storage
+      - url: "https://matthewsboatandrvstorage.com/about/"
+        title: About Matthews Boat and RV Storage
+    last_verified: "2026-12-02"
+
+  - slug: mini-mall-fording-island
+    name: Mini Mall Storage
+    street: 1110 Fording Island Road
+    city: Bluffton
+    state_code: SC
+    postal_code: "29910"
+    lat: null
+    lng: null
+    phone: "(843) 351-6777"
+    website: "https://minimallstorage.com/storage-units/south-carolina/bluffton/fording-island-road"
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Access daily 6:00 am-10:00 pm. The page shows office hours of Monday 8:30 am-5:30 pm."
+    price_notes: "Uncovered parking is billed per 4 weeks. A 30-foot space is listed at $125 and $187.50 for 4 weeks. A 40-foot space is listed at $135 and $202.49 for 4 weeks."
+    waitlist: null
+    notes: >-
+      The Fording Island Road page heads its parking section as outdoor and
+      covered spaces for cars, RVs, boats, and trailers. The priced parking
+      rows shown are uncovered, and the page labels one figure an intro rate
+      and one a regular rate. Four weeks free is a promotion. Those amounts
+      are not a calendar-month rate. No reusable photo of this lot was found.
+    sources:
+      - url: "https://minimallstorage.com/storage-units/south-carolina/bluffton/fording-island-road"
+        title: Mini Mall Storage on Fording Island Road
+    last_verified: "2026-12-02"
+
+  - slug: public-storage-yacht-cove
+    name: Public Storage
+    street: 5 Yacht Cove Drive
+    city: Hilton Head Island
+    state_code: SC
+    postal_code: "29928"
+    lat: null
+    lng: null
+    phone: "(843) 593-0271"
+    website: "https://www.publicstorage.com/self-storage-sc-hilton-head-island/575.html"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 30
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    access_hours: "The hours table lists access from 6:00 am to 10:00 pm. The 10 by 30 unit is also labeled 24 hour access."
+    fees:
+      admin: "$29"
+    price_notes: "A 10 by 30 enclosed outside unit is $196 a month."
+    waitlist: null
+    notes: >-
+      The Yacht Cove Drive page says this Hilton Head Island location has RV
+      storage and boat storage. The priced vehicle space is a 10 by 30 outside
+      unit with a rollup door, tagged for an RV, boat, or vehicle. A lower
+      price for the first two months is a web offer, not the monthly rent. A
+      one-time admin fee is $29. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.publicstorage.com/self-storage-sc-hilton-head-island/575.html"
+        title: Public Storage on Yacht Cove Drive
+    last_verified: "2026-12-02"
