@@ -16,9 +16,10 @@ listings:
     street: "500 Livingston Street"
     city: "Norwood"
     state_code: NJ
-    postal_code: null
-    lat: null
-    lng: null
+    postal_code: "07648"
+    lat: 40.998448
+    lng: -73.954450
+    coord_from: census-street
     phone: null
     website: "https://www.accessselfstorage.com/self-storage-locations/new-jersey/norwood/500-livingston-street/"
     vehicles: [rv, boat]
@@ -40,4 +41,6 @@ listings:
         title: "Access RV and boat storage"
       - url: https://www.accessselfstorage.com/self-storage-locations/new-jersey/norwood/500-livingston-street/
         title: "Access Self Storage in Norwood"
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/address?street=500+Livingston+Street&city=Norwood&state=NJ&benchmark=Public_AR_Current&format=json"
+        title: "US Census street match: 500 LIVINGSTON ST, NORWOOD, NJ, 07648"
     last_verified: "2026-12-01"

@@ -16,9 +16,10 @@ listings:
     street: "7873 South DuPont Highway"
     city: "Felton"
     state_code: DE
-    postal_code: null
-    lat: null
-    lng: null
+    postal_code: "19943"
+    lat: 39.056956
+    lng: -75.555431
+    coord_from: census-street
     phone: "(302) 223-9602"
     website: "https://www.eastcoastrvboatstorage.com/"
     vehicles: [rv, boat]
@@ -38,4 +39,6 @@ listings:
     sources:
       - url: https://www.eastcoastrvboatstorage.com/
         title: "Official website"
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/address?street=7873+South+DuPont+Highway&city=Felton&state=DE&benchmark=Public_AR_Current&format=json"
+        title: "US Census street match: 7873 S DUPONT HWY, FELTON, DE, 19943"
     last_verified: "2026-12-01"

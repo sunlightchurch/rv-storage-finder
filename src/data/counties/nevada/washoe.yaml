@@ -12,9 +12,10 @@ listings:
     street: 875 Oriole Way
     city: Incline Village
     state_code: NV
-    postal_code: null
-    lat: null
-    lng: null
+    postal_code: "89451"
+    lat: 39.247876
+    lng: -119.955803
+    coord_from: census-street
     phone: "(775) 831-5625"
     website: https://inclineboatstorage.com/
     vehicles: [boat]
@@ -35,4 +36,6 @@ listings:
     sources:
       - url: https://inclineboatstorage.com/
         title: Incline Boat Storage and Marine
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/address?street=875+Oriole+Way&city=Incline+Village&state=NV&benchmark=Public_AR_Current&format=json"
+        title: "US Census street match: 875 ORIOLE WAY, INCLINE VILLAGE, NV, 89451"
     last_verified: "2026-11-20"

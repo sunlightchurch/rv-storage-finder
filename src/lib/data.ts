@@ -63,6 +63,11 @@ const listingSchema = z
     }),
     lat: z.union([z.number().gte(-90).lte(90), z.null()]),
     lng: z.union([z.number().gte(-180).lte(180), z.null()]),
+    coord_from: z
+      .enum(['census-street'])
+      .nullable()
+      .optional()
+      .transform((value) => value ?? null),
     phone: nullString.refine((value) => {
       if (value == null) return true;
       const digits = value.replace(/\D/g, '').length;
@@ -141,6 +146,13 @@ const listingSchema = z
         code: z.ZodIssueCode.custom,
         path: ['lat'],
         message: 'lat and lng must both be numbers or both be null',
+      });
+    }
+    if (listing.coord_from === 'census-street' && (listing.lat == null || listing.lng == null)) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: ['coord_from'],
+        message: 'a Census street match needs both lat and lng',
       });
     }
     const sourceUrls = listing.sources.map((source) => source.url);

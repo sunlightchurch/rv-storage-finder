@@ -18,9 +18,10 @@ listings:
     street: 11352 East Bennett Road
     city: Grass Valley
     state_code: CA
-    postal_code: null
-    lat: null
-    lng: null
+    postal_code: "95945"
+    lat: 39.217029
+    lng: -121.039380
+    coord_from: census-street
     phone: "(530) 277-9282"
     website: https://www.stampmillstorage.com/
     vehicles: [rv, boat]
@@ -46,4 +47,6 @@ listings:
     sources:
       - url: https://www.stampmillstorage.com/
         title: Stamp Mill Storage homepage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/address?street=11352+East+Bennett+Road&city=Grass+Valley&state=CA&benchmark=Public_AR_Current&format=json"
+        title: "US Census street match: 11352 E BENNETT RD, GRASS VALLEY, CA, 95945"
     last_verified: "2026-12-01"

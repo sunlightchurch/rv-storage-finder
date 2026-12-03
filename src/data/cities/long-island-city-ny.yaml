@@ -16,9 +16,10 @@ listings:
     street: "29-00 Review Avenue"
     city: "Long Island City"
     state_code: NY
-    postal_code: null
-    lat: null
-    lng: null
+    postal_code: "11101"
+    lat: 40.738077
+    lng: -73.940636
+    coord_from: census-street
     phone: null
     website: "https://www.accessselfstorage.com/self-storage-locations/new-york/long-island-city/29-00-review-avenue/"
     vehicles: [rv, boat]
@@ -40,4 +41,6 @@ listings:
         title: "Access RV and boat storage"
       - url: https://www.accessselfstorage.com/self-storage-locations/new-york/long-island-city/29-00-review-avenue/
         title: "Access Self Storage in Long Island City"
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/address?street=29-00+Review+Avenue&city=Long+Island+City&state=NY&benchmark=Public_AR_Current&format=json"
+        title: "US Census street match: 29-00 REVIEW AVE, LONG ISLAND CITY, NY, 11101"
     last_verified: "2026-12-01"

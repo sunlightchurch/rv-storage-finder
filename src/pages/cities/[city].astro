@@ -16,6 +16,7 @@ import { formatPriceBlock } from '../../lib/prices';
 import { fitPagesForCity } from '../../lib/fit';
 import { termLabel } from '../../lib/terms';
 import { ratingFields } from '../../lib/ratings';
+import { listingMapPoint } from '../../lib/map-point';
 import { normalizeZip, zipCentroids } from '../../lib/zips';
 import { facilityCredit, facilityPhoto } from '../../lib/facility-photos';
 import { getPhoto } from '../../lib/photos';
@@ -68,25 +69,16 @@ for (const listing of city.listings) {
   if (zip && centroids[zip]) pageCentroids[zip] = centroids[zip];
 }
 const mapPoints = city.listings.flatMap((listing) => {
-  let lat = listing.lat;
-  let lng = listing.lng;
-  let approx: 'exact' | 'zip' = 'exact';
-  if (lat == null || lng == null) {
-    const zip = normalizeZip(listing.postal_code);
-    const centroid = zip ? centroids[zip] : undefined;
-    if (!centroid) return [];
-    lat = centroid.lat;
-    lng = centroid.lng;
-    approx = 'zip';
-  }
+  const point = listingMapPoint(listing, centroids);
+  if (!point) return [];
   const monthly = parsePriceNote(listing.price_notes).monthly;
   return [{
     id: listing.slug,
     name: listing.name,
-    lat,
-    lng,
+    lat: point.lat,
+    lng: point.lng,
     price: monthly.length ? Math.min(...monthly) : null,
-    approx,
+    approx: point.approx,
     ...ratingFields(listing.slug),
   }];
 });

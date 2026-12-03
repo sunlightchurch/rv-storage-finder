@@ -469,6 +469,7 @@ function checkMaps() {
     .map((name) => yaml.load(fs.readFileSync(path.join(cityDir, name), 'utf8')));
   let cityPagesWithPins = 0;
   let cityPins = 0;
+  let blankCities = 0;
   const byState = new Map();
   for (const city of cities) {
     const expected = (city.listings || []).filter(hasPoint).length;
@@ -478,19 +479,24 @@ function checkMaps() {
     }
     cityPins += points.length;
     if (points.length) cityPagesWithPins += 1;
+    else blankCities += 1;
     const slug = stateSlug(city.state);
     if (!byState.has(slug)) byState.set(slug, []);
     byState.get(slug).push(city);
   }
+  let blankStates = 0;
   for (const [slug, stateCities] of byState) {
     const expected = stateCities.filter((city) => (city.listings || []).some(hasPoint)).length;
     const points = readMapPoints(path.join(dist, 'states', slug, 'index.html'), `${slug} state`);
     if (points.length !== expected) {
       fail(`${slug} state map has ${points.length} pins and ${expected} cities with a coordinate or Census ZIP center.`);
     }
+    if (!points.length) blankStates += 1;
   }
   const countyDir = path.join(root, 'src/data/counties');
   let countyPins = 0;
+  let blankCounties = 0;
+  let countyPages = 0;
   if (fs.existsSync(countyDir)) {
     const countyFiles = walk(countyDir).filter((file) => file.endsWith('.yaml'));
     for (const file of countyFiles) {
@@ -498,15 +504,33 @@ function checkMaps() {
       const expected = (county.listings || []).filter(hasPoint).length;
       const page = path.join(dist, 'states', stateSlug(county.state), county.id, 'index.html');
       const points = readMapPoints(page, `${county.id} county`);
+      countyPages += 1;
       if (points.length !== expected) {
         fail(`${county.state} ${county.id} map has ${points.length} pins and ${expected} facilities with a coordinate or Census ZIP center.`);
       }
       countyPins += points.length;
+      if (!points.length) blankCounties += 1;
     }
   }
   const springs = readMapPoints(path.join(dist, 'cities/colorado-springs-co/index.html'), 'colorado-springs-co');
   if (springs.length !== 7) fail(`Colorado Springs map has ${springs.length} pins, expected 7.`);
-  console.log(`Verified map pins on ${cityPagesWithPins} city pages (${cityPins} pins) and county pages (${countyPins} pins).`);
+  const bernardsville = readMapPoints(path.join(dist, 'cities/bernardsville-nj/index.html'), 'bernardsville-nj');
+  if (bernardsville.length !== 1 || bernardsville[0].approx !== 'street') {
+    fail(`Bernardsville map should be one street-location pin, found ${JSON.stringify(bernardsville)}.`);
+  }
+  if (bernardsville[0] && Math.abs(bernardsville[0].lat - 40.711539) > 0.000001) {
+    fail(`Bernardsville street pin moved from the Census match (${bernardsville[0].lat}).`);
+  }
+  for (const id of ['clark-nj', 'hattiesburg-ms']) {
+    const points = readMapPoints(path.join(dist, 'cities', id, 'index.html'), id);
+    if (points.length !== 0) fail(`${id} should stay unpinned because the Census geocoder did not match that street.`);
+  }
+  const greene = readMapPoints(path.join(dist, 'states/georgia/greene/index.html'), 'greene county');
+  if (greene.length !== 1 || greene[0].approx !== 'street') {
+    fail(`Greene County map should be one street-location pin, found ${JSON.stringify(greene)}.`);
+  }
+  console.log(`Verified map pins on ${cityPagesWithPins} city pages (${cityPins} pins) and ${countyPages} county pages (${countyPins} pins).`);
+  console.log(`Map pages with no pin: ${blankStates} states, ${blankCities} cities, ${blankCounties} counties.`);
 }
 
 checkFacilityPhotos();

@@ -13,7 +13,8 @@ import { placeDescription } from '../../lib/seo';
 import { getPhoto, statePhoto } from '../../lib/photos';
 import { parsePriceNote } from '../../lib/prices';
 import { breadcrumbNode, faqNode, pageGraph, webPageNode } from '../../lib/schema';
-import { normalizeZip, zipCentroids } from '../../lib/zips';
+import { listingMapPoint } from '../../lib/map-point';
+import { zipCentroids } from '../../lib/zips';
 
 export function getStaticPaths() {
   return getStates().map((state) => ({ params: { state: state.slug } }));
@@ -90,26 +91,24 @@ function lowestMonthly(listings: Listing[]): number | null {
   }
   return amounts.length ? Math.min(...amounts) : null;
 }
-function placePoint(listings: Listing[]): { lat: number; lng: number; approx: 'exact' | 'zip' } | null {
-  const exact = listings.filter((listing) => listing.lat != null && listing.lng != null);
-  if (exact.length) {
-    return {
-      lat: exact.reduce((sum, listing) => sum + (listing.lat as number), 0) / exact.length,
-      lng: exact.reduce((sum, listing) => sum + (listing.lng as number), 0) / exact.length,
-      approx: 'exact',
-    };
-  }
+function placePoint(listings: Listing[]): { lat: number; lng: number; approx: 'exact' | 'street' | 'zip' } | null {
   const centroids = zipCentroids();
-  const points = listings.flatMap((listing) => {
-    const zip = normalizeZip(listing.postal_code);
-    const point = zip ? centroids[zip] : undefined;
+  const plotted = listings.flatMap((listing) => {
+    const point = listingMapPoint(listing, centroids);
     return point ? [point] : [];
   });
+  const streetOrExact = plotted.filter((point) => point.approx !== 'zip');
+  const points = streetOrExact.length ? streetOrExact : plotted;
   if (!points.length) return null;
+  const approx = points.every((point) => point.approx === 'street')
+    ? 'street'
+    : points.every((point) => point.approx === 'zip')
+      ? 'zip'
+      : 'exact';
   return {
     lat: points.reduce((sum, point) => sum + point.lat, 0) / points.length,
     lng: points.reduce((sum, point) => sum + point.lng, 0) / points.length,
-    approx: 'zip',
+    approx,
   };
 }
 const places = (state.cities.length ? state.cities.map((city) => ({

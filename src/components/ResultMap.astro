@@ -17,12 +17,13 @@ const { compact = false } = Astro.props;
     </div>
     <aside class="map-panel" data-map-panel>
       <div class="map-frame" data-map hidden></div>
-      <p class="map-empty" data-map-empty hidden>None of the facilities in this view have a published coordinate or a ZIP.</p>
+      <p class="map-empty" data-map-empty hidden>None of the facilities in this view have a street match, a published coordinate, or a ZIP.</p>
       <details class="map-note">
         <summary>About these pins</summary>
         <p>
-          A pin uses a coordinate the source published. Without one, the pin is the Census center of
-          that facility’s ZIP. Map data ©
+          A pin is the street location when the Census geocoder matched the facility’s address, or a
+          coordinate the facility source published. Otherwise it is the Census center of that
+          facility’s ZIP. Map data ©
           <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.
         </p>
       </details>
@@ -37,7 +38,7 @@ const { compact = false } = Astro.props;
     lat: number;
     lng: number;
     price: number | null;
-    approx: 'exact' | 'zip';
+    approx: 'exact' | 'street' | 'zip';
     rating?: number | null;
     reviewCount?: number | null;
   };
@@ -66,7 +67,7 @@ const { compact = false } = Astro.props;
           lat,
           lng,
           price: card.dataset.monthly ? Number(card.dataset.monthly) : null,
-          approx: card.dataset.approx === 'zip' ? 'zip' : 'exact',
+          approx: card.dataset.approx === 'zip' ? 'zip' : card.dataset.approx === 'street' ? 'street' : 'exact',
           rating: card.dataset.rating ? Number(card.dataset.rating) : null,
           reviewCount: card.dataset.reviews ? Number(card.dataset.reviews) : null,
         }];

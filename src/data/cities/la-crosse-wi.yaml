@@ -17,9 +17,10 @@ listings:
     street: W4544 Eddie Ave
     city: La Crosse
     state_code: WI
-    postal_code: null
-    lat: null
-    lng: null
+    postal_code: "54601"
+    lat: 43.760769
+    lng: -91.131542
+    coord_from: census-street
     phone: "(608) 799-0233"
     website: https://www.valleystoragelax.com/pole-building
     vehicles: [rv, boat]
@@ -44,4 +45,6 @@ listings:
     sources:
       - url: https://www.valleystoragelax.com/pole-building
         title: Pole building storage page
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/address?street=W4544+Eddie+Ave&city=La+Crosse&state=WI&benchmark=Public_AR_Current&format=json"
+        title: "US Census street match: W4544 EDDIE AVE, LA CROSSE, WI, 54601"
     last_verified: "2026-12-01"

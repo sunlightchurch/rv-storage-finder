@@ -75,7 +75,7 @@ export async function mountResultMap(frame, points, onSelect) {
       const price = point.price != null ? `${money(point.price)}/mo` : 'Price not posted';
       const stars = ratingText(point.rating);
       const rated = stars ? ` · ★ ${stars}${point.reviewCount ? ` (${point.reviewCount})` : ''}` : '';
-      const where = point.approx === 'zip' ? ' ZIP center.' : '';
+      const where = point.approx === 'zip' ? ' ZIP center.' : point.approx === 'street' ? ' Street location.' : '';
       return `<button type="button" class="pin-jump" data-pin-jump="${escapeHtml(point.id)}">${escapeHtml(point.name)} — ${escapeHtml(price)}${escapeHtml(rated)}${escapeHtml(where)}</button>`;
     });
     marker.bindPopup(`<div class="pin-popup">${rows.join('')}</div>`);
