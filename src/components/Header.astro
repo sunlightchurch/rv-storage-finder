@@ -1,20 +1,14 @@
 ---
 import { getStates, href, searchIndex, site } from '../lib/data';
+import { groupStorageTypes, storageAlso } from '../lib/browse';
+import { guideTopics } from '../lib/guide-nav';
 import Mark from './Mark.astro';
 
-const pathname = Astro.url.pathname;
 const index = searchIndex();
-const states = getStates();
-const focus = ['florida', 'arizona', 'texas', 'georgia', 'nevada', 'north-carolina'];
-const orderedStates = [...states].sort((a, b) => {
-  const rank = (slug: string) => {
-    const place = focus.indexOf(slug);
-    return place === -1 ? 50 : place;
-  };
-  return rank(a.slug) - rank(b.slug) || a.name.localeCompare(b.name);
-});
-const topIn = (state: (typeof orderedStates)[number]) =>
-  [...state.cities].sort((a, b) => b.listings.length - a.listings.length || a.city.localeCompare(b.city)).slice(0, 4);
+const states = [...getStates()].sort((a, b) => a.name.localeCompare(b.name));
+const citiesIn = (state: (typeof states)[number]) =>
+  [...state.cities].sort((a, b) => a.city.localeCompare(b.city));
+const typeGroups = groupStorageTypes();
 ---
 
 <header class="site-header">
@@ -32,16 +26,41 @@ const topIn = (state: (typeof orderedStates)[number]) =>
     <nav id="site-nav" aria-label="Primary">
       <div class="menu" data-menu>
         <button type="button" aria-expanded="false" aria-controls="menu-find">Find storage <span aria-hidden="true">▾</span></button>
-        <div id="menu-find" class="mega" data-menu-panel hidden>
+        <div id="menu-find" class="mega" data-menu-panel data-stepper hidden>
+          <div data-step-panel="states">
+            <p class="menu-label">Choose a state</p>
+            <ul class="find-states">
+              {
+                states.map((state) => (
+                  <li>
+                    <button type="button" class="step-choice" data-step-to={`cities-${state.slug}`}>
+                      <span>{state.name}</span>
+                      <span class="chev" aria-hidden="true">›</span>
+                    </button>
+                  </li>
+                ))
+              }
+            </ul>
+            <p class="menu-more"><a href={href('/states/')}>All states</a></p>
+          </div>
           {
-            orderedStates.map((state) => (
-              <div class="mega-state">
-                <a class="mega-state-name" href={href(`/states/${state.slug}/`)}>{state.name}</a>
-                <ul>
-                  {topIn(state).map((city) => (
-                    <li><a href={href(`/cities/${city.id}/`)}>{city.city}</a></li>
-                  ))}
-                </ul>
+            states.map((state) => (
+              <div data-step-panel={`cities-${state.slug}`} hidden>
+                <button type="button" class="step-back" data-step-back="states">‹ All states</button>
+                <a class="step-heading" href={href(`/states/${state.slug}/`)}>{state.name}</a>
+                {
+                  citiesIn(state).length > 0 ? (
+                    <ul class="step-links">
+                      {citiesIn(state).map((city) => (
+                        <li>
+                          <a href={href(`/cities/${city.id}/`)}>{city.city}</a>
+                        </li>
+                      ))}
+                    </ul>
+                  ) : (
+                    <p class="menu-note">Open the state page for what is sourced in {state.name}.</p>
+                  )
+                }
               </div>
             ))
           }
@@ -49,24 +68,54 @@ const topIn = (state: (typeof orderedStates)[number]) =>
       </div>
       <div class="menu" data-menu>
         <button type="button" aria-expanded="false" aria-controls="menu-types">Storage types <span aria-hidden="true">▾</span></button>
-        <div id="menu-types" data-menu-panel hidden>
-          <ul>
-            <li><a href={href('/storage/')}>All storage types</a></li>
-            <li><a href={href('/boat-storage/')}>Boat storage</a></li>
-            <li><a href={href('/guides/covered-vs-uncovered-vs-indoor/')}>Covered, enclosed, and indoor</a></li>
-            <li><a href={href('/costs/')}>Published prices</a></li>
-          </ul>
+        <div id="menu-types" class="mega" data-menu-panel data-stepper data-storage-menu hidden>
+          <div data-step-panel="types">
+            <p class="menu-label">Choose a type</p>
+            {
+              typeGroups.map((group) => (
+                <div class="menu-group">
+                  <p class="menu-label">{group.label}</p>
+                  <ul class="step-links">
+                    {group.items.map((item) => (
+                      <li>
+                        <a class="step-choice" href={href(`/storage/#type-${item.id}`)} data-step-to={`type-${item.id}`}>
+                          <span>{item.label}</span>
+                          <span class="chev" aria-hidden="true">›</span>
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))
+            }
+            <p class="menu-note" data-menu-status hidden>Loading states…</p>
+            <p class="menu-label">Related</p>
+            <ul class="step-links">
+              <li><a href={href('/storage/')}>All storage types</a></li>
+              {
+                storageAlso.map((item) => (
+                  <li>
+                    <a href={href(item.href)}>{item.label}</a>
+                  </li>
+                ))
+              }
+            </ul>
+          </div>
         </div>
       </div>
       <div class="menu" data-menu>
         <button type="button" aria-expanded="false" aria-controls="menu-guides">Guides <span aria-hidden="true">▾</span></button>
         <div id="menu-guides" data-menu-panel hidden>
+          <p class="menu-label">Topics</p>
           <ul>
             <li><a href={href('/guides/')}>All guides</a></li>
-            <li><a href={href('/guide/')}>What storage costs</a></li>
-            <li><a href={href('/insurance/')}>Insurance while stored</a></li>
-            <li><a href={href('/checklists/seasonal/')}>Seasonal checklist</a></li>
-            <li><a href={href('/rules/')}>HOA rules at home</a></li>
+            {
+              guideTopics.map((topic) => (
+                <li>
+                  <a href={href(topic.href)}>{topic.label}</a>
+                </li>
+              ))
+            }
           </ul>
         </div>
       </div>

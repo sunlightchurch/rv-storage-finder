@@ -532,6 +532,150 @@
     refreshers.forEach((apply) => apply());
   };
 
+  let storageMenuPromise = null;
+
+  function loadStorageMenu() {
+    if (!storageMenuPromise) {
+      storageMenuPromise = fetch(pageHref('storage-menu.json'))
+        .then((response) => {
+          if (!response.ok) throw new Error('storage menu');
+          return response.json();
+        })
+        .catch(() => null);
+    }
+    return storageMenuPromise;
+  }
+
+  function menuElement(tag, className, text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text != null) node.textContent = text;
+    return node;
+  }
+
+  function paintStorageMenu(stepper, data) {
+    if (stepper.getAttribute('data-ready') === 'true' || !data || !Array.isArray(data.types)) return;
+    stepper.setAttribute('data-ready', 'true');
+    data.types.forEach((type) => {
+      const statesPanel = document.createElement('div');
+      statesPanel.dataset.stepPanel = `type-${type.id}`;
+      statesPanel.hidden = true;
+      const backTypes = menuElement('button', 'step-back', '‹ All types');
+      backTypes.type = 'button';
+      backTypes.setAttribute('data-step-back', 'types');
+      const stateList = menuElement('ul', 'step-links');
+      const cityPanels = [];
+      type.states.forEach((state) => {
+        const stateId = `type-${type.id}--${state.slug}`;
+        const li = document.createElement('li');
+        const button = menuElement('button', 'step-choice');
+        button.type = 'button';
+        button.setAttribute('data-step-to', stateId);
+        const chev = menuElement('span', 'chev', '›');
+        chev.setAttribute('aria-hidden', 'true');
+        button.append(
+          menuElement('span', '', state.name),
+          menuElement('span', 'count', state.pages.length === 1 ? '1 city' : `${state.pages.length} cities`),
+          chev,
+        );
+        li.append(button);
+        stateList.append(li);
+
+        const citiesPanel = document.createElement('div');
+        citiesPanel.dataset.stepPanel = stateId;
+        citiesPanel.hidden = true;
+        const backStates = menuElement('button', 'step-back', '‹ All states');
+        backStates.type = 'button';
+        backStates.setAttribute('data-step-back', `type-${type.id}`);
+        const cityList = menuElement('ul', 'step-links');
+        state.pages.forEach((page) => {
+          const item = document.createElement('li');
+          const link = document.createElement('a');
+          link.href = pageHref(page.path);
+          link.append(
+            menuElement('span', '', page.city),
+            menuElement('span', 'count', page.count === 1 ? '1 location' : `${page.count} locations`),
+          );
+          item.append(link);
+          cityList.append(item);
+        });
+        citiesPanel.append(
+          backStates,
+          menuElement('p', 'step-heading', `${type.label} in ${state.name}`),
+          cityList,
+        );
+        cityPanels.push(citiesPanel);
+      });
+      statesPanel.append(
+        backTypes,
+        menuElement('p', 'step-heading', type.label),
+        menuElement('p', 'menu-label', 'Choose a state'),
+        stateList,
+      );
+      stepper.append(statesPanel);
+      cityPanels.forEach((panel) => stepper.append(panel));
+    });
+  }
+
+  function resetSteppers(scope) {
+    scope.querySelectorAll('[data-stepper]').forEach((stepper) => {
+      stepper.querySelectorAll('[data-step-panel]').forEach((panel, index) => {
+        panel.hidden = index !== 0;
+      });
+      const scroller = stepper.closest('[data-menu-panel]');
+      if (scroller) scroller.scrollTop = 0;
+    });
+  }
+
+  function showStep(stepper, id) {
+    const shell = stepper.closest('[data-menu-panel]');
+    if (shell && shell.hidden) return;
+    let next = null;
+    stepper.querySelectorAll('[data-step-panel]').forEach((panel) => {
+      const match = panel.getAttribute('data-step-panel') === id;
+      panel.hidden = !match;
+      if (match) next = panel;
+    });
+    if (!next) return;
+    if (shell) shell.scrollTop = 0;
+    const focusTarget = next.querySelector('[data-step-back], button, a');
+    if (focusTarget instanceof HTMLElement) focusTarget.focus({ preventScroll: true });
+  }
+
+  document.querySelectorAll('[data-stepper]').forEach((stepper) => {
+    stepper.addEventListener('click', (event) => {
+      const target = event.target instanceof Element ? event.target : null;
+      if (!target) return;
+      const to = target.closest('[data-step-to]');
+      const back = target.closest('[data-step-back]');
+      if ((!to && !back) || !stepper.contains(to || back)) return;
+      event.preventDefault();
+      if (back) {
+        showStep(stepper, back.getAttribute('data-step-back') || '');
+        return;
+      }
+      const id = to.getAttribute('data-step-to') || '';
+      const existing = id ? stepper.querySelector(`[data-step-panel="${CSS.escape(id)}"]`) : null;
+      if (existing) {
+        showStep(stepper, id);
+        return;
+      }
+      if (!stepper.hasAttribute('data-storage-menu')) return;
+      const status = stepper.querySelector('[data-menu-status]');
+      if (status) status.hidden = false;
+      loadStorageMenu().then((data) => {
+        if (status) status.hidden = true;
+        if (!data) {
+          const href = to.getAttribute('href');
+          if (href) window.location.assign(href);
+          return;
+        }
+        paintStorageMenu(stepper, data);
+        showStep(stepper, id);
+      });
+    });
+  });
+
   function closeMenus(except) {
     document.querySelectorAll('[data-menu]').forEach((menu) => {
       if (menu === except) return;
@@ -542,6 +686,7 @@
         button.dataset.pinned = 'false';
       }
       if (panel) panel.hidden = true;
+      resetSteppers(menu);
     });
   }
 
@@ -554,8 +699,10 @@
     const openMenu = () => {
       window.clearTimeout(closeTimer);
       closeMenus(menu);
+      resetSteppers(menu);
       button.setAttribute('aria-expanded', 'true');
       panel.hidden = false;
+      if (panel.hasAttribute('data-storage-menu')) loadStorageMenu();
     };
     menu.addEventListener('mouseenter', () => {
       if (!wide()) return;
@@ -567,6 +714,7 @@
       closeTimer = window.setTimeout(() => {
         button.setAttribute('aria-expanded', 'false');
         panel.hidden = true;
+        resetSteppers(menu);
       }, 280);
     });
     button.addEventListener('click', () => {
@@ -576,11 +724,14 @@
         button.dataset.pinned = 'false';
         button.setAttribute('aria-expanded', 'false');
         panel.hidden = true;
+        resetSteppers(menu);
         return;
       }
+      resetSteppers(menu);
       button.dataset.pinned = 'true';
       button.setAttribute('aria-expanded', 'true');
       panel.hidden = false;
+      if (panel.hasAttribute('data-storage-menu')) loadStorageMenu();
     });
     button.addEventListener('keydown', (event) => {
       if (event.key === 'Escape') closeMenus();
@@ -588,7 +739,7 @@
         event.preventDefault();
         button.setAttribute('aria-expanded', 'true');
         panel.hidden = false;
-        panel.querySelector('a')?.focus();
+        panel.querySelector('button, a')?.focus();
       }
     });
   });
