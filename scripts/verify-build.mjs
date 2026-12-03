@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import yaml from 'js-yaml';
 import { lowestMonthlyAmounts } from '../src/lib/prices.ts';
+import { normalizeZip, zipCentroids } from '../src/lib/zips.ts';
 
 const root = process.cwd();
 const dist = path.join(root, 'dist');
@@ -411,10 +412,108 @@ function checkGoogleRatings() {
   console.log(`Verified Google ratings on file: ${Object.keys(ratings).length}. Listings: ${listingSlugs.size}.`);
 }
 
+function stateSlug(name) {
+  return String(name)
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/(^-|-$)/g, '');
+}
+
+function readMapPoints(file, label) {
+  if (!fs.existsSync(file)) {
+    fail(`${label} page was not built.`);
+    return [];
+  }
+  const html = fs.readFileSync(file, 'utf8');
+  const match = html.match(/<script[^>]*id="map-points"[^>]*>([\s\S]*?)<\/script>/);
+  if (!match) {
+    fail(`${label} is missing the map point list.`);
+    return [];
+  }
+  let points;
+  try {
+    points = JSON.parse(match[1]);
+  } catch {
+    fail(`${label} map point list is not JSON.`);
+    return [];
+  }
+  if (!Array.isArray(points)) {
+    fail(`${label} map point list is not an array.`);
+    return [];
+  }
+  for (const point of points) {
+    const lat = Number(point.lat);
+    const lng = Number(point.lng);
+    if (!Number.isFinite(lat) || lat < 15 || lat > 72 || !Number.isFinite(lng) || lng < -180 || lng > -60) {
+      fail(`${label} has a map pin outside the published coordinate range (${point.lat}, ${point.lng}).`);
+    }
+  }
+  return points;
+}
+
+function checkMaps() {
+  const centroids = zipCentroids();
+  const centroidCount = Object.keys(centroids).length;
+  if (centroidCount < 30000) {
+    fail(`ZIP centroid table has ${centroidCount} rows. City and state maps need the full Census ZCTA file.`);
+  }
+  const hasPoint = (listing) => {
+    if (listing?.lat != null && listing?.lng != null) return true;
+    const zip = normalizeZip(listing?.postal_code == null ? null : String(listing.postal_code));
+    return Boolean(zip && centroids[zip]);
+  };
+  const cityDir = path.join(root, 'src/data/cities');
+  const cities = fs
+    .readdirSync(cityDir)
+    .filter((name) => name.endsWith('.yaml'))
+    .map((name) => yaml.load(fs.readFileSync(path.join(cityDir, name), 'utf8')));
+  let cityPagesWithPins = 0;
+  let cityPins = 0;
+  const byState = new Map();
+  for (const city of cities) {
+    const expected = (city.listings || []).filter(hasPoint).length;
+    const points = readMapPoints(path.join(dist, 'cities', city.id, 'index.html'), city.id);
+    if (points.length !== expected) {
+      fail(`${city.id} map has ${points.length} pins and ${expected} facilities with a coordinate or Census ZIP center.`);
+    }
+    cityPins += points.length;
+    if (points.length) cityPagesWithPins += 1;
+    const slug = stateSlug(city.state);
+    if (!byState.has(slug)) byState.set(slug, []);
+    byState.get(slug).push(city);
+  }
+  for (const [slug, stateCities] of byState) {
+    const expected = stateCities.filter((city) => (city.listings || []).some(hasPoint)).length;
+    const points = readMapPoints(path.join(dist, 'states', slug, 'index.html'), `${slug} state`);
+    if (points.length !== expected) {
+      fail(`${slug} state map has ${points.length} pins and ${expected} cities with a coordinate or Census ZIP center.`);
+    }
+  }
+  const countyDir = path.join(root, 'src/data/counties');
+  let countyPins = 0;
+  if (fs.existsSync(countyDir)) {
+    const countyFiles = walk(countyDir).filter((file) => file.endsWith('.yaml'));
+    for (const file of countyFiles) {
+      const county = yaml.load(fs.readFileSync(file, 'utf8'));
+      const expected = (county.listings || []).filter(hasPoint).length;
+      const page = path.join(dist, 'states', stateSlug(county.state), county.id, 'index.html');
+      const points = readMapPoints(page, `${county.id} county`);
+      if (points.length !== expected) {
+        fail(`${county.state} ${county.id} map has ${points.length} pins and ${expected} facilities with a coordinate or Census ZIP center.`);
+      }
+      countyPins += points.length;
+    }
+  }
+  const springs = readMapPoints(path.join(dist, 'cities/colorado-springs-co/index.html'), 'colorado-springs-co');
+  if (springs.length !== 7) fail(`Colorado Springs map has ${springs.length} pins, expected 7.`);
+  console.log(`Verified map pins on ${cityPagesWithPins} city pages (${cityPins} pins) and county pages (${countyPins} pins).`);
+}
+
 checkFacilityPhotos();
 checkPlacePhotos();
 checkMissingPricesCsv();
 checkGoogleRatings();
+checkMaps();
 
 if (failures.length) {
   console.error(`Verification failed (${failures.length}):`);
