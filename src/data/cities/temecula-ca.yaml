@@ -1,11 +1,13 @@
-# Verified against public facility pages on 2026-12-01. See PUBLISHING.md.
+# Verified against public facility pages on 2026-12-03. See PUBLISHING.md.
 id: temecula-ca
 city: Temecula
 state: California
 state_code: CA
 metro: Inland Empire
 summary: >-
-  Rainbow Canyon publishes RV and boat storage on Rainbow Canyon Road in Temecula. The page does not print a rate.
+  These facilities publish RV or boat storage in Temecula and Murrieta. Each
+  card uses only what that page states. Kalmia prints unit prices and does not
+  name the billing period.
 sparefoot_slug: Temecula-CA
 neighbor_path: california/temecula
 sparefoot_note: null
@@ -39,3 +41,112 @@ listings:
       - url: https://www.rainbowcanyonstorage.com/
         title: "Official website"
     last_verified: "2026-12-01"
+
+  - slug: murrieta-rv-storage-magnolia
+    name: Murrieta RV Storage
+    street: 41515 Magnolia St
+    city: Murrieta
+    state_code: CA
+    postal_code: "92562"
+    lat: null
+    lng: null
+    phone: "(951) 285-9652"
+    website: "https://www.murrietarvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Monday-Sunday 7:00 am-7:00 pm."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Gravel parking for RVs, trailers, and boats at 41515 Magnolia St. The
+      page says spaces are 11 to 12 feet wide, some are pull-through, and the
+      owners live on the property. No rate is printed. No reusable photo of
+      this lot was found.
+    sources:
+      - url: "https://www.murrietarvstorage.com/"
+        title: Murrieta RV Storage
+    last_verified: "2026-12-03"
+
+  - slug: kalmia-rv-boat-murrieta
+    name: Kalmia RV & Boat Storage
+    street: 41891 Kalmia Street Suite A
+    city: Murrieta
+    state_code: CA
+    postal_code: "92562"
+    lat: null
+    lng: null
+    phone: "(951) 677-4410"
+    website: "https://kalmiarvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: 70
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    fees:
+      deposit: "$55"
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Fully enclosed units and outside spaces at 41891 Kalmia Street. The
+      rates page lists enclosed sizes from 12 by 20 at $250 through a
+      drive-through 12 by 70 at $700, and an outside 18 by 50 at $275. Each
+      requires a $55 deposit. The page does not name the billing period, so
+      those figures are not used as a monthly rate. Gates are open 24 hours,
+      with video monitoring, and the page says electrical outlets are on the
+      property. Office hours shown are 9:00 am to 4:00 pm. No reusable photo
+      of this lot was found.
+    sources:
+      - url: "https://kalmiarvstorage.com/rates"
+        title: Kalmia sizes and rates
+      - url: "https://kalmiarvstorage.com/"
+        title: Kalmia RV and Boat Storage
+    last_verified: "2026-12-03"
+
+  - slug: adams-ave-rv-murrieta
+    name: Adams Ave RV Storage
+    street: 26230 Adams Ave
+    city: Murrieta
+    state_code: CA
+    postal_code: "92562"
+    lat: null
+    lng: null
+    phone: "(951) 535-7472"
+    website: "https://www.adamsavervstorage.com/26230-adams-ave-murrieta-ca-92562"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 47
+    clearance_ft: null
+    power_hookups: null
+    dump_station: true
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "5:00 am-11:00 pm daily."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor parking for RVs, boats, and vehicles at 26230 Adams Ave. The
+      page says spaces run from 11 by 20 to 11 by 47, the lot is fenced and
+      gated, cameras are on, and there is a dump station. A discount of half
+      off for four months is a promotion. The unit list did not print a
+      monthly rate. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.adamsavervstorage.com/26230-adams-ave-murrieta-ca-92562"
+        title: Adams Ave RV Storage
+      - url: "https://www.adamsavervstorage.com/"
+        title: Adams Avenue Boat and RV Storage
+    last_verified: "2026-12-03"

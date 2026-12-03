@@ -5,8 +5,8 @@ state: Nevada
 state_code: NV
 metro: Reno
 summary: >-
-  These facilities publish an RV or boat storage page in Reno. Each card uses
-  only what that page states. This is not a complete inventory.
+  These facilities publish RV or boat storage in Reno. Each card uses only
+  what that page states.
 sparefoot_slug: Reno-NV
 neighbor_path: nevada/reno
 sparefoot_note: null
@@ -145,3 +145,70 @@ listings:
       - url: https://steadrvandboatstorage.com/listing
         title: Listing and rates page
     last_verified: "2026-11-18"
+
+  - slug: reno-tahoe-storage-silvercrest
+    name: Reno Tahoe Storage
+    street: 560 Silvercrest Dr
+    city: Reno
+    state_code: NV
+    postal_code: "89506"
+    lat: null
+    lng: null
+    phone: "(775) 870-7599"
+    website: "https://www.renotahoestorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: true
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: false
+    access_hours: "Summer 7:00 am-8:00 pm. Winter 7:00 am-5:00 pm."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor RV and boat parking on asphalt at 560 Silvercrest Dr. The page
+      says the lot is fenced, with video surveillance, individual coded
+      access, and a free on-site dump station. No monthly rate is printed. No
+      reusable photo of this lot was found.
+    sources:
+      - url: "https://www.renotahoestorage.com/"
+        title: Reno Tahoe Storage
+    last_verified: "2026-12-03"
+
+  - slug: south-meadows-rv-boat-reno
+    name: South Meadows RV & Boat Storage
+    street: 1485 S. Meadows Pkwy
+    city: Reno
+    state_code: NV
+    postal_code: "89521"
+    lat: null
+    lng: null
+    phone: "(775) 260-2402"
+    website: "https://southmeadowsrvandboat.com/"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: 53
+    clearance_ft: null
+    power_hookups: null
+    dump_station: true
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate every day 6:00 am-10:00 pm. Office Monday-Saturday 8:00 am-4:00 pm. Sunday office closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat and RV storage at 1485 S. Meadows Pkwy. The page says units run
+      from open parking to heated, fully enclosed spaces, from 10 by 10 to 23
+      by 53, with steel gates, 24/7 cameras, and a dump station. A deposit is
+      required, and the amount is not printed. No monthly rate is printed. No
+      reusable photo of this lot was found.
+    sources:
+      - url: "https://southmeadowsrvandboat.com/"
+        title: South Meadows RV and Boat Storage
+    last_verified: "2026-12-03"

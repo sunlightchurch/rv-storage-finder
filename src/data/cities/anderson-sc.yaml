@@ -5,7 +5,10 @@ state: South Carolina
 state_code: SC
 metro: Anderson
 summary: >-
-  Midgard publishes uncovered RV and boat parking on Hopewell Road in Anderson. Gold Corner publishes boat, trailer, and RV storage in Townville and Fair Play. Gold Corner's outdoor prices are a range. The Townville page prints $100 a month for one indoor size.
+  These facilities publish RV or boat storage in Anderson, Townville, and Fair
+  Play, including lots on the Lake Hartwell side of Anderson. Each card uses
+  only what that page states. Anderson Mini Warehouse prints an outdoor boat
+  parking rate.
 sparefoot_slug: Anderson-SC
 neighbor_path: south-carolina/anderson
 sparefoot_note: null
@@ -97,3 +100,110 @@ listings:
       - url: https://goldcornerstorage.com/
         title: "Gold Corner Storage"
     last_verified: "2026-12-01"
+
+  - slug: lake-hartwell-self-storage-anderson
+    name: Lake Hartwell Self Storage
+    street: 6135 Dobbins Bridge Rd
+    city: Anderson
+    state_code: SC
+    postal_code: "29626"
+    lat: null
+    lng: null
+    phone: "(864) 778-3330"
+    website: "https://www.lakehartwellselfstorage.net/"
+    vehicles: [rv, boat]
+    storage_types: [open, enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    access_hours: "Office Monday-Friday 9:00 am-4:00 pm. Saturday and Sunday office closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat and RV storage at 6135 Dobbins Bridge Rd. The page says indoor
+      units and outdoor parking are both available, the property is fenced,
+      cameras are on, and access to belongings is 24 hours. A buy-one-month
+      get-one-month offer is a promotion, not a monthly rate. No parking rate
+      is printed. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.lakehartwellselfstorage.net/"
+        title: Lake Hartwell Self Storage
+      - url: "https://www.lakehartwellselfstorage.net/pages/contact"
+        title: Lake Hartwell Self Storage contact
+    last_verified: "2026-12-03"
+
+  - slug: green-pond-boat-rv-anderson
+    name: Green Pond Boat & RV Storage
+    street: 3115 Whitehall Road
+    city: Anderson
+    state_code: SC
+    postal_code: "29626"
+    lat: null
+    lng: null
+    phone: "(864) 883-9954"
+    website: "https://greenpondboatrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: "Waiting list for a covered space in the planned second building."
+    notes: >-
+      Boat and RV storage at 3115 Whitehall Road, about a mile from Green Pond
+      Landing. The page says the lot is fenced, cameras are on, and tenants
+      can access stored boats and RVs 24 hours. The first building is full. A
+      second building is described as planned, with an expected rent that is
+      not a current rate. No reusable photo of this lot was found.
+    sources:
+      - url: "https://greenpondboatrvstorage.com/"
+        title: Green Pond Boat and RV Storage
+      - url: "https://greenpondboatrvstorage.com/contact-us/"
+        title: Green Pond contact
+    last_verified: "2026-12-03"
+
+  - slug: anderson-mini-warehouse-edgewater
+    name: Anderson Mini Warehouse & Boat Storage
+    street: 4303 Edgewater Way
+    city: Anderson
+    state_code: SC
+    postal_code: "29621"
+    lat: null
+    lng: null
+    phone: "(864) 224-1991"
+    website: "https://www.andersonminiwarehouse.com/storage-types/boat-storage/"
+    vehicles: [boat]
+    storage_types: [open, enclosed]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate 6:00 am-10:00 pm, 7 days. Office Monday-Friday 8:00 am-10:00 pm, Saturday 9:00 am-6:00 pm. Sunday office closed."
+    price_notes: "Outdoor boat parking starts at $55 a month."
+    waitlist: null
+    notes: >-
+      Outdoor boat parking on gravel at 4303 Edgewater Way, in spaces of 12 by
+      25, 12 by 30, 10 by 35, and 12 by 40. Drive-up roll-up units go up to 10
+      by 30 for a jet ski, kayak, or small boat. The lot is gated and has
+      video surveillance. Canopy and larger enclosed boat spaces are described
+      at other addresses, so they are not listed as this lot. A one-dollar
+      first month on select spaces is a promotion. No reusable photo of this
+      lot was found.
+    sources:
+      - url: "https://www.andersonminiwarehouse.com/storage-types/boat-storage/"
+        title: Anderson Mini Warehouse boat storage
+    last_verified: "2026-12-03"
