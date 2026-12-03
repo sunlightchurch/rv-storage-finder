@@ -13,6 +13,7 @@ import { placeDescription } from '../../lib/seo';
 import { getPhoto, statePhoto } from '../../lib/photos';
 import { parsePriceNote } from '../../lib/prices';
 import { breadcrumbNode, faqNode, pageGraph, webPageNode } from '../../lib/schema';
+import { censusAreaNote, censusAreas } from '../../lib/census-places';
 import { listingMapPoint } from '../../lib/map-point';
 import { zipCentroids } from '../../lib/zips';
 
@@ -137,6 +138,12 @@ const stateMapPoints = places.flatMap((place) => {
   }];
 });
 const stateMapJson = JSON.stringify(stateMapPoints).replaceAll('<', '\\u003c');
+const areaSource = state.cities.length
+  ? state.cities.flatMap((city) => city.listings)
+  : hubs.flatMap((county) => county.listings);
+const areaPlaces = stateMapPoints.length ? [] : censusAreas(areaSource);
+const areaJson = JSON.stringify(areaPlaces).replaceAll('<', '\\u003c');
+const areaNote = censusAreaNote(areaPlaces);
 const schema = pageGraph([
   webPageNode({ title, description, path, dateModified: latest }),
   breadcrumbNode(crumbs),
@@ -192,7 +199,7 @@ const schema = pageGraph([
       />
       <ul id={`${state.slug}-q-results`} class="search-results" role="listbox" hidden></ul>
     </form>
-    <ResultMap>
+    <ResultMap areaNote={areaNote}>
       <ul class="map-places">
         {
           places.map((place) => (
@@ -207,6 +214,7 @@ const schema = pageGraph([
         }
       </ul>
       <script slot="points" id="map-points" type="application/json" set:html={stateMapJson} />
+      {areaPlaces.length > 0 && <script slot="points" id="map-area" type="application/json" set:html={areaJson} />}
     </ResultMap>
     <Photo photo={statePhoto(state.slug)} sizes="(min-width: 900px) 720px, 100vw" class="state-place-photo" />
     {

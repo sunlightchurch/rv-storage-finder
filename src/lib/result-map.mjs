@@ -43,7 +43,7 @@ function groupPoints(points) {
   return [...groups.values()];
 }
 
-export async function mountResultMap(frame, points, onSelect) {
+export async function mountResultMap(frame, points, onSelect, area = []) {
   await ensureLeafletCss();
   const map = L.map(frame, {
     scrollWheelZoom: false,
@@ -53,6 +53,12 @@ export async function mountResultMap(frame, points, onSelect) {
     maxZoom: 19,
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
   }).addTo(map);
+
+  if (!points.length && area.length) {
+    if (area.length === 1) map.setView([area[0].lat, area[0].lng], 12);
+    else map.fitBounds(area.map((place) => [place.lat, place.lng]), { padding: [36, 36], maxZoom: 11 });
+    return map;
+  }
 
   const bounds = [];
   for (const group of groupPoints(points)) {

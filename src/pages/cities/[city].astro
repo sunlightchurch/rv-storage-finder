@@ -16,6 +16,7 @@ import { formatPriceBlock } from '../../lib/prices';
 import { fitPagesForCity } from '../../lib/fit';
 import { termLabel } from '../../lib/terms';
 import { ratingFields } from '../../lib/ratings';
+import { censusAreaNote, censusAreas } from '../../lib/census-places';
 import { listingMapPoint } from '../../lib/map-point';
 import { normalizeZip, zipCentroids } from '../../lib/zips';
 import { facilityCredit, facilityPhoto } from '../../lib/facility-photos';
@@ -83,6 +84,9 @@ const mapPoints = city.listings.flatMap((listing) => {
   }];
 });
 const mapJson = JSON.stringify(mapPoints).replaceAll('<', '\\u003c');
+const areaPlaces = mapPoints.length ? [] : censusAreas(city.listings);
+const areaJson = JSON.stringify(areaPlaces).replaceAll('<', '\\u003c');
+const areaNote = censusAreaNote(areaPlaces);
 const compareListings = city.listings.map((listing) => ({
   slug: listing.slug,
   name: listing.name,
@@ -179,11 +183,12 @@ const snowbirdGuide =
       <script id="zip-centroids" type="application/json" set:html={JSON.stringify(pageCentroids)} />
     </form>
     <p class="legend" data-filter-empty hidden>No facilities on this page match that filter.</p>
-    <ResultMap>
+    <ResultMap areaNote={areaNote}>
       <div data-listing-list>
         {orderedListings.map((listing) => <ListingCard listing={listing} />)}
       </div>
       <script slot="points" id="map-points" type="application/json" set:html={mapJson} />
+      {areaPlaces.length > 0 && <script slot="points" id="map-area" type="application/json" set:html={areaJson} />}
     </ResultMap>
     <div class="city-lead">
     <p class="eyebrow">{city.metro}</p>

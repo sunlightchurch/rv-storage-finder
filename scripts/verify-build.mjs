@@ -419,6 +419,19 @@ function stateSlug(name) {
     .replace(/(^-|-$)/g, '');
 }
 
+function readMapArea(file) {
+  if (!fs.existsSync(file)) return [];
+  const html = fs.readFileSync(file, 'utf8');
+  const match = html.match(/<script[^>]*id="map-area"[^>]*>([\s\S]*?)<\/script>/);
+  if (!match) return [];
+  try {
+    const area = JSON.parse(match[1]);
+    return Array.isArray(area) ? area : [];
+  } catch {
+    return [];
+  }
+}
+
 function readMapPoints(file, label) {
   if (!fs.existsSync(file)) {
     fail(`${label} page was not built.`);
@@ -521,16 +534,47 @@ function checkMaps() {
   if (bernardsville[0] && Math.abs(bernardsville[0].lat - 40.711539) > 0.000001) {
     fail(`Bernardsville street pin moved from the Census match (${bernardsville[0].lat}).`);
   }
-  for (const id of ['clark-nj', 'hattiesburg-ms']) {
-    const points = readMapPoints(path.join(dist, 'cities', id, 'index.html'), id);
-    if (points.length !== 0) fail(`${id} should stay unpinned because the Census geocoder did not match that street.`);
+  const clarkFile = path.join(dist, 'cities/clark-nj/index.html');
+  const clark = readMapPoints(clarkFile, 'clark-nj');
+  if (clark.length !== 1 || clark[0].approx === 'street' || clark[0].approx === 'zip') {
+    fail(`Clark map should be the coordinate published on the facility page, found ${JSON.stringify(clark)}.`);
   }
+  if (clark[0] && (Math.abs(clark[0].lat - 40.623271) > 0.0000001 || Math.abs(clark[0].lng - -74.311429) > 0.0000001)) {
+    fail(`Clark pin is ${clark[0].lat}, ${clark[0].lng}, not the published 40.623271, -74.311429.`);
+  }
+  const hattiesburgFile = path.join(dist, 'cities/hattiesburg-ms/index.html');
+  const hattiesburg = readMapPoints(hattiesburgFile, 'hattiesburg-ms');
+  const purvis = readMapArea(hattiesburgFile);
+  if (hattiesburg.length !== 0) fail('Hattiesburg has a facility pin, but 38 Magnolia Circle has no published coordinate.');
+  if (purvis.length !== 1 || purvis[0].name !== 'Purvis' || Math.abs(purvis[0].lat - 31.146366) > 0.0000001 || Math.abs(purvis[0].lng - -89.406281) > 0.0000001) {
+    fail(`Hattiesburg map should center on the Census place for Purvis, found ${JSON.stringify(purvis)}.`);
+  }
+  if (!fs.readFileSync(hattiesburgFile, 'utf8').includes('The facility itself has no published coordinate.')) {
+    fail('Hattiesburg map note does not say the facility has no published coordinate.');
+  }
+  let blankPanels = 0;
+  const panelPages = [
+    ...cities.map((city) => path.join(dist, 'cities', city.id, 'index.html')),
+    ...[...byState.keys()].map((slug) => path.join(dist, 'states', slug, 'index.html')),
+  ];
+  if (fs.existsSync(countyDir)) {
+    for (const file of walk(countyDir).filter((item) => item.endsWith('.yaml'))) {
+      const county = yaml.load(fs.readFileSync(file, 'utf8'));
+      panelPages.push(path.join(dist, 'states', stateSlug(county.state), county.id, 'index.html'));
+    }
+  }
+  for (const file of panelPages) {
+    const points = readMapPoints(file, file);
+    const area = readMapArea(file);
+    if (!points.length && !area.length) blankPanels += 1;
+  }
+  if (blankPanels !== 0) fail(`${blankPanels} state, city, or county pages still have neither a facility pin nor an area map.`);
   const greene = readMapPoints(path.join(dist, 'states/georgia/greene/index.html'), 'greene county');
   if (greene.length !== 1 || greene[0].approx !== 'street') {
     fail(`Greene County map should be one street-location pin, found ${JSON.stringify(greene)}.`);
   }
   console.log(`Verified map pins on ${cityPagesWithPins} city pages (${cityPins} pins) and ${countyPages} county pages (${countyPins} pins).`);
-  console.log(`Map pages with no pin: ${blankStates} states, ${blankCities} cities, ${blankCounties} counties.`);
+  console.log(`Map pages with no facility pin: ${blankStates} states, ${blankCities} cities, ${blankCounties} counties. Blank panels: ${blankPanels}.`);
 }
 
 checkFacilityPhotos();

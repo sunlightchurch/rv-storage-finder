@@ -16,9 +16,9 @@ listings:
     street: "360 Central Ave"
     city: "Clark"
     state_code: NJ
-    postal_code: null
-    lat: null
-    lng: null
+    postal_code: "07066"
+    lat: 40.623271
+    lng: -74.311429
     phone: null
     website: "https://www.accessselfstorage.com/self-storage-locations/new-jersey/clark/360-central-ave/"
     vehicles: [rv, boat]
