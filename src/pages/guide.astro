@@ -89,13 +89,13 @@ const schema = pageGraph([
 <Base title={title} description={description} path={path} schema={schema}>
   <article class="wrap prose">
     <Breadcrumbs items={crumbs} />
-    <Photo photo={guidePhoto()} sizes="(min-width: 800px) 680px, 100vw" eager />
     <h1>How to choose RV storage and what it costs</h1>
     <p>
       A useful quote names the space, the length, and the total due. The city pages in this directory
       keep a price only when the facility prints one. This guide is how to read those cards and what to
       ask before you pay.
     </p>
+    <Photo class="guide-hero" photo={guidePhoto()} sizes="(min-width: 800px) 680px, 100vw" eager />
 
     <h2>Measure the vehicle the way the lot will</h2>
     <p>

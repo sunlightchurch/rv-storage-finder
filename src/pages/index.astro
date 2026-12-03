@@ -163,6 +163,7 @@ const schema = pageGraph([
     imagesizes="100vw"
     fetchpriority="high"
   />
+  <div class="home-page">
   <section class="find-hero">
     <img
       class="find-hero-photo"
@@ -220,7 +221,8 @@ const schema = pageGraph([
       else window.addEventListener('load', kick, { once: true });
     }
   </script>
-  <div class="wrap">
+  <section class="band band-sand band-search">
+    <div class="wrap">
     <form class="search-card home-search" role="search" action={href('/near/')} method="get">
       <h1>Find RV &amp; boat storage near you</h1>
       <label class="sr-only" for="home-q">Search by city, state, or ZIP</label>
@@ -306,6 +308,10 @@ const schema = pageGraph([
         </li>
       </ol>
     </section>
+    </div>
+  </section>
+  <section class="band band-white">
+    <div class="wrap">
     <section class="life-band" aria-label="Photos of storage facilities">
       <div>
         <h2>The lots themselves</h2>
@@ -341,6 +347,10 @@ const schema = pageGraph([
         }
       </ul>
     </section>
+    </div>
+  </section>
+  <section class="band band-mist">
+    <div class="wrap">
     <section class="featured-cities">
       <svg class="section-pin" width="42" height="42" viewBox="0 0 42 42" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
         <path d="M21 37s11-9.2 11-17a11 11 0 1 0-22 0c0 7.8 11 17 11 17z"></path>
@@ -358,6 +368,10 @@ const schema = pageGraph([
         }
       </ul>
     </section>
+    </div>
+  </section>
+  <section class="band band-white">
+    <div class="wrap">
     <section class="compare-band">
       <h2>How the published medians compare</h2>
       <ul class="median-row">
@@ -381,6 +395,10 @@ const schema = pageGraph([
         . <a href={href('/guides/covered-vs-uncovered-vs-indoor/')}>Covered, uncovered, and indoor</a>
       </p>
     </section>
+    </div>
+  </section>
+  <section class="band band-sand">
+    <div class="wrap band-stack">
     <aside class="boat-callout">
       <p class="eyebrow">Boat storage</p>
       <h2>A boat is listed only where the facility says so</h2>
@@ -429,6 +447,10 @@ const schema = pageGraph([
         <a href={href('/guides/covered-vs-uncovered-vs-indoor/')}>Covered, uncovered, and indoor compared</a>
       </p>
     </section>
+    </div>
+  </section>
+  <section class="band band-white">
+    <div class="wrap">
     <h2 id="states"><a href={href('/states/')}>Browse by state</a></h2>
     <nav class="state-jump" aria-label="Jump to a state">
       <a href="#states" data-state-jump="all">All</a>
@@ -481,10 +503,16 @@ const schema = pageGraph([
       Photos show the city or state, not a storage lot. <a href={href('/credits/')}>Photo credits</a>.
     </p>
     <p><a href={href('/guide/')}>How to choose storage and what it costs</a></p>
+    </div>
+  </section>
+  <section class="band band-mist">
+    <div class="wrap">
     <section class="faq prose">
       <h2>Questions</h2>
       <FaqList items={faqs} />
     </section>
     <FindMore />
+    </div>
+  </section>
   </div>
 </Base>

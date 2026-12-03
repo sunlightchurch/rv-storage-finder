@@ -9,6 +9,14 @@ import { breadcrumbNode, pageGraph, webPageNode } from '../../lib/schema';
 
 const cities = getCityCostGuides();
 const compare = getCompareCostGuide();
+const byState = new Map<string, typeof cities>();
+for (const guide of cities) {
+  const name = guide.city.state;
+  const list = byState.get(name) ?? [];
+  list.push(guide);
+  byState.set(name, list);
+}
+const priceStates = [...byState.entries()].sort((a, b) => a[0].localeCompare(b[0]));
 const title = 'RV storage cost guides | RV Storage Prices';
 const description =
   'Monthly RV storage prices from facilities that published a rate. City pages give the low, median, and high. A blank price is not guessed.';
@@ -24,57 +32,150 @@ const schema = pageGraph([
 ---
 
 <Base title={title} description={description} path={path} schema={schema}>
-  <div class="wrap">
+  <div class="wrap guide-page">
     <Breadcrumbs items={crumbs} />
-    <Photo photo={guidePhoto()} sizes="(min-width: 900px) 1100px, 100vw" />
-    <h1>RV storage cost guides</h1>
-    <p class="summary">
-      These pages use only monthly dollar amounts already printed on a facility page in this directory.
-      A note that does not say “per month” is left out. Cities with fewer than three facilities that
-      published a monthly price are not given a page.
-    </p>
-    <h2>Rig length and Class A</h2>
-    <ul>
-      <li><a href={href('/guides/class-a-rv-storage/')}>Class A RV storage</a></li>
-      <li><a href={href('/guides/30-foot-rv-storage/')}>30-foot RV storage</a></li>
-      <li><a href={href('/guides/35-foot-rv-storage/')}>35-foot RV storage</a></li>
-      <li><a href={href('/guides/40-foot-rv-storage/')}>40-foot RV storage</a></li>
-      <li><a href={href('/guides/45-foot-rv-storage/')}>45-foot RV storage</a></li>
-      <li><a href={href('/guides/boat-storage-by-length/')}>Boat storage by length</a></li>
-      <li><a href={href('/guides/boat-storage-costs/')}>Boat storage costs and types</a></li>
-    </ul>
-    <h2>Seasonal storage, fees, and HOA rules</h2>
-    <ul>
-      <li><a href={href('/guides/snowbird-rv-storage-florida/')}>Snowbird RV storage in Florida</a></li>
-      <li><a href={href('/guides/hurricane-season-rv-boat-storage-florida/')}>Hurricane-season RV and boat storage in Florida</a></li>
-      <li><a href={href('/guides/snowbird-rv-storage-arizona/')}>Snowbird RV storage in Arizona</a></li>
-      <li><a href={href('/guides/short-term-rv-storage/')}>Short-term and month-to-month storage</a></li>
-      <li><a href={href('/guides/rv-storage-fees-move-in-costs/')}>Fees and move-in costs</a></li>
-      <li><a href={href('/guides/can-hoa-ban-rv-parking-florida/')}>Can a Florida HOA ban RV parking?</a></li>
-      <li><a href={href('/guides/can-hoa-ban-rv-parking-arizona/')}>Can an Arizona HOA ban RV parking?</a></li>
-      <li><a href={href('/guides/can-hoa-ban-rv-parking-texas/')}>Can a Texas HOA ban RV parking?</a></li>
-      <li><a href={href('/guides/can-hoa-ban-rv-parking-georgia/')}>Can a Georgia HOA ban RV parking?</a></li>
-      <li><a href={href('/guides/can-hoa-ban-rv-parking-nevada/')}>Can a Nevada HOA ban RV parking?</a></li>
-      <li><a href={href('/guides/can-hoa-ban-rv-parking-north-carolina/')}>Can a North Carolina HOA ban RV parking?</a></li>
-    </ul>
-    <ul>
-      <li>
-        <a href={href(compare.path)}>Covered vs uncovered vs indoor RV storage</a>
-        <span class="fine"> {compare.sampledFacilities} facilities with a monthly price</span>
-      </li>
-      {
-        cities.map((guide) => (
-          <li>
-            <a href={href(guide.path)}>
-              How much does RV storage cost in {guide.city.city}, {guide.city.state_code}?
-            </a>
-            <span class="fine">
-              {' '}
-              {formatBand(guide.overall.min)}–{formatBand(guide.overall.max)} · {guide.sampled.length} facilities
-            </span>
-          </li>
-        ))
-      }
-    </ul>
+    <div class="guide-intro">
+      <div>
+        <h1>RV storage cost guides</h1>
+        <p class="summary">
+          Open one topic. These pages use only monthly dollar amounts already printed on a facility page
+          in this directory. A note that does not say “per month” is left out. Cities with fewer than
+          three facilities that published a monthly price are not given a page.
+        </p>
+      </div>
+      <Photo class="guide-hero" photo={guidePhoto()} sizes="(min-width: 800px) 420px, 100vw" />
+    </div>
+    <div class="topic-list">
+      <details class="topic" id="prices" name="guide-topic">
+        <summary>
+          <span class="topic-title">Monthly prices</span>
+          <span class="topic-blurb">Cover types, fees, and published city ranges.</span>
+        </summary>
+        <div class="topic-body">
+          <ul class="guide-cards">
+            <li>
+              <a class="guide-card" href={href(compare.path)}>
+                <strong>Covered vs uncovered vs indoor</strong>
+                <span>{compare.sampledFacilities} facilities with a monthly price</span>
+              </a>
+            </li>
+            <li>
+              <a class="guide-card" href={href('/guide/')}>
+                <strong>What storage costs</strong>
+                <span>How to choose a space and read a printed rate.</span>
+              </a>
+            </li>
+            <li>
+              <a class="guide-card" href={href('/guides/rv-storage-fees-move-in-costs/')}>
+                <strong>Fees and move-in costs</strong>
+                <span>Admin fees, gate cards, and deposits copied from facility pages.</span>
+              </a>
+            </li>
+            <li>
+              <a class="guide-card" href={href('/guides/boat-storage-costs/')}>
+                <strong>Boat storage costs and types</strong>
+                <span>Published boat storage prices where a facility printed one.</span>
+              </a>
+            </li>
+            <li>
+              <a class="guide-card" href={href('/costs/')}>
+                <strong>Published prices</strong>
+                <span>Facilities that printed a rate, listed by place.</span>
+              </a>
+            </li>
+          </ul>
+          <h2>Prices by city</h2>
+          <p class="summary">Choose a state, then a city. Each city page needs at least three printed monthly prices.</p>
+          {
+            priceStates.map(([name, guides]) => (
+              <details class="subtopic">
+                <summary>
+                  {name}
+                  <span class="count">{guides.length === 1 ? '1 city' : `${guides.length} cities`}</span>
+                </summary>
+                <ul class="guide-links">
+                  {guides.map((guide) => (
+                    <li>
+                      <a href={href(guide.path)}>
+                        How much does RV storage cost in {guide.city.city}, {guide.city.state_code}?
+                      </a>
+                      <span class="fine">
+                        {formatBand(guide.overall.min)}–{formatBand(guide.overall.max)} · {guide.sampled.length} facilities
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </details>
+            ))
+          }
+        </div>
+      </details>
+      <details class="topic" id="length" name="guide-topic">
+        <summary>
+          <span class="topic-title">Length and Class A</span>
+          <span class="topic-blurb">Class A, RV length, and boat length.</span>
+        </summary>
+        <div class="topic-body">
+          <ul class="guide-cards">
+            <li><a class="guide-card" href={href('/guides/class-a-rv-storage/')}><strong>Class A RV storage</strong><span>Facilities whose pages say Class A.</span></a></li>
+            <li><a class="guide-card" href={href('/guides/30-foot-rv-storage/')}><strong>30-foot RV storage</strong><span>Published maximum length of at least 30 feet.</span></a></li>
+            <li><a class="guide-card" href={href('/guides/35-foot-rv-storage/')}><strong>35-foot RV storage</strong><span>Published maximum length of at least 35 feet.</span></a></li>
+            <li><a class="guide-card" href={href('/guides/40-foot-rv-storage/')}><strong>40-foot RV storage</strong><span>Published maximum length of at least 40 feet.</span></a></li>
+            <li><a class="guide-card" href={href('/guides/45-foot-rv-storage/')}><strong>45-foot RV storage</strong><span>Published maximum length of at least 45 feet.</span></a></li>
+            <li><a class="guide-card" href={href('/guides/boat-storage-by-length/')}><strong>Boat storage by length</strong><span>How published boat length is grouped.</span></a></li>
+            <li><a class="guide-card" href={href('/guides/30-foot-boat-storage/')}><strong>30-foot boat storage</strong><span>Cities with a published boat length of at least 30 feet.</span></a></li>
+            <li><a class="guide-card" href={href('/guides/40-foot-boat-storage/')}><strong>40-foot boat storage</strong><span>Cities with a published boat length of at least 40 feet.</span></a></li>
+          </ul>
+        </div>
+      </details>
+      <details class="topic" id="season" name="guide-topic">
+        <summary>
+          <span class="topic-title">Seasonal and short-term</span>
+          <span class="topic-blurb">Snowbird, hurricane season, and month-to-month.</span>
+        </summary>
+        <div class="topic-body">
+          <ul class="guide-cards">
+            <li><a class="guide-card" href={href('/guides/snowbird-rv-storage-florida/')}><strong>Snowbird RV storage in Florida</strong><span>Florida facilities that publish a month-to-month or short-term term.</span></a></li>
+            <li><a class="guide-card" href={href('/guides/snowbird-rv-storage-arizona/')}><strong>Snowbird RV storage in Arizona</strong><span>Arizona facilities that publish a month-to-month term.</span></a></li>
+            <li><a class="guide-card" href={href('/guides/hurricane-season-rv-boat-storage-florida/')}><strong>Hurricane-season storage in Florida</strong><span>Facilities that publish a hurricane rating or hurricane-resistant construction.</span></a></li>
+            <li><a class="guide-card" href={href('/guides/short-term-rv-storage/')}><strong>Short-term and month-to-month</strong><span>Facilities that publish a month-to-month or short-term term.</span></a></li>
+            <li><a class="guide-card" href={href('/checklists/seasonal/')}><strong>Seasonal checklist</strong><span>A layup list for an RV or a boat before storage.</span></a></li>
+          </ul>
+        </div>
+      </details>
+      <details class="topic" id="rules" name="guide-topic">
+        <summary>
+          <span class="topic-title">Rules and insurance</span>
+          <span class="topic-blurb">HOA limits, insurance, and a security checklist.</span>
+        </summary>
+        <div class="topic-body">
+          <ul class="guide-cards">
+            <li><a class="guide-card" href={href('/rules/')}><strong>HOA rules at home</strong><span>Florida, Arizona, Texas, Georgia, Nevada, and North Carolina.</span></a></li>
+            <li><a class="guide-card" href={href('/guides/can-hoa-ban-rv-parking-florida/')}><strong>Can a Florida HOA ban RV parking?</strong></a></li>
+            <li><a class="guide-card" href={href('/guides/can-hoa-ban-rv-parking-arizona/')}><strong>Can an Arizona HOA ban RV parking?</strong></a></li>
+            <li><a class="guide-card" href={href('/guides/can-hoa-ban-rv-parking-texas/')}><strong>Can a Texas HOA ban RV parking?</strong></a></li>
+            <li><a class="guide-card" href={href('/guides/can-hoa-ban-rv-parking-georgia/')}><strong>Can a Georgia HOA ban RV parking?</strong></a></li>
+            <li><a class="guide-card" href={href('/guides/can-hoa-ban-rv-parking-nevada/')}><strong>Can a Nevada HOA ban RV parking?</strong></a></li>
+            <li><a class="guide-card" href={href('/guides/can-hoa-ban-rv-parking-north-carolina/')}><strong>Can a North Carolina HOA ban RV parking?</strong></a></li>
+            <li><a class="guide-card" href={href('/insurance/')}><strong>Insurance while stored</strong><span>What an auto policy does not decide about a stored RV or boat.</span></a></li>
+            <li><a class="guide-card" href={href('/checklists/security/')}><strong>Security checklist</strong><span>Questions to ask about locks, gates, cameras, and access.</span></a></li>
+          </ul>
+        </div>
+      </details>
+    </div>
   </div>
+  <script>
+    const openTopic = () => {
+      const id = location.hash.replace('#', '');
+      if (!id) return;
+      const topic = document.getElementById(id);
+      if (!(topic instanceof HTMLDetailsElement)) return;
+      document.querySelectorAll('details.topic').forEach((item) => {
+        if (item !== topic) item.removeAttribute('open');
+      });
+      topic.open = true;
+    };
+    openTopic();
+    window.addEventListener('hashchange', openTopic);
+  </script>
 </Base>

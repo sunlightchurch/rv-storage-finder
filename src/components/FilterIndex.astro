@@ -1,24 +1,99 @@
 ---
-import { filterGroups, href } from '../lib/data';
+import { storageAlso, groupStorageTypes } from '../lib/browse';
+import { href } from '../lib/data';
 
-const groups = filterGroups();
+const groups = groupStorageTypes();
+
+function places(count: number): string {
+  return count === 1 ? '1 location' : `${count} locations`;
+}
 ---
 
-<div class="filter-index">
-  {
-    groups.map((group) => (
-      <section>
-        <h2>{group.filter.label}</h2>
-        <ul>
-          {group.pages.map((page) => (
+<div class="flow">
+  <div class="flow-panel" id="flow-types">
+    <p class="flow-kicker">Step 1</p>
+    <h2>Choose a type</h2>
+    <p class="summary">Then a state. Then the city pages that exist for that pair.</p>
+    {
+      groups.map((group) => (
+        <div class="flow-group">
+          <h3>{group.label}</h3>
+          <ul class="flow-choices">
+            {group.items.map((item) => (
+              <li>
+                <a href={href(`/storage/#type-${item.id}`)}>
+                  <span>{item.label}</span>
+                  <span class="chev" aria-hidden="true">›</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))
+    }
+    <div class="flow-also">
+      <h3>Related pages</h3>
+      <ul class="flow-choices">
+        {
+          storageAlso.map((item) => (
             <li>
-              <a href={href(page.path)}>
-                {page.city.city}, {page.city.state_code} <span class="count">{page.matches.length === 1 ? '1 location' : `${page.matches.length} locations`}</span>
+              <a href={href(item.href)}>
+                <span>{item.label}</span>
+                <span class="chev" aria-hidden="true">›</span>
               </a>
             </li>
-          ))}
-        </ul>
-      </section>
-    ))
+          ))
+        }
+      </ul>
+    </div>
+  </div>
+  {
+    groups.flatMap((group) =>
+      group.items.map((item) => (
+        <div class="flow-panel" id={`type-${item.id}`}>
+          <a class="flow-back" href={href('/storage/')}>‹ All types</a>
+          <p class="flow-kicker">Step 2</p>
+          <h2>{item.label}</h2>
+          <p class="summary">Choose a state. Only states with a page for this type are listed.</p>
+          <ul class="flow-choices">
+            {item.states.map((state) => (
+              <li>
+                <a href={href(`/storage/#type-${item.id}--${state.slug}`)}>
+                  <span>{state.name}</span>
+                  <span class="count">{state.pages.length === 1 ? '1 city' : `${state.pages.length} cities`}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )),
+    )
+  }
+  {
+    groups.flatMap((group) =>
+      group.items.flatMap((item) =>
+        item.states.map((state) => (
+          <div class="flow-panel" id={`type-${item.id}--${state.slug}`}>
+            <a class="flow-back" href={href(`/storage/#type-${item.id}`)}>‹ All states</a>
+            <p class="flow-kicker">Step 3</p>
+            <h2>
+              {item.label} in {state.name}
+            </h2>
+            <ul class="flow-choices">
+              {state.pages.map((page) => (
+                <li>
+                  <a href={href(page.path)}>
+                    <span>
+                      {page.city.city}, {page.city.state_code}
+                    </span>
+                    <span class="count">{places(page.matches.length)}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )),
+      ),
+    )
   }
 </div>
