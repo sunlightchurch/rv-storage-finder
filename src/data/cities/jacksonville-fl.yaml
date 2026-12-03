@@ -121,7 +121,7 @@ listings:
     website: https://bullsbaystorage.com/
     vehicles: [rv, boat]
     storage_types: []
-    max_length_ft: 80
+    max_length_ft: null
     clearance_ft: null
     power_hookups: null
     dump_station: null
@@ -129,20 +129,21 @@ listings:
     gated: null
     cameras: true
     access_24h: true
-    price_notes: >-
-      RV and boat storage from $130 monthly. Truck and trailer parking is $30
-      daily, $100 weekly, and $180 monthly.
+    price_notes: "RV and boat storage from $130 per month."
     waitlist: null
     notes: >-
-      Lanes are described as large as 80 by 16 feet. The facility pages do not
-      print a ZIP code. OpenStreetMap assigns 32219 to this street address. The
-      pages do not say whether the spaces are covered, enclosed, or open.
+      Commercial truck and trailer parking is separate: $30 per day, $100 per
+      week, or $180 per month, with commercial lanes up to 80 by 16 feet.
+      RV and boat space dimensions and cover are not specified. OpenStreetMap
+      assigns ZIP 32219; the facility pages do not print it.
     sources:
       - url: https://bullsbaystorage.com/
         title: Official website
       - url: https://bullsbaystorage.com/rv-storage-parking/
         title: RV storage page
-    last_verified: "2026-11-25"
+      - url: https://bullsbaystorage.com/truck-storage-parking/
+        title: Commercial truck and trailer parking
+    last_verified: "2026-12-03"
 
   - slug: doctors-lake-marina
     name: Doctors Lake Marina
