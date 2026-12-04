@@ -5,8 +5,8 @@ state: Nevada
 state_code: NV
 metro: Sparks
 summary: >-
-  These facilities publish an RV or boat storage page in Sparks. Each card uses
-  only what that page states. This is not a complete inventory.
+  These facilities publish RV or boat storage in Sparks. Each card uses only
+  what that page states.
 sparefoot_slug: Sparks-NV
 neighbor_path: nevada/sparks
 sparefoot_note: null
@@ -148,3 +148,138 @@ listings:
       - url: "https://www.uhaul.com/Locations/Self-Storage-near-Sparks-NV-89441/864072"
         title: "U-Haul Moving & Storage of Spanish Springs location page"
     last_verified: "2026-11-20"
+
+  - slug: security-storage-greg-sparks
+    name: Security Storage
+    street: 355 E Greg St
+    city: Sparks
+    state_code: NV
+    postal_code: "89431"
+    lat: null
+    lng: null
+    phone: "(775) 583-8016"
+    website: "https://www.security-storage.net/self-storage/nv/sparks/rv-boat-auto-storage"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Access Monday-Sunday 6:00 am-9:00 pm. Office Monday-Saturday 9:00 am-6:00 pm. Sunday office closed."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor parking for an RV, boat, trailer, or personal watercraft at 355
+      E Greg St. The page says entry is an electronic gate, the lot is fenced
+      and lit, and rentals are month to month. No parking rate is printed. No
+      reusable photo of this lot was found.
+    sources:
+      - url: "https://www.security-storage.net/self-storage/nv/sparks/rv-boat-auto-storage"
+        title: Security Storage RV, boat, and auto parking
+    last_verified: "2026-12-03"
+
+  - slug: exo-self-storage-way-sparks
+    name: EXO Self Storage
+    street: 6070 Self Storage Way
+    city: Sparks
+    state_code: NV
+    postal_code: "89436"
+    lat: null
+    lng: null
+    phone: "(775) 852-9206"
+    website: "https://www.exoselfstorage.com/6070-self-storage-way-sparks-nv-89436"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    fees:
+      admin: "$25"
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Sparks page says this lot has more than 300 vehicle spaces for
+      boats, trailers, cars, or RVs, and that it is fenced and gated with a
+      security camera. A one-time administrative fee is $25. Promotional
+      prices are mentioned, and a monthly parking rate is not printed. No
+      reusable photo of this lot was found.
+    sources:
+      - url: "https://www.exoselfstorage.com/6070-self-storage-way-sparks-nv-89436"
+        title: EXO Self Storage on Self Storage Way
+    last_verified: "2026-12-03"
+
+  - slug: emigrant-storage-sparks
+    name: Emigrant Storage - Sparks
+    street: 450 Howard Dr
+    city: Sparks
+    state_code: NV
+    postal_code: "89434"
+    lat: null
+    lng: null
+    phone: null
+    website: "https://emigrantstorage.com/sparks/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "RV and boat parking access 8:00 am-5:00 pm."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Sparks page says a separate secured lot is available for RV and boat
+      parking, with access from 8:00 am to 5:00 pm. Household unit prices on
+      the same page are not an RV or boat rate. No phone number is printed on
+      this page. No reusable photo of this lot was found.
+    sources:
+      - url: "https://emigrantstorage.com/sparks/"
+        title: Emigrant Storage Sparks
+    last_verified: "2026-12-03"
+
+  - slug: mustang-rv-corral-sparks
+    name: Mustang RV Corral
+    street: 11950 I-80 East
+    city: Sparks
+    state_code: NV
+    postal_code: "89434"
+    lat: null
+    lng: null
+    phone: "(775) 737-1541"
+    website: "https://mustangrvcorral.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      RV and boat storage. The page gives the address as 11950 I-80 east, Exit
+      23, Sparks. It shows an open-today window of 8:00 am to 6:00 pm and says
+      to call ahead for early or late access. It does not say whether the
+      spaces are covered, enclosed, or open. No rate is printed. No reusable
+      photo of this lot was found.
+    sources:
+      - url: "https://mustangrvcorral.com/"
+        title: Mustang RV Corral
+    last_verified: "2026-12-03"
