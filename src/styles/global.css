@@ -3444,6 +3444,10 @@ body.sheet-open {
   max-width: 18ch;
 }
 
+.results-head .city-intro {
+  margin: 0.85rem 0 0;
+}
+
 .results-search {
   position: relative;
 }
