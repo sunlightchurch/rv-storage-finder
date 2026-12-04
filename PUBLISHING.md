@@ -20,14 +20,15 @@ Filter pages are created automatically for every filter in `src/data/filters.yam
 
 ## Listing fields
 
-Every listing needs every key below. Use `null` when the source does not say. Use `[]` for storage types when the page never says covered, enclosed, or open.
+Every listing needs the keys below. Omit `coord_from` unless the coordinates are a Census street match. Use `null` when the source does not say. Use `[]` for storage types when the page never says covered, enclosed, or open.
 
 | Field | Rule |
 | --- | --- |
 | `slug` | Unique across the whole site. Lowercase letters, numbers, hyphens. |
 | `name`, `street`, `city`, `state_code` | Copied from the source. Keep the facility's own city, even when the directory city is the metro. |
-| `postal_code` | Copied from the source, or `null`. Do not guess a ZIP. |
-| `lat`, `lng` | Both numbers, or both `null`. Use coordinates only when the source page or a map URL on that page prints them. |
+| `postal_code` | Copied from the source, or `null`. Do not guess a ZIP. A ZIP the Census geocoder returns for that street address may be stored when the geocoder URL is one of the sources. |
+| `lat`, `lng` | Both numbers, or both `null`. Use a coordinate the facility page or a map URL on that page prints, or a US Census street match of the published address. Do not invent a coordinate. |
+| `coord_from` | Omit, or `census-street` when `lat` and `lng` are that Census street match. The geocoder URL belongs in `sources`. |
 | `phone`, `website` | Copied from the source, or `null`. |
 | `vehicles` | One or both of `rv` and `boat`. Include a type only when the page says that vehicle is stored. |
 | `storage_types` | Any of `covered`, `enclosed`, `open`. Indoor, warehouse, garage, or enclosed building means `enclosed`. A roof, canopy, or carport means `covered`. Outdoor, uncovered, or open lot means `open`. |

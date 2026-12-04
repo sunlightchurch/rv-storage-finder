@@ -22,7 +22,8 @@ import { coverLabel, priceAmount, priceLines, parsePriceNote, type CoverKind, ty
 import { ratingFields } from '../../lib/ratings';
 import { breadcrumbNode, listingNode, pageGraph, webPageNode } from '../../lib/schema';
 import { feeFields, termLabel } from '../../lib/terms';
-import { normalizeZip, zipCentroids } from '../../lib/zips';
+import { listingMapPoint } from '../../lib/map-point';
+import { zipCentroids } from '../../lib/zips';
 
 export function getStaticPaths() {
   return getFacilities().map((record) => ({
@@ -89,27 +90,16 @@ const facts = [
   ...(listing.access_hours ? [{ label: 'Gate hours', value: listing.access_hours, kind: 'text' }] : []),
 ];
 const centroids = zipCentroids();
-let lat = listing.lat;
-let lng = listing.lng;
-let approx: 'exact' | 'zip' | null = lat != null && lng != null ? 'exact' : null;
-if (lat == null || lng == null) {
-  const zip = normalizeZip(listing.postal_code);
-  const centroid = zip ? centroids[zip] : undefined;
-  if (centroid) {
-    lat = centroid.lat;
-    lng = centroid.lng;
-    approx = 'zip';
-  }
-}
+const point = listingMapPoint(listing, centroids);
 const monthly = parsePriceNote(listing.price_notes).monthly;
-const mapPoints = lat != null && lng != null
+const mapPoints = point
   ? [{
       id: listing.slug,
       name: listing.name,
-      lat,
-      lng,
+      lat: point.lat,
+      lng: point.lng,
       price: monthly.length ? Math.min(...monthly) : null,
-      approx: approx === 'zip' ? 'zip' : 'exact',
+      approx: point.approx,
       ...ratingFields(listing.slug),
     }]
   : [];

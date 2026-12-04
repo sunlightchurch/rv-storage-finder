@@ -16,9 +16,10 @@ listings:
     street: "400 West Broadway"
     city: "Haledon"
     state_code: NJ
-    postal_code: null
-    lat: null
-    lng: null
+    postal_code: "07508"
+    lat: 40.927108
+    lng: -74.186111
+    coord_from: census-street
     phone: null
     website: "https://www.accessselfstorage.com/self-storage-locations/new-jersey/haledon/400-west-broadway/"
     vehicles: [rv, boat]
@@ -40,4 +41,6 @@ listings:
         title: "Access RV and boat storage"
       - url: https://www.accessselfstorage.com/self-storage-locations/new-jersey/haledon/400-west-broadway/
         title: "Access Self Storage in Haledon"
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/address?street=400+West+Broadway&city=Haledon&state=NJ&benchmark=Public_AR_Current&format=json"
+        title: "US Census street match: 400 W BROADWAY, HALEDON, NJ, 07508"
     last_verified: "2026-12-01"

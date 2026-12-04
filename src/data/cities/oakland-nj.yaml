@@ -16,9 +16,10 @@ listings:
     street: "21 Raritan Rd"
     city: "Oakland"
     state_code: NJ
-    postal_code: null
-    lat: null
-    lng: null
+    postal_code: "07436"
+    lat: 41.025114
+    lng: -74.234188
+    coord_from: census-street
     phone: null
     website: "https://www.accessselfstorage.com/self-storage-locations/new-jersey/oakland/21-raritan-rd/"
     vehicles: [rv, boat]
@@ -40,4 +41,6 @@ listings:
         title: "Access RV and boat storage"
       - url: https://www.accessselfstorage.com/self-storage-locations/new-jersey/oakland/21-raritan-rd/
         title: "Access Self Storage in Oakland"
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/address?street=21+Raritan+Rd&city=Oakland&state=NJ&benchmark=Public_AR_Current&format=json"
+        title: "US Census street match: 21 RARITAN RD, OAKLAND, NJ, 07436"
     last_verified: "2026-12-01"

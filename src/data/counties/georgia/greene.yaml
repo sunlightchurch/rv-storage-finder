@@ -12,9 +12,10 @@ listings:
     street: 3991 Walker Church Road
     city: Greensboro
     state_code: GA
-    postal_code: null
-    lat: null
-    lng: null
+    postal_code: "30642"
+    lat: 33.476556
+    lng: -83.180922
+    coord_from: census-street
     phone: (706) 817-7330
     website: "https://www.harborclub.com/lake-oconee-marina/"
     vehicles: [boat]
@@ -35,4 +36,6 @@ listings:
     sources:
       - url: "https://www.harborclub.com/lake-oconee-marina/"
         title: Harbor Club Lake Oconee marina
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/address?street=3991+Walker+Church+Road&city=Greensboro&state=GA&benchmark=Public_AR_Current&format=json"
+        title: "US Census street match: 3991 WALKERS CHURCH RD, GREENSBORO, GA, 30642"
     last_verified: "2026-11-20"

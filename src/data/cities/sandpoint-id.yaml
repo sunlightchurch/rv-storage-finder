@@ -16,9 +16,10 @@ listings:
     street: "55 Samuels Rd"
     city: "Sandpoint"
     state_code: ID
-    postal_code: null
-    lat: null
-    lng: null
+    postal_code: "83864"
+    lat: 48.429358
+    lng: -116.492444
+    coord_from: census-street
     phone: "(208) 263-8685"
     website: "https://www.samuelsstorage.com/"
     vehicles: [rv, boat]
@@ -38,4 +39,6 @@ listings:
     sources:
       - url: https://www.samuelsstorage.com/
         title: "Samuels Storage"
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/address?street=55+Samuels+Rd&city=Sandpoint&state=ID&benchmark=Public_AR_Current&format=json"
+        title: "US Census street match: 55 SAMUELS RD, SANDPOINT, ID, 83864"
     last_verified: "2026-12-01"

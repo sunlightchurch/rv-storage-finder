@@ -16,9 +16,10 @@ listings:
     street: "750 Boulevard"
     city: "Kenilworth"
     state_code: NJ
-    postal_code: null
-    lat: null
-    lng: null
+    postal_code: "07033"
+    lat: 40.678040
+    lng: -74.284386
+    coord_from: census-street
     phone: null
     website: "https://www.accessselfstorage.com/self-storage-locations/new-jersey/kenilworth/750-boulevard/"
     vehicles: [rv, boat]
@@ -40,4 +41,6 @@ listings:
         title: "Access RV and boat storage"
       - url: https://www.accessselfstorage.com/self-storage-locations/new-jersey/kenilworth/750-boulevard/
         title: "Access Self Storage in Kenilworth"
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/address?street=750+Boulevard&city=Kenilworth&state=NJ&benchmark=Public_AR_Current&format=json"
+        title: "US Census street match: 750 BOULEVARD, KENILWORTH, NJ, 07033"
     last_verified: "2026-12-01"

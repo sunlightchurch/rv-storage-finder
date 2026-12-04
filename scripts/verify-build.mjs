@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import yaml from 'js-yaml';
 import { lowestMonthlyAmounts } from '../src/lib/prices.ts';
+import { normalizeZip, zipCentroids } from '../src/lib/zips.ts';
 
 const root = process.cwd();
 const dist = path.join(root, 'dist');
@@ -411,10 +412,176 @@ function checkGoogleRatings() {
   console.log(`Verified Google ratings on file: ${Object.keys(ratings).length}. Listings: ${listingSlugs.size}.`);
 }
 
+function stateSlug(name) {
+  return String(name)
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/(^-|-$)/g, '');
+}
+
+function readMapArea(file) {
+  if (!fs.existsSync(file)) return [];
+  const html = fs.readFileSync(file, 'utf8');
+  const match = html.match(/<script[^>]*id="map-area"[^>]*>([\s\S]*?)<\/script>/);
+  if (!match) return [];
+  try {
+    const area = JSON.parse(match[1]);
+    return Array.isArray(area) ? area : [];
+  } catch {
+    return [];
+  }
+}
+
+function readMapPoints(file, label) {
+  if (!fs.existsSync(file)) {
+    fail(`${label} page was not built.`);
+    return [];
+  }
+  const html = fs.readFileSync(file, 'utf8');
+  const match = html.match(/<script[^>]*id="map-points"[^>]*>([\s\S]*?)<\/script>/);
+  if (!match) {
+    fail(`${label} is missing the map point list.`);
+    return [];
+  }
+  let points;
+  try {
+    points = JSON.parse(match[1]);
+  } catch {
+    fail(`${label} map point list is not JSON.`);
+    return [];
+  }
+  if (!Array.isArray(points)) {
+    fail(`${label} map point list is not an array.`);
+    return [];
+  }
+  for (const point of points) {
+    const lat = Number(point.lat);
+    const lng = Number(point.lng);
+    if (!Number.isFinite(lat) || lat < 15 || lat > 72 || !Number.isFinite(lng) || lng < -180 || lng > -60) {
+      fail(`${label} has a map pin outside the published coordinate range (${point.lat}, ${point.lng}).`);
+    }
+  }
+  return points;
+}
+
+function checkMaps() {
+  const centroids = zipCentroids();
+  const centroidCount = Object.keys(centroids).length;
+  if (centroidCount < 30000) {
+    fail(`ZIP centroid table has ${centroidCount} rows. City and state maps need the full Census ZCTA file.`);
+  }
+  const hasPoint = (listing) => {
+    if (listing?.lat != null && listing?.lng != null) return true;
+    const zip = normalizeZip(listing?.postal_code == null ? null : String(listing.postal_code));
+    return Boolean(zip && centroids[zip]);
+  };
+  const cityDir = path.join(root, 'src/data/cities');
+  const cities = fs
+    .readdirSync(cityDir)
+    .filter((name) => name.endsWith('.yaml'))
+    .map((name) => yaml.load(fs.readFileSync(path.join(cityDir, name), 'utf8')));
+  let cityPagesWithPins = 0;
+  let cityPins = 0;
+  let blankCities = 0;
+  const byState = new Map();
+  for (const city of cities) {
+    const expected = (city.listings || []).filter(hasPoint).length;
+    const points = readMapPoints(path.join(dist, 'cities', city.id, 'index.html'), city.id);
+    if (points.length !== expected) {
+      fail(`${city.id} map has ${points.length} pins and ${expected} facilities with a coordinate or Census ZIP center.`);
+    }
+    cityPins += points.length;
+    if (points.length) cityPagesWithPins += 1;
+    else blankCities += 1;
+    const slug = stateSlug(city.state);
+    if (!byState.has(slug)) byState.set(slug, []);
+    byState.get(slug).push(city);
+  }
+  let blankStates = 0;
+  for (const [slug, stateCities] of byState) {
+    const expected = stateCities.filter((city) => (city.listings || []).some(hasPoint)).length;
+    const points = readMapPoints(path.join(dist, 'states', slug, 'index.html'), `${slug} state`);
+    if (points.length !== expected) {
+      fail(`${slug} state map has ${points.length} pins and ${expected} cities with a coordinate or Census ZIP center.`);
+    }
+    if (!points.length) blankStates += 1;
+  }
+  const countyDir = path.join(root, 'src/data/counties');
+  let countyPins = 0;
+  let blankCounties = 0;
+  let countyPages = 0;
+  if (fs.existsSync(countyDir)) {
+    const countyFiles = walk(countyDir).filter((file) => file.endsWith('.yaml'));
+    for (const file of countyFiles) {
+      const county = yaml.load(fs.readFileSync(file, 'utf8'));
+      const expected = (county.listings || []).filter(hasPoint).length;
+      const page = path.join(dist, 'states', stateSlug(county.state), county.id, 'index.html');
+      const points = readMapPoints(page, `${county.id} county`);
+      countyPages += 1;
+      if (points.length !== expected) {
+        fail(`${county.state} ${county.id} map has ${points.length} pins and ${expected} facilities with a coordinate or Census ZIP center.`);
+      }
+      countyPins += points.length;
+      if (!points.length) blankCounties += 1;
+    }
+  }
+  const springs = readMapPoints(path.join(dist, 'cities/colorado-springs-co/index.html'), 'colorado-springs-co');
+  if (springs.length !== 7) fail(`Colorado Springs map has ${springs.length} pins, expected 7.`);
+  const bernardsville = readMapPoints(path.join(dist, 'cities/bernardsville-nj/index.html'), 'bernardsville-nj');
+  if (bernardsville.length !== 1 || bernardsville[0].approx !== 'street') {
+    fail(`Bernardsville map should be one street-location pin, found ${JSON.stringify(bernardsville)}.`);
+  }
+  if (bernardsville[0] && Math.abs(bernardsville[0].lat - 40.711539) > 0.000001) {
+    fail(`Bernardsville street pin moved from the Census match (${bernardsville[0].lat}).`);
+  }
+  const clarkFile = path.join(dist, 'cities/clark-nj/index.html');
+  const clark = readMapPoints(clarkFile, 'clark-nj');
+  if (clark.length !== 1 || clark[0].approx === 'street' || clark[0].approx === 'zip') {
+    fail(`Clark map should be the coordinate published on the facility page, found ${JSON.stringify(clark)}.`);
+  }
+  if (clark[0] && (Math.abs(clark[0].lat - 40.623271) > 0.0000001 || Math.abs(clark[0].lng - -74.311429) > 0.0000001)) {
+    fail(`Clark pin is ${clark[0].lat}, ${clark[0].lng}, not the published 40.623271, -74.311429.`);
+  }
+  const hattiesburgFile = path.join(dist, 'cities/hattiesburg-ms/index.html');
+  const hattiesburg = readMapPoints(hattiesburgFile, 'hattiesburg-ms');
+  const purvis = readMapArea(hattiesburgFile);
+  if (hattiesburg.length !== 0) fail('Hattiesburg has a facility pin, but 38 Magnolia Circle has no published coordinate.');
+  if (purvis.length !== 1 || purvis[0].name !== 'Purvis' || Math.abs(purvis[0].lat - 31.146366) > 0.0000001 || Math.abs(purvis[0].lng - -89.406281) > 0.0000001) {
+    fail(`Hattiesburg map should center on the Census place for Purvis, found ${JSON.stringify(purvis)}.`);
+  }
+  if (!fs.readFileSync(hattiesburgFile, 'utf8').includes('The facility itself has no published coordinate.')) {
+    fail('Hattiesburg map note does not say the facility has no published coordinate.');
+  }
+  let blankPanels = 0;
+  const panelPages = [
+    ...cities.map((city) => path.join(dist, 'cities', city.id, 'index.html')),
+    ...[...byState.keys()].map((slug) => path.join(dist, 'states', slug, 'index.html')),
+  ];
+  if (fs.existsSync(countyDir)) {
+    for (const file of walk(countyDir).filter((item) => item.endsWith('.yaml'))) {
+      const county = yaml.load(fs.readFileSync(file, 'utf8'));
+      panelPages.push(path.join(dist, 'states', stateSlug(county.state), county.id, 'index.html'));
+    }
+  }
+  for (const file of panelPages) {
+    const points = readMapPoints(file, file);
+    const area = readMapArea(file);
+    if (!points.length && !area.length) blankPanels += 1;
+  }
+  if (blankPanels !== 0) fail(`${blankPanels} state, city, or county pages still have neither a facility pin nor an area map.`);
+  const greene = readMapPoints(path.join(dist, 'states/georgia/greene/index.html'), 'greene county');
+  if (greene.length !== 1 || greene[0].approx !== 'street') {
+    fail(`Greene County map should be one street-location pin, found ${JSON.stringify(greene)}.`);
+  }
+  console.log(`Verified map pins on ${cityPagesWithPins} city pages (${cityPins} pins) and ${countyPages} county pages (${countyPins} pins).`);
+  console.log(`Map pages with no facility pin: ${blankStates} states, ${blankCities} cities, ${blankCounties} counties. Blank panels: ${blankPanels}.`);
+}
+
 checkFacilityPhotos();
 checkPlacePhotos();
 checkMissingPricesCsv();
 checkGoogleRatings();
+checkMaps();
 
 if (failures.length) {
   console.error(`Verification failed (${failures.length}):`);

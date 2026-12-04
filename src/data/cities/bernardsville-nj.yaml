@@ -16,9 +16,10 @@ listings:
     street: "3 Old Quarry Rd"
     city: "Bernardsville"
     state_code: NJ
-    postal_code: null
-    lat: null
-    lng: null
+    postal_code: "07924"
+    lat: 40.711539
+    lng: -74.578337
+    coord_from: census-street
     phone: null
     website: "https://www.accessselfstorage.com/self-storage-locations/new-jersey/bernardsville/3-old-quarry-rd/"
     vehicles: [rv, boat]
@@ -40,4 +41,6 @@ listings:
         title: "Access RV and boat storage"
       - url: https://www.accessselfstorage.com/self-storage-locations/new-jersey/bernardsville/3-old-quarry-rd/
         title: "Access Self Storage in Bernardsville"
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/address?street=3+Old+Quarry+Rd&city=Bernardsville&state=NJ&benchmark=Public_AR_Current&format=json"
+        title: "US Census street match: 3 OLD QUARRY RD, BERNARDSVILLE, NJ, 07924"
     last_verified: "2026-12-01"

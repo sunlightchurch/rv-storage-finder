@@ -1,9 +1,10 @@
 ---
 interface Props {
   compact?: boolean;
+  areaNote?: string | null;
 }
 
-const { compact = false } = Astro.props;
+const { compact = false, areaNote = null } = Astro.props;
 ---
 
 <div class:list={['result-layout', compact && 'is-compact']} data-result-layout>
@@ -17,14 +18,16 @@ const { compact = false } = Astro.props;
     </div>
     <aside class="map-panel" data-map-panel>
       <div class="map-frame" data-map hidden></div>
-      <p class="map-empty" data-map-empty hidden>None of the facilities in this view have a published coordinate or a ZIP.</p>
-      <details class="map-note">
+      <p class="map-empty" data-map-empty hidden>None of the facilities in this view have a street match, a published coordinate, or a ZIP.</p>
+      <details class="map-note" data-map-note>
         <summary>About these pins</summary>
         <p>
-          A pin uses a coordinate the source published. Without one, the pin is the Census center of
-          that facility’s ZIP. Map data ©
+          A pin is the street location when the Census geocoder matched the facility’s address, or a
+          coordinate the facility source published. Otherwise it is the Census center of that
+          facility’s ZIP. Map data ©
           <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.
         </p>
+        {areaNote && <p>{areaNote}</p>}
       </details>
       <slot name="points" />
     </aside>
@@ -37,10 +40,12 @@ const { compact = false } = Astro.props;
     lat: number;
     lng: number;
     price: number | null;
-    approx: 'exact' | 'zip';
+    approx: 'exact' | 'street' | 'zip';
     rating?: number | null;
     reviewCount?: number | null;
   };
+
+  type MapArea = { name: string; lat: number; lng: number };
 
   function pointsFromJson(layout: HTMLElement): MapPoint[] | null {
     const node = layout.querySelector('#map-points');
@@ -50,6 +55,25 @@ const { compact = false } = Astro.props;
       const card = document.getElementById(point.id);
       return Boolean(card && !card.hidden);
     });
+  }
+
+  function catalogFromJson(layout: HTMLElement): MapPoint[] | null {
+    const node = layout.querySelector('#map-points');
+    if (!node?.textContent) return null;
+    const all = JSON.parse(node.textContent) as MapPoint[];
+    return Array.isArray(all) ? all : null;
+  }
+
+  function areaFromJson(layout: HTMLElement): MapArea[] {
+    const node = layout.querySelector('#map-area');
+    if (!node?.textContent) return [];
+    const all = JSON.parse(node.textContent) as MapArea[];
+    return Array.isArray(all) ? all.filter((place) => Number.isFinite(place.lat) && Number.isFinite(place.lng)) : [];
+  }
+
+  function openAreaNote(layout: HTMLElement) {
+    const details = layout.querySelector<HTMLDetailsElement>('[data-map-note]');
+    if (details) details.open = true;
   }
 
   function pointsFromCards(layout: HTMLElement): MapPoint[] {
@@ -66,7 +90,7 @@ const { compact = false } = Astro.props;
           lat,
           lng,
           price: card.dataset.monthly ? Number(card.dataset.monthly) : null,
-          approx: card.dataset.approx === 'zip' ? 'zip' : 'exact',
+          approx: card.dataset.approx === 'zip' ? 'zip' : card.dataset.approx === 'street' ? 'street' : 'exact',
           rating: card.dataset.rating ? Number(card.dataset.rating) : null,
           reviewCount: card.dataset.reviews ? Number(card.dataset.reviews) : null,
         }];
@@ -98,20 +122,23 @@ const { compact = false } = Astro.props;
     const empty = layout.querySelector<HTMLElement>('[data-map-empty]');
     if (!frame) return;
     const points = pointsFor(layout);
+    const catalog = catalogFromJson(layout);
+    const area = catalog && catalog.length === 0 ? areaFromJson(layout) : [];
     frame.hidden = false;
     const current = (frame as HTMLElement & { _resultMap?: { remove: () => void; invalidateSize: () => void } })._resultMap;
     if (current) {
       current.remove();
       delete (frame as HTMLElement & { _resultMap?: unknown })._resultMap;
     }
-    if (!points.length) {
+    if (!points.length && !area.length) {
       if (empty) empty.hidden = false;
       frame.replaceChildren();
       return;
     }
     if (empty) empty.hidden = true;
+    if (!points.length) openAreaNote(layout);
     const { mountResultMap } = await import('../lib/result-map.mjs');
-    const map = await mountResultMap(frame, points, (id: string) => focusCard(layout, id));
+    const map = await mountResultMap(frame, points, (id: string) => focusCard(layout, id), area);
     (frame as HTMLElement & { _resultMap?: { remove: () => void; invalidateSize: () => void } })._resultMap = map;
     window.requestAnimationFrame(() => map.invalidateSize());
   }

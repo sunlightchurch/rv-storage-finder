@@ -16,9 +16,10 @@ listings:
     street: "507 N. Commercial Dr"
     city: "Gillette"
     state_code: WY
-    postal_code: null
-    lat: null
-    lng: null
+    postal_code: "82716"
+    lat: 44.298415
+    lng: -105.522470
+    coord_from: census-street
     phone: null
     website: "https://www.gilletteselfstorage.com/"
     vehicles: [rv, boat]
@@ -39,4 +40,6 @@ listings:
     sources:
       - url: https://www.gilletteselfstorage.com/
         title: "Official website"
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/address?street=507+N.+Commercial+Dr&city=Gillette&state=WY&benchmark=Public_AR_Current&format=json"
+        title: "US Census street match: 507 COMMERCIAL DR, GILLETTE, WY, 82716"
     last_verified: "2026-12-01"

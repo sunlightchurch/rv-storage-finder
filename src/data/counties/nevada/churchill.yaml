@@ -12,9 +12,10 @@ listings:
     street: 890 South Maine St
     city: Fallon
     state_code: NV
-    postal_code: null
-    lat: null
-    lng: null
+    postal_code: "89406"
+    lat: 39.466379
+    lng: -118.777242
+    coord_from: census-street
     phone: "(775) 200-3591"
     website: https://www.autarkyev.com/fallon-rv-storage.html
     vehicles: [rv, boat]
@@ -35,4 +36,6 @@ listings:
     sources:
       - url: https://www.autarkyev.com/fallon-rv-storage.html
         title: Autarky Fallon RV storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/address?street=890+South+Maine+St&city=Fallon&state=NV&benchmark=Public_AR_Current&format=json"
+        title: "US Census street match: 890 S MAINE ST, FALLON, NV, 89406"
     last_verified: "2026-11-20"

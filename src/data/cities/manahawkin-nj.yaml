@@ -16,9 +16,10 @@ listings:
     street: "309 East Bay Ave"
     city: "Manahawkin"
     state_code: NJ
-    postal_code: null
-    lat: null
-    lng: null
+    postal_code: "08050"
+    lat: 39.690807
+    lng: -74.249189
+    coord_from: census-street
     phone: null
     website: "https://www.accessselfstorage.com/self-storage-locations/new-jersey/manahawkin/309-east-bay-ave/"
     vehicles: [rv, boat]
@@ -40,4 +41,6 @@ listings:
         title: "Access RV and boat storage"
       - url: https://www.accessselfstorage.com/self-storage-locations/new-jersey/manahawkin/309-east-bay-ave/
         title: "Access Self Storage in Manahawkin"
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/address?street=309+East+Bay+Ave&city=Manahawkin&state=NJ&benchmark=Public_AR_Current&format=json"
+        title: "US Census street match: 309 E BAY AVE, MANAHAWKIN, NJ, 08050"
     last_verified: "2026-12-01"
