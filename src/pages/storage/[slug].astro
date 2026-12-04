@@ -53,7 +53,7 @@ const schema = pageGraph([
 ---
 
 <Base title={page.title} description={page.description} path={page.path} schema={schema}>
-  <div class="wrap">
+  <div class="wrap" data-filter-root>
     <Breadcrumbs items={crumbs} />
     <p class="eyebrow">{page.city.city}, {page.city.state_code}</p>
     <h1>{page.h1}</h1>
@@ -63,7 +63,9 @@ const schema = pageGraph([
     </p>
     <FilterChips city={page.city} />
     <h2>Matching facilities</h2>
-    {page.matches.map((listing) => <ListingCard listing={listing} />)}
+    <div class="match-tiles" data-listing-list>
+      {page.matches.map((listing) => <ListingCard listing={listing} />)}
+    </div>
     <section class="faq">
       <h2>Questions</h2>
       <FaqList items={faqs} />

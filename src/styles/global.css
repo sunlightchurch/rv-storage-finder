@@ -2771,6 +2771,17 @@ body.sheet-open {
   }
 }
 
+/* Storage-type matches. The max track size keeps a short list from growing
+   to the full row. City and county lists do not use this class. */
+.match-tiles[data-listing-list] {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17.5rem), 22rem));
+  justify-content: start;
+  align-items: stretch;
+  gap: 0.9rem;
+  margin: 0 0 1.5rem;
+}
+
 @media (min-width: 800px) {
   .map-panel {
     position: sticky;
