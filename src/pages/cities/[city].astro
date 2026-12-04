@@ -10,7 +10,7 @@ import Photo from '../../components/Photo.astro';
 import ResultMap from '../../components/ResultMap.astro';
 import { correctionMailto, getCities, getCity, getFilterPages, href, siblingCities, stateSlug } from '../../lib/data';
 import { pageIsThin, parsePriceNote } from '../../lib/prices';
-import { cityTitle, placeDescription } from '../../lib/seo';
+import { cityPageDescription, cityPriceIntro, cityTitle } from '../../lib/seo';
 import { formatBool, formatDate, formatFeet, formatTypes, formatVehicles } from '../../lib/format';
 import { formatPriceBlock } from '../../lib/prices';
 import { fitPagesForCity } from '../../lib/fit';
@@ -30,7 +30,8 @@ export function getStaticPaths() {
 const city = getCity(Astro.params.city!);
 const path = `/cities/${city.id}/`;
 const title = cityTitle(city);
-const description = placeDescription(`${city.city}, ${city.state_code}`, city.listings);
+const description = cityPageDescription(city);
+const priceIntro = cityPriceIntro(city);
 const thin = pageIsThin(city.listings);
 const crumbs = [
   { label: 'Home', path: '/' },
@@ -167,6 +168,7 @@ const snowbirdGuide =
           <ul id={`${city.id}-q-results`} class="search-results" role="listbox" hidden></ul>
         </form>
       </div>
+      {priceIntro && <p class="lede city-intro">{priceIntro}</p>}
       <FilterChips city={city} />
     </div>
     <form class="distance-panel" data-distance-form data-distance-panel hidden>
