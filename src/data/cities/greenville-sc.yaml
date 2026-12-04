@@ -5,7 +5,9 @@ state: South Carolina
 state_code: SC
 metro: Greenville
 summary: >-
-  Midgard publishes outdoor parking for RVs and boats on West Butler Road in Greenville. Pelham and I-85 offers car, boat, and RV storage on Pelham Road. Neither page prints a parking rate.
+  These facilities publish RV or boat storage in Greenville and Simpsonville.
+  Each card uses only what that page states. None of these pages prints a
+  parking rate.
 sparefoot_slug: Greenville-SC
 neighbor_path: south-carolina/greenville
 sparefoot_note: null
@@ -68,3 +70,76 @@ listings:
       - url: https://pelhamroadselfstorage.com/
         title: "Pelham and I-85 Self Storage"
     last_verified: "2026-12-01"
+
+  - slug: greenville-rv-old-stage
+    name: Greenville Boat and RV Storage
+    street: 1226 Old Stage Road
+    city: Simpsonville
+    state_code: SC
+    postal_code: "29681"
+    lat: 34.756974
+    lng: -82.287937
+    coord_from: census-street
+    phone: "(864) 877-4450"
+    website: "http://greenvillerv.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Paved parking for an RV, boat, car, or camper at 1226 Old Stage Road in
+      Simpsonville. The page says the lot is fenced and gated, with a keypad,
+      video surveillance, and 20-amp power on some spaces. No rate is printed.
+      No reusable photo of this lot was found.
+    sources:
+      - url: "http://greenvillerv.com/"
+        title: Greenville Boat and RV Storage
+      - url: "http://greenvillerv.com/contact/"
+        title: Greenville Boat and RV Storage contact
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1226%20Old%20Stage%20Road%2C%20Simpsonville%2C%20SC&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-04"
+
+  - slug: fish-trap-harley-barn
+    name: Fish Trap Boat and RV Storage
+    street: 111B Harley Barn Dr
+    city: Greenville
+    state_code: SC
+    postal_code: "29611"
+    lat: 34.829722
+    lng: -82.489238
+    coord_from: census-street
+    phone: "(864) 300-0403"
+    website: "https://www.fishtrapboatandrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    access_hours: "Support hours Monday-Friday 9:00 am-5:00 pm. Saturday and Sunday by appointment."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat and RV storage at 111B Harley Barn Dr. The page says access is 24
+      hours, video surveillance is on, and spaces include 11 by 30 and 11 by
+      50 with drive-up access. It does not say whether those spaces are
+      covered. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.fishtrapboatandrvstorage.com/"
+        title: Fish Trap Boat and RV Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=111B%20Harley%20Barn%20Dr%2C%20Greenville%2C%20SC&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-04"

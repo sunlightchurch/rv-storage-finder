@@ -5,8 +5,8 @@ state: California
 state_code: CA
 metro: South Lake Tahoe
 summary: >-
-  Walker Marine publishes indoor and outdoor boat storage at 2118 Eloise
-  Avenue. The page does not print a storage rate.
+  These facilities publish boat storage in South Lake Tahoe. Each card uses
+  only what that page states. None of these pages prints a storage rate.
 sparefoot_slug: South-Lake-Tahoe-CA
 neighbor_path: california/south-lake-tahoe
 sparefoot_note: null
@@ -43,3 +43,72 @@ listings:
       - url: https://www.walkermarinetahoe.com/
         title: Walker Marine homepage
     last_verified: "2026-12-01"
+
+  - slug: tahoe-mini-industrial
+    name: South Lake Tahoe Mini-Storage
+    street: 1030 Industrial Ave
+    city: South Lake Tahoe
+    state_code: CA
+    postal_code: "96150"
+    lat: 38.902519
+    lng: -120.011736
+    coord_from: census-street
+    phone: null
+    website: "https://www.southlaketahoeministorage.com/vehicle-storage"
+    vehicles: [boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat storage at 1030 Industrial Ave. The page says the lot has gated
+      access. It does not say whether the spaces are covered, and it does not
+      print a phone number or a rate. The ZIP is the Census match for this
+      street. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.southlaketahoeministorage.com/vehicle-storage"
+        title: South Lake Tahoe Mini-Storage boat storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1030%20Industrial%20Ave%2C%20South%20Lake%20Tahoe%2C%20CA&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-04"
+
+  - slug: tahoe-keys-dry-storage
+    name: Tahoe Keys Marina
+    street: 2435 Venice Dr E
+    city: South Lake Tahoe
+    state_code: CA
+    postal_code: "96150"
+    lat: 38.932410
+    lng: -120.000835
+    coord_from: census-street
+    phone: "(530) 541-2155"
+    website: "https://tahoekeysmarina.com/boats/"
+    vehicles: [boat]
+    storage_types: [open]
+    max_length_ft: 60
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Dry storage for boats on trailers, up to 60 feet, at 2435 Venice Dr E.
+      Slip rental and the fuel dock are separate from the storage lot. No
+      storage rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: "https://tahoekeysmarina.com/boats/"
+        title: Tahoe Keys Marina boats and dry storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2435%20Venice%20Dr%20E%2C%20South%20Lake%20Tahoe%2C%20CA&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-04"

@@ -5,8 +5,9 @@ state: California
 state_code: CA
 metro: Fresno
 summary: >-
-  Quality RV Storage Fresno prints enclosed and outdoor monthly rates at a
-  fenced lot on North Argyle Avenue.
+  These facilities publish RV or boat storage in Fresno. Each card uses only
+  what that page states. Quality RV Storage prints monthly rates. Valentine
+  Avenue prints size prices and does not name the billing period.
 sparefoot_slug: Fresno-CA
 neighbor_path: california/fresno
 sparefoot_note: null
@@ -45,3 +46,77 @@ listings:
       - url: https://qualityrvstorage.com/
         title: Official website
     last_verified: "2026-12-01"
+
+  - slug: fresno-rv-boat-parking-valentine
+    name: Fresno RV Boat & Truck Parking
+    street: 4315 North Valentine Avenue
+    city: Fresno
+    state_code: CA
+    postal_code: "93722"
+    lat: 36.799677
+    lng: -119.853422
+    coord_from: census-street
+    phone: "(559) 577-7753"
+    website: "https://fresnorvboatparking.godaddysites.com/"
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: 60
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Parking for boats, RVs, campers, and trucks at 4315 North Valentine
+      Avenue, with cameras and access gates. The page lists boat prices of
+      $90 for 12 to 24 feet, $100 for 25 to 30 feet, and $110 for 31 to 40
+      feet. RV and camper prices are $90 up to 24 feet, $100 for 25 to 30,
+      $110 for 31 to 40, and $125 for 41 to 60. Covered spaces are listed at
+      $90 and $115. The page does not name the billing period. No reusable
+      photo of this lot was found.
+    sources:
+      - url: "https://fresnorvboatparking.godaddysites.com/"
+        title: Fresno RV Boat and Truck Parking
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4315%20North%20Valentine%20Avenue%2C%20Fresno%2C%20CA&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-04"
+
+  - slug: dakota-park-fresno
+    name: Dakota Park Boat & RV Storage
+    street: 3515 W. Dakota Ave
+    city: Fresno
+    state_code: CA
+    postal_code: "93722"
+    lat: 36.786310
+    lng: -119.854884
+    coord_from: census-street
+    phone: "(559) 271-5300"
+    website: "https://www.dakotaparkstorage.com/rv-storage"
+    vehicles: [rv, boat]
+    storage_types: [enclosed, covered]
+    max_length_ft: null
+    clearance_ft: 14
+    power_hookups: null
+    dump_station: true
+    wash_station: true
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered, enclosed RV and boat storage at 3515 W. Dakota Ave. The page
+      says the units are 16 feet tall with 14-foot-high doors, and the
+      property has a dump station, a covered boat and RV wash, and video
+      surveillance. No rate is printed. No reusable photo of this lot was
+      found.
+    sources:
+      - url: "https://www.dakotaparkstorage.com/rv-storage"
+        title: Dakota Park RV storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3515%20W%20Dakota%20Ave%2C%20Fresno%2C%20CA&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-04"
