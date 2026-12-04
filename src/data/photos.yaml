@@ -6751,3 +6751,31 @@
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0
   credit_required: true
+- id: memphis
+  role: city
+  alt: "Downtown Memphis, Tennessee, seen from the air"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/memphis-640.webp
+    "960": photos/memphis-960.webp
+    "1280": photos/memphis-1280.webp
+  author: "Quintin Soloviev"
+  source_url: "https://commons.wikimedia.org/wiki/File:Downtown_Memphis,_Tennessee_(2026).jpg"
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  credit_required: true
+- id: shreveport
+  role: city
+  alt: "The downtown Shreveport skyline and the Texas Street bridge over the Red River"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/shreveport-640.webp
+    "960": photos/shreveport-960.webp
+    "1280": photos/shreveport-1280.webp
+  author: "Shreveport-Bossier Convention and Tourist Bureau"
+  source_url: "https://commons.wikimedia.org/wiki/File:Downtown_Shreveport_Skyline.jpg"
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  credit_required: true

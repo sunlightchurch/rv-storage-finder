@@ -1,0 +1,161 @@
+# Verified against public facility pages on 2026-12-04. See PUBLISHING.md.
+id: memphis-tn
+city: Memphis
+state: Tennessee
+state_code: TN
+metro: Memphis
+summary: >-
+  These facilities publish RV or boat storage in Memphis and Cordova. Each
+  card uses only what that page states. None of these pages prints a parking
+  rate.
+sparefoot_slug: Memphis-TN
+neighbor_path: tennessee/memphis
+sparefoot_note: null
+photo: memphis
+listings:
+  - slug: devon-germantown-memphis
+    name: Devon Self Storage
+    street: 3686 S. Germantown Rd
+    city: Memphis
+    state_code: TN
+    postal_code: "38125"
+    lat: 35.047086
+    lng: -89.823556
+    coord_from: census-street
+    phone: "(901) 756-9592"
+    website: "https://www.devonselfstorage.com/storage-locations/tn/memphis/3686-s-germantown-road"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Access Monday-Sunday 6:00 am-10:00 pm. Office Monday-Friday 9:30 am-6:00 pm, Saturday 9:00 am-5:00 pm, Sunday closed."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Germantown Road page lists outdoor parking, boat storage, and RV
+      storage. The feature list says controlled gate or door access, so the
+      gate is not marked separately. It also says there is no deposit. No
+      parking rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.devonselfstorage.com/storage-locations/tn/memphis/3686-s-germantown-road"
+        title: Devon Self Storage on Germantown Road
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3686%20S%20Germantown%20Rd%2C%20Memphis%2C%20TN&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-04"
+
+  - slug: devon-poplar-memphis
+    name: Devon Self Storage
+    street: 2700 Poplar Avenue
+    city: Memphis
+    state_code: TN
+    postal_code: "38112"
+    lat: 35.137063
+    lng: -89.973339
+    coord_from: census-street
+    phone: "(901) 327-2080"
+    website: "https://www.devonselfstorage.com/storage-locations/tn/memphis/2700-poplar-avenue"
+    vehicles: [rv, boat]
+    storage_types: [open, covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Access Monday-Sunday 6:00 am-10:00 pm. Office Monday-Friday 9:30 am-6:00 pm, Saturday 9:00 am-5:00 pm, Sunday closed."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Poplar Avenue page lists outdoor parking, covered drive-thru access,
+      boat storage, and RV storage, and says the property is fully fenced.
+      The feature list also says controlled gate or door access, so the gate
+      is not marked separately. No parking rate is printed. No reusable photo
+      of this lot was found.
+    sources:
+      - url: "https://www.devonselfstorage.com/storage-locations/tn/memphis/2700-poplar-avenue"
+        title: Devon Self Storage on Poplar Avenue
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2700%20Poplar%20Avenue%2C%20Memphis%2C%20TN&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-04"
+
+  - slug: germantown-storage-hacks-cross
+    name: Germantown Storage
+    street: 3275 Hacks Cross Rd
+    city: Memphis
+    state_code: TN
+    postal_code: "38125"
+    lat: 35.059814
+    lng: -89.793277
+    coord_from: census-street
+    phone: "(901) 754-4444"
+    website: "https://www.germantownstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The page says both Germantown Storage lots park an RV, trailer, boat, or
+      camper, with 24/7 gate access and security cameras. This card is the
+      Hacks Cross Road lot in Memphis. No parking rate is printed. No reusable
+      photo of this lot was found.
+    sources:
+      - url: "https://www.germantownstorage.com/"
+        title: Germantown Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3275%20Hacks%20Cross%20Rd%2C%20Memphis%2C%20TN&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-04"
+
+  - slug: germantown-storage-cordova
+    name: Germantown Storage
+    street: 428 S. Germantown Pkwy
+    city: Cordova
+    state_code: TN
+    postal_code: "38018"
+    lat: 35.119793
+    lng: -89.800136
+    coord_from: census-street
+    phone: "(901) 754-1111"
+    website: null
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The same page lists this Cordova lot at 428 S. Germantown Pkwy and says
+      both facilities park an RV, trailer, boat, or camper, with 24/7 gate
+      access and security cameras. No parking rate is printed. No reusable
+      photo of this lot was found.
+    sources:
+      - url: "https://www.germantownstorage.com/"
+        title: Germantown Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=428%20S%20Germantown%20Pkwy%2C%20Cordova%2C%20TN&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-04"
