@@ -6779,3 +6779,45 @@
   license: CC BY 2.0
   license_url: https://creativecommons.org/licenses/by/2.0
   credit_required: true
+- id: palm-springs
+  role: city
+  alt: "A plaza in Palm Springs, California"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/palm-springs-640.webp
+    "960": photos/palm-springs-960.webp
+    "1280": photos/palm-springs-1280.webp
+  author: "Another Believer"
+  source_url: "https://commons.wikimedia.org/wiki/File:Palm_Springs,_CA,_2024_-_060.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: victorville
+  role: city
+  alt: "Houses along Spring Valley Lake in Victorville, California"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/victorville-640.webp
+    "960": photos/victorville-960.webp
+    "1280": photos/victorville-1280.webp
+  author: "Thomas from USA"
+  source_url: "https://commons.wikimedia.org/wiki/File:Victorville_banner_Spring_Valley_Lake.png"
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  credit_required: true
+- id: rock-hill
+  role: city
+  alt: "The Citizens Bank building in downtown Rock Hill, South Carolina"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/rock-hill-640.webp
+    "960": photos/rock-hill-960.webp
+    "1280": photos/rock-hill-1280.webp
+  author: "Bill Fitzpatrick"
+  source_url: "https://commons.wikimedia.org/wiki/File:Rock_Hill_Downtown_Historic_District.jpg"
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true

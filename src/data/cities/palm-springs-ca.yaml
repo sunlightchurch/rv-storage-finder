@@ -1,0 +1,123 @@
+# Verified against public facility pages on 2026-12-04. See PUBLISHING.md.
+id: palm-springs-ca
+city: Palm Springs
+state: California
+state_code: CA
+metro: Coachella Valley
+summary: >-
+  These facilities publish RV or boat storage in Palm Springs and Indio. Each
+  card uses only what that page states. StorQuest prints a monthly rate for
+  one parking space.
+sparefoot_slug: Palm-Springs-CA
+neighbor_path: california/palm-springs
+sparefoot_note: null
+photo: palm-springs
+listings:
+  - slug: indio-palms-rv-storage
+    name: IndioPalms RV Storage
+    street: 45755 Commerce St
+    city: Indio
+    state_code: CA
+    postal_code: "92201"
+    lat: 33.716221
+    lng: -116.203352
+    coord_from: census-street
+    phone: "(442) 529-3333"
+    website: "https://www.westcoastselfstorage.com/self-storage/california/indio-rv-storage/"
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: 45
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "6:00 am-10:00 pm."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered and uncovered RV and boat spaces at 45755 Commerce St. Uncovered
+      spaces run 24 to 42 feet deep, and covered spaces run 19 to 45 feet,
+      with some pull-through stalls. Entry is an automatic gate with a
+      personal code. No monthly rate is printed. No reusable photo of this
+      lot was found.
+    sources:
+      - url: "https://www.westcoastselfstorage.com/self-storage/california/indio-rv-storage/"
+        title: IndioPalms RV Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=45755%20Commerce%20St%2C%20Indio%2C%20CA&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-04"
+
+  - slug: sun-valley-indian-canyon
+    name: Sun Valley Storage
+    street: 19125 N. Indian Canyon Dr
+    city: Palm Springs
+    state_code: CA
+    postal_code: "92258"
+    lat: null
+    lng: null
+    phone: "(760) 325-2424"
+    website: "https://www.sunvalleystorage.com/19125-n-indian-canyon-dr-palm-springs-ca-92258"
+    vehicles: [rv, boat]
+    storage_types: [covered, enclosed, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor climate-controlled parking and outdoor parking for RVs, cars,
+      boats, and motorhomes at 19125 N. Indian Canyon Dr. The page lists the
+      lot as fenced, gated, and covered. A $50 savings offer is a promotion.
+      No monthly parking rate is printed. The Census address search did not
+      match this street, so the pin uses the ZIP the page prints. No reusable
+      photo of this lot was found.
+    sources:
+      - url: "https://www.sunvalleystorage.com/19125-n-indian-canyon-dr-palm-springs-ca-92258"
+        title: Sun Valley Storage on Indian Canyon Drive
+    last_verified: "2026-12-04"
+
+  - slug: storquest-tamarisk-palm-springs
+    name: StorQuest Self Storage
+    street: 2711 Tamarisk Rd
+    city: Palm Springs
+    state_code: CA
+    postal_code: "92262"
+    lat: 33.834016
+    lng: -116.517171
+    coord_from: census-street
+    phone: "(760) 989-4016"
+    website: "https://www.storquest.com/self-storage/ca/palm-springs/2711-tamarisk-road"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Mon-Sat 9:00 am-6:00 pm. Sun 10:00 am-5:00 pm."
+    fees:
+      admin: "$29"
+    price_notes: "The printed vehicle parking space is 9 by 20 at $90 a month."
+    waitlist: null
+    notes: >-
+      The Tamarisk Road page says vehicle parking welcomes RVs, boats, and
+      other vehicles. The only priced parking space on the list is 9 by 20.
+      A lower first-month figure is a promotion. A one-time admin fee is $29.
+      No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.storquest.com/self-storage/ca/palm-springs/2711-tamarisk-road"
+        title: StorQuest on Tamarisk Road
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2711%20Tamarisk%20Rd%2C%20Palm%20Springs%2C%20CA&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-04"

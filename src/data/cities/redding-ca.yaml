@@ -5,8 +5,8 @@ state: California
 state_code: CA
 metro: Redding
 summary: >-
-  Shasta Lake RV Boat and Mini Storage prints monthly prices for its largest
-  units, which the page says can hold a boat, at 14700 Wonderland Blvd.
+  These facilities publish RV or boat storage in Redding. Each card uses only
+  what that page states. Both pages print a monthly rate.
 sparefoot_slug: Redding-CA
 neighbor_path: california/redding
 sparefoot_note: null
@@ -45,3 +45,39 @@ listings:
       - url: https://www.shastalakestorage.com/pages/rent-storage-redding-ca-96003
         title: Rent page
     last_verified: "2026-12-01"
+
+  - slug: aaa-mini-rv-tarmac
+    name: AAA Mini & RV Storage
+    street: 2680 Tarmac Road
+    city: Redding
+    state_code: CA
+    postal_code: "96003"
+    lat: 40.571284
+    lng: -122.320903
+    coord_from: census-street
+    phone: "(530) 221-8500"
+    website: "https://www.reddingrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: 45
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: false
+    access_hours: "Access Sunday-Saturday 7:00 am-7:00 pm. The hours table says the office is Monday-Saturday 8:00 am-5:00 pm, closed 1:00 pm-2:00 pm, and Sunday by appointment."
+    price_notes: "Vehicle and other units start at $160 a month."
+    waitlist: null
+    notes: >-
+      Mini, RV, and boat storage at 2680 Tarmac Road. The page says units run
+      from 5 by 5 to 14 by 45, with alarmed doors, perimeter fencing, and
+      cameras. Smaller unit prices are not the vehicle rate. No reusable photo
+      of this lot was found.
+    sources:
+      - url: "https://www.reddingrvstorage.com/"
+        title: AAA Mini and RV Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2680%20Tarmac%20Road%2C%20Redding%2C%20CA&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-04"
