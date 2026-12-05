@@ -1,0 +1,120 @@
+# Verified against public facility pages on 2026-12-04. See PUBLISHING.md.
+id: rock-hill-sc
+city: Rock Hill
+state: South Carolina
+state_code: SC
+metro: Rock Hill
+summary: >-
+  These facilities publish RV or boat storage in Rock Hill and Fort Mill. Each
+  card uses only what that page states. Efaw prints starting monthly rates.
+sparefoot_slug: Rock-Hill-SC
+neighbor_path: south-carolina/rock-hill
+sparefoot_note: null
+photo: rock-hill
+listings:
+  - slug: secure-it-carolina-place
+    name: Secure It Boat and RV Storage
+    street: 2152 Carolina Place Dr
+    city: Fort Mill
+    state_code: SC
+    postal_code: "29708"
+    lat: 35.032620
+    lng: -80.966531
+    coord_from: census-street
+    phone: "(803) 887-2427"
+    website: "https://www.secureitboatandrvstorage.com/2152-carolina-place-dr-fort-mill-sc-29708"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Uncovered RV, car, and boat parking at 2152 Carolina Place Dr. The page
+      says access is 24 hours, and the lot is fenced, gated, and covered by
+      security cameras. No monthly rate is printed. No reusable photo of this
+      lot was found.
+    sources:
+      - url: "https://www.secureitboatandrvstorage.com/2152-carolina-place-dr-fort-mill-sc-29708"
+        title: Secure It Boat and RV Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2152%20Carolina%20Place%20Dr%2C%20Fort%20Mill%2C%20SC&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-04"
+
+  - slug: slate-storage-coltharp
+    name: Slate Storage Boat RV
+    street: 2120 Coltharp Rd
+    city: Fort Mill
+    state_code: SC
+    postal_code: "29708"
+    lat: 35.043153
+    lng: -80.961155
+    coord_from: census-street
+    phone: "(803) 974-7460"
+    website: "https://www.slatestorageboatrv.com/storage-units/south-carolina/fort-mill/slate-storage-boat-rv-3502154/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 55
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate 6:00 am-10:00 pm daily."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor boat, RV, and car parking at 2120 Coltharp Rd, in spaces from
+      10 by 17 to 12 by 55. The page says the gate is open 6:00 am to 10:00
+      pm and cameras are on. The unit list shows dollar amounts and does not
+      say the billing period, so those figures are not used as a monthly rate.
+      No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.slatestorageboatrv.com/storage-units/south-carolina/fort-mill/slate-storage-boat-rv-3502154/"
+        title: Slate Storage Boat RV in Fort Mill
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2120%20Coltharp%20Rd%2C%20Fort%20Mill%2C%20SC&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-04"
+
+  - slug: efaw-weatherwood-rock-hill
+    name: Efaw Rental Properties
+    street: 108 Weatherwood Street
+    city: Rock Hill
+    state_code: SC
+    postal_code: "29732"
+    lat: 34.979321
+    lng: -81.081321
+    coord_from: census-street
+    phone: "(803) 328-7243"
+    website: "https://efawrentalproperties.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    access_hours: "Access is 24 hours. Office Monday-Friday 8:00 am-5:00 pm."
+    price_notes: "A 10 by 10 starts at $60 a month. A 10 by 20 starts at $70 a month. A 10 by 40 starts at $80 a month."
+    waitlist: null
+    notes: >-
+      Outdoor gravel parking for boats, RVs, and campers at 108 Weatherwood
+      Street. The page says the lot is gated and access is 24 hours. The
+      first month free is a promotion. No reusable photo of this lot was found.
+    sources:
+      - url: "https://efawrentalproperties.com/"
+        title: Efaw Rental Properties
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=108%20Weatherwood%20Street%2C%20Rock%20Hill%2C%20SC&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-04"

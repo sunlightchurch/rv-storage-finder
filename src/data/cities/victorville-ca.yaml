@@ -1,0 +1,124 @@
+# Verified against public facility pages on 2026-12-04. See PUBLISHING.md.
+id: victorville-ca
+city: Victorville
+state: California
+state_code: CA
+metro: High Desert
+summary: >-
+  These facilities publish RV or boat storage in Victorville and Apple Valley.
+  Each card uses only what that page states. None of these pages prints a
+  monthly parking rate.
+sparefoot_slug: Victorville-CA
+neighbor_path: california/victorville
+sparefoot_note: null
+photo: victorville
+listings:
+  - slug: bear-valley-apatite-victorville
+    name: Bear Valley Apatite Self Storage
+    street: 12217 Apatite Ave
+    city: Victorville
+    state_code: CA
+    postal_code: "92395"
+    lat: 34.473726
+    lng: -117.285984
+    coord_from: census-street
+    phone: "(760) 780-1039"
+    website: "https://www.storageinvictorville.com/12217-apatite-ave-victorville-ca-92395"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "General access Sunday-Saturday 6:00 am-8:00 pm. RV storage access 8:00 am-5:00 pm daily. Office Sunday 10:00 am-3:00 pm, Monday-Saturday 8:00 am-5:00 pm."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outside RV, car, and boat parking at 12217 Apatite Ave. The page says
+      the outside RV area is one acre, and the lot is fenced, gated, and
+      covered by security cameras. No monthly rate is printed. No reusable
+      photo of this lot was found.
+    sources:
+      - url: "https://www.storageinvictorville.com/12217-apatite-ave-victorville-ca-92395"
+        title: Bear Valley Apatite Self Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=12217%20Apatite%20Ave%2C%20Victorville%2C%20CA&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-04"
+
+  - slug: devon-apple-valley-highway-18
+    name: Devon Self Storage
+    street: 22075 Highway 18
+    city: Apple Valley
+    state_code: CA
+    postal_code: "92307"
+    lat: 34.500492
+    lng: -117.188009
+    coord_from: census-street
+    phone: "(760) 242-8040"
+    website: "https://www.devonselfstorage.com/storage-locations/ca/apple-valley/22075-highway-18"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Access Monday-Sunday 6:00 am-10:00 pm. Office Monday-Friday 9:30 am-6:00 pm, Saturday 9:00 am-5:00 pm, Sunday closed."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Highway 18 page lists outdoor parking, RV storage, and boat storage.
+      The feature list says controlled gate or door access, so the gate is not
+      marked separately. It also says there is no deposit. No parking rate is
+      printed. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.devonselfstorage.com/storage-locations/ca/apple-valley/22075-highway-18"
+        title: Devon Self Storage on Highway 18
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=22075%20Highway%2018%2C%20Apple%20Valley%2C%20CA&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-04"
+
+  - slug: apple-rv-dale-evans
+    name: Apple RV & Boat Storage
+    street: 15000 Dale Evans Parkway
+    city: Apple Valley
+    state_code: CA
+    postal_code: "92307"
+    lat: 34.527994
+    lng: -117.211065
+    coord_from: census-street
+    phone: "(760) 444-4849"
+    website: "https://applervstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: true
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor and outdoor storage for boats and RVs at 15000 Dale Evans
+      Parkway. The page says the lot is fenced and gated, with video
+      surveillance, a dump station, electrical access, and a freshwater fill
+      station. A claim of rates up to 50 percent lower is not a printed
+      monthly price. No reusable photo of this lot was found.
+    sources:
+      - url: "https://applervstorage.com/"
+        title: Apple RV and Boat Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=15000%20Dale%20Evans%20Parkway%2C%20Apple%20Valley%2C%20CA&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-04"

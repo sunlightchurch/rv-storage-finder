@@ -5,8 +5,8 @@ state: California
 state_code: CA
 metro: Chico
 summary: >-
-  C&C Storage prints a monthly price for uncovered RV, boat, and trailer
-  parking at 41 Sandhill Court.
+  These facilities publish RV or boat storage in Chico. Each card uses only
+  what that page states. C&C Storage and Anchor Storage print monthly rates.
 sparefoot_slug: Chico-CA
 neighbor_path: california/chico
 sparefoot_note: null
@@ -44,3 +44,38 @@ listings:
       - url: https://ccstorage.net/rv-boat.php/
         title: RV and boat storage page
     last_verified: "2026-12-01"
+
+  - slug: anchor-storage-chico
+    name: Anchor Storage
+    street: 725 Eaton Rd
+    city: Chico
+    state_code: CA
+    postal_code: "95973"
+    lat: 39.775696
+    lng: -121.861458
+    coord_from: census-street
+    phone: "(530) 342-2996"
+    website: "https://anchorstoragechico.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Gate summer 7:00 am-9:00 pm daily. Gate winter 7:00 am-7:00 pm daily. Office Monday-Friday 9:00 am-5:00 pm, Saturday 9:00 am-3:00 pm, Sunday closed."
+    price_notes: "Outdoor lots for RVs, boats, and vehicles are $40 to $50 a month."
+    waitlist: null
+    notes: >-
+      Outdoor spots for vehicles, boats, and RVs at 725 Eaton Rd, with a coded
+      security gate. Indoor units are also listed and are not the outdoor
+      rate. No reusable photo of this lot was found.
+    sources:
+      - url: "https://anchorstoragechico.com/"
+        title: Anchor Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=725%20Eaton%20Rd%2C%20Chico%2C%20CA&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-04"
