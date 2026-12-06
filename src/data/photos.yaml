@@ -6821,3 +6821,73 @@
   license: CC BY-SA 3.0
   license_url: https://creativecommons.org/licenses/by-sa/3.0
   credit_required: true
+- id: mooresville
+  role: city
+  alt: "Broad Street in downtown Mooresville, North Carolina"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/mooresville-640.webp
+    "960": photos/mooresville-960.webp
+    "1280": photos/mooresville-1280.webp
+  author: "Cdtew at English Wikipedia"
+  source_url: "https://commons.wikimedia.org/wiki/File:Mooresville_Historic_District_(Broad_Street).jpg"
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+- id: chapin
+  role: city
+  alt: "A swing beside Lake Murray at Pine Island, South Carolina"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/chapin-640.webp
+    "960": photos/chapin-960.webp
+    "1280": photos/chapin-1280.webp
+  author: "Thomas Kirchel"
+  source_url: "https://commons.wikimedia.org/wiki/File:Pine_Island_State_Park_Lake_Murray,_SC.jpg"
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit_required: false
+- id: kingman
+  role: city
+  alt: "The Masonic Temple on a downtown street in Kingman, Arizona"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/kingman-640.webp
+    "960": photos/kingman-960.webp
+    "1280": photos/kingman-1280.webp
+  author: "Ken Lund"
+  source_url: "https://commons.wikimedia.org/wiki/File:Downtown_Kingman,_Arizona_(2640160456).jpg"
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  credit_required: true
+- id: pahrump
+  role: city
+  alt: "A pond at sunset in Pahrump, Nevada"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/pahrump-640.webp
+    "960": photos/pahrump-960.webp
+    "1280": photos/pahrump-1280.webp
+  author: "Alexis Jazz"
+  source_url: "https://commons.wikimedia.org/wiki/File:Pahrump,_Nevada_-_Environment_056_pond,_trees,_sunset.jpg"
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  credit_required: true
+- id: kerrville
+  role: city
+  alt: "The Riverside Nature Center in Kerrville, Texas"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/kerrville-640.webp
+    "960": photos/kerrville-960.webp
+    "1280": photos/kerrville-1280.webp
+  author: "Larry D. Moore"
+  source_url: "https://commons.wikimedia.org/wiki/File:Riverside_nature_center_kerrville_tx.jpg"
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  credit_required: true

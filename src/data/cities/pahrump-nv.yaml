@@ -1,0 +1,122 @@
+# Verified against public facility pages on 2026-12-06. See PUBLISHING.md.
+id: pahrump-nv
+city: Pahrump
+state: Nevada
+state_code: NV
+metro: Pahrump
+summary: >-
+  These facilities publish RV or boat storage in Pahrump. Each card uses only
+  what that page states. King's Truck & RV prints monthly rates.
+sparefoot_slug: Pahrump-NV
+neighbor_path: nevada/pahrump
+sparefoot_note: null
+photo: pahrump
+listings:
+  - slug: price-is-right-pahrump
+    name: "Price Is Right Mini & RV Storage"
+    street: 3620 Thousandaire Blvd
+    city: Pahrump
+    state_code: NV
+    postal_code: "89061"
+    lat: 36.131885
+    lng: -115.946795
+    coord_from: census-street
+    phone: "(775) 751-2255"
+    website: "https://www.priceisrightminirvstorage.com/rv-storage/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Access 5:00 am-10:00 pm, seven days. Office Monday-Friday 8:00 am-4:00 pm, Saturday by appointment, Sunday 10:00 am-3:00 pm."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat, RV, and auto parking at 3620 Thousandaire Blvd. Spaces are 10 feet
+      wide and 20, 30, or 40 feet long. No monthly rate is printed. No
+      reusable photo of this lot was found.
+    sources:
+      - url: "https://www.priceisrightminirvstorage.com/rv-storage/"
+        title: Price Is Right RV storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3620%20Thousandaire%20Blvd%2C%20Pahrump%2C%20NV%2089061&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-06"
+
+  - slug: highway-160-simkins
+    name: Highway 160 Self Storage
+    street: 900 E Simkins Rd
+    city: Pahrump
+    state_code: NV
+    postal_code: "89060"
+    lat: 36.278513
+    lng: -115.997950
+    coord_from: census-street
+    phone: "(775) 277-6197"
+    website: "https://www.highway160selfstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    access_hours: "Office seven days, 9:00 am-5:00 pm."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor parking for RVs, boats, and trailers at 900 E Simkins Rd, the
+      address the page gives for the main office. It also says covered vehicle
+      parking is available, and the lot is fenced and gated with cameras. The
+      page names Oxbow Avenue and East Basin Road properties without street
+      numbers. No vehicle rate is printed. No reusable photo of this lot was
+      found.
+    sources:
+      - url: "https://www.highway160selfstorage.com/"
+        title: Highway 160 Self Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=900%20E%20Simkins%20Rd%2C%20Pahrump%2C%20NV%2089060&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-06"
+
+  - slug: kings-truck-rv-pahrump
+    name: "King's Truck & RV"
+    street: 3681 W Bell Vista Ave
+    city: Pahrump
+    state_code: NV
+    postal_code: "89060"
+    lat: 36.263579
+    lng: -116.081064
+    coord_from: census-street
+    phone: "(775) 751-1007"
+    website: "https://www.kingstruckrv.com/vehicleparkingstorage"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 45
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    access_hours: "The page calls the lot a 24/7 drop-off lot. Office Monday-Friday 7:00 am-5:00 pm."
+    price_notes: "After the introductory period, RV storage is $59 a month. Boat storage starts at $65 a month."
+    waitlist: null
+    notes: >-
+      Outdoor storage for RVs up to 45 feet, and for boats, at 3681 W Bell
+      Vista Ave. The page prints an introductory RV offer of $1 for the first
+      3 months. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.kingstruckrv.com/vehicleparkingstorage"
+        title: King's Truck and RV vehicle storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3681%20W%20Bell%20Vista%20Ave%2C%20Pahrump%2C%20NV%2089060&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-06"

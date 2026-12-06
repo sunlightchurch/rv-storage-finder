@@ -1,0 +1,156 @@
+# Verified against public facility pages on 2026-12-06. See PUBLISHING.md.
+id: mooresville-nc
+city: Mooresville
+state: North Carolina
+state_code: NC
+metro: Lake Norman
+summary: >-
+  These facilities publish RV or boat storage in Mooresville and Troutman.
+  Each card uses only what that page states. Premier prints monthly rates.
+sparefoot_slug: Mooresville-NC
+neighbor_path: north-carolina/mooresville
+sparefoot_note: null
+photo: mooresville
+listings:
+  - slug: premier-flower-house-troutman
+    name: "Premier Boat & RV Storage of Lake Norman"
+    street: 267 Flower House Loop
+    city: Troutman
+    state_code: NC
+    postal_code: "28166"
+    lat: 35.668954
+    lng: -80.861417
+    coord_from: census-street
+    phone: "(704) 528-2628"
+    website: "https://www.premierboatrvstoragelkn.com/"
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: 70
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: true
+    gated: true
+    cameras: null
+    access_24h: true
+    access_hours: "Access is 24 hours. Office Monday 11:00 am-3:00 pm, Tuesday-Friday 11:00 am-4:00 pm, Saturday 10:00 am-2:00 pm, Sunday closed."
+    price_notes: "Uncovered spaces are $80 a month for 12 by 30, $98 a month for 12 by 40, $115 a month for 12 by 45, $180 a month for 12 by 60, and $200 a month for a 12 by 70 pull-through. Covered spaces are $150 a month for 12 by 30, $200 a month for 12 by 40, $330 a month for 12 by 60, and $380 a month for a 12 by 70 pull-through."
+    waitlist: null
+    notes: >-
+      Covered and uncovered RV and boat parking at 267 Flower House Loop in
+      Troutman, with a gate, a wash area, and spaces up to 70 feet. No
+      reusable photo of this lot was found.
+    sources:
+      - url: "https://www.premierboatrvstoragelkn.com/"
+        title: Premier Boat and RV Storage of Lake Norman
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=267%20Flower%20House%20Loop%2C%20Troutman%2C%20NC%2028166&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-06"
+
+  - slug: exit-42-houston-road
+    name: Exit 42 Self Storage
+    street: 139 Houston Road
+    city: Troutman
+    state_code: NC
+    postal_code: "28166"
+    lat: 35.680409
+    lng: -80.856320
+    coord_from: census-street
+    phone: "(704) 528-0300"
+    website: "https://exit42storage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Houston Road page lists boat and RV storage, with 24-hour secured
+      access, security cameras, and a fenced perimeter. A second month free is
+      a promotion. No parking rate is printed. No reusable photo of this lot
+      was found.
+    sources:
+      - url: "https://exit42storage.com/"
+        title: Exit 42 Self Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=139%20Houston%20Road%2C%20Troutman%2C%20NC%2028166&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-06"
+
+  - slug: race-city-marine-lockers
+    name: "Boat & RV Lockers at Race City Marine"
+    street: 1192 River Hwy
+    city: Mooresville
+    state_code: NC
+    postal_code: "28117"
+    lat: 35.603178
+    lng: -80.911454
+    coord_from: census-street
+    phone: "(704) 908-6009"
+    website: "https://www.boatlockers.com/1192-river-hwy-mooresville-nc-28117"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access Sunday-Saturday 6:00 am-10:00 pm. Office Sunday-Saturday 9:00 am-5:00 pm."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor boat and RV lockers with garage doors at 1192 River Hwy. The page
+      says the lot is fenced and gated, with cameras and a coded gate. The
+      unit list did not load a monthly rate. No reusable photo of this lot was
+      found.
+    sources:
+      - url: "https://www.boatlockers.com/1192-river-hwy-mooresville-nc-28117"
+        title: Boat and RV Lockers at Race City Marine
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1192%20River%20Hwy%2C%20Mooresville%2C%20NC%2028117&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-06"
+
+  - slug: kc-mini-alexander-acres
+    name: KC Mini Storage
+    street: 111 Alexander Acres Road
+    city: Mooresville
+    state_code: NC
+    postal_code: "28115"
+    lat: 35.598733
+    lng: -80.767589
+    coord_from: census-street
+    phone: "(704) 663-0411"
+    website: "https://www.kcministoragenc.com/self-storage-mooresville-nc-f5268"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access Sunday-Saturday 6:00 am-10:00 pm. Office Monday-Friday 8:00 am-5:00 pm, Saturday 8:00 am-12:00 pm, Sunday closed."
+    fees:
+      deposit: No deposit required.
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Open-air parking for boats, RVs, and cars at 111 Alexander Acres Road.
+      The page says the lot is fenced, gated, and covered by security cameras.
+      No parking rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.kcministoragenc.com/self-storage-mooresville-nc-f5268"
+        title: KC Mini Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=111%20Alexander%20Acres%20Road%2C%20Mooresville%2C%20NC%2028115&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-06"

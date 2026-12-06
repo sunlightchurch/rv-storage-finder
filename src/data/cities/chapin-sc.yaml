@@ -1,0 +1,116 @@
+# Verified against public facility pages on 2026-12-06. See PUBLISHING.md.
+id: chapin-sc
+city: Chapin
+state: South Carolina
+state_code: SC
+metro: Lake Murray
+summary: >-
+  These facilities publish RV or boat storage in Chapin, near Lake Murray.
+  Each card uses only what that page states. Fulmer prints monthly rates.
+sparefoot_slug: Chapin-SC
+neighbor_path: south-carolina/chapin
+sparefoot_note: null
+photo: chapin
+listings:
+  - slug: fulmer-chapin
+    name: "Fulmer Boat & RV Storage"
+    street: 214 St. Peters Church Rd
+    city: Chapin
+    state_code: SC
+    postal_code: "29036"
+    lat: 34.166511
+    lng: -81.360720
+    coord_from: census-street
+    phone: "(803) 345-8088"
+    website: "https://fulmerboatrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: "Covered units are $130 a month. Uncovered spaces are $35 a month for 12 by 20, $40 a month for 12 by 25, $45 a month for 12 by 30, $55 a month for 12 by 35, and $60 a month for 12 by 40."
+    waitlist: null
+    notes: >-
+      Covered and uncovered boat and RV storage at 214 St. Peters Church Rd.
+      The page says access is 24 hours with a personal gate code, the area is
+      fenced, and covered units have electricity. A second phone, (803)
+      600-7120, is also printed. No reusable photo of this lot was found.
+    sources:
+      - url: "https://fulmerboatrvstorage.com/"
+        title: Fulmer Boat and RV Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=214%20St.%20Peters%20Church%20Rd%2C%20Chapin%2C%20SC&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-06"
+
+  - slug: boat-yard-chapin
+    name: The Boat Yard
+    street: 1006 Putnam Dr
+    city: Chapin
+    state_code: SC
+    postal_code: "29036"
+    lat: 34.092721
+    lng: -81.332195
+    coord_from: census-street
+    phone: "(803) 319-5049"
+    website: "https://www.theboatyardchapin.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: 30
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat storage at 1006 Putnam Dr. The unit list includes a 10 by 30 space
+      labeled for a boat or RV, and it says to contact the facility for unit
+      pricing. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.theboatyardchapin.com/"
+        title: The Boat Yard
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1006%20Putnam%20Dr%2C%20Chapin%2C%20SC%2029036&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-06"
+
+  - slug: lighthouse-marina-chapin
+    name: Lighthouse Marina
+    street: 1925 Johnson Marina Road
+    city: Chapin
+    state_code: SC
+    postal_code: "29036"
+    lat: 34.120499
+    lng: -81.276796
+    coord_from: census-street
+    phone: "(803) 749-1554"
+    website: "https://www.lighthousemarinasc.com/"
+    vehicles: [boat]
+    storage_types: []
+    max_length_ft: 32
+    clearance_ft: null
+    power_hookups: null
+    dump_station: true
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Dry-stack storage for boats up to 32 feet at 1925 Johnson Marina Road,
+      plus wet slips. The page says the marina has a pump-out service. No
+      dry-stack rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.lighthousemarinasc.com/"
+        title: Lighthouse Marina
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1925%20Johnson%20Marina%20Road%2C%20Chapin%2C%20SC%2029036&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-06"

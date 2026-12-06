@@ -1,0 +1,189 @@
+# Verified against public facility pages on 2026-12-06. See PUBLISHING.md.
+id: kerrville-tx
+city: Kerrville
+state: Texas
+state_code: TX
+metro: Kerrville
+summary: >-
+  These facilities publish RV or boat storage in Kerrville. Each card uses
+  only what that page states. None of these pages prints a monthly parking
+  rate.
+sparefoot_slug: Kerrville-TX
+neighbor_path: texas/kerrville
+sparefoot_note: null
+photo: kerrville
+listings:
+  - slug: access-storage-kerrville
+    name: Access Storage
+    street: 3540 Bandera Highway
+    city: Kerrville
+    state_code: TX
+    postal_code: "78028"
+    lat: 29.971743
+    lng: -99.112016
+    coord_from: census-street
+    phone: "(830) 792-4141"
+    website: "https://accessastorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Gate access is 24 hours. Office Monday-Friday 8:30 am-12:00 pm and 1:15 pm-3:00 pm."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat storage, covered RV storage, and non-covered RV storage at 3540
+      Bandera Highway. The page says the facility is gated, with more than 40
+      cameras. No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: "https://accessastorage.com/"
+        title: Access Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3540%20Bandera%20Highway%2C%20Kerrville%2C%20TX%2078028&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-06"
+
+  - slug: safe-secure-kerrville-airport
+    name: "Safe & Secure Storage of Kerrville - Airport"
+    street: 4844 Texas 27
+    city: Kerrville
+    state_code: TX
+    postal_code: "78028"
+    lat: null
+    lng: null
+    phone: "(830) 299-3992"
+    website: "https://www.safeandsecurestoragetx.com/facility/safe-and-secure-storage-of-kerrville-airport"
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access Sunday-Saturday 6:00 am-11:00 pm. Call hours Monday-Saturday 8:00 am-5:30 pm."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor and outdoor parking for RVs, cars, and boats at 4844 Texas 27.
+      The page says the lot is fenced and gated, with video surveillance. The
+      Census address search did not match this street, so the pin uses the ZIP
+      the page prints. No rate is printed. No reusable photo of this lot was
+      found.
+    sources:
+      - url: "https://www.safeandsecurestoragetx.com/facility/safe-and-secure-storage-of-kerrville-airport"
+        title: Safe and Secure Storage of Kerrville, Airport
+    last_verified: "2026-12-06"
+
+  - slug: safe-secure-kerrville-west
+    name: "Safe & Secure Storage of Kerrville - West"
+    street: 2420 Junction Hwy
+    city: Kerrville
+    state_code: TX
+    postal_code: "78028"
+    lat: 30.073222
+    lng: -99.200826
+    coord_from: census-street
+    phone: "(830) 299-3992"
+    website: "https://www.safeandsecurestoragetx.com/facility/safe-and-secure-storage-of-kerrville-west"
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access Sunday-Saturday 6:00 am-11:00 pm. Call hours Monday-Saturday 8:00 am-5:30 pm."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor and outdoor parking for RVs, cars, and boats at 2420 Junction
+      Hwy. The page says the lot is fenced and gated, with video surveillance.
+      No rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.safeandsecurestoragetx.com/facility/safe-and-secure-storage-of-kerrville-west"
+        title: Safe and Secure Storage of Kerrville, West
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2420%20Junction%20Hwy%2C%20Kerrville%2C%20TX%2078028&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-06"
+
+  - slug: safe-secure-kerrville-south
+    name: "Safe & Secure Storage of Kerrville - South"
+    street: 3035 Medina Highway
+    city: Kerrville
+    state_code: TX
+    postal_code: "78028"
+    lat: 29.983678
+    lng: -99.159693
+    coord_from: census-street
+    phone: "(830) 299-3992"
+    website: "https://www.safeandsecurestoragetx.com/facility/safe-and-secure-storage-of-kerrville-south"
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access Sunday-Saturday 6:00 am-11:00 pm. Call hours Monday-Saturday 8:00 am-5:30 pm."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor and outdoor parking for RVs, cars, and boats at 3035 Medina
+      Highway. The page says the lot is fenced and gated, with video
+      surveillance. No rate is printed. No reusable photo of this lot was
+      found.
+    sources:
+      - url: "https://www.safeandsecurestoragetx.com/facility/safe-and-secure-storage-of-kerrville-south"
+        title: Safe and Secure Storage of Kerrville, South
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3035%20Medina%20Highway%2C%20Kerrville%2C%20TX%2078028&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-06"
+
+  - slug: stuff-safe-junction-kerrville
+    name: Stuff Safe Storage
+    street: 2933 Junction Hwy
+    city: Kerrville
+    state_code: TX
+    postal_code: "78028"
+    lat: 30.072780
+    lng: -99.217237
+    coord_from: census-street
+    phone: "(830) 353-8583"
+    website: "https://stuffsafesecurestorage.com/junction-highway-kerrville/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Gate hours are 24 hours. Office weekdays 9:00 am-3:00 pm. Weekends by appointment."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Paved parking for RVs and boats at 2933 Junction Hwy. The page says
+      access is 24 hours, with cameras and a gated entry. No rate is printed.
+      No reusable photo of this lot was found.
+    sources:
+      - url: "https://stuffsafesecurestorage.com/junction-highway-kerrville/"
+        title: Stuff Safe Storage on Junction Highway
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2933%20Junction%20Hwy%2C%20Kerrville%2C%20TX%2078028&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-06"
