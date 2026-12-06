@@ -1,0 +1,127 @@
+# Verified against public facility pages on 2026-12-06. See PUBLISHING.md.
+id: kingman-az
+city: Kingman
+state: Arizona
+state_code: AZ
+metro: Kingman
+summary: >-
+  These facilities publish RV or boat storage in Kingman. Each card uses only
+  what that page states. High Desert and Mohave Storage print monthly rates.
+sparefoot_slug: Kingman-AZ
+neighbor_path: arizona/kingman
+sparefoot_note: null
+photo: kingman
+listings:
+  - slug: high-desert-railroad-kingman
+    name: High Desert Boat and RV Storage
+    street: 698 Railroad St
+    city: Kingman
+    state_code: AZ
+    postal_code: "86401"
+    lat: 35.196260
+    lng: -114.026174
+    coord_from: census-street
+    phone: "(928) 224-9166"
+    website: "https://www.highdesertrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 50
+    clearance_ft: 16
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Access is 24 hours. Office Monday-Friday 9:00 am-5:00 pm. Saturday and Sunday by appointment."
+    price_notes: "A 16 by 50 by 16 unit is $400 a month. An extra-large 66 by 50 by 16 unit is $3,000 a month."
+    waitlist: null
+    notes: >-
+      Enclosed boat and RV units at 698 Railroad St, with garage doors, a
+      gate, video surveillance, and 110-volt power in every unit. The doors
+      are 16 feet high by 14 feet wide. No reusable photo of this lot was
+      found.
+    sources:
+      - url: "https://www.highdesertrvstorage.com/"
+        title: High Desert Boat and RV Storage
+      - url: "https://www.highdesertrvstorage.com/pages/rent"
+        title: Rent page
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=698%20Railroad%20St%2C%20Kingman%2C%20AZ%2086401&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-06"
+
+  - slug: mohave-andy-devine-kingman
+    name: Mohave Storage
+    street: 3939 E. Andy Devine Ave
+    city: Kingman
+    state_code: AZ
+    postal_code: "86401"
+    lat: 35.236976
+    lng: -113.992036
+    coord_from: census-street
+    phone: "(928) 219-6598"
+    website: "https://www.mohavestorage.com/pages/kingman"
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: 50
+    clearance_ft: 16
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Gate 7:00 am-7:00 pm, seven days. The booking office is in Bullhead City, Monday-Friday 9:00 am-5:00 pm, Saturday 9:00 am-4:00 pm, Sunday 9:00 am-2:00 pm."
+    price_notes: "Covered RV and boat parking, 12.5 by 40, is $140 a month. Uncovered parking up to 50 feet is $70 a month."
+    waitlist: "The covered RV and boat spaces are listed with a lengthy waitlist."
+    notes: >-
+      Covered and uncovered parking for RVs, campers, boats, and trailers at
+      3939 E. Andy Devine Ave. The page says there is no booking office on
+      this lot. A half-off first month on smaller units is a promotion. No
+      reusable photo of this lot was found.
+    sources:
+      - url: "https://www.mohavestorage.com/pages/kingman"
+        title: Mohave Storage on Andy Devine Avenue
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3939%20E%20Andy%20Devine%20Ave%2C%20Kingman%2C%20AZ&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-06"
+
+  - slug: hualapai-mountain-storage
+    name: Hualapai Mountain Storage
+    street: 3442 Hualapai Mountain Road
+    city: Kingman
+    state_code: AZ
+    postal_code: "86401"
+    lat: 35.179665
+    lng: -113.994322
+    coord_from: census-street
+    phone: "(928) 753-6999"
+    website: "https://hualapaimountainstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor units at 3442 Hualapai Mountain Road. The size guide says a 10 by
+      20 can hold a recreational vehicle and a 15 by 40 can hold large RVs and
+      boats. The pricing page says boat, trailer, camper, and vehicle spaces
+      are available and does not print a rate for them. Access is 24 hours. No
+      reusable photo of this lot was found.
+    sources:
+      - url: "https://hualapaimountainstorage.com/"
+        title: Hualapai Mountain Storage
+      - url: "https://hualapaimountainstorage.com/size-guide"
+        title: Size guide
+      - url: "https://hualapaimountainstorage.com/pricing"
+        title: Pricing page
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3442%20Hualapai%20Mountain%20Road%2C%20Kingman%2C%20AZ%2086401&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-06"
