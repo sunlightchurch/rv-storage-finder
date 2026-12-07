@@ -1,0 +1,122 @@
+# Verified against public facility pages on 2026-12-07. See PUBLISHING.md.
+id: hickory-nc
+city: Hickory
+state: North Carolina
+state_code: NC
+metro: Hickory
+summary: >-
+  These facilities publish RV or boat storage in Hickory. Each card uses only
+  what that page states. None of these pages prints a monthly parking rate.
+sparefoot_slug: Hickory-NC
+neighbor_path: north-carolina/hickory
+sparefoot_note: null
+photo: hickory
+listings:
+  - slug: victory-rv-hickory
+    name: Victory RV Storage
+    street: 981 21st St Dr SE
+    city: Hickory
+    state_code: NC
+    postal_code: "28602"
+    lat: 35.714926
+    lng: -81.281637
+    coord_from: census-street
+    phone: "(828) 358-7199"
+    website: "https://www.victoryrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Access is 24 hours. Office Sunday-Saturday 9:00 am-5:00 pm."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Private climate-controlled bays for RVs and boats at 981 21st St Dr SE.
+      Each bay is 18 by 50 by 16, with a 12 by 14 door and a 20-amp outlet.
+      The page says the bays fit rigs up to 48 feet. It shows $650 beside the
+      bay and does not state the billing period. No reusable photo of this lot
+      was found.
+    sources:
+      - url: "https://www.victoryrvstorage.com/"
+        title: Victory RV Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=981%2021st%20St%20Dr%20SE%2C%20Hickory%2C%20NC%2028602&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-07"
+
+  - slug: cardinal-state-hickory
+    name: Cardinal State Storage
+    street: 1045 2nd Ave NW
+    city: Hickory
+    state_code: NC
+    postal_code: "28601"
+    lat: 35.734581
+    lng: -81.354572
+    coord_from: census-street
+    phone: "(828) 322-2323"
+    website: "https://www.statestoragehickory.com/pages/rv-boat-storage-hickory"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate Sunday-Saturday 6:00 am-10:00 pm."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor parking pads for RVs and boats at 1045 2nd Ave NW. The page says
+      the lot is fenced, with a controlled gate and cameras. No parking rate
+      is printed. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.statestoragehickory.com/pages/rv-boat-storage-hickory"
+        title: Cardinal State Storage RV and boat page
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1045%202nd%20Ave%20NW%2C%20Hickory%2C%20NC%2028601&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-07"
+
+  - slug: saver-us-70-hickory
+    name: Hickory Saver Self Storage
+    street: 825-A US Hwy 70 SE
+    city: Hickory
+    state_code: NC
+    postal_code: "28602"
+    lat: 35.711028
+    lng: -81.320863
+    coord_from: census-street
+    phone: "(828) 528-7063"
+    website: "https://www.saverselfstorage.com/self-storage-hickory-nc-f2161"
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access Sunday-Saturday 6:00 am-10:00 pm. Office Monday-Wednesday 9:00 am-5:00 pm, Thursday 9:00 am-1:00 pm, Friday 9:00 am-5:00 pm, Saturday 9:00 am-1:00 pm, Sunday closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered and outdoor parking for RVs and boats at 825-A US Hwy 70 SE.
+      Uncovered parking is described as fitting vehicles up to 40 feet. The
+      page says the lot is fenced and gated, with video surveillance, and to
+      call for pricing. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.saverselfstorage.com/self-storage-hickory-nc-f2161"
+        title: Hickory Saver Self Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=825-A%20US%20Hwy%2070%20SE%2C%20Hickory%2C%20NC%2028602&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-07"

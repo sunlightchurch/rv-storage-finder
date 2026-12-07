@@ -1,0 +1,121 @@
+# Verified against public facility pages on 2026-12-07. See PUBLISHING.md.
+id: san-angelo-tx
+city: San Angelo
+state: Texas
+state_code: TX
+metro: San Angelo
+summary: >-
+  These facilities publish RV or boat storage in San Angelo. Each card uses
+  only what that page states. Huling RV Park prints monthly rates.
+sparefoot_slug: San-Angelo-TX
+neighbor_path: texas/san-angelo
+sparefoot_note: null
+photo: san-angelo
+listings:
+  - slug: premium-spaces-green-hill
+    name: "Premium Spaces San Angelo"
+    street: 5655 Green Hill Drive
+    city: San Angelo
+    state_code: TX
+    postal_code: "76901"
+    lat: 31.444804
+    lng: -100.498549
+    coord_from: census-street
+    phone: "(325) 253-6574"
+    website: "https://www.premiumspaces.com/storage-locations/tx/san-angelo/5655-green-hill-dr"
+    vehicles: [rv, boat]
+    storage_types: [covered, enclosed, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor, covered, and outdoor boat and RV storage at 5655 Green Hill
+      Drive, with an entrance gate, a fence, cameras, and power in the units.
+      The unit list did not load a monthly rate. Access is described as seven
+      days a week. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.premiumspaces.com/storage-locations/tx/san-angelo/5655-green-hill-dr"
+        title: Premium Spaces on Green Hill Drive
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=5655%20Green%20Hill%20Drive%2C%20San%20Angelo%2C%20TX%2076901&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-07"
+
+  - slug: huling-knickerbocker
+    name: Huling RV Park
+    street: 7743 Knickerbocker Rd
+    city: San Angelo
+    state_code: TX
+    postal_code: "76904"
+    lat: 31.371577
+    lng: -100.494787
+    coord_from: census-street
+    phone: "(325) 949-9670"
+    website: "https://www.rvboatstoragesanangelo.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: "A 30 by 12.5 is $70 a month. A 40 by 12.5 is $80 a month. A 45 by 14 is $115 a month. A 50 by 15 is $125 a month."
+    waitlist: null
+    notes: >-
+      RV and boat storage at 7743 Knickerbocker Rd. The rates page says every
+      unit has an electric plug, the property is lit, and the electric gate
+      has two entrances open 24 hours, with video surveillance. No reusable
+      photo of this lot was found.
+    sources:
+      - url: "https://www.rvboatstoragesanangelo.com/"
+        title: Huling RV Park
+      - url: "https://www.rvboatstoragesanangelo.com/availability-rates"
+        title: Availability and rates
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=7743%20Knickerbocker%20Rd%2C%20San%20Angelo%2C%20TX%2076904&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-07"
+
+  - slug: cauley-lane-rv-storage
+    name: Cauley Lane RV Storage
+    street: 918 Cauley Lane
+    city: San Angelo
+    state_code: TX
+    postal_code: "76903"
+    lat: 31.516052
+    lng: -100.473356
+    coord_from: census-street
+    phone: "(325) 234-4542"
+    website: "https://cauleylanervstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: true
+    dump_station: true
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Enclosed and outdoor stalls for boats, fifth wheels, and motorhomes at
+      918 Cauley Lane, up to 12 by 50, with electricity, a dump station, and
+      water. No monthly rate is printed. No reusable photo of this lot was
+      found.
+    sources:
+      - url: "https://cauleylanervstorage.com/"
+        title: Cauley Lane RV Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=918%20Cauley%20Lane%2C%20San%20Angelo%2C%20TX%2076903&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-07"
