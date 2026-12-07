@@ -1,0 +1,120 @@
+# Verified against public facility pages on 2026-12-07. See PUBLISHING.md.
+id: stockton-ca
+city: Stockton
+state: California
+state_code: CA
+metro: Stockton
+summary: >-
+  These facilities publish RV or boat storage in Stockton. Each card uses only
+  what that page states. AAA Storage and Morada Self Storage print monthly rates.
+sparefoot_slug: Stockton-CA
+neighbor_path: california/stockton
+sparefoot_note: null
+photo: stockton
+listings:
+  - slug: west-coast-sampson-stockton
+    name: West Coast Self-Storage
+    street: 6220 Sampson Rd
+    city: Stockton
+    state_code: CA
+    postal_code: "95212"
+    lat: 38.018870
+    lng: -121.267668
+    coord_from: census-street
+    phone: "(209) 956-3378"
+    website: "https://www.westcoastselfstorage.com/self-storage/california/storage-units-stockton/"
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: 46
+    clearance_ft: null
+    power_hookups: null
+    dump_station: true
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access Monday-Sunday 6:00 am-10:00 pm. Office Monday-Saturday 10:00 am-6:00 pm, Sunday closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered and uncovered RV and boat spaces at 6220 Sampson Rd, from 10 by
+      30 to 11 by 46, with an electronic gate, video monitoring, and a dump
+      station. An online discount is a promotion. No monthly parking rate is
+      printed. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.westcoastselfstorage.com/self-storage/california/storage-units-stockton/"
+        title: West Coast Self-Storage Stockton
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=6220%20Sampson%20Rd%2C%20Stockton%2C%20CA%2095212&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-07"
+
+  - slug: aaa-storage-copperopolis
+    name: AAA Storage
+    street: 10296 Copperopolis Road
+    city: Stockton
+    state_code: CA
+    postal_code: "95215"
+    lat: 37.966555
+    lng: -121.173080
+    coord_from: census-street
+    phone: "(209) 462-8334"
+    website: "https://www.aastoragestockton.com/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: "Indoor storage starts at $125 a month for 8 by 20. Outdoor storage starts at $60 a month for small RVs and boats, and $75 a month for RVs and boats over 30 feet."
+    waitlist: null
+    notes: >-
+      Indoor storage for small boats and outdoor storage for motorhomes, RVs,
+      and boats at 10296 Copperopolis Road. The page says the lot has security
+      cameras and an electric gate. A second phone, (209) 601-6301, is also
+      printed. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.aastoragestockton.com/"
+        title: AAA Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=10296%20Copperopolis%20Road%2C%20Stockton%2C%20CA%2095215&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-07"
+
+  - slug: morada-self-storage-stockton
+    name: Morada Self Storage
+    street: 10220 N Hwy 99 Frontage Rd
+    city: Stockton
+    state_code: CA
+    postal_code: "95212"
+    lat: 38.046978
+    lng: -121.258469
+    coord_from: census-street
+    phone: "(209) 931-3062"
+    website: "https://moradaselfstorage.com/reserve-a-space/"
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: true
+    wash_station: true
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate seven days, 7:00 am-7:00 pm. Office Tuesday-Saturday 9:00 am-5:00 pm."
+    billing_term: month-to-month
+    price_notes: "An uncovered 12 by 25 RV space is $150 a month. A covered 12 by 40 RV space is $250 a month."
+    waitlist: null
+    notes: >-
+      Open and covered RV parking at 10220 N Hwy 99 Frontage Rd. The covered
+      space lists an RV dump and a wash bay. A first-months discount on other
+      units is a promotion. No reusable photo of this lot was found.
+    sources:
+      - url: "https://moradaselfstorage.com/reserve-a-space/"
+        title: Morada Self Storage reserve page
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=10220%20N%20Hwy%2099%20Frontage%20Rd%2C%20Stockton%2C%20CA%2095212&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-07"

@@ -1,0 +1,122 @@
+# Verified against public facility pages on 2026-12-07. See PUBLISHING.md.
+id: johnson-city-tn
+city: Johnson City
+state: Tennessee
+state_code: TN
+metro: Tri-Cities
+summary: >-
+  These facilities publish RV or boat storage in Johnson City. Each card uses
+  only what that page states. None of these pages prints a monthly parking rate.
+sparefoot_slug: Johnson-City-TN
+neighbor_path: tennessee/johnson-city
+sparefoot_note: null
+photo: johnson-city
+listings:
+  - slug: springbrook-storage-johnson
+    name: Springbrook Storage
+    street: 332 East Springbrook Drive
+    city: Johnson City
+    state_code: TN
+    postal_code: "37601"
+    lat: 36.356603
+    lng: -82.377577
+    coord_from: census-street
+    phone: "(423) 930-5999"
+    website: "https://www.springbrookstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Renter access is 24 hours. Office Monday-Friday 10:00 am-4:00 pm, Saturday by appointment, Sunday closed."
+    billing_term: month-to-month
+    fees:
+      deposit: No deposit required.
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor storage for boats, RVs, trailers, and motorhomes at 332 East
+      Springbrook Drive, Suite 200. The page says the lot is gated, lit, and
+      covered by cameras. No parking rate is printed. No reusable photo of
+      this lot was found.
+    sources:
+      - url: "https://www.springbrookstorage.com/"
+        title: Springbrook Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=332%20East%20Springbrook%20Drive%2C%20Johnson%20City%2C%20TN%2037601&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-07"
+
+  - slug: willowbrook-storage-johnson
+    name: Willowbrook Storage
+    street: 1775 Old Gray Station Rd
+    city: Johnson City
+    state_code: TN
+    postal_code: "37615"
+    lat: 36.383692
+    lng: -82.411166
+    coord_from: census-street
+    phone: "(423) 282-0844"
+    website: "https://www.willowbrookstorage.net/"
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered spaces for RVs, and storage for boats and other vehicles, at
+      1775 Old Gray Station Rd. No rate is printed. No reusable photo of this
+      lot was found.
+    sources:
+      - url: "https://www.willowbrookstorage.net/"
+        title: Willowbrook Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1775%20Old%20Gray%20Station%20Rd%2C%20Johnson%20City%2C%20TN%2037615&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-07"
+
+  - slug: princeton-self-storage-johnson
+    name: Princeton Self Storage
+    street: 515 Princeton Rd
+    city: Johnson City
+    state_code: TN
+    postal_code: "37601"
+    lat: 36.355607
+    lng: -82.367816
+    coord_from: census-street
+    phone: "(423) 528-2288"
+    website: "https://www.absolutemgmt.com/storage-locations/tn/johnson-city/515-princeton-rd-princeton-self-storage/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access Monday-Sunday 7:00 am-10:00 pm. Office Monday-Friday 9:00 am-5:00 pm, Saturday 9:00 am-2:00 pm, Sunday closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Uncovered parking for RVs and boats at 515 Princeton Rd. The page says
+      the lot is fenced and gated, with cameras. A covered-parking paragraph
+      tells the reader to call a nearby facility, so covered is not marked
+      here. No parking rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.absolutemgmt.com/storage-locations/tn/johnson-city/515-princeton-rd-princeton-self-storage/"
+        title: Princeton Self Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=515%20Princeton%20Rd%2C%20Johnson%20City%2C%20TN%2037601&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-07"

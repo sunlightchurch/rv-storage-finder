@@ -6891,3 +6891,73 @@
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   credit_required: true
+- id: stockton
+  role: city
+  alt: "Downtown Stockton, California, along the waterfront"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/stockton-640.webp
+    "960": photos/stockton-960.webp
+    "1280": photos/stockton-1280.webp
+  author: "LPS.1"
+  source_url: "https://commons.wikimedia.org/wiki/File:Downtown_Stockton_California.jpg"
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit_required: false
+- id: san-angelo
+  role: city
+  alt: "The Concho River in San Angelo, Texas"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/san-angelo-640.webp
+    "960": photos/san-angelo-960.webp
+    "1280": photos/san-angelo-1280.webp
+  author: "Michael Barera"
+  source_url: "https://commons.wikimedia.org/wiki/File:San_Angelo_September_2019_42_(Concho_River).jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: wichita-falls
+  role: city
+  alt: "The falls in Wichita Falls, Texas"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/wichita-falls-640.webp
+    "960": photos/wichita-falls-960.webp
+    "1280": photos/wichita-falls-1280.webp
+  author: "Michael Barera"
+  source_url: "https://commons.wikimedia.org/wiki/File:Wichita_Falls_October_2015_07_(The_Falls).jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: hickory
+  role: city
+  alt: "Downtown buildings in Hickory, North Carolina"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/hickory-640.webp
+    "960": photos/hickory-960.webp
+    "1280": photos/hickory-1280.webp
+  author: "Tylerg"
+  source_url: "https://commons.wikimedia.org/wiki/File:Hickory_Southwest_Downtown_Historic_District_Hickory_NC.jpg"
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+- id: johnson-city
+  role: city
+  alt: "Downtown Johnson City, Tennessee, with mountains behind it"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/johnson-city-640.webp
+    "960": photos/johnson-city-960.webp
+    "1280": photos/johnson-city-1280.webp
+  author: "Mrgriffter"
+  source_url: "https://commons.wikimedia.org/wiki/File:Johnson_City.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true

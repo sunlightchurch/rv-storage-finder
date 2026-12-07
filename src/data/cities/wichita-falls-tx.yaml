@@ -1,0 +1,120 @@
+# Verified against public facility pages on 2026-12-07. See PUBLISHING.md.
+id: wichita-falls-tx
+city: Wichita Falls
+state: Texas
+state_code: TX
+metro: Wichita Falls
+summary: >-
+  These facilities publish RV or boat storage in Wichita Falls. Each card uses
+  only what that page states. All three pages print monthly rates.
+sparefoot_slug: Wichita-Falls-TX
+neighbor_path: texas/wichita-falls
+sparefoot_note: null
+photo: wichita-falls
+listings:
+  - slug: rv-storage-and-more-highway-79
+    name: RV Storage and More
+    street: 5677 Highway 79 S
+    city: Wichita Falls
+    state_code: TX
+    postal_code: "76310"
+    lat: 33.806802
+    lng: -98.555362
+    coord_from: census-street
+    phone: null
+    website: "https://rvstorageandmore.com/apply"
+    vehicles: [rv, boat]
+    storage_types: [covered, enclosed]
+    max_length_ft: 48
+    clearance_ft: 16
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    access_hours: "Access is 24 hours after move-in. Office Monday-Friday 9:00 am-5:00 pm CT."
+    billing_term: month-to-month
+    fees:
+      deposit: No deposit required.
+    price_notes: "A covered 36 by 12 bay is $100 a month. A covered 48 by 12 bay is $110 a month."
+    waitlist: "The enclosed 36 by 12, 40 by 12, and 48 by 12 bays were listed as full, with a waitlist."
+    notes: >-
+      Covered and enclosed bays for RVs and boats at 5677 Highway 79 S. The
+      enclosed bays have 16-foot doors. The page does not print a phone
+      number. No reusable photo of this lot was found.
+    sources:
+      - url: "https://rvstorageandmore.com/apply"
+        title: RV Storage and More lease page
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=5677%20Highway%2079%20S%2C%20Wichita%20Falls%2C%20TX%2076310&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-07"
+
+  - slug: rv-boat-storage-xl-wichita
+    name: "RV and Boat Storage XL"
+    street: 7541 Central Freeway North
+    city: Wichita Falls
+    state_code: TX
+    postal_code: "76306"
+    lat: null
+    lng: null
+    phone: "(940) 500-7051"
+    website: "https://www.rvandboatstoragexl.com/"
+    vehicles: [rv, boat]
+    storage_types: [covered, enclosed, open]
+    max_length_ft: 50
+    clearance_ft: 16
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Access is 24 hours. Office Sunday-Saturday 9:00 am-5:00 pm."
+    billing_term: month-to-month
+    price_notes: "An open 40 by 13 space is $75 a month. An open 50 by 13 space is $75 a month. A covered 35 by 13 space is $115 a month. A fully enclosed 50 by 13 space is $250 a month. A private enclosed garage, 50 by 17 by 16, is $390 a month."
+    waitlist: "The page says the new private enclosed units are being reserved and invites a waitlist."
+    notes: >-
+      Covered, enclosed, and open parking for RVs and boats at 7541 Central
+      Freeway North, with a gate and video surveillance. The Census address
+      search did not match this street, so the pin uses the ZIP the page
+      prints. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.rvandboatstoragexl.com/"
+        title: RV and Boat Storage XL
+      - url: "https://www.rvandboatstoragexl.com/pages/rent"
+        title: Rent page
+    last_verified: "2026-12-07"
+
+  - slug: lock-tight-highway-79
+    name: "Lock Tight Boat and RV Storage"
+    street: 5219 State Hwy. 79 South
+    city: Wichita Falls
+    state_code: TX
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(940) 613-4780"
+    website: "https://www.locktight-storage.com/"
+    vehicles: [rv, boat]
+    storage_types: [covered, enclosed]
+    max_length_ft: 88
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: true
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    price_notes: "A 12 by 44 roof-cover bay is $90 a month. A 38-foot unit is $200 a month. A 44-foot unit is $225 a month. A 50-foot unit is $250 a month. An 88-foot pull-through is $450 a month."
+    waitlist: null
+    notes: >-
+      Roof-cover bays and units with 12 by 14 doors for RVs and boats at 5219
+      State Hwy. 79 South, with a coded gate, a fence, a dump station, and
+      110-volt power. The page does not print a ZIP, and the Census address
+      search did not match this street, so this card has no pin. No reusable
+      photo of this lot was found.
+    sources:
+      - url: "https://www.locktight-storage.com/"
+        title: Lock Tight Boat and RV Storage
+    last_verified: "2026-12-07"
