@@ -1,0 +1,123 @@
+# Verified against public facility pages on 2026-12-08. See PUBLISHING.md.
+id: florence-sc
+city: Florence
+state: South Carolina
+state_code: SC
+metro: Florence
+summary: >-
+  These facilities publish RV or boat storage in Florence, South Carolina.
+  Each card uses only what that page states. Public Storage prints a monthly
+  parking rate.
+sparefoot_slug: Florence-SC
+neighbor_path: south-carolina/florence
+sparefoot_note: null
+photo: florence-sc
+listings:
+  - slug: tigers-eye-south-irby
+    name: Tigers Eye Self Storage
+    street: 4105 S. Irby St
+    city: Florence
+    state_code: SC
+    postal_code: "29505"
+    lat: 34.108518
+    lng: -79.783025
+    coord_from: census-street
+    phone: "(855) 466-6678"
+    website: "https://tigerseyestorage.com/locations/tigers-eye-storage-south-florence-4105-s-irby-st-florence-sc-29505-8439545330/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    access_hours: "Monday-Friday 7:00 am-7:00 pm. Saturday 8:00 am-4:00 pm. Sunday is listed as after-hours monitoring."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat and RV parking at 4105 S. Irby St, with an electronic gate and
+      cameras. The printed phone is the home-office number on this location
+      page. No parking rate is printed. No reusable photo of this lot was
+      found.
+    sources:
+      - url: "https://tigerseyestorage.com/locations/tigers-eye-storage-south-florence-4105-s-irby-st-florence-sc-29505-8439545330/"
+        title: Tigers Eye South Irby
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4105%20S%20Irby%20St%2C%20Florence%2C%20SC%2029505&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-08"
+
+  - slug: localstorage-howe-springs
+    name: LocalStorage Florence
+    street: 1309 E. Howe Springs Rd
+    city: Florence
+    state_code: SC
+    postal_code: "29505"
+    lat: 34.135295
+    lng: -79.747058
+    coord_from: census-street
+    phone: "(877) 905-6225"
+    website: "https://www.thelocalstoragegroup.com/self-storage/south-carolina/florence/localstorage-florence"
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access Sunday-Saturday 6:00 am-10:00 pm. Office by appointment. Call center Monday-Friday 9:00 am-4:00 pm, Saturday-Sunday 9:00 am-12:00 pm."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Howe Springs page says this location has parking for RVs and boats,
+      including covered parking, behind a fence and gate with cameras. A
+      half-off first month is a promotion. No parking rate is printed. No
+      reusable photo of this lot was found.
+    sources:
+      - url: "https://www.thelocalstoragegroup.com/self-storage/south-carolina/florence/localstorage-florence"
+        title: LocalStorage Florence
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1309%20E%20Howe%20Springs%20Rd%2C%20Florence%2C%20SC%2029505&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-08"
+
+  - slug: public-storage-cashua-florence
+    name: Public Storage
+    street: 753 N Cashua Drive
+    city: Florence
+    state_code: SC
+    postal_code: "29501"
+    lat: 34.207329
+    lng: -79.798645
+    coord_from: census-street
+    phone: "(843) 407-0298"
+    website: "https://www.publicstorage.com/self-storage-sc-florence/2094.html"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    access_hours: "The property hours are Monday-Sunday 6:00 am-10:00 pm. The page also says 24/7 access is available."
+    fees:
+      admin: "$29"
+    price_notes: "The uncovered 10 by 25 space labeled for an RV, boat, or vehicle is $41 a month in store."
+    waitlist: null
+    notes: >-
+      Uncovered parking for RVs and boats at 753 N Cashua Drive, with an
+      electronic gate and video. A web offer shows $21 for the first 4 months.
+      A one-time admin fee is $29. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.publicstorage.com/self-storage-sc-florence/2094.html"
+        title: Public Storage on Cashua Drive
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=753%20N%20Cashua%20Drive%2C%20Florence%2C%20SC%2029501&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-08"

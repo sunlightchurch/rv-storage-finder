@@ -1,0 +1,119 @@
+# Verified against public facility pages on 2026-12-08. See PUBLISHING.md.
+id: modesto-ca
+city: Modesto
+state: California
+state_code: CA
+metro: Modesto
+summary: >-
+  These facilities publish RV or boat storage in Modesto. Each card uses only
+  what that page states. None of these pages prints a monthly parking rate.
+sparefoot_slug: Modesto-CA
+neighbor_path: california/modesto
+sparefoot_note: null
+photo: modesto
+listings:
+  - slug: american-storage-lone-palm
+    name: American Storage
+    street: 939 Lone Palm Ave
+    city: Modesto
+    state_code: CA
+    postal_code: "95351"
+    lat: 37.648009
+    lng: -121.023483
+    coord_from: census-street
+    phone: "(209) 491-3680"
+    website: "http://americanstoragemodesto.com/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: false
+    access_hours: "Monday-Friday 7:00 am-6:00 pm. Saturday 9:00 am-5:30 pm. Sunday 9:00 am-4:30 pm."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Fully enclosed RV and boat units at 939 Lone Palm Ave. The page says
+      access is seven days a week and prints those hours. No monthly rate is
+      printed. No reusable photo of this lot was found.
+    sources:
+      - url: "http://americanstoragemodesto.com/"
+        title: American Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=939%20Lone%20Palm%20Ave%2C%20Modesto%2C%20CA%2095351&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-08"
+
+  - slug: park-place-mchenry-modesto
+    name: Park Place RV Storage
+    street: 5150 McHenry Ave
+    city: Modesto
+    state_code: CA
+    postal_code: "95356"
+    lat: 37.713777
+    lng: -120.994863
+    coord_from: census-street
+    phone: "(209) 497-7587"
+    website: "https://www.parkplacervstor.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 45
+    clearance_ft: null
+    power_hookups: null
+    dump_station: true
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    access_hours: "Office Monday-Friday 8:00 am-4:00 pm. Saturday and Sunday closed. The page also says 24-hour coded access is available."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor spaces for RVs, boats, and trailers at 5150 McHenry Ave, in 25,
+      35, and 45 foot lengths. The page says the lot is fenced, with a coded
+      gate, cameras, and a dump station. No monthly rate is printed. No
+      reusable photo of this lot was found.
+    sources:
+      - url: "https://www.parkplacervstor.com/"
+        title: Park Place RV Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=5150%20McHenry%20Ave%2C%20Modesto%2C%20CA%2095356&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-08"
+
+  - slug: pelandale-wells-modesto
+    name: "Pelandale RV & Boat Storage"
+    street: 402 Wells Ave
+    city: Modesto
+    state_code: CA
+    postal_code: "95356"
+    lat: null
+    lng: null
+    phone: "(209) 583-5480"
+    website: "https://pelandalervboatstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: null
+    clearance_ft: 12
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Gate 7:00 am-7:00 pm every day. Office Monday-Saturday 9:00 am-6:00 pm. Sunday 11:00 am-4:00 pm."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Enclosed indoor RV and boat storage and outdoor RV and boat parking at
+      402 Wells Ave. The page says the doors are 12 feet high and the facility
+      is gated. The Census address search did not match this street, so the
+      pin uses the ZIP the page prints. No monthly rate is printed. No
+      reusable photo of this lot was found.
+    sources:
+      - url: "https://pelandalervboatstorage.com/"
+        title: Pelandale RV and Boat Storage
+    last_verified: "2026-12-08"

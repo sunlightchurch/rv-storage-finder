@@ -1,0 +1,119 @@
+# Verified against public facility pages on 2026-12-08. See PUBLISHING.md.
+id: leesburg-fl
+city: Leesburg
+state: Florida
+state_code: FL
+metro: Leesburg
+summary: >-
+  These facilities publish RV or boat storage in Leesburg. Each card uses only
+  what that page states. Leesburg 44 Storage prints monthly rates.
+sparefoot_slug: Leesburg-FL
+neighbor_path: florida/leesburg
+sparefoot_note: null
+photo: leesburg
+listings:
+  - slug: leesburg-44-cr44
+    name: Leesburg 44 Storage
+    street: 11111 CR 44
+    city: Leesburg
+    state_code: FL
+    postal_code: "34788"
+    lat: 28.873496
+    lng: -81.775202
+    coord_from: census-street
+    phone: "(352) 283-8189"
+    website: "https://www.leesburg44storage.com/pages/rv-boat-storage-leesburg"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: false
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Sunday-Saturday 6:00 am-10:00 pm. There is no office on site."
+    price_notes: "An uncovered 10 by 20 is $70 a month. An uncovered 10 by 30 is $85 a month. An uncovered 10 by 40 is $110 a month."
+    waitlist: null
+    notes: >-
+      Paved uncovered parking for RVs and boats at 11111 CR 44, up to 40 feet,
+      with a personal gate code and 24/7 monitoring. The page says there is no
+      water or power hookup. A holiday figure on the 10 by 30 space is a
+      promotion. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.leesburg44storage.com/pages/rv-boat-storage-leesburg"
+        title: Leesburg 44 RV and boat storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=11111%20CR%2044%2C%20Leesburg%2C%20FL%2034788&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-08"
+
+  - slug: thomas-ave-leesburg
+    name: Thomas Avenue Self Storage
+    street: 1210 Thomas Ave
+    city: Leesburg
+    state_code: FL
+    postal_code: "34748"
+    lat: 28.827117
+    lng: -81.903967
+    coord_from: census-street
+    phone: "(352) 649-3980"
+    website: "https://www.thomasavenueselfstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor parking for RVs and boats at 1210 Thomas Ave, with cameras and a
+      coded gate. A first-and-fourth-month-free offer is a promotion. No
+      parking rate is printed. The Census match supplied the ZIP. No reusable
+      photo of this lot was found.
+    sources:
+      - url: "https://www.thomasavenueselfstorage.com/"
+        title: Thomas Avenue Self Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1210%20Thomas%20Ave%2C%20Leesburg%2C%20FL&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-08"
+
+  - slug: lakeside-14th-leesburg
+    name: Lakeside Storage
+    street: 2339 South 14th St
+    city: Leesburg
+    state_code: FL
+    postal_code: "34748"
+    lat: 28.779102
+    lng: -81.887849
+    coord_from: census-street
+    phone: "(352) 901-6968"
+    website: "https://lakesidestoragefl.com/self-storage/"
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered and outdoor space for boats and RVs at 2339 South 14th St. The
+      page says access is 24 hours and the facility has video monitoring. The
+      same site also lists a Fruitland Park address. No parking rate is
+      printed. No reusable photo of this lot was found.
+    sources:
+      - url: "https://lakesidestoragefl.com/self-storage/"
+        title: Lakeside Storage Leesburg
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2339%20South%2014th%20St%2C%20Leesburg%2C%20FL%2034748&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-08"

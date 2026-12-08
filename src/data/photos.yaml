@@ -6961,3 +6961,73 @@
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0
   credit_required: true
+- id: modesto
+  role: city
+  alt: "A street corner in downtown Modesto, California"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/modesto-640.webp
+    "960": photos/modesto-960.webp
+    "1280": photos/modesto-1280.webp
+  author: "peter boy12qq12"
+  source_url: "https://commons.wikimedia.org/wiki/File:Downtown_Modesto,_Modesto,_CA,_USA_-_panoramio.jpg"
+  license: CC BY 3.0
+  license_url: https://creativecommons.org/licenses/by/3.0
+  credit_required: true
+- id: florence-sc
+  role: city
+  alt: "A historic building in downtown Florence, South Carolina"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/florence-sc-640.webp
+    "960": photos/florence-sc-960.webp
+    "1280": photos/florence-sc-1280.webp
+  author: "Jerrye and Roy Klotz, M.D."
+  source_url: "https://commons.wikimedia.org/wiki/File:FLORENCE_DOWNTOWN_HISTORIC_DISTRICT,_FLORENCE_COUNTY,_SC.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: leesburg
+  role: city
+  alt: "A vintage view of Main Street in Leesburg, Florida"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/leesburg-640.webp
+    "960": photos/leesburg-960.webp
+    "1280": photos/leesburg-1280.webp
+  author: "Phillip Pessar"
+  source_url: "https://commons.wikimedia.org/wiki/File:Main_Street_Leesburg_Florida_Vintage_Postcard_(48081897741).jpg"
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  credit_required: true
+- id: morehead-city
+  role: city
+  alt: "Morehead City, North Carolina, seen across the marsh"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/morehead-city-640.webp
+    "960": photos/morehead-city-960.webp
+    "1280": photos/morehead-city-1280.webp
+  author: "Bz3rk"
+  source_url: "https://commons.wikimedia.org/wiki/File:Morehead_City.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: sumter
+  role: city
+  alt: "South Main Street in Sumter, South Carolina"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/sumter-640.webp
+    "960": photos/sumter-960.webp
+    "1280": photos/sumter-1280.webp
+  author: "Rotograph Co."
+  source_url: "https://commons.wikimedia.org/wiki/File:Sumter_-_South_Main_Street.jpg"
+  license: Public domain
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  credit_required: false
