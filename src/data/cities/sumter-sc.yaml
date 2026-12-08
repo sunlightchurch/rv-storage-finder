@@ -1,0 +1,123 @@
+# Verified against public facility pages on 2026-12-08. See PUBLISHING.md.
+id: sumter-sc
+city: Sumter
+state: South Carolina
+state_code: SC
+metro: Sumter
+summary: >-
+  These facilities publish RV or boat storage in Sumter. Each card uses only
+  what that page states. Palmetto Self Storage prints a monthly parking rate.
+sparefoot_slug: Sumter-SC
+neighbor_path: south-carolina/sumter
+sparefoot_note: null
+photo: sumter
+listings:
+  - slug: palmetto-thomas-sumter
+    name: Palmetto Self Storage
+    street: 2120 Thomas Sumter Highway
+    city: Sumter
+    state_code: SC
+    postal_code: "29153"
+    lat: 33.977514
+    lng: -80.402216
+    coord_from: census-street
+    phone: "(803) 469-7030"
+    website: "https://www.palmettostorageofsumter.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 25
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: "Uncovered parking, 15 feet wide by 25 feet deep, for cars, trucks, boats, or RVs is $72.50 a month."
+    waitlist: null
+    notes: >-
+      Uncovered boat and RV parking at 2120 Thomas Sumter Highway. The page
+      says access is 24 hours and the facility has cameras. No reusable photo
+      of this lot was found.
+    sources:
+      - url: "https://www.palmettostorageofsumter.com/"
+        title: Palmetto Self Storage
+      - url: "https://www.palmettostorageofsumter.com/pages/rent"
+        title: Rent page
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2120%20Thomas%20Sumter%20Highway%2C%20Sumter%2C%20SC%2029153&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-08"
+
+  - slug: shaw-parkway-choice-sumter
+    name: Shaw Parkway Storage
+    street: 65 Shaw Drive
+    city: Sumter
+    state_code: SC
+    postal_code: "29154"
+    lat: 33.948399
+    lng: -80.490358
+    coord_from: census-street
+    phone: "(803) 784-3131"
+    website: "https://www.choicestoragegroup.com/locations/sumter-sc-29154"
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate daily 6:00 am-9:00 pm. Customer service Monday-Friday 9:00 am-3:00 pm, closed 12:00 pm-1:00 pm."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor and outdoor storage for boats and RVs at 65 Shaw Drive, with a
+      gate, a fence, and video surveillance. No vehicle rate is printed. No
+      reusable photo of this lot was found.
+    sources:
+      - url: "https://www.choicestoragegroup.com/locations/sumter-sc-29154"
+        title: Shaw Parkway Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=65%20Shaw%20Drive%2C%20Sumter%2C%20SC%2029154&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-08"
+
+  - slug: storage-wise-main-sumter
+    name: Storage Wise of Sumter
+    street: 3315 N Main St
+    city: Sumter
+    state_code: SC
+    postal_code: "29153"
+    lat: 34.013702
+    lng: -80.324378
+    coord_from: census-street
+    phone: "(803) 974-7970"
+    website: "https://www.storagewise.com/3315-n-main-st-sumter-sc-29153"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Access Sunday-Saturday 6:00 am-10:00 pm. The office is listed as closed every day."
+    billing_term: month-to-month
+    fees:
+      admin: "$30"
+      deposit: Parking requires a deposit of the monthly rate.
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor boat and RV parking at 3315 N Main St, behind a fence and gate.
+      The unit list did not load a monthly rate. No reusable photo of this lot
+      was found.
+    sources:
+      - url: "https://www.storagewise.com/3315-n-main-st-sumter-sc-29153"
+        title: Storage Wise of Sumter
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3315%20N%20Main%20St%2C%20Sumter%2C%20SC%2029153&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-08"

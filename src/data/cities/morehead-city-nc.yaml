@@ -1,0 +1,120 @@
+# Verified against public facility pages on 2026-12-08. See PUBLISHING.md.
+id: morehead-city-nc
+city: Morehead City
+state: North Carolina
+state_code: NC
+metro: Crystal Coast
+summary: >-
+  These facilities publish RV or boat storage in Morehead City. Each card uses
+  only what that page states. None of these pages prints a monthly parking rate.
+sparefoot_slug: Morehead-City-NC
+neighbor_path: north-carolina/morehead-city
+sparefoot_note: null
+photo: morehead-city
+listings:
+  - slug: a1-storage-business-drive
+    name: A-1 Storage Solutions
+    street: 5000 Business Drive
+    city: Morehead City
+    state_code: NC
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(252) 247-3800"
+    website: "https://www.a-1storagesolutions.com/about"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    billing_term: month-to-month
+    fees:
+      admin: "$10"
+      deposit: One month's rent.
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat and RV storage at 5000 Business Drive, with 24-hour access. Move-in
+      requires one month's deposit, the first month's rent, and a $10
+      administration fee. The page does not print a street ZIP, and the Census
+      address search did not match this street, so this card has no pin. No
+      monthly parking rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.a-1storagesolutions.com/about"
+        title: A-1 Storage Solutions
+    last_verified: "2026-12-08"
+
+  - slug: dinis-arendell-morehead
+    name: "Dini's Self Storage"
+    street: 4024 Arendell Street
+    city: Morehead City
+    state_code: NC
+    postal_code: "28557"
+    lat: 34.725886
+    lng: -76.765807
+    coord_from: census-street
+    phone: "(252) 773-4232"
+    website: "https://www.dinisselfstorage.com/locations/arendell-st-morehead-city-nc-28557"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor parking for RVs, boats, and jet skis at 4024 Arendell Street.
+      The page says access is 24 hours and the facility has a surveillance
+      system. The Census match supplied the ZIP. No parking rate is printed.
+      No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.dinisselfstorage.com/locations/arendell-st-morehead-city-nc-28557"
+        title: Dini's Self Storage on Arendell Street
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4024%20Arendell%20Street%2C%20Morehead%20City%2C%20NC&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-08"
+
+  - slug: pinnacle-us70-morehead
+    name: Pinnacle Storage
+    street: 5476 U.S. 70
+    city: Morehead City
+    state_code: NC
+    postal_code: "28557"
+    lat: 34.745420
+    lng: -76.830731
+    coord_from: census-street
+    phone: "(252) 499-9451"
+    website: "https://www.pinnaclestorage.net/locations/morehead-city-nc-28557"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Gate Monday-Sunday 6:00 am-10:00 pm. Office Monday-Friday 9:00 am-5:30 pm, Saturday and Sunday 9:00 am-4:30 pm."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Fully enclosed RV and boat parking at 5476 U.S. 70, behind a keypad gate
+      and a fence. The unit list did not load a monthly rate. The Census match
+      supplied the ZIP. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.pinnaclestorage.net/locations/morehead-city-nc-28557"
+        title: Pinnacle Storage Morehead
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=5476%20US%2070%2C%20Morehead%20City%2C%20NC&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-08"
