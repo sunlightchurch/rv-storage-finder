@@ -1,0 +1,121 @@
+# Verified against public facility pages on 2026-12-09. See PUBLISHING.md.
+id: cleveland-tn
+city: Cleveland
+state: Tennessee
+state_code: TN
+metro: Cleveland
+summary: >-
+  These facilities publish RV or boat storage in Cleveland, Tennessee. Each
+  card uses only what that page states. None of these pages states a billing
+  period for a printed dollar amount.
+sparefoot_slug: Cleveland-TN
+neighbor_path: tennessee/cleveland
+sparefoot_note: null
+photo: cleveland-tn
+listings:
+  - slug: cleveland-boat-rv-michigan
+    name: "Cleveland Boat & RV Storage"
+    street: 3686 Michigan Avenue NE
+    city: Cleveland
+    state_code: TN
+    postal_code: "37323"
+    lat: 35.183078
+    lng: -84.817508
+    coord_from: census-street
+    phone: null
+    website: "https://www.clevelandboatandrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: null
+    clearance_ft: 16
+    power_hookups: true
+    dump_station: true
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered and uncovered boat and RV parking at 3686 Michigan Avenue NE.
+      Covered spaces have 16 feet of clearance, are enclosed on three sides,
+      and have 110-volt outlets for battery charging. The page says the gate
+      is open 24 hours and there is an RV dump. It does not print a phone
+      number or a monthly rate. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.clevelandboatandrvstorage.com/"
+        title: Cleveland Boat and RV Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3686%20Michigan%20Avenue%20NE%2C%20Cleveland%2C%20TN%2037323&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-09"
+
+  - slug: macs-waterlevel-cleveland
+    name: "Mac's Boat and RV Storage"
+    street: 6358 Waterlevel Hwy
+    city: Cleveland
+    state_code: TN
+    postal_code: "37323"
+    lat: 35.133089
+    lng: -84.750567
+    coord_from: census-street
+    phone: "(423) 813-7004"
+    website: "https://www.macsboatandrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Access is 24 hours. Office Monday-Friday 10:00 am-3:00 pm, Saturday 10:00 am-1:00 pm, Sunday closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      RV and boat storage at 6358 Waterlevel Hwy. The page says the lot is
+      fenced, with keyless entry and cameras. The pricing guide shows
+      uncovered units at $70 and covered units at $140 and does not state the
+      billing period. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.macsboatandrvstorage.com/"
+        title: Mac's Boat and RV Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=6358%20Waterlevel%20Hwy%2C%20Cleveland%2C%20TN%2037323&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-09"
+
+  - slug: toy-yard-cleveland
+    name: "Toy Yard RV + Boat Storage"
+    street: 2610 20th St NE
+    city: Cleveland
+    state_code: TN
+    postal_code: "37323"
+    lat: 35.168357
+    lng: -84.839191
+    coord_from: census-street
+    phone: "(423) 303-7899"
+    website: "https://toyyardcleveland.com/"
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: true
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered and uncovered RV and boat spots at 2610 20th St NE, with a coded
+      gate, cameras, a dump station, and a water station. Covered storage
+      requires a lease of at least six months. No monthly rate is printed. No
+      reusable photo of this lot was found.
+    sources:
+      - url: "https://toyyardcleveland.com/"
+        title: Toy Yard Cleveland
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2610%2020th%20St%20NE%2C%20Cleveland%2C%20TN%2037323&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-09"

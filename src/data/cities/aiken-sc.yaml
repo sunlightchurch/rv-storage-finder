@@ -1,0 +1,120 @@
+# Verified against public facility pages on 2026-12-09. See PUBLISHING.md.
+id: aiken-sc
+city: Aiken
+state: South Carolina
+state_code: SC
+metro: Aiken
+summary: >-
+  These facilities publish RV or boat storage in Aiken. Each card uses only
+  what that page states. None of these pages prints a monthly parking rate.
+sparefoot_slug: Aiken-SC
+neighbor_path: south-carolina/aiken
+sparefoot_note: null
+photo: aiken
+listings:
+  - slug: ezrv-crosby-aiken
+    name: EZRV Storage
+    street: 130 Crosby Road
+    city: Aiken
+    state_code: SC
+    postal_code: "29803"
+    lat: 33.462874
+    lng: -81.682198
+    coord_from: census-street
+    phone: "(803) 335-8590"
+    website: "https://www.ezrvaiken.com/"
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered and uncovered parking for campers, trailers, boats, and RVs at
+      130 Crosby Road. Covered spaces have 20-amp outlets. The page says the
+      gate is open 24 hours and the lot has video surveillance. No monthly
+      rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.ezrvaiken.com/"
+        title: EZRV Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=130%20Crosby%20Road%2C%20Aiken%2C%20SC%2029803&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-09"
+
+  - slug: storage-sense-pine-log-aiken
+    name: Storage Sense
+    street: 1387 E Pine Log Rd
+    city: Aiken
+    state_code: SC
+    postal_code: "29803"
+    lat: null
+    lng: null
+    phone: "(803) 644-9000"
+    website: "https://www.storagesense.com/location/USA/SC/Aiken/sense-aiken-1387/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access Monday-Sunday 6:00 am-10:00 pm. Office Monday-Tuesday 9:30 am-5:30 pm, Wednesday closed, Thursday-Friday 9:30 am-5:30 pm, Saturday 9:00 am-2:00 pm, Sunday closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      RV and boat storage at 1387 E Pine Log Rd, in a fenced and gated lot
+      with recorded video. Vehicle spaces run from 12 by 20 to 14 by 40. The
+      Census address search did not match this street, so the pin uses the ZIP
+      the page prints. No monthly parking rate is printed. No reusable photo
+      of this lot was found.
+    sources:
+      - url: "https://www.storagesense.com/location/USA/SC/Aiken/sense-aiken-1387/"
+        title: Storage Sense Aiken
+    last_verified: "2026-12-09"
+
+  - slug: sto-n-go-may-royal
+    name: "Sto-N-Go May Royal Drive"
+    street: 535 May Royal Dr
+    city: Aiken
+    state_code: SC
+    postal_code: "29801"
+    lat: 33.588849
+    lng: -81.692223
+    coord_from: census-street
+    phone: "(803) 648-4605"
+    website: "https://www.sto-n-goaiken.com/locations/may-royal-drive-aiken-sc-29801"
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: 60
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate Monday-Sunday 7:00 am-7:00 pm. Office Monday-Friday 8:00 am-4:30 pm. Saturday and Sunday closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The May Royal page says this facility stores boats and RVs, with cameras
+      and a gate. The boat and RV page for this location lists covered and
+      open-air spaces from 14 by 20 to 14 by 60. No monthly rate is printed.
+      No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.sto-n-goaiken.com/locations/may-royal-drive-aiken-sc-29801"
+        title: Sto-N-Go May Royal Drive
+      - url: "https://www.sto-n-goaiken.com/boat-rv-storage"
+        title: Sto-N-Go boat and RV storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=535%20May%20Royal%20Dr%2C%20Aiken%2C%20SC%2029801&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-09"

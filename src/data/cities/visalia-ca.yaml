@@ -1,0 +1,157 @@
+# Verified against public facility pages on 2026-12-09. See PUBLISHING.md.
+id: visalia-ca
+city: Visalia
+state: California
+state_code: CA
+metro: Visalia
+summary: >-
+  These facilities publish RV or boat storage in Visalia. Each card uses only
+  what that page states. Freedom Storage and RV Express print monthly rates.
+sparefoot_slug: Visalia-CA
+neighbor_path: california/visalia
+sparefoot_note: null
+photo: visalia
+listings:
+  - slug: visalia-rv-douglas
+    name: Visalia RV Storage
+    street: 1010 East Douglas Ave
+    city: Visalia
+    state_code: CA
+    postal_code: "93292"
+    lat: 36.338254
+    lng: -119.282076
+    coord_from: census-street
+    phone: "(559) 731-8042"
+    website: "https://www.rvstoragevisalia.com/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate Sunday-Saturday 6:00 am-8:00 pm. The page says to call for 24-hour access."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Enclosed units and outdoor storage for RVs, trailers, and boats at 1010
+      East Douglas Ave. The page says the lot is fenced, with a coded gate and
+      cameras. No monthly rate is printed. No reusable photo of this lot was
+      found.
+    sources:
+      - url: "https://www.rvstoragevisalia.com/"
+        title: Visalia RV Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1010%20East%20Douglas%20Ave%2C%20Visalia%2C%20CA%2093292&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-09"
+
+  - slug: security-doe-visalia
+    name: "Security RV & Boat Storage"
+    street: 6415 West Doe Avenue
+    city: Visalia
+    state_code: CA
+    postal_code: null
+    lat: null
+    lng: null
+    phone: "(559) 625-1015"
+    website: "https://www.visaliasecurityselfstorage.com/locations/west-doe-avenue-visalia-ca-93291"
+    vehicles: [rv, boat]
+    storage_types: [covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate Monday-Sunday 6:00 am-8:00 pm. Office Monday-Friday 9:00 am-5:00 pm, Saturday 11:00 am-4:00 pm, Sunday closed."
+    billing_term: month-to-month
+    fees:
+      admin: "$25"
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered boat and RV parking at 6415 West Doe Avenue, with a gate and
+      cameras. A one-time administrative fee is $25. The page does not print a
+      ZIP, and the Census address search did not match this street, so this
+      card has no pin. No monthly parking rate is printed. No reusable photo
+      of this lot was found.
+    sources:
+      - url: "https://www.visaliasecurityselfstorage.com/locations/west-doe-avenue-visalia-ca-93291"
+        title: Security RV and Boat Storage
+    last_verified: "2026-12-09"
+
+  - slug: freedom-ave-296-visalia
+    name: Freedom Storage
+    street: 15750 Avenue 296
+    city: Visalia
+    state_code: CA
+    postal_code: "93292"
+    lat: null
+    lng: null
+    phone: "(559) 543-5400"
+    website: "https://freedomstorageinc.com/boat-storage"
+    vehicles: [boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate 6:00 am-7:00 pm, seven days. Office Monday-Friday 8:00 am-5:00 pm, Saturday 9:00 am-1:00 pm, Sunday closed."
+    billing_term: month-to-month
+    fees:
+      deposit: No initial security deposit.
+    price_notes: "Open boat parking starts at $70 a month."
+    waitlist: null
+    notes: >-
+      Outdoor boat parking at 15750 Avenue 296, with a keypad gate, a fence,
+      and cameras. The Census address search did not match this street, so the
+      pin uses the ZIP the page prints. No reusable photo of this lot was
+      found.
+    sources:
+      - url: "https://freedomstorageinc.com/boat-storage"
+        title: Freedom Storage boat parking
+    last_verified: "2026-12-09"
+
+  - slug: rv-express-goshen-visalia
+    name: RV Express
+    street: 8621 W. Goshen Ave
+    city: Visalia
+    state_code: CA
+    postal_code: "93291"
+    lat: 36.341936
+    lng: -119.387850
+    coord_from: census-street
+    phone: "(559) 651-8080"
+    website: "https://rvexpressca.com/rv-storage"
+    vehicles: [rv]
+    storage_types: [open]
+    max_length_ft: 45
+    clearance_ft: null
+    power_hookups: null
+    dump_station: true
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Gate from sunup to sundown, seven days. Office Monday-Friday 8:00 am-5:00 pm."
+    price_notes: "An RV up to 24 feet is $60 a month. An RV from 25 to 35 feet is $70 a month. An RV from 35 to 45 feet is $80 a month."
+    waitlist: "The page links to a waiting list."
+    notes: >-
+      RV parking at 8621 W. Goshen Ave, with a fence, a gate code, an alarm,
+      and a dump station. The page does not say boats are stored. No reusable
+      photo of this lot was found.
+    sources:
+      - url: "https://rvexpressca.com/rv-storage"
+        title: RV Express storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=8621%20W%20Goshen%20Ave%2C%20Visalia%2C%20CA%2093291&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-09"
