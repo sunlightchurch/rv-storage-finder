@@ -7031,3 +7031,59 @@
   license: Public domain
   license_url: https://creativecommons.org/publicdomain/mark/1.0/
   credit_required: false
+- id: aiken
+  role: city
+  alt: "The old post office in Aiken, South Carolina"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/aiken-640.webp
+    "960": photos/aiken-960.webp
+    "1280": photos/aiken-1280.webp
+  author: "Todd Lista"
+  source_url: "https://commons.wikimedia.org/wiki/File:Old-Aiken-PO.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: cleveland-tn
+  role: city
+  alt: "Bradley County Schools offices in Cleveland, Tennessee"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/cleveland-tn-640.webp
+    "960": photos/cleveland-tn-960.webp
+    "1280": photos/cleveland-tn-1280.webp
+  author: "Harrison Keely"
+  source_url: "https://commons.wikimedia.org/wiki/File:Bradley_County_Schools_administrative_offices_in_Cleveland,_Tennessee_03.jpg"
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  credit_required: true
+- id: visalia
+  role: city
+  alt: "The Visalia Transit Center in Visalia, California"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/visalia-640.webp
+    "960": photos/visalia-960.webp
+    "1280": photos/visalia-1280.webp
+  author: "Tuxyso"
+  source_url: "https://commons.wikimedia.org/wiki/File:Visalia_Bus_Transit_Center_2013.jpg"
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+- id: grand-rapids
+  role: city
+  alt: "The Downtown Market area in Grand Rapids, Michigan"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/grand-rapids-640.webp
+    "960": photos/grand-rapids-960.webp
+    "1280": photos/grand-rapids-1280.webp
+  author: "WMrapids"
+  source_url: "https://commons.wikimedia.org/wiki/File:Grand_Rapids_Downtown_Market.jpg"
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit_required: false

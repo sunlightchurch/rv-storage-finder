@@ -1,0 +1,120 @@
+# Verified against public facility pages on 2026-12-09. See PUBLISHING.md.
+id: grand-rapids-mi
+city: Grand Rapids
+state: Michigan
+state_code: MI
+metro: Grand Rapids
+summary: >-
+  These facilities publish RV or boat storage in Grand Rapids. Each card uses
+  only what that page states. None of these pages prints a monthly parking rate.
+sparefoot_slug: Grand-Rapids-MI
+neighbor_path: michigan/grand-rapids
+sparefoot_note: null
+photo: grand-rapids
+listings:
+  - slug: access24-eastern-grand-rapids
+    name: Access24 Self Storage
+    street: 4100 Eastern Ave SE
+    city: Grand Rapids
+    state_code: MI
+    postal_code: "49508"
+    lat: 42.889239
+    lng: -85.645822
+    coord_from: census-street
+    phone: "(616) 475-9995"
+    website: "https://www.access24online.com/4100-eastern-ave-se-grand-rapids-mi-49508"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Access is 24 hours. Office Monday-Friday 10:00 am-5:00 pm, Saturday 9:00 am-12:00 pm, Sunday closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor RV and boat parking at 4100 Eastern Ave SE, with a coded gate
+      and cameras. The unit list did not load a monthly rate. No reusable
+      photo of this lot was found.
+    sources:
+      - url: "https://www.access24online.com/4100-eastern-ave-se-grand-rapids-mi-49508"
+        title: Access24 Self Storage on Eastern Avenue
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4100%20Eastern%20Ave%20SE%2C%20Grand%20Rapids%2C%20MI%2049508&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-09"
+
+  - slug: vista-second-ave-grand-rapids
+    name: Vista Storage
+    street: 13781 2nd Ave NW
+    city: Grand Rapids
+    state_code: MI
+    postal_code: "49534"
+    lat: 43.019122
+    lng: -85.792217
+    coord_from: census-street
+    phone: "(616) 378-8809"
+    website: "https://www.vistastorage.com/boat-storage-grand-rapids-mi"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 30
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Access is 24 hours. Office Monday-Sunday 7:00 am-10:00 pm."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: "Larger 12 by 40 enclosed units are listed as coming later in 2026, with a waitlist."
+    notes: >-
+      Enclosed drive-up boat storage at 13781 2nd Ave NW. Current units are 10
+      by 20 and 10 by 30. The page also stores smaller campers and travel
+      trailers, and it says this lot does not rent outdoor parking. No monthly
+      rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.vistastorage.com/boat-storage-grand-rapids-mi"
+        title: Vista Storage boat storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=13781%20Second%20Ave%20NW%2C%20Grand%20Rapids%2C%20MI%2049534&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-09"
+
+  - slug: walker-remembrance-grand-rapids
+    name: Walker RV Storage
+    street: 4500 Remembrance Rd NW
+    city: Grand Rapids
+    state_code: MI
+    postal_code: "49534"
+    lat: 43.010851
+    lng: -85.780322
+    coord_from: census-street
+    phone: "(616) 441-4177"
+    website: "https://www.walkerrvstoragemi.com/4500-remembrance-rd-nw-grand-rapids-mi-49534"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      RV and boat parking at 4500 Remembrance Rd NW. The page says access is
+      24 hours, the lot is fenced and gated, and units have lights. The unit
+      list did not load a monthly rate. No reusable photo of this lot was
+      found.
+    sources:
+      - url: "https://www.walkerrvstoragemi.com/4500-remembrance-rd-nw-grand-rapids-mi-49534"
+        title: Walker RV Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4500%20Remembrance%20Rd%20NW%2C%20Grand%20Rapids%2C%20MI%2049534&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-09"
