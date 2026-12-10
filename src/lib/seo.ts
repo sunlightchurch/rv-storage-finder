@@ -21,6 +21,7 @@ const PRICE_LED_CITIES = new Set([
 ]);
 
 const TITLE_LIMIT = 60;
+const DESCRIPTION_MIN = 140;
 const DESCRIPTION_LIMIT = 155;
 
 export function boatCount(listings: Listing[]): number {
@@ -126,24 +127,77 @@ export function cityTitle(city: Pick<City, 'id' | 'city' | 'state_code' | 'listi
     : `RV Storage, ${city.city}, ${city.state_code}`;
 }
 
+function monthlyRange(facts: PriceFacts): string {
+  return formatMonthlyRange(Math.min(...facts.lowest), Math.max(...facts.lowest));
+}
+
 function priceLedTitle(city: Pick<City, 'city' | 'state_code' | 'listings'>): string | null {
   const facts = priceFacts(city.listings);
-  if (facts.median == null || !facts.lowest.length) return null;
+  if (!facts.lowest.length) return null;
   const head = storageHead(city.listings);
-  if (marinaSkewsMedian(facts)) {
-    const range = formatMonthlyRange(Math.min(...facts.lowest), Math.max(...facts.lowest));
-    return firstWithin(TITLE_LIMIT, [
-      `${head} in ${city.city}, ${city.state_code}: ${range}`,
-      `${head} in ${city.city}: ${range}`,
-      `${city.city} ${head}: ${range}`,
-    ]);
-  }
-  const money = formatMoney(facts.median);
+  const range = monthlyRange(facts);
+  const from = `from ${formatMoney(Math.min(...facts.lowest))}/mo`;
   return firstWithin(TITLE_LIMIT, [
-    `${head} in ${city.city}, ${city.state_code}: Median ${money}/mo`,
-    `${head} in ${city.city}: Median ${money}/mo`,
-    `${city.city} ${head}: Median ${money}/mo`,
+    `${head} in ${city.city}, ${city.state_code}: ${range}`,
+    `${head} in ${city.city}, ${city.state_code}: ${from}`,
+    `${head} in ${city.city}: ${range}`,
+    `${head} in ${city.city}: ${from}`,
+    `${city.city}, ${city.state_code} ${head}: ${from}`,
   ]);
+}
+
+function compareLabels(listings: Listing[]): string[] {
+  const labels: string[] = [];
+  if (listings.some((listing) => listing.storage_types.includes('covered'))) labels.push('covered');
+  if (listings.some((listing) => listing.storage_types.includes('enclosed'))) labels.push('enclosed');
+  if (listings.some((listing) => listing.storage_types.includes('open'))) labels.push('open');
+  if (listings.some((listing) => listing.power_hookups === true)) labels.push('power hookups');
+  return labels;
+}
+
+function clickLead(city: Pick<City, 'city' | 'state_code'>, listings: Listing[]): string {
+  const count = listings.length;
+  const boats = boatCount(listings);
+  const place = `${city.city}, ${city.state_code}`;
+  const locations = count === 1 ? 'location' : 'locations';
+  if (boats === 0) return `Compare ${count} RV storage ${locations} in ${place}.`;
+  if (boats === count) return `Compare ${count} RV and boat storage ${locations} in ${place}.`;
+  const boatLine = boats === 1 ? '1 lists boat storage.' : `${boats} list boat storage.`;
+  return `Compare ${count} RV storage ${locations} in ${place}. ${boatLine}`;
+}
+
+function pickClickDescription(options: string[]): string {
+  const unique = [...new Set(options)];
+  const band = unique.filter((option) => option.length >= DESCRIPTION_MIN && option.length <= DESCRIPTION_LIMIT);
+  const pool = band.length ? band : unique.filter((option) => option.length <= DESCRIPTION_LIMIT);
+  const choices = pool.length ? pool : unique;
+  return choices.sort(
+    (a, b) => Math.abs(a.length - 148) - Math.abs(b.length - 148) || a.length - b.length,
+  )[0];
+}
+
+function clickDescription(
+  city: Pick<City, 'city' | 'state_code'>,
+  listings: Listing[],
+  facts: PriceFacts,
+): string {
+  const lead = clickLead(city, listings);
+  const range = monthlyRange(facts);
+  const labels = joinList(compareLabels(listings));
+  const prices = [`Published prices run ${range}.`, `Prices run ${range}.`, `Prices ${range}.`];
+  const sees = labels
+    ? [
+        `Compare ${labels} from each facility page.`,
+        `See ${labels} from facility pages.`,
+        `See ${labels} on each facility page.`,
+        `See ${labels}.`,
+      ]
+    : ['Each price is copied from the facility page.', 'Prices come from facility pages.'];
+  const options: string[] = [];
+  for (const price of prices) {
+    for (const see of sees) options.push(`${lead} ${price} ${see}`);
+  }
+  return pickClickDescription(options);
 }
 
 export function placeDescription(place: string, listings: Listing[]): string {
@@ -169,23 +223,8 @@ export function cityPageDescription(city: Pick<City, 'id' | 'city' | 'state_code
   const plain = placeDescription(`${city.city}, ${city.state_code}`, city.listings);
   if (!PRICE_LED_CITIES.has(city.id)) return plain;
   const facts = priceFacts(city.listings);
-  if (facts.median == null) return plain;
-  const place = `${city.city}, ${city.state_code}`;
-  const money = formatMoney(facts.median);
-  if (marinaSkewsMedian(facts)) {
-    const range = formatMonthlyRange(Math.min(...facts.lowest), Math.max(...facts.lowest));
-    const marinaBit = sameAmount(facts.marina)
-      ? `${facts.marina.length} marina dry-storage transient rates of ${formatMoney(facts.marina[0])}/mo`
-      : `${facts.marina.length} marina dry-storage transient rates`;
-    const skewed = `${range} at ${facts.priced} of ${facts.count} ${place} locations. The ${money} median includes ${marinaBit}. Prices come from facility pages.`;
-    if (skewed.length <= DESCRIPTION_LIMIT) return skewed;
-    const shorter = `${range} at ${facts.priced} of ${facts.count} ${place} locations. The ${money} median includes marina dry-storage transient rates. Prices come from facility pages.`;
-    return shorter.length <= 220 ? shorter : skewed;
-  }
-  const full = `${money}/mo is the median of the lowest published monthly price. ${facts.priced} of ${facts.count} ${place} locations print a month. Prices come from facility pages.`;
-  if (full.length <= DESCRIPTION_LIMIT) return full;
-  const shorter = `${money}/mo median. ${facts.priced} of ${facts.count} ${place} locations print a monthly price. Prices come from facility pages.`;
-  return shorter.length <= 220 ? shorter : full;
+  if (!facts.lowest.length) return plain;
+  return clickDescription(city, city.listings, facts);
 }
 
 function coverSentence(listings: Listing[]): string | null {
