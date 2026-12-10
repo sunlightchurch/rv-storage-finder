@@ -1,0 +1,161 @@
+# Verified against public facility pages on 2026-12-10. See PUBLISHING.md.
+id: sevierville-tn
+city: Sevierville
+state: Tennessee
+state_code: TN
+metro: Sevierville
+summary: >-
+  These facilities publish RV or boat storage in Sevierville. Each card uses
+  only what that page states. None of these pages prints a monthly parking rate.
+sparefoot_slug: Sevierville-TN
+neighbor_path: tennessee/sevierville
+sparefoot_note: null
+photo: sevierville
+listings:
+  - slug: sevierville-boat-rv-dolly
+    name: Sevierville Boat and RV Storage
+    street: 751 Dolly Parton Parkway
+    city: Sevierville
+    state_code: TN
+    postal_code: "37862"
+    lat: 35.865176
+    lng: -83.549460
+    coord_from: census-street
+    phone: "(865) 900-5745"
+    website: "https://www.seviervillestoragetn.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Access is 24 hours. Office Monday-Friday 9:00 am-5:00 pm, Saturday 12:00 pm-4:00 pm, Sunday closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat and RV storage at 751 Dolly Parton Parkway. The page says the lot
+      is fenced, with a code gate and 24-hour video surveillance. It does not
+      say whether the spaces are covered. No monthly rate is printed. No
+      reusable photo of this lot was found.
+    sources:
+      - url: "https://www.seviervillestoragetn.com/"
+        title: Sevierville Boat and RV Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=751%20Dolly%20Parton%20Parkway%2C%20Sevierville%2C%20TN%2037862&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-10"
+
+  - slug: river-creek-two-rivers-sevierville
+    name: River Creek Self Storage
+    street: 2320 Two Rivers Blvd
+    city: Sevierville
+    state_code: TN
+    postal_code: "37876"
+    lat: 35.934168
+    lng: -83.584906
+    coord_from: census-street
+    phone: "(865) 399-0700"
+    website: "https://seviervilleselfstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    access_hours: "Gate access is 24 hours. The page also says the facility is open 7:00 am-10:00 pm."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Auto, boat, and RV storage at 2320 Two Rivers Blvd, including short-term
+      RV and boat parking. The page says to call for current rates. It does
+      not say whether the parking is covered. No reusable photo of this lot
+      was found.
+    sources:
+      - url: "https://seviervilleselfstorage.com/"
+        title: River Creek Self Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2320%20Two%20Rivers%20Blvd%2C%20Sevierville%2C%20TN%2037876&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-10"
+
+  - slug: bear-newport-sevierville
+    name: Bear Storage
+    street: 1865 Newport Hwy
+    city: Sevierville
+    state_code: TN
+    postal_code: "37876"
+    lat: 35.874166
+    lng: -83.489599
+    coord_from: census-street
+    phone: "(865) 696-0047"
+    website: "https://www.bearstoragetn.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: null
+    access_hours: "Office Monday-Saturday 9:00 am-4:00 pm."
+    billing_term: month-to-month
+    fees:
+      deposit: No security deposit.
+    price_notes: null
+    waitlist: null
+    notes: >-
+      RV, car, and boat parking at 1865 Newport Hwy. The page says the lot is
+      fenced and gated, with a computer-controlled gate and 24-hour video
+      surveillance. It says tenant hours run 365 days a year and does not
+      state a 24-hour gate. No monthly parking rate is printed. No reusable
+      photo of this lot was found.
+    sources:
+      - url: "https://www.bearstoragetn.com/"
+        title: Bear Storage Sevierville
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1865%20Newport%20Hwy%2C%20Sevierville%2C%20TN%2037876&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-10"
+
+  - slug: flintlock-boyds-creek-sevierville
+    name: Flintlock Storage
+    street: 2245 Boyds Creek Hwy
+    city: Sevierville
+    state_code: TN
+    postal_code: "37876"
+    lat: 35.910312
+    lng: -83.684192
+    coord_from: census-street
+    phone: "(865) 315-1355"
+    website: "https://www.flintlockstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Access is 24 hours. Office Monday-Friday 10:00 am-5:00 pm, Saturday 9:30 am-3:00 pm, Sunday closed."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor RV and boat parking at 2245 Boyds Creek Hwy, with a gate and
+      video surveillance. The page also rents household units. No monthly
+      parking rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.flintlockstorage.com/"
+        title: Flintlock Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2245%20Boyds%20Creek%20Hwy%2C%20Sevierville%2C%20TN%2037876&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-10"

@@ -1,0 +1,121 @@
+# Verified against public facility pages on 2026-12-10. See PUBLISHING.md.
+id: statesboro-ga
+city: Statesboro
+state: Georgia
+state_code: GA
+metro: Statesboro
+summary: >-
+  These facilities publish RV or boat storage in Statesboro. Each card uses
+  only what that page states. Printed dollar amounts either have no billing
+  period or are labeled a discount.
+sparefoot_slug: Statesboro-GA
+neighbor_path: georgia/statesboro
+sparefoot_note: null
+photo: statesboro
+listings:
+  - slug: storage-whales-statesboro
+    name: Storage Whales
+    street: 15350 GA-67
+    city: Statesboro
+    state_code: GA
+    postal_code: "30458"
+    lat: 32.374766
+    lng: -81.743248
+    coord_from: census-street
+    phone: "(912) 504-4878"
+    website: "https://www.storagewhales.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    access_hours: "Access is 24 hours. Phone support Monday-Friday 9:00 am-9:00 pm, Saturday 10:00 am-2:00 pm, Sunday closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat, RV, and semi storage at 15350 GA-67, with digital video
+      surveillance. The pricing guide shows small units at $75, medium units
+      at $108, large units at $129, and parking units at $175, and it does
+      not state the billing period. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.storagewhales.com/"
+        title: Storage Whales
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=15350%20GA-67%2C%20Statesboro%2C%20GA%2030458&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-10"
+
+  - slug: top-gun-highway-80-statesboro
+    name: Top Gun Storage
+    street: 16419 Highway 80 West
+    city: Statesboro
+    state_code: GA
+    postal_code: "30458"
+    lat: null
+    lng: null
+    phone: "(912) 500-6006"
+    website: "https://www.topgunstorageunits.com/pages/rv-boat-parking"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 50
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    access_hours: "Gate access is 24 hours. Call center Monday-Friday 9:00 am-9:00 pm, Saturday 10:00 am-2:00 pm."
+    fees:
+      deposit: A $50 reservation deposit is credited on the first invoice.
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor boat, RV, and trailer parking at 16419 Highway 80 West. Spaces
+      are 50 by 12. The page shows $56.25 for that space and labels the figure
+      a 25 percent discount. The Census address search did not match this
+      street, so the pin uses the ZIP the page prints. No reusable photo of
+      this lot was found.
+    sources:
+      - url: "https://www.topgunstorageunits.com/pages/rv-boat-parking"
+        title: Top Gun Storage RV and boat parking
+    last_verified: "2026-12-10"
+
+  - slug: eagles-landing-zetterower-statesboro
+    name: Eagles Landing Storage
+    street: 23 North Zetterower Avenue
+    city: Statesboro
+    state_code: GA
+    postal_code: "30458"
+    lat: 32.450429
+    lng: -81.777676
+    coord_from: census-street
+    phone: "(912) 764-5589"
+    website: "https://familyheirloomstorage.com/view-locations/georgia/statesboro-ga/north-zetterower-avenue-statesboro-ga-30458"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Gate is open 24 hours. Office Monday-Friday 9:00 am-5:00 pm, Saturday 9:00 am-1:00 pm, Sunday closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor boat, RV, and camper parking at 23 North Zetterower Avenue,
+      behind a gate with security cameras. No monthly parking rate is
+      printed. No reusable photo of this lot was found.
+    sources:
+      - url: "https://familyheirloomstorage.com/view-locations/georgia/statesboro-ga/north-zetterower-avenue-statesboro-ga-30458"
+        title: Eagles Landing Storage on Zetterower Avenue
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=23%20North%20Zetterower%20Avenue%2C%20Statesboro%2C%20GA%2030458&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-10"

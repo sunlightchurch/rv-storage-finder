@@ -1,0 +1,161 @@
+# Verified against public facility pages on 2026-12-10. See PUBLISHING.md.
+id: lansing-mi
+city: Lansing
+state: Michigan
+state_code: MI
+metro: Lansing
+summary: >-
+  These facilities publish RV or boat storage in Lansing. Each card uses only
+  what that page states. None of these pages prints a monthly parking rate.
+sparefoot_slug: Lansing-MI
+neighbor_path: michigan/lansing
+sparefoot_note: null
+photo: lansing
+listings:
+  - slug: look-mall-lansing
+    name: Look Self Storage
+    street: 936 Mall Dr E
+    city: Lansing
+    state_code: MI
+    postal_code: "48917"
+    lat: 42.742229
+    lng: -84.619298
+    coord_from: census-street
+    phone: "(517) 300-0376"
+    website: "https://www.lookselfstorage.com/location/US/MI/Lansing/look-lansing-163736/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate Sunday-Saturday 6:00 am-10:00 pm. Office Tuesday-Friday 9:30 am-6:00 pm, Saturday 8:00 am-4:30 pm, Sunday and Monday closed."
+    billing_term: month-to-month
+    fees:
+      deposit: No deposits required.
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Uncovered outdoor parking for cars, boats, trucks, trailers, and RVs at
+      936 Mall Dr E, with an electronic gate and recorded video. No monthly
+      parking rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.lookselfstorage.com/location/US/MI/Lansing/look-lansing-163736/"
+        title: Look Self Storage Lansing
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=936%20Mall%20Dr%20E%2C%20Lansing%2C%20MI%2048917&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-10"
+
+  - slug: storage-sense-aurelius-lansing
+    name: Storage Sense
+    street: 5600 N Aurelius Rd
+    city: Lansing
+    state_code: MI
+    postal_code: "48911"
+    lat: 42.677358
+    lng: -84.523593
+    coord_from: census-street
+    phone: "(517) 882-8530"
+    website: "https://www.storagesense.com/location/USA/MI/Lansing/845/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access Monday-Sunday 7:00 am-9:00 pm. Office Monday-Friday 9:00 am-6:00 pm, Saturday 9:00 am-4:00 pm, Sunday closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The North Aurelius feature list includes boat storage, RV storage, and
+      vehicle storage, with a gate, keypad access, and security cameras. The
+      page does not say whether that parking is covered. No monthly parking
+      rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.storagesense.com/location/USA/MI/Lansing/845/"
+        title: Storage Sense on North Aurelius
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=5600%20N%20Aurelius%20Rd%2C%20Lansing%2C%20MI%2048911&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-10"
+
+  - slug: devon-eaton-rapids-lansing
+    name: Devon Self Storage
+    street: 2685 Eaton Rapids Road
+    city: Lansing
+    state_code: MI
+    postal_code: "48911"
+    lat: 42.660032
+    lng: -84.594679
+    coord_from: census-street
+    phone: "(517) 507-3618"
+    website: "https://www.devonselfstorage.com/storage-locations/mi/lansing/2685-eaton-rapids-road"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: 45
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Access Monday-Sunday 6:00 am-10:00 pm. Office Monday-Friday 9:30 am-6:00 pm, Saturday 9:00 am-5:00 pm, Sunday closed."
+    billing_term: month-to-month
+    fees:
+      deposit: No deposit required.
+    price_notes: null
+    waitlist: null
+    notes: >-
+      RV, boat, and trailer storage at 2685 Eaton Rapids Road, with a
+      controlled gate and outdoor parking. The page says uncovered RV spaces
+      run up to 45 feet. No monthly parking rate is printed. No reusable
+      photo of this lot was found.
+    sources:
+      - url: "https://www.devonselfstorage.com/storage-locations/mi/lansing/2685-eaton-rapids-road"
+        title: Devon Self Storage Lansing
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2685%20Eaton%20Rapids%20Road%2C%20Lansing%2C%20MI%2048911&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-10"
+
+  - slug: delta-knights-inn-lansing
+    name: Delta Self Storage
+    street: 746 Knights Inn Dr
+    city: Lansing
+    state_code: MI
+    postal_code: "48917"
+    lat: 42.741214
+    lng: -84.657861
+    coord_from: census-street
+    phone: "(517) 886-6200"
+    website: "https://www.deltaselfstore.com/746-knights-inn-dr-lansing-mi-48917"
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor and outdoor parking for RVs, cars, and boats at 746 Knights Inn
+      Dr, with a controlled gate, video cameras, and 24-hour access. No
+      monthly parking rate is printed. No reusable photo of this lot was
+      found.
+    sources:
+      - url: "https://www.deltaselfstore.com/746-knights-inn-dr-lansing-mi-48917"
+        title: Delta Self Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=746%20Knights%20Inn%20Dr%2C%20Lansing%2C%20MI%2048917&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-10"
