@@ -7087,3 +7087,73 @@
   license: CC0
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   credit_required: false
+- id: cookeville
+  role: city
+  alt: "The L. Clure Morton post office and courthouse in Cookeville, Tennessee"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/cookeville-640.webp
+    "960": photos/cookeville-960.webp
+    "1280": photos/cookeville-1280.webp
+  author: "Jerrye & Roy Klotz, MD"
+  source_url: "https://commons.wikimedia.org/wiki/File:U.S._POST_OFFICE_AND_COURTHOUSE,_COOKEVILLE,_PUTNAM_COUNTY,_TN.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: sevierville
+  role: city
+  alt: "Sevier County Courthouse in Sevierville, Tennessee"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/sevierville-640.webp
+    "960": photos/sevierville-960.webp
+    "1280": photos/sevierville-1280.webp
+  author: "Brian Stansberry"
+  source_url: "https://commons.wikimedia.org/wiki/File:Sevier-county-courthouse-night-tn1.jpg"
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+- id: statesboro
+  role: city
+  alt: "Bulloch County Courthouse in Statesboro, Georgia"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/statesboro-640.webp
+    "960": photos/statesboro-960.webp
+    "1280": photos/statesboro-1280.webp
+  author: "Bubba73"
+  source_url: "https://commons.wikimedia.org/wiki/File:Bulloch_County_Courthouse,_Statesboro,_GA,_US.jpg"
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+- id: beaufort
+  role: city
+  alt: "Marsh along the Intracoastal Waterway in Beaufort, South Carolina"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/beaufort-640.webp
+    "960": photos/beaufort-960.webp
+    "1280": photos/beaufort-1280.webp
+  author: "Farrargirl"
+  source_url: "https://commons.wikimedia.org/wiki/File:Marshlands_along_the_Intracoastal_Waterway_in_city_of_Beaufort,_South_Carolina.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: lansing
+  role: city
+  alt: "The Michigan State Capitol dome in Lansing"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/lansing-640.webp
+    "960": photos/lansing-960.webp
+    "1280": photos/lansing-1280.webp
+  author: "w_lemay"
+  source_url: "https://commons.wikimedia.org/wiki/File:Dome,_Michigan_State_Capitol,_Capitol_Avenue,_Lansing,_MI.jpg"
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  credit_required: true

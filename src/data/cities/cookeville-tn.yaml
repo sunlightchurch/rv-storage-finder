@@ -1,0 +1,160 @@
+# Verified against public facility pages on 2026-12-10. See PUBLISHING.md.
+id: cookeville-tn
+city: Cookeville
+state: Tennessee
+state_code: TN
+metro: Cookeville
+summary: >-
+  These facilities publish RV or boat storage in Cookeville. Each card uses
+  only what that page states. None of these pages prints a monthly parking rate.
+sparefoot_slug: Cookeville-TN
+neighbor_path: tennessee/cookeville
+sparefoot_note: null
+photo: cookeville
+listings:
+  - slug: forrest-hill-cookeville
+    name: Forrest Hill Storage
+    street: 4221 Forrest Hill Rd
+    city: Cookeville
+    state_code: TN
+    postal_code: "38506"
+    lat: 36.223615
+    lng: -85.415731
+    coord_from: census-street
+    phone: "(931) 544-2871"
+    website: "https://forresthillstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 50
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Gate 7:00 am-7:00 pm, every day."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Enclosed boat and RV units at 4221 Forrest Hill Rd, in 14 by 40 and 14
+      by 50 sizes. Doors are 12 feet wide and 14 feet high, and each unit has
+      a 110-volt outlet and an interior light. The page does not print a ZIP
+      or a monthly rate. The ZIP is the Census match for this street. No
+      reusable photo of this lot was found.
+    sources:
+      - url: "https://forresthillstorage.com/"
+        title: Forrest Hill Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4221%20Forrest%20Hill%20Rd%2C%20Cookeville%2C%20TN&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-10"
+
+  - slug: county-line-gainesboro-cookeville
+    name: County Line Storage
+    street: 839 Old Gainesboro Hwy
+    city: Cookeville
+    state_code: TN
+    postal_code: "38501"
+    lat: 36.232970
+    lng: -85.596447
+    coord_from: census-street
+    phone: "(931) 319-9936"
+    website: "https://www.countylinestorage.co/"
+    vehicles: [rv, boat]
+    storage_types: [covered]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      RV, boat, and mini storage at 839 Old Gainesboro Hwy. Covered RV spaces
+      are 12 by 40. The page says those spaces fit motorhomes 38 feet and
+      below. It says the facility is open 24 hours and to call for pricing.
+      No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.countylinestorage.co/"
+        title: County Line Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=839%20Old%20Gainesboro%20Hwy%2C%20Cookeville%2C%20TN%2038501&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-10"
+
+  - slug: volunteer-turkey-creek-cookeville
+    name: Volunteer Storage
+    street: 115 W. Turkey Creek Rd
+    city: Cookeville
+    state_code: TN
+    postal_code: "38506"
+    lat: 36.236585
+    lng: -85.407631
+    coord_from: census-street
+    phone: "(931) 403-8657"
+    website: "https://volstoragetn.com/locations/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    access_hours: "Access is 24 hours. Office Monday-Saturday 8:00 am-5:00 pm, Sunday closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The Turkey Creek location lists fully enclosed RV and boat units with
+      12-foot-wide doors. The same company lists other Cookeville addresses
+      that do not mention RV or boat storage. No monthly rate is printed. No
+      reusable photo of this lot was found.
+    sources:
+      - url: "https://volstoragetn.com/locations/"
+        title: Volunteer Storage locations
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=115%20W%20Turkey%20Creek%20Rd%2C%20Cookeville%2C%20TN%2038506&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-10"
+
+  - slug: store-smart-joff-cookeville
+    name: Store Smart
+    street: 410 Joff Dr
+    city: Cookeville
+    state_code: TN
+    postal_code: "38501"
+    lat: 36.141591
+    lng: -85.500874
+    coord_from: census-street
+    phone: "(931) 881-1346"
+    website: "https://www.storesmart.co/"
+    vehicles: [rv, boat]
+    storage_types: [covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    access_hours: "Access is 24 hours. Cookeville office Monday-Friday 9:00 am-5:00 pm, Saturday 9:00 am-12:00 pm, Sunday closed."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Covered boat and RV parking is at the Joff Drive satellite. The
+      Cookeville office is at 610 South Jefferson Ave. The page says every
+      location has video surveillance and 24-hour access. The page does not
+      print a ZIP on the Joff Drive line. The ZIP is the Census match for
+      this street. No monthly parking rate is printed. No reusable photo of
+      this lot was found.
+    sources:
+      - url: "https://www.storesmart.co/"
+        title: Store Smart Cookeville
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=410%20Joff%20Dr%2C%20Cookeville%2C%20TN&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-10"

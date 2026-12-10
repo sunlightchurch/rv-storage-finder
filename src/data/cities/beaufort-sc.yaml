@@ -1,0 +1,120 @@
+# Verified against public facility pages on 2026-12-10. See PUBLISHING.md.
+id: beaufort-sc
+city: Beaufort
+state: South Carolina
+state_code: SC
+metro: Beaufort
+summary: >-
+  These facilities publish RV or boat storage in Beaufort. Each card uses only
+  what that page states. None of these pages prints a monthly parking rate.
+sparefoot_slug: Beaufort-SC
+neighbor_path: south-carolina/beaufort
+sparefoot_note: null
+photo: beaufort
+listings:
+  - slug: bbrv-john-galt-beaufort
+    name: Beaufort Boat/RV Self Storage
+    street: 11 John Galt Road
+    city: Beaufort
+    state_code: SC
+    postal_code: "29906"
+    lat: 32.434826
+    lng: -80.719508
+    coord_from: census-street
+    phone: "(843) 301-1167"
+    website: "https://www.bbrvselfstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat and RV storage at 11 John Galt Road. The page says access is 24
+      hours, cameras use motion detection, and spaces fit vehicles up to 40
+      feet. It says to call for pricing. No reusable photo of this lot was
+      found.
+    sources:
+      - url: "https://www.bbrvselfstorage.com/"
+        title: Beaufort Boat/RV Self Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=11%20John%20Galt%20Road%2C%20Beaufort%2C%20SC%2029906&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-10"
+
+  - slug: broad-river-sundown-beaufort
+    name: Broad River Boat and RV Storage
+    street: 4 Sundown Bend
+    city: Beaufort
+    state_code: SC
+    postal_code: "29906"
+    lat: 32.397386
+    lng: -80.767767
+    coord_from: census-street
+    phone: "(843) 891-5674"
+    website: "https://www.anytimestorage.com/storage-units/sc/beaufort/4-sundown-bend"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Uncovered boat and RV parking at 4 Sundown Bend, on a fenced lot with an
+      electronic gate. The page says 24-hour access is available. It lists
+      common space sizes as examples and does not print a rate. A separate
+      Broad River lot in Ridgeland is not this address. No reusable photo of
+      this lot was found.
+    sources:
+      - url: "https://www.anytimestorage.com/storage-units/sc/beaufort/4-sundown-bend"
+        title: Broad River Boat and RV Storage on Sundown Bend
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4%20Sundown%20Bend%2C%20Beaufort%2C%20SC%2029906&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-10"
+
+  - slug: depot-road-beaufort
+    name: Depot Road RV and Boat Storage
+    street: 2732 Depot Rd
+    city: Beaufort
+    state_code: SC
+    postal_code: "29902"
+    lat: 32.429188
+    lng: -80.692409
+    coord_from: census-street
+    phone: "(843) 812-2068"
+    website: "https://depotrvandboatstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [covered]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: true
+    dump_station: null
+    wash_station: true
+    gated: null
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      RV and boat storage at 2732 Depot Rd. Spots under a roof include 20 by
+      40 and 13 by 40 sizes with 30-amp 110-volt hookups. The page also says
+      water is available to wash boats and that video surveillance runs all
+      day. A second phone on the page is (843) 812-6473. No monthly rate is
+      printed. No reusable photo of this lot was found.
+    sources:
+      - url: "https://depotrvandboatstorage.com/"
+        title: Depot Road RV and Boat Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2732%20Depot%20Rd%2C%20Beaufort%2C%20SC%2029902&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-10"
