@@ -1,0 +1,156 @@
+# Verified against public facility pages on 2026-12-11. See PUBLISHING.md.
+id: kalamazoo-mi
+city: Kalamazoo
+state: Michigan
+state_code: MI
+metro: Kalamazoo
+summary: >-
+  These facilities publish RV or boat storage in Kalamazoo. Each card uses
+  only what that page states. None of these pages prints a monthly parking rate.
+sparefoot_slug: Kalamazoo-MI
+neighbor_path: michigan/kalamazoo
+sparefoot_note: null
+photo: kalamazoo
+listings:
+  - slug: smart-gull-kalamazoo
+    name: Smart Self Storage Centers
+    street: 5570 Gull Rd
+    city: Kalamazoo
+    state_code: MI
+    postal_code: "49048"
+    lat: 42.324049
+    lng: -85.520385
+    coord_from: census-street
+    phone: "(269) 327-3500"
+    website: "https://www.smartselfstoragecenters.com/5570-gull-rd-kalamazoo-mi-49048"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access every day 6:00 am-10:00 pm. Office Monday-Friday 10:00 am-6:00 pm, Saturday-Sunday 10:00 am-3:00 pm."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Uncovered RV, car, and boat parking at 5570 Gull Rd, with a fence, a
+      gate, and security cameras. No monthly parking rate is printed. No
+      reusable photo of this lot was found.
+    sources:
+      - url: "https://www.smartselfstoragecenters.com/5570-gull-rd-kalamazoo-mi-49048"
+        title: Smart Self Storage Centers on Gull Road
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=5570%20Gull%20Rd%2C%20Kalamazoo%2C%20MI%2049048&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-11"
+
+  - slug: prestige-burdick-kalamazoo
+    name: Prestige Storage
+    street: 3605 S Burdick St
+    city: Kalamazoo
+    state_code: MI
+    postal_code: "49001"
+    lat: 42.255378
+    lng: -85.579793
+    coord_from: census-street
+    phone: "(269) 344-5529"
+    website: "https://prestigestorage.com/locations/michigan/kalamazoo/prestige-storage-kalamazoo-burdick-st/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access 6:00 am-11:00 pm, seven days. Office Monday-Saturday 9:00 am-5:00 pm, Sunday closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Uncovered parking for cars, boats, and RVs at 3605 S Burdick St, on a
+      fenced lot with keypad entry and video recording. The page does not
+      print a ZIP. The ZIP is the Census match for this street. No monthly
+      parking rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: "https://prestigestorage.com/locations/michigan/kalamazoo/prestige-storage-kalamazoo-burdick-st/"
+        title: Prestige Storage on Burdick Street
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3605%20S%20Burdick%20St%2C%20Kalamazoo%2C%20MI&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-11"
+
+  - slug: prestige-cork-kalamazoo
+    name: Prestige Storage
+    street: 805 East Cork St
+    city: Kalamazoo
+    state_code: MI
+    postal_code: "49001"
+    lat: 42.259633
+    lng: -85.570960
+    coord_from: census-street
+    phone: "(269) 344-5529"
+    website: "https://prestigestorage.com/locations/michigan/kalamazoo/prestige-storage-kalamazoo-cork-st/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Access 6:00 am-11:00 pm, seven days. Office Monday-Saturday 9:00 am-5:00 pm, Sunday closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Uncovered parking for cars, boats, and RVs at 805 East Cork St, with
+      keypad entry and camera recording. The page does not print a ZIP. The
+      ZIP is the Census match for this street. No monthly parking rate is
+      printed. No reusable photo of this lot was found.
+    sources:
+      - url: "https://prestigestorage.com/locations/michigan/kalamazoo/prestige-storage-kalamazoo-cork-st/"
+        title: Prestige Storage on Cork Street
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=805%20East%20Cork%20St%2C%20Kalamazoo%2C%20MI&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-11"
+
+  - slug: national-gull-kalamazoo
+    name: National Storage
+    street: 3330 Gull Rd
+    city: Kalamazoo
+    state_code: MI
+    postal_code: "49048"
+    lat: 42.314932
+    lng: -85.539664
+    coord_from: census-street
+    phone: "(269) 301-1056"
+    website: "https://www.storenational.com/locations/michigan/kalamazoo/3330-gull-rd"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: false
+    access_hours: "Access Sunday-Saturday 6:00 am-10:00 pm. Leasing office Tuesday-Saturday 9:30 am-5:30 pm. Monday is listed as remote."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Parking spaces for boats and RVs at 3330 Gull Rd, with video
+      surveillance. The page does not say whether that parking is covered. No
+      monthly parking rate is printed. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.storenational.com/locations/michigan/kalamazoo/3330-gull-rd"
+        title: National Storage on Gull Road
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3330%20Gull%20Rd%2C%20Kalamazoo%2C%20MI%2049048&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-11"

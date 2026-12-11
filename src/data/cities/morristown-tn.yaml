@@ -1,0 +1,117 @@
+# Verified against public facility pages on 2026-12-11. See PUBLISHING.md.
+id: morristown-tn
+city: Morristown
+state: Tennessee
+state_code: TN
+metro: Morristown
+summary: >-
+  These facilities publish RV or boat storage in Morristown. Each card uses
+  only what that page states. None of these pages states a billing period for
+  a printed dollar amount.
+sparefoot_slug: Morristown-TN
+neighbor_path: tennessee/morristown
+sparefoot_note: null
+photo: morristown
+listings:
+  - slug: ultimate-bowman-morristown
+    name: Ultimate Storage
+    street: 190 Bowman St
+    city: Morristown
+    state_code: TN
+    postal_code: "37814"
+    lat: 36.203135
+    lng: -83.313939
+    coord_from: census-street
+    phone: "(423) 581-0123"
+    website: "https://www.ultimatestoragetn.com/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Climate-controlled indoor storage for RVs, boats, jet skis, and campers
+      at 190 Bowman St. The page prints ZIP 37814. No monthly rate is printed.
+      No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.ultimatestoragetn.com/"
+        title: Ultimate Storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=190%20Bowman%20St%2C%20Morristown%2C%20TN%2037814&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-11"
+
+  - slug: storagepup-morningside-morristown
+    name: StoragePUP
+    street: 2784 Morningside Dr
+    city: Morristown
+    state_code: TN
+    postal_code: "37814"
+    lat: null
+    lng: null
+    phone: null
+    website: "https://storagepup.com/vehicle-and-rv-storage/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Boat and RV parking at 2784 Morningside Dr. The page says every location
+      is gated with 24-hour access, and it names cameras and fencing at the
+      Morristown lot. It does not print a phone number or a monthly rate. The
+      Census address search did not match this street, so the pin uses the ZIP
+      the page prints. No reusable photo of this lot was found.
+    sources:
+      - url: "https://storagepup.com/vehicle-and-rv-storage/"
+        title: StoragePUP vehicle and RV storage
+    last_verified: "2026-12-11"
+
+  - slug: stowbox-panda-morristown
+    name: STOWBOX Storage Solutions
+    street: 176 Panda Drive
+    city: Morristown
+    state_code: TN
+    postal_code: "37814"
+    lat: 36.181644
+    lng: -83.379436
+    coord_from: census-street
+    phone: "(423) 900-8817"
+    website: "https://www.stowboxselfstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [covered]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: true
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      The company page lists 176 Panda Drive in Morristown and says its East
+      Tennessee facilities offer covered boat and RV parking with power,
+      water, and a waste dump, plus 24-hour surveillance. The Morristown line
+      shows prices starting at $95 and does not state the billing period. No
+      reusable photo of this lot was found.
+    sources:
+      - url: "https://www.stowboxselfstorage.com/"
+        title: STOWBOX Storage Solutions
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=176%20Panda%20Drive%2C%20Morristown%2C%20TN%2037814&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-11"

@@ -7157,3 +7157,73 @@
   license: CC BY-SA 2.0
   license_url: https://creativecommons.org/licenses/by-sa/2.0
   credit_required: true
+- id: kalamazoo
+  role: city
+  alt: "The Kalamazoo County Building in Kalamazoo, Michigan"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/kalamazoo-640.webp
+    "960": photos/kalamazoo-960.webp
+    "1280": photos/kalamazoo-1280.webp
+  author: "MSwierenga"
+  source_url: "https://commons.wikimedia.org/wiki/File:Kalamazoo_County_Courthouse_2024.jpg"
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit_required: false
+- id: jackson-tn
+  role: city
+  alt: "The old Madison County Courthouse in Jackson, Tennessee"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/jackson-tn-640.webp
+    "960": photos/jackson-tn-960.webp
+    "1280": photos/jackson-tn-1280.webp
+  author: "Www78"
+  source_url: "https://commons.wikimedia.org/wiki/File:Old_Madison_County_Courthouse,_Jackson.JPG"
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  credit_required: true
+- id: morristown
+  role: city
+  alt: "The Hamblen County Courthouse in Morristown, Tennessee"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/morristown-640.webp
+    "960": photos/morristown-960.webp
+    "1280": photos/morristown-1280.webp
+  author: "Brian Stansberry"
+  source_url: "https://commons.wikimedia.org/wiki/File:Hamblen-county-courthouse-tn1.jpg"
+  license: CC BY 3.0
+  license_url: https://creativecommons.org/licenses/by/3.0
+  credit_required: true
+- id: san-luis-obispo
+  role: city
+  alt: "City Hall in San Luis Obispo, California"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/san-luis-obispo-640.webp
+    "960": photos/san-luis-obispo-960.webp
+    "1280": photos/san-luis-obispo-1280.webp
+  author: "Stilfehler"
+  source_url: "https://commons.wikimedia.org/wiki/File:San_Luis_Obispo_-_City_Hall.jpg"
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  credit_required: true
+- id: ann-arbor
+  role: city
+  alt: "South State Street in Ann Arbor, Michigan"
+  width: 1280
+  height: 853
+  files:
+    "640": photos/ann-arbor-640.webp
+    "960": photos/ann-arbor-960.webp
+    "1280": photos/ann-arbor-1280.webp
+  author: "w_lemay"
+  source_url: "https://commons.wikimedia.org/wiki/File:State_Street,_Ann_Arbor,_MI_-_54381567800.jpg"
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  credit_required: true
