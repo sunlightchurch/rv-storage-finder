@@ -1,0 +1,125 @@
+# Verified against public facility pages on 2026-12-11. See PUBLISHING.md.
+id: san-luis-obispo-ca
+city: San Luis Obispo
+state: California
+state_code: CA
+metro: San Luis Obispo
+summary: >-
+  These facilities publish RV or boat storage in San Luis Obispo. Each card
+  uses only what that page states. Elks Lodge 322 prints a starting monthly
+  rate.
+sparefoot_slug: San-Luis-Obispo-CA
+neighbor_path: california/san-luis-obispo
+sparefoot_note: null
+photo: san-luis-obispo
+listings:
+  - slug: weiperts-vachell-slo
+    name: "Weipert's RV Storage"
+    street: 4355 Vachell Lane
+    city: San Luis Obispo
+    state_code: CA
+    postal_code: "93401"
+    lat: 35.238839
+    lng: -120.675805
+    coord_from: census-street
+    phone: "(805) 543-7179"
+    website: "https://weipertsrvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Gate 6:00 am-10:00 pm, daily."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor storage for RVs, trailers, and boats at 4355 Vachell Lane. The
+      contact page prints the street address. No monthly rate is printed on
+      the pages that were opened. No reusable photo of this lot was found.
+    sources:
+      - url: "https://weipertsrvstorage.com/"
+        title: Weipert's RV Storage
+      - url: "https://www.weipertsrvstorage.com/contact.html"
+        title: Weipert's contact page
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4355%20Vachell%20Lane%2C%20San%20Luis%20Obispo%2C%20CA%2093401&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-11"
+
+  - slug: elks-322-slo
+    name: "Elks Lodge 322 RV Storage"
+    street: 222 Elks Lane
+    city: San Luis Obispo
+    state_code: CA
+    postal_code: "93401"
+    lat: 35.261293
+    lng: -120.672066
+    coord_from: census-street
+    phone: "(805) 543-0322"
+    website: "https://www.elks322rvstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: true
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: null
+    access_hours: "Access seven days a week."
+    price_notes: "Rentals are as low as $45 a month."
+    waitlist: "The page says the lot is full and to call to join the waiting list."
+    notes: >-
+      RV and boat storage at 222 Elks Lane, open to Elks members and the
+      public. The page says there are 107 angled spaces and that 90 percent
+      are 12 by 40, with an electronic gate and a dump included with the
+      rental. A yearly signup includes the 12th month free. No reusable photo
+      of this lot was found.
+    sources:
+      - url: "https://www.elks322rvstorage.com/"
+        title: Elks Lodge 322 RV storage
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=222%20Elks%20Lane%2C%20San%20Luis%20Obispo%2C%20CA%2093401&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-11"
+
+  - slug: san-luis-mini-prado
+    name: San Luis Mini Storage
+    street: 445 Prado Road
+    city: San Luis Obispo
+    state_code: CA
+    postal_code: "93401"
+    lat: 35.253971
+    lng: -120.660693
+    coord_from: census-street
+    phone: "(805) 543-4179"
+    website: "https://sanluisministorage.net/"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Office 9:00 am-6:00 pm, weekdays and weekends. The page prints weekday gate hours as 7:00 am-5:45 am and weekend gate hours as 7:00 am-5:45 pm."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor parking for boats and RVs at 445 Prado Road, with a fenced lot
+      and individual gate codes. No monthly parking rate is printed. No
+      reusable photo of this lot was found.
+    sources:
+      - url: "https://sanluisministorage.net/"
+        title: San Luis Mini Storage
+      - url: "https://sanluisministorage.net/whyus"
+        title: San Luis Mini Storage facility features
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=445%20Prado%20Road%2C%20San%20Luis%20Obispo%2C%20CA%2093401&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-11"

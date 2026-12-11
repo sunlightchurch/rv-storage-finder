@@ -1,0 +1,123 @@
+# Verified against public facility pages on 2026-12-11. See PUBLISHING.md.
+id: jackson-tn
+city: Jackson
+state: Tennessee
+state_code: TN
+metro: Jackson
+summary: >-
+  These facilities publish RV or boat storage in Jackson, Tennessee. Each card
+  uses only what that page states. Area Wide Storage prints monthly rates for
+  uncovered spaces.
+sparefoot_slug: Jackson-TN
+neighbor_path: tennessee/jackson
+sparefoot_note: null
+photo: jackson-tn
+listings:
+  - slug: vaughns-highland-jackson
+    name: "Vaughn's RV and Boat Storage"
+    street: 4315 N Highland Ave
+    city: Jackson
+    state_code: TN
+    postal_code: "38305"
+    lat: null
+    lng: null
+    phone: "(731) 487-8924"
+    website: "https://www.vaughnsrvandboatstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: [covered, enclosed, open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: true
+    dump_station: true
+    wash_station: true
+    gated: true
+    cameras: null
+    access_24h: null
+    access_hours: "Office Monday-Friday 9:00 am-4:00 pm. Saturday and Sunday by appointment."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Gated RV and boat storage at 4315 N Highland Ave, with covered,
+      uncovered, and enclosed garage options, a wash bay, a dump station, and
+      30-amp charging. The page says the lot is protected around the clock and
+      does not state a gate window. The Census address search did not match
+      this street, so the pin uses the ZIP the page prints. No monthly rate is
+      printed. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.vaughnsrvandboatstorage.com/"
+        title: Vaughn's RV and Boat Storage
+      - url: "https://www.vaughnsrvandboatstorage.com/contact-us"
+        title: Vaughn's contact page
+    last_verified: "2026-12-11"
+
+  - slug: area-wide-highway-70-jackson
+    name: Area Wide Storage
+    street: 2202 Hwy 70 E
+    city: Jackson
+    state_code: TN
+    postal_code: "38305"
+    lat: 35.687684
+    lng: -88.736959
+    coord_from: census-street
+    phone: "(731) 427-2024"
+    website: "https://www.areawidestorage.com/pages/rv-storage-jackson-tn"
+    vehicles: [rv, boat]
+    storage_types: [covered, open]
+    max_length_ft: 40
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: null
+    access_24h: true
+    access_hours: "Open 24 hours. Customer support Monday-Friday 8:00 am-10:00 pm, Saturday 9:00 am-6:00 pm, Sunday closed."
+    fees:
+      deposit: A $10 reservation deposit is credited on the first invoice.
+    price_notes: "An uncovered 12 by 20 space is $40 a month. An uncovered 12 by 30 space is $60 a month. An uncovered 12 by 40 space is $75 a month."
+    waitlist: null
+    notes: >-
+      RV and boat storage at 2202 Hwy 70 E. The page says both covered and
+      uncovered options are available and lists monthly rates for the
+      uncovered sizes. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.areawidestorage.com/pages/rv-storage-jackson-tn"
+        title: Area Wide Storage RV and boat page
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2202%20Hwy%2070%20E%2C%20Jackson%2C%20TN%2038305&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-11"
+
+  - slug: mclock-us-45-jackson
+    name: McLock Secure Storage
+    street: 4210 US-45 N
+    city: Jackson
+    state_code: TN
+    postal_code: "38305"
+    lat: null
+    lng: null
+    phone: "(731) 257-2302"
+    website: "https://www.mclocksecurestorage.com/4210-us-45-n-jackson-tn-38305"
+    vehicles: [rv, boat]
+    storage_types: [enclosed]
+    max_length_ft: 50
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: true
+    access_hours: "Access is 24 hours. Office Monday-Friday 8:00 am-5:00 pm, Saturday and Sunday closed."
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Enclosed RV and boat storage at 4210 US-45 N. RV units are 16 by 50 with
+      14 by 14 overhead doors, lights, and electrical outlets. Boat units are
+      12 by 30 and 12 by 20, also with outlets and lights. A second phone on
+      the page is (731) 668-8878. The Census address search did not match this
+      street, so the pin uses the ZIP the page prints. No monthly rate is
+      printed. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.mclocksecurestorage.com/4210-us-45-n-jackson-tn-38305"
+        title: McLock Secure Storage
+    last_verified: "2026-12-11"

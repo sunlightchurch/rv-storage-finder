@@ -1,0 +1,122 @@
+# Verified against public facility pages on 2026-12-11. See PUBLISHING.md.
+id: ann-arbor-mi
+city: Ann Arbor
+state: Michigan
+state_code: MI
+metro: Ann Arbor
+summary: >-
+  These facilities publish RV or boat storage in Ann Arbor. Each card uses
+  only what that page states. None of these pages prints a monthly parking rate.
+sparefoot_slug: Ann-Arbor-MI
+neighbor_path: michigan/ann-arbor
+sparefoot_note: null
+photo: ann-arbor
+listings:
+  - slug: pirates-cove-jackson-ann-arbor
+    name: Pirates Cove Self Storage
+    street: 8225 Jackson Road
+    city: Ann Arbor
+    state_code: MI
+    postal_code: "48103"
+    lat: 42.292674
+    lng: -83.891932
+    coord_from: census-street
+    phone: "(734) 426-7080"
+    website: "https://piratescoveselfstorage.com/location/ann-arbor-storage/"
+    vehicles: [rv, boat]
+    storage_types: [enclosed, open]
+    max_length_ft: 43
+    clearance_ft: 14
+    power_hookups: true
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: true
+    access_24h: false
+    access_hours: "Gate 7:00 am-9:00 pm, every day. Office Monday-Friday 9:00 am-5:00 pm, Saturday 9:00 am-12:00 pm."
+    billing_term: month-to-month
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Indoor RV and boat bays at 8225 Jackson Road are 14 by 33 or 15 by 43,
+      with lights, electricity for battery chargers, and a 14-foot door.
+      Outdoor parking sizes run from 10 by 20 to 12 by 40. The lot is fenced,
+      with an electronic gate and 24-hour cameras. No monthly parking rate is
+      printed. No reusable photo of this lot was found.
+    sources:
+      - url: "https://piratescoveselfstorage.com/location/ann-arbor-storage/"
+        title: Pirates Cove Self Storage Ann Arbor
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=8225%20Jackson%20Road%2C%20Ann%20Arbor%2C%20MI%2048103&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-11"
+
+  - slug: devon-jackson-ann-arbor
+    name: Devon Self Storage
+    street: 3870 Jackson Road
+    city: Ann Arbor
+    state_code: MI
+    postal_code: "48103"
+    lat: 42.285208
+    lng: -83.806742
+    coord_from: census-street
+    phone: "(734) 747-9060"
+    website: "https://www.devonselfstorage.com/storage-locations/mi/ann-arbor/3870-jackson-road"
+    vehicles: [rv, boat]
+    storage_types: [open]
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: true
+    cameras: null
+    access_24h: false
+    access_hours: "Access Monday-Sunday 6:00 am-10:00 pm. Office Monday-Friday 9:30 am-6:00 pm, Saturday 9:00 am-5:00 pm, Sunday closed."
+    billing_term: month-to-month
+    fees:
+      deposit: No deposit required.
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Outdoor boat storage and uncovered RV parking at 3870 Jackson Road, with
+      a controlled gate. No monthly parking rate is printed. No reusable photo
+      of this lot was found.
+    sources:
+      - url: "https://www.devonselfstorage.com/storage-locations/mi/ann-arbor/3870-jackson-road"
+        title: Devon Self Storage Ann Arbor
+      - url: "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3870%20Jackson%20Road%2C%20Ann%20Arbor%2C%20MI%2048103&benchmark=Public_AR_Current&format=json"
+        title: US Census address match
+    last_verified: "2026-12-11"
+
+  - slug: inn-rosewood-ann-arbor
+    name: Inn Storage
+    street: 1251 Rosewood Street
+    city: Ann Arbor
+    state_code: MI
+    postal_code: "48104"
+    lat: null
+    lng: null
+    phone: "(734) 659-4110"
+    website: "https://www.annarborstorage.com/"
+    vehicles: [rv, boat]
+    storage_types: []
+    max_length_ft: null
+    clearance_ft: null
+    power_hookups: null
+    dump_station: null
+    wash_station: null
+    gated: null
+    cameras: true
+    access_24h: null
+    price_notes: null
+    waitlist: null
+    notes: >-
+      Parking for boats, trailers, and RVs at 1251 Rosewood Street, with
+      24-hour surveillance. The page shows household-unit prices starting at
+      $55 and does not tie that figure to vehicle parking or state a cover
+      type. The Census address search did not match this street, so the pin
+      uses the ZIP the page prints. No reusable photo of this lot was found.
+    sources:
+      - url: "https://www.annarborstorage.com/"
+        title: Inn Storage Ann Arbor
+    last_verified: "2026-12-11"
