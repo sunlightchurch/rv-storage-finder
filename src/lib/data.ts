@@ -5,7 +5,7 @@ import { z } from 'zod';
 import { formatDate } from './format';
 import { BOAT_LENGTHS, getFitPages, RV_LENGTHS } from './fit';
 import { getCostGuides } from './guides';
-import { pageIsThin } from './prices';
+import { cityPageIsIndexable, pageIsThin } from './prices';
 import { assertKnownPhoto, assertCityPhoto, getPhoto } from './photos';
 
 const dataDir = path.join(process.cwd(), 'src/data');
@@ -559,6 +559,25 @@ export function getFilterPages(): FilterPage[] {
   return pages;
 }
 
+const storagePagesWithSearchClicks = new Set([
+  '/storage/boat-storage-albuquerque-nm/',
+  '/storage/boat-storage-chicago-il/',
+  '/storage/covered-boat-storage-jacksonville-fl/',
+  '/storage/gated-rv-storage-phoenix-az/',
+  '/storage/rv-storage-with-dump-columbus-oh/',
+  '/storage/rv-storage-with-wash-houston-tx/',
+]);
+
+export function filterPageIsIndexable(page: FilterPage): boolean {
+  if (storagePagesWithSearchClicks.has(page.path)) return true;
+  if (page.matches.length < 3) return false;
+  const sameAsCity =
+    page.matches.length === page.city.listings.length &&
+    page.matches.every((listing) => page.city.listings.some((item) => item.slug === listing.slug));
+  if (!sameAsCity) return true;
+  return page.filter.require_price && page.matches.some((listing) => listing.price_notes);
+}
+
 export function getFilterPage(slug: string): FilterPage {
   const page = getFilterPages().find((item) => item.slug === slug);
   if (!page) throw new Error(`Unknown filter page ${slug}`);
@@ -783,7 +802,7 @@ export function allPublicPaths(): { path: string; lastmod: string }[] {
   }
   for (const city of cities) {
     const dates = city.listings.map((listing) => listing.last_verified);
-    if (!pageIsThin(city.listings)) {
+    if (cityPageIsIndexable(city.listings)) {
       paths.push({
         path: `/cities/${city.id}/`,
         lastmod: maxDate(dates),
@@ -810,6 +829,7 @@ export function allPublicPaths(): { path: string; lastmod: string }[] {
     });
   }
   for (const page of getFilterPages()) {
+    if (!filterPageIsIndexable(page)) continue;
     paths.push({
       path: page.path,
       lastmod: maxDate(page.matches.map((listing) => listing.last_verified)),

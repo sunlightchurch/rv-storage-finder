@@ -9,7 +9,7 @@ import ListingCard from '../../components/ListingCard.astro';
 import Photo from '../../components/Photo.astro';
 import ResultMap from '../../components/ResultMap.astro';
 import { correctionMailto, getCities, getCity, getFilterPages, href, siblingCities, stateSlug } from '../../lib/data';
-import { pageIsThin, parsePriceNote } from '../../lib/prices';
+import { cityPageIsIndexable, parsePriceNote } from '../../lib/prices';
 import { cityPageDescription, cityPriceIntro, cityTitle } from '../../lib/seo';
 import { formatBool, formatDate, formatFeet, formatTypes, formatVehicles } from '../../lib/format';
 import { formatPriceBlock } from '../../lib/prices';
@@ -32,7 +32,7 @@ const path = `/cities/${city.id}/`;
 const title = cityTitle(city);
 const description = cityPageDescription(city);
 const priceIntro = cityPriceIntro(city);
-const thin = pageIsThin(city.listings);
+const thin = !cityPageIsIndexable(city.listings);
 const crumbs = [
   { label: 'Home', path: '/' },
   { label: 'States', path: '/states/' },

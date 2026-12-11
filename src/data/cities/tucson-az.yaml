@@ -611,7 +611,7 @@ listings:
     postal_code: "85756"
     lat: null
     lng: null
-    phone: null
+    phone: "(520) 525-6900"
     website: https://www.recnationstorage.com/rv-storage/az/tucson/
     vehicles: [rv, boat]
     storage_types: [open, covered]
@@ -627,11 +627,11 @@ listings:
     billing_term: month-to-month
     waitlist: null
     notes: >-
-      The Tucson page lists this address for RV storage and says the facilities accept boats and boat trailers. It says every lease is month-to-month and that 24/7 gate access is available upon request. Security cameras run continuously. Outdoor and covered spaces are listed. No reusable photo of this lot was found.
+      The Tucson page lists this address for RV storage, prints (520) 525-6900, and says the facilities accept boats and boat trailers. It says every lease is month-to-month and that 24/7 gate access is available upon request. Security cameras run continuously. Outdoor and covered spaces are listed. No reusable photo of this lot was found.
     sources:
       - url: https://www.recnationstorage.com/rv-storage/az/tucson/
         title: RecNation Tucson RV storage
-    last_verified: "2026-12-01"
+    last_verified: "2026-12-11"
 
   - slug: santa-cruz-valley-green-valley
     name: Santa Cruz Valley Boat & RV Storage

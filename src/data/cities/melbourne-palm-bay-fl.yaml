@@ -481,7 +481,7 @@ listings:
     postal_code: 32922
     lat: null
     lng: null
-    phone: null
+    phone: "(321) 522-4422"
     website: "https://www.storespace.com/storage-locations/florida/storage-units-in-cocoa/store-space-526-peachtree-st-cocoa-32922"
     vehicles: [rv, boat]
     storage_types: []
@@ -497,8 +497,8 @@ listings:
     price_notes: null
     billing_term: month-to-month
     waitlist: null
-    notes: The location page lists RV or boat storage in the facility features.
+    notes: The location page lists RV or boat storage and prints (321) 522-4422 next to 526 Peachtree St.
     sources:
       - url: "https://www.storespace.com/storage-locations/florida/storage-units-in-cocoa/store-space-526-peachtree-st-cocoa-32922"
         title: Store Space Cocoa location page
-    last_verified: "2026-11-20"
+    last_verified: "2026-12-11"
