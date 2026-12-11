@@ -94,6 +94,11 @@ export function pageIsThin(listings: { price_notes: string | null }[]): boolean 
   return listings.length < 2 && lowestMonthlyAmounts(listings.map((listing) => listing.price_notes)).length === 0;
 }
 
+/** City pages with fewer than three facilities are thin for search, including pageIsThin. */
+export function cityPageIsIndexable(listings: { price_notes: string | null }[]): boolean {
+  return listings.length >= 3 && !pageIsThin(listings);
+}
+
 export function parsePriceNote(note: string | null): PriceNote {
   const found = taggedAmounts(note);
   const unique = (values: number[]) => [...new Set(values)].sort((a, b) => a - b);

@@ -352,11 +352,11 @@ listings:
     price_notes: "Spaces tagged RV, boat, and vehicle parking: $60.00 per month; $75.00 per month (1st Floor, Outside Level, No Electricity)."
     billing_term: null
     waitlist: null
-    notes: "The location page lists a space tagged RV, boat, and vehicle parking. Published storage access is Mon-Sun: 24 hours"
+    notes: "The U-Haul location page titles this facility Pinpoint Storage and lists a space tagged RV, boat, and vehicle parking. Published storage access is Mon-Sun: 24 hours."
     sources:
       - url: "https://www.uhaul.com/Locations/Self-Storage-near-Ocala-FL-34480/1036550"
         title: Pinpoint Storage location page
-    last_verified: "2026-11-20"
+    last_verified: "2026-12-11"
 
   - slug: uhaul-1024170
     name: Affordable Secure Storage - Ocala
@@ -382,11 +382,11 @@ listings:
     price_notes: "Spaces tagged RV, boat, and vehicle parking: $40.00 per month; $42.00 per month; $50.00 per month."
     billing_term: null
     waitlist: null
-    notes: "The location page lists a space tagged RV, boat, and vehicle parking. Published storage access is Mon-Sun: 24 hours"
+    notes: "The U-Haul location page titles this facility Affordable Secure Storage - Ocala and lists a space tagged RV, boat, and vehicle parking. Published storage access is Mon-Sun: 24 hours."
     sources:
       - url: "https://www.uhaul.com/Locations/Self-Storage-near-Ocala-FL-34482/1024170"
         title: Affordable Secure Storage - Ocala location page
-    last_verified: "2026-11-20"
+    last_verified: "2026-12-11"
 
   - slug: uhaul-833031
     name: "U-Haul Moving & Storage of South Ocala"
@@ -472,11 +472,11 @@ listings:
     price_notes: "Spaces tagged RV, boat, and vehicle parking: $50.00 per month (Outside Level)."
     billing_term: null
     waitlist: null
-    notes: "The location page lists a space tagged RV, boat, and vehicle parking. Published storage access is Mon-Sun: 24 hours"
+    notes: "The U-Haul location page titles this facility Affordable Storage Guys Salt Springs and lists a space tagged RV, boat, and vehicle parking. Published storage access is Mon-Sun: 24 hours."
     sources:
       - url: "https://www.uhaul.com/Locations/Self-Storage-near-Salt-Springs-FL-32134/1037195"
         title: Affordable Storage Guys Salt Springs location page
-    last_verified: "2026-11-20"
+    last_verified: "2026-12-11"
 
   - slug: marion-county-rv-boat
     name: RV & Boat Storage of Marion County

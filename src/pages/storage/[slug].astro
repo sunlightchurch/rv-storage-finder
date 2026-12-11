@@ -5,7 +5,7 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import FilterChips from '../../components/FilterChips.astro';
 import FindMore from '../../components/FindMore.astro';
 import ListingCard from '../../components/ListingCard.astro';
-import { getFilterPage, getFilterPages, href, stateSlug } from '../../lib/data';
+import { filterPageIsIndexable, getFilterPage, getFilterPages, href, stateSlug } from '../../lib/data';
 import { breadcrumbNode, faqNode, itemListNode, pageGraph, webPageNode } from '../../lib/schema';
 
 export function getStaticPaths() {
@@ -52,7 +52,7 @@ const schema = pageGraph([
 ]);
 ---
 
-<Base title={page.title} description={page.description} path={page.path} schema={schema}>
+<Base title={page.title} description={page.description} path={page.path} schema={schema} noindex={!filterPageIsIndexable(page)}>
   <div class="wrap" data-filter-root>
     <Breadcrumbs items={crumbs} />
     <p class="eyebrow">{page.city.city}, {page.city.state_code}</p>

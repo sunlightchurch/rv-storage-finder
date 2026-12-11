@@ -602,7 +602,7 @@ listings:
   lat: null
   lng: null
   phone: "(678) 771-8745"
-  website: "https://advantageboatcenter.com/locations/"
+  website: "https://advantageboatcenter.com/locations/kelly-mill/"
   vehicles: [rv, boat]
   storage_types: [open, covered]
   max_length_ft: null
@@ -619,9 +619,9 @@ listings:
   notes: >-
     Covered and uncovered gravel storage for boats, RVs, trailers, and vehicles. The page says all four Cumming lots have 24/7 electronic gate access. No reusable photo of this lot was found.
   sources:
-    - url: https://advantageboatcenter.com/locations/
-      title: "Storage locations"
-  last_verified: "2026-12-01"
+    - url: https://advantageboatcenter.com/locations/kelly-mill/
+      title: "Kelly Mill Road location"
+  last_verified: "2026-12-11"
 
 - slug: advantage-drive-cumming
   name: "Advantage Boat Center"
@@ -632,7 +632,7 @@ listings:
   lat: null
   lng: null
   phone: "(678) 771-8745"
-  website: null
+  website: "https://advantageboatcenter.com/locations/advantage-drive/"
   vehicles: [rv, boat]
   storage_types: [open, covered]
   max_length_ft: null
@@ -647,11 +647,11 @@ listings:
   price_notes: "Spaces start at $75/mo. A 30-foot covered space at this lot is $130/mo."
   waitlist: null
   notes: >-
-    Covered and uncovered gravel storage on the same locations page. No reusable photo of this lot was found.
+    Covered and uncovered gravel storage. The lot page prints 225 Advantage Dr. No reusable photo of this lot was found.
   sources:
-    - url: https://advantageboatcenter.com/locations/
-      title: "Storage locations"
-  last_verified: "2026-12-01"
+    - url: https://advantageboatcenter.com/locations/advantage-drive/
+      title: "Advantage Drive location"
+  last_verified: "2026-12-11"
 
 - slug: advantage-bald-ridge
   name: "Advantage Boat Center"
@@ -662,7 +662,7 @@ listings:
   lat: null
   lng: null
   phone: "(678) 771-8745"
-  website: null
+  website: "https://advantageboatcenter.com/locations/bald-ridge/"
   vehicles: [rv, boat]
   storage_types: [open]
   max_length_ft: null
@@ -679,9 +679,9 @@ listings:
   notes: >-
     Uncovered gravel storage. The page says covered 30-foot spaces are only at Kelly Mill Road and Advantage Drive. No reusable photo of this lot was found.
   sources:
-    - url: https://advantageboatcenter.com/locations/
-      title: "Storage locations"
-  last_verified: "2026-12-01"
+    - url: https://advantageboatcenter.com/locations/bald-ridge/
+      title: "Bald Ridge Road location"
+  last_verified: "2026-12-11"
 
 - slug: advantage-buford-dam
   name: "Advantage Boat Center"
@@ -823,11 +823,11 @@ listings:
   price_notes: null
   waitlist: null
   notes: >-
-    The Peachtree City page lists this second lot for RVs, boats, and trailers, with a security gate, cameras, and a wash rack. A second phone, 770-315-8803, is also printed. No rate is printed. No reusable photo of this lot was found.
+    The Peachtree City page lists this second lot for RVs, boats, and trailers, with a security gate, cameras, and a wash rack. A second phone, 770-315-8803, is also printed. The only website is already the button on the Peachtree City listing, so it is not repeated here. No rate is printed. No reusable photo of this lot was found.
   sources:
     - url: https://www.ptcrvstorage.com/
       title: "Routine Holdings"
-  last_verified: "2026-12-01"
+  last_verified: "2026-12-11"
 
 - slug: three-way-campers-marietta
   name: "Three Way Campers"
@@ -987,7 +987,7 @@ listings:
   postal_code: "30566"
   lat: null
   lng: null
-  phone: null
+  phone: "(678) 866-8700"
   website: https://www.oakwoodboatrvstorage.com/pages/rent
   vehicles: [rv, boat]
   storage_types: [open, covered]
@@ -1003,11 +1003,11 @@ listings:
   billing_term: null
   waitlist: null
   notes: >-
-    The rent page lists covered, partially covered, and uncovered boat and RV spaces at 4302 McBrayer Rd. It includes 20-amp power, a wash-down station, a dump station, cameras, and 24/7 gate access. No reusable photo of this lot was found.
+    The rent page lists covered, partially covered, and uncovered boat and RV spaces at 4302 McBrayer Rd. It includes 20-amp power, a wash-down station, a dump station, cameras, and 24/7 gate access, and prints (678) 866-8700. No reusable photo of this lot was found.
   sources:
     - url: https://www.oakwoodboatrvstorage.com/pages/rent
       title: Oakwood Boat and RV Storage rent page
-  last_verified: "2026-12-01"
+  last_verified: "2026-12-11"
 
 - slug: sense-bremen
   name: "Storage Sense"

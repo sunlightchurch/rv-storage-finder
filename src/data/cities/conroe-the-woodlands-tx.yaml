@@ -463,7 +463,7 @@ listings:
 
 - slug: uhaul-1039297
   name: McCaleb Rd Storage
-  street: 77316 McCaleb Rd Storage 1864 Mccaleb Rd
+  street: 1864 McCaleb Rd
   city: Montgomery
   state_code: TX
   postal_code: 77316
@@ -478,18 +478,18 @@ listings:
   power_hookups: null
   dump_station: null
   wash_station: null
-  gated: null
-  cameras: null
+  gated: true
+  cameras: true
   access_24h: false
   access_hours: "Mon-Sun: 5 am - 11 pm"
   price_notes: "Spaces tagged RV, boat, and vehicle parking: $125.00 per month (Outside Level); $175.00 per month (Covered Level)."
   billing_term: null
   waitlist: null
-  notes: "The location page lists a space tagged RV, boat, and vehicle parking. Published storage access is Mon-Sun: 5 am - 11 pm."
+  notes: "The location page lists 1864 McCaleb Rd, Montgomery, TX 77316, with electronic gate access and video surveillance. Published storage access is Mon-Sun: 5 am - 11 pm."
   sources:
     - url: "https://www.uhaul.com/Locations/Self-Storage-near-Montgomery-TX-77316/1039297"
       title: McCaleb Rd Storage location page
-  last_verified: "2026-11-20"
+  last_verified: "2026-12-11"
 
 - slug: uhaul-017265
   name: McCaleb Road Storage II

@@ -5,71 +5,111 @@ import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import CountyBoard from '../../../components/CountyBoard.astro';
 import PlaceHero from '../../../components/PlaceHero.astro';
 import { pageIsThin } from '../../../lib/prices';
-import { countyPath, getCounties, getCounty, href } from '../../../lib/data';
+import { absolute, countyPath, getCounties, getCounty, href } from '../../../lib/data';
+import { retiredFloridaCounties } from '../../../lib/retired-florida';
 import { breadcrumbNode, faqNode, itemListNode, pageGraph, webPageNode } from '../../../lib/schema';
 
 export function getStaticPaths() {
-  return getCounties()
+  const live = getCounties()
     .filter((county) => county.state_code === 'FL')
-    .map((county) => ({ params: { county: county.id } }));
+    .map((county) => ({ params: { county: county.id }, props: { retired: '' } }));
+  const retired = Object.keys(retiredFloridaCounties).map((county) => ({
+    params: { county },
+    props: { retired: county },
+  }));
+  return [...live, ...retired];
 }
 
-const county = getCounty(Astro.params.county!);
-const path = countyPath(county);
-const towns = [...new Set(county.listings.map((listing) => listing.city))].sort((a, b) => a.localeCompare(b));
+const retired = retiredFloridaCounties[Astro.props.retired] ?? null;
+const county = retired ? null : getCounty(Astro.params.county!);
+const path = retired ? `/states/florida/${Astro.props.retired}/` : countyPath(county!);
+const target = retired ? absolute(retired.to) : '';
+const redirectTitle = retired ? `${retired.county} storage moved | RV Storage Prices` : '';
+const redirectDescription = retired
+  ? `The old ${retired.county} page now continues at the ${retired.destination} RV and boat storage listings.`
+  : '';
+const towns = county
+  ? [...new Set(county.listings.map((listing) => listing.city))].sort((a, b) => a.localeCompare(b))
+  : [];
 const townList = towns.length <= 4 ? towns.join(', ') : `${towns.slice(0, 3).join(', ')} and ${towns.length - 3} more`;
-const title = `RV and boat storage in ${county.name}, FL | RV Storage Prices`;
-const description = `${county.listings.length} sourced ${county.listings.length === 1 ? 'facility' : 'facilities'} in ${county.name}, Florida. Each street address is copied from the facility's own page.`;
-const crumbs = [
-  { label: 'Home', path: '/' },
-  { label: 'States', path: '/states/' },
-  { label: 'Florida', path: '/states/florida/' },
-  { label: county.name, path },
-];
-const priced = county.listings.filter((listing) => listing.price_notes).length;
-const faqs = [
-  {
-    q: `Which towns are listed in ${county.name}?`,
-    a: `${towns.join(', ')}. A single facility is enough for this county page.`,
-  },
-  {
-    q: `Do the ${county.name} listings publish monthly prices?`,
-    a:
-      priced > 0
-        ? `${priced} of ${county.listings.length} facilities print a price on the source we checked. The rest say not listed.`
-        : `None of the ${county.listings.length} sources we checked printed a price, so every price says not listed.`,
-  },
-];
-const latest = county.listings.map((listing) => listing.last_verified).sort().at(-1);
-const schema = pageGraph([
-  webPageNode({ title, description, path, dateModified: latest }),
-  breadcrumbNode(crumbs),
-  itemListNode(`RV and boat storage in ${county.name}, Florida`, county.listings),
-  faqNode(faqs),
-]);
-const groups = towns.map((town) => ({
-  town,
-  listings: county.listings.filter((listing) => listing.city === town),
-}));
+const title = county
+  ? `RV and boat storage in ${county.name}, FL | RV Storage Prices`
+  : redirectTitle;
+const description = county
+  ? `${county.listings.length} sourced ${county.listings.length === 1 ? 'facility' : 'facilities'} in ${county.name}, Florida. Each street address is copied from the facility's own page.`
+  : redirectDescription;
+const crumbs = county
+  ? [
+      { label: 'Home', path: '/' },
+      { label: 'States', path: '/states/' },
+      { label: 'Florida', path: '/states/florida/' },
+      { label: county.name, path },
+    ]
+  : [
+      { label: 'Home', path: '/' },
+      { label: 'Florida', path: '/states/florida/' },
+    ];
+const priced = county ? county.listings.filter((listing) => listing.price_notes).length : 0;
+const faqs = county
+  ? [
+      {
+        q: `Which towns are listed in ${county.name}?`,
+        a: `${towns.join(', ')}. A single facility is enough for this county page.`,
+      },
+      {
+        q: `Do the ${county.name} listings publish monthly prices?`,
+        a:
+          priced > 0
+            ? `${priced} of ${county.listings.length} facilities print a price on the source we checked. The rest say not listed.`
+            : `None of the ${county.listings.length} sources we checked printed a price, so every price says not listed.`,
+      },
+    ]
+  : [];
+const latest = county ? county.listings.map((listing) => listing.last_verified).sort().at(-1) : undefined;
+const schema = county
+  ? pageGraph([
+      webPageNode({ title, description, path, dateModified: latest }),
+      breadcrumbNode(crumbs),
+      itemListNode(`RV and boat storage in ${county.name}, Florida`, county.listings),
+      faqNode(faqs),
+    ])
+  : null;
 ---
 
-<Base title={title} description={description} path={path} schema={schema} noindex={pageIsThin(county.listings)}>
-  <div class="wrap" data-filter-root>
-    <Breadcrumbs items={crumbs} />
-    <PlaceHero photo={county.photo} name={county.name} />
-    <h1>RV and boat storage in {county.name}, Florida</h1>
-    <p class="summary">{county.summary}</p>
-    <p class="legend">
-      {county.listings.length} {county.listings.length === 1 ? 'facility' : 'facilities'} in {townList}.
-      Cover, length, power, and price stay blank when the facility page does not say them.
-    </p>
-    <CountyBoard listings={county.listings} />
-    <p>
-      <a href={href('/states/florida/')}>All Florida pages</a>
-    </p>
-    <section class="faq">
-      <h2>Questions</h2>
-      <FaqList items={faqs} />
-    </section>
-  </div>
-</Base>
+{retired ? (
+  <Base title={title} description={description} path={path} noindex={true}>
+    <meta slot="head" http-equiv="refresh" content={`0; url=${target}`} />
+    <link slot="head" rel="canonical" href={target} />
+    <div class="wrap">
+      <Breadcrumbs items={crumbs} />
+      <h1>{retired.county} storage moved</h1>
+      <p class="summary">
+        This address was an old {retired.county} page. The current listings are on the {retired.destination} page.
+      </p>
+      <p>
+        <a href={href(retired.to)}>Continue to {retired.destination}</a>
+      </p>
+    </div>
+  </Base>
+) : (
+  <Base title={title} description={description} path={path} schema={schema} noindex={pageIsThin(county!.listings)}>
+    <div class="wrap" data-filter-root>
+      <Breadcrumbs items={crumbs} />
+      <PlaceHero photo={county!.photo} name={county!.name} />
+      <h1>RV and boat storage in {county!.name}, Florida</h1>
+      <p class="summary">{county!.summary}</p>
+      <p class="legend">
+        {county!.listings.length} {county!.listings.length === 1 ? 'facility' : 'facilities'} in {townList}.
+        Cover, length, power, and price stay blank when the facility page does not say them.
+      </p>
+      <CountyBoard listings={county!.listings} />
+      <p>
+        <a href={href('/states/florida/')}>All Florida pages</a>
+      </p>
+      <section class="faq">
+        <h2>Questions</h2>
+        <FaqList items={faqs} />
+      </section>
+    </div>
+  </Base>
+)}

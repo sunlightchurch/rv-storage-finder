@@ -111,13 +111,14 @@ listings:
   waitlist: null
   notes: >-
     The locations page says each site, including Augusta, has perimeter fencing, coded gate
-    access, and 24-hour surveillance, and offers RV and boat storage. The Augusta block also
-    prints (704) 389-0864. The page does not say whether the spaces are covered, enclosed,
-    or open, and it does not print gate hours.
+    access, and 24-hour surveillance, and offers RV and boat storage. The Augusta street
+    block prints (706) 397-3266. A later Augusta line on the same page prints (704) 389-0864.
+    The page does not say whether the spaces are covered, enclosed, or open, and it does
+    not print gate hours.
   sources:
   - url: "https://bigskytruckparking.com/storage-locations/"
     title: Big Sky Truck Parking locations
-  last_verified: '2026-11-18'
+  last_verified: '2026-12-11'
 - slug: augusta-rv-evans
   name: Augusta RV
   street: 801 Industrial Park Dr.
@@ -380,7 +381,7 @@ listings:
   postal_code: "30813"
   lat: null
   lng: null
-  phone: null
+  phone: "(706) 364-2401"
   website: "https://www.williamfewstorage.com/boat-rv-storage"
   vehicles:
   - rv
@@ -401,13 +402,13 @@ listings:
   notes: >-
     The boat and RV page offers indoor and outdoor spaces for boats, RVs, and campers on a
     concrete and asphalt lot, with 24/7 access, a gate, and security cameras, off I-20 at
-    Exit 190. The homepage prints this street address and does not print a phone number.
+    Exit 190. The homepage prints this street address and (706) 364-2401.
   sources:
   - url: "https://www.williamfewstorage.com/boat-rv-storage"
     title: William Few Storage boat and RV page
   - url: "https://www.williamfewstorage.com/"
     title: William Few Storage homepage
-  last_verified: '2026-11-18'
+  last_verified: '2026-12-11'
 
 - slug: uhaul-783081
   name: "U-Haul Moving & Storage at 520"
