@@ -306,8 +306,8 @@ listings:
     phone: "(928) 717-2662"
     website: https://smoketreeselfstoragellc.godaddysites.com/
     vehicles: [rv, boat]
-    storage_types: []
-    max_length_ft: null
+    storage_types: [open]
+    max_length_ft: 35
     clearance_ft: null
     power_hookups: null
     dump_station: null
@@ -315,17 +315,19 @@ listings:
     gated: null
     cameras: null
     access_24h: null
-    price_notes: null
+    price_notes: >-
+      Uncovered parking up to 20 ft: $70 per month; uncovered parking 21 to 25 ft:
+      $80 per month; uncovered parking 26 to 35 ft: $90 per month.
     waitlist: null
     notes: >-
       Vehicle storage for a car, boat, or RV, with drive-up units and 24/7
       monitoring. Office hours are Monday through Friday, 8:30 am to 2:30 pm.
-      Cover type and gate hours are not stated. Monitoring is not described as
-      cameras.
+      The operator confirmed all RV and boat parking is uncovered and rates are monthly.
+      Published prices include tax; call for availability. Gate hours and camera details are not stated.
     sources:
       - url: https://smoketreeselfstoragellc.godaddysites.com/
         title: Official website
-    last_verified: "2026-11-18"
+    last_verified: "2026-12-30"
 
   - slug: toy-safe-rv-super-storage
     name: Toy Safe RV & Super Storage
