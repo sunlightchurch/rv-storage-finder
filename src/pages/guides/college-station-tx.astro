@@ -1,0 +1,20 @@
+---
+import Base from '../../layouts/Base.astro';
+import { href } from '../../lib/data';
+
+const path = '/guides/college-station-tx/';
+const target = href('/cities/college-station-tx/');
+const title = 'College Station RV storage prices moved | RV Storage Prices';
+const description =
+  'The College Station cost guide now continues on the College Station city page, which lists each posted monthly price.';
+---
+
+<Base title={title} description={description} path={path} noindex>
+  <link slot="head" rel="canonical" href={target} />
+  <meta slot="head" http-equiv="refresh" content={`0;url=${target}`} />
+  <div class="wrap">
+    <h1>College Station storage prices</h1>
+    <p>This cost guide is no longer a separate page because fewer than three College Station facilities post a monthly price.</p>
+    <p><a href={target}>Open RV and boat storage in College Station, TX</a></p>
+  </div>
+</Base>

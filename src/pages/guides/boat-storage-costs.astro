@@ -2,63 +2,142 @@
 import FaqList from '../../components/FaqList.astro';
 import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
-import { countiesInState, getStates, href } from '../../lib/data';
-import { medianOf } from '../../lib/guides';
-import { formatMoney, lowestMonthlyAmounts } from '../../lib/prices';
+import { directoryStats, href } from '../../lib/data';
+import { formatDate } from '../../lib/format';
+import { directoryListings, lowestPosted, medianOf, topCityLinks } from '../../lib/guides';
+import { formatMoney, priceLines } from '../../lib/prices';
 import { breadcrumbNode, faqNode, pageGraph, webPageNode } from '../../lib/schema';
 
-const focus = ['Florida', 'Arizona', 'Texas', 'Georgia', 'Nevada', 'North Carolina'];
-const rows = getStates()
-  .filter((state) => focus.includes(state.name))
-  .map((state) => {
-    const boats = [
-      ...state.cities.flatMap((city) => city.listings),
-      ...countiesInState(state.code).flatMap((county) => county.listings),
-    ].filter((listing) => listing.vehicles.includes('boat'));
-    const monthly = lowestMonthlyAmounts(boats.map((listing) => listing.price_notes));
+const boats = directoryListings().filter((row) => row.listing.vehicles.includes('boat'));
+const priced = boats.flatMap((row) => {
+  const amount = lowestPosted(row.listing);
+  return amount == null ? [] : [{ ...row, amount }];
+});
+const amounts = priced.map((row) => row.amount);
+const median = amounts.length ? medianOf(amounts) : null;
+const latest = boats.map((row) => row.listing.last_verified).sort().at(-1) ?? directoryStats().latest;
+
+function coverMedian(cover: 'open' | 'covered' | 'enclosed') {
+  const values = boats.flatMap((row) =>
+    priceLines(row.listing)
+      .filter((line) => line.unit === 'mo' && line.cover === cover)
+      .map((line) => line.amount),
+  );
+  return { count: values.length, median: values.length ? medianOf(values) : null };
+}
+
+const outdoor = coverMedian('open');
+const covered = coverMedian('covered');
+const indoor = coverMedian('enclosed');
+const dryStack = boats.filter((row) => /\b(?:dry[\s-]?stack|dry[\s-]?rack|rack storage)\b/i.test(`${row.listing.notes ?? ''} ${row.listing.price_notes ?? ''}`));
+const dryPriced = dryStack.flatMap((row) => {
+  const amount = lowestPosted(row.listing);
+  return amount == null ? [] : [amount];
+});
+
+const byState = new Map<string, typeof boats>();
+for (const row of boats) {
+  const list = byState.get(row.state) ?? [];
+  list.push(row);
+  byState.set(row.state, list);
+}
+const rows = [...byState.entries()]
+  .map(([state, list]) => {
+    const monthly = list.flatMap((row) => {
+      const amount = lowestPosted(row.listing);
+      return amount == null ? [] : [amount];
+    });
     return {
       state,
-      boats: boats.length,
+      slug: state.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, ''),
+      boats: list.length,
       priced: monthly.length,
       median: monthly.length ? medianOf(monthly) : null,
     };
-  });
-const title = 'Boat Storage Costs and Types';
+  })
+  .sort((a, b) => a.state.localeCompare(b.state));
+
+const title = 'Boat storage cost: indoor, outdoor, and dry stack | RV Storage Prices';
 const description =
-  'Dry stack, a covered or open lot, indoor storage, and a wet slip, with definitions from BoatUS and monthly prices only from facilities in this directory that printed one.';
+  'Boat storage cost from posted monthly prices in this directory. Indoor, outdoor, covered, and dry-stack notes stay separate from rates a facility did not print.';
 const path = '/guides/boat-storage-costs/';
 const crumbs = [
   { label: 'Home', path: '/' },
   { label: 'Guides', path: '/guides/' },
-  { label: 'Boat storage costs', path },
+  { label: 'Boat storage cost', path },
 ];
 const faqs = [
+  {
+    q: 'How much does boat storage cost?',
+    a:
+      median == null
+        ? 'No boat listing in this directory posted a monthly price.'
+        : `The median of the lowest posted monthly price on ${priced.length} boat listings is ${formatMoney(median)}. Those listings were checked through ${formatDate(latest)}. A boat listing with no monthly price is left out.`,
+  },
+  {
+    q: 'How much does it cost to store a boat?',
+    a:
+      median == null
+        ? 'This directory has no posted monthly boat price to quote.'
+        : `Among ${priced.length} boat listings with a posted monthly price, the lowest is ${formatMoney(Math.min(...amounts))} and the median is ${formatMoney(median)}. The rate for one boat depends on length, cover, and the facility.`,
+  },
+  {
+    q: 'What does indoor boat storage cost?',
+    a:
+      indoor.median == null
+        ? 'No indoor monthly boat price is tied to an enclosed space in this directory.'
+        : `The median indoor monthly amount tied to enclosed boat storage is ${formatMoney(indoor.median)}, from ${indoor.count} posted monthly amounts.`,
+  },
+  {
+    q: 'What does outdoor boat storage cost?',
+    a:
+      outdoor.median == null
+        ? 'No outdoor monthly boat price is tied to an open space in this directory.'
+        : `The median outdoor monthly amount tied to open boat storage is ${formatMoney(outdoor.median)}, from ${outdoor.count} posted monthly amounts.`,
+  },
+  {
+    q: 'What does dry stack boat storage cost?',
+    a:
+      dryPriced.length === 0
+        ? `${dryStack.length} boat listings mention a dry stack or rack, and none of those posted a monthly price.`
+        : `${dryStack.length} boat listings mention a dry stack or rack. ${dryPriced.length} of them posted a monthly price, and the median of those lowest monthly prices is ${formatMoney(medianOf(dryPriced))}.`,
+  },
   {
     q: 'Is a dry stack the same as a wet slip?',
     a: 'No. BoatUS describes a dry rack as storage ashore, and a wet slip as leaving the boat in the water. This directory records a rack as enclosed or covered only when the facility page says so.',
   },
   {
     q: 'Are the monthly figures national averages?',
-    a: 'No. Each figure is the median of the lowest monthly amount printed by boat facilities in that state in this directory. A facility that did not print a month is not in the median.',
+    a: 'No. Each figure is the median of posted monthly amounts on boat listings in this directory. A facility that did not print a month is not in the median.',
   },
 ];
 const schema = pageGraph([
-  webPageNode({ title, description, path, dateModified: '2026-11-20' }),
+  webPageNode({ title, description, path, dateModified: latest }),
   breadcrumbNode(crumbs),
   faqNode(faqs),
 ]);
+const cities = topCityLinks();
 ---
 
 <Base title={title} description={description} path={path} schema={schema}>
   <article class="wrap prose">
     <Breadcrumbs items={crumbs} />
-    <h1>Boat storage costs and types</h1>
+    <h1>Boat storage cost</h1>
+    <p>
+      Boat storage costs here are posted monthly prices, not a guessed average.
+      {priced.length} of {boats.length} boat listings posted a monthly price, checked through {formatDate(latest)}.
+      {
+        median == null
+          ? ' No monthly price is posted.'
+          : ` The median of those lowest monthly prices is ${formatMoney(median)}, and the lowest posted monthly price is ${formatMoney(Math.min(...amounts))}.`
+      }
+    </p>
     <p>
       The type names below follow
       <a href="https://www.boatus.com/expert-advice/expert-advice-archive/2026/october/winter-boat-storage-options">BoatUS on winter storage options</a>
       and
       <a href="https://www.boatus.com/expert-advice/expert-advice-archive/2014/april/the-how-tos-of-dry-rack-storage">BoatUS on dry-rack storage</a>.
-      The dollar amounts are not from BoatUS. They are the medians of monthly prices printed by boat facilities in this directory.
+      The dollar amounts are not from BoatUS.
     </p>
     <h2>Ways a boat is stored</h2>
     <ul>
@@ -67,15 +146,34 @@ const schema = pageGraph([
       </li>
       <li>
         <strong>Outdoor lot.</strong> The boat is ashore, often on a trailer, in a paved or unpaved yard. BoatUS says this is usually less expensive than indoor storage and needs a cover.
+        {
+          outdoor.median == null
+            ? ' No open-space monthly boat price is posted in this directory.'
+            : ` The median open monthly amount is ${formatMoney(outdoor.median)}, from ${outdoor.count} posted amounts.`
+        }
       </li>
       <li>
         <strong>Covered lot.</strong> A roof or canopy over the trailer space. This directory marks a space covered only when the facility page says so.
+        {
+          covered.median == null
+            ? ' No covered monthly boat price is posted.'
+            : ` The median covered monthly amount is ${formatMoney(covered.median)}, from ${covered.count} posted amounts.`
+        }
       </li>
       <li>
         <strong>Indoor.</strong> A shed or an enclosed building. BoatUS describes this as the most protection, with more limited access.
+        {
+          indoor.median == null
+            ? ' No enclosed monthly boat price is posted.'
+            : ` The median enclosed monthly amount is ${formatMoney(indoor.median)}, from ${indoor.count} posted amounts.`
+        }
       </li>
       <li>
         <strong>Dry stack.</strong> Racks ashore, with the marina launching the boat. BoatUS notes that racks are built for typical hulls and may not fit an unusual bottom.
+        {dryStack.length} boat listings mention a dry stack or rack.
+      </li>
+      <li>
+        <strong>Winter storage.</strong> This directory does not record a separate winter rate. A monthly price is the posted month rate, whatever the season.
       </li>
     </ul>
     <h2>Published monthly prices</h2>
@@ -97,7 +195,7 @@ const schema = pageGraph([
         <tbody>
           {rows.map((row) => (
             <tr>
-              <td><a href={href(`/states/${row.state.slug}/`)}>{row.state.name}</a></td>
+              <td><a href={href(`/states/${row.slug}/`)}>{row.state}</a></td>
               <td>{row.boats}</td>
               <td>{row.priced}</td>
               <td>{row.median == null ? 'No monthly price' : `${formatMoney(row.median)}/mo`}</td>
@@ -106,6 +204,13 @@ const schema = pageGraph([
         </tbody>
       </table>
     </div>
+    <h2>Boat storage near me prices</h2>
+    <p>Open a city page for the lots near that city. These are the city pages with the most listings.</p>
+    <ul>
+      {cities.map((city) => (
+        <li><a href={href(city.href)}>{city.label}</a></li>
+      ))}
+    </ul>
     <section class="faq">
       <h2>Questions</h2>
       <FaqList items={faqs} />

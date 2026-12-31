@@ -3,11 +3,14 @@ import FaqList from '../../components/FaqList.astro';
 import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { href } from '../../lib/data';
+import { formatDate } from '../../lib/format';
 import {
   coverGuideLabel,
+  directoryListings,
   formatBand,
   getCityCostGuides,
   getCompareCostGuide,
+  topCityLinks,
   type CostGuide,
   type PriceBand,
 } from '../../lib/guides';
@@ -26,16 +29,24 @@ const { guide } = Astro.props;
 const isCity = guide.kind === 'city';
 const title = isCity
   ? `How much does RV storage cost in ${guide.city.city}, ${guide.city.state_code}? | RV Storage Prices`
-  : 'Covered vs uncovered vs indoor RV storage | RV Storage Prices';
+  : 'Covered vs indoor vs outdoor RV storage | RV Storage Prices';
 const description = isCity
   ? `Published monthly RV storage in ${guide.city.city}, ${guide.city.state_code} runs ${formatBand(guide.overall.min)} to ${formatBand(guide.overall.max)} across ${guide.sampled.length} facilities. Not a guess for lots that printed no price.`
-  : `Uncovered, covered, and indoor RV storage prices from ${guide.sampledFacilities} facilities that printed a monthly amount. Each row is the low, median, and high of those amounts.`;
+  : `Covered, indoor, and outdoor RV storage prices from ${guide.sampledFacilities} facilities that printed a monthly amount. Each row is the low, median, and high of those amounts.`;
 const path = guide.path;
 const crumbs = [
   { label: 'Home', path: '/' },
   { label: 'Guides', path: '/guides/' },
-  { label: isCity ? `${guide.city.city}, ${guide.city.state_code}` : 'Covered vs uncovered vs indoor', path },
+  { label: isCity ? `${guide.city.city}, ${guide.city.state_code}` : 'Covered vs indoor vs outdoor', path },
 ];
+const noteText = (listing: { notes: string | null; price_notes: string | null; name: string }) =>
+  `${listing.name} ${listing.notes ?? ''} ${listing.price_notes ?? ''}`;
+const climateCount = isCity
+  ? 0
+  : directoryListings().filter((row) => /\bclimate(?:\s|-)?controlled\b/i.test(noteText(row.listing)) && !/\bno climate\b/i.test(noteText(row.listing))).length;
+const heatedCount = isCity
+  ? 0
+  : directoryListings().filter((row) => /\bheated\b/i.test(noteText(row.listing)) && !/\bnot heated\b/i.test(noteText(row.listing))).length;
 const faqs = isCity
   ? [
       {
@@ -53,12 +64,28 @@ const faqs = isCity
     ]
   : [
       {
-        q: 'What is the difference between uncovered, covered, and indoor storage?',
-        a: 'Uncovered is the open or outdoor tag. Covered is a roof or canopy. Indoor is the enclosed tag, a garage bay or an indoor building. A facility is counted in a row only when a monthly amount was tied to that type.',
+        q: 'What is the difference between outdoor, covered, and indoor RV storage?',
+        a: 'Outdoor is the open tag. Covered is a roof or canopy. Indoor is the enclosed tag, a garage bay or an indoor building. A facility is counted in a row only when a monthly amount was tied to that type.',
+      },
+      {
+        q: 'Where can I find covered RV storage near me?',
+        a: 'Open a city page and use the covered filter. A listing is marked covered only when the facility page says the space has a roof or canopy. The covered row on this page uses monthly prices tied to that type.',
+      },
+      {
+        q: 'Where can I find indoor RV storage near me?',
+        a: 'Indoor storage is the enclosed tag. Open a city page and use the enclosed or indoor filter. This page counts a monthly price as indoor only when that amount was tied to enclosed storage.',
+      },
+      {
+        q: 'Is climate controlled RV storage listed separately?',
+        a: `This directory has no climate-control field. ${climateCount} listings use the words climate controlled on the facility name, notes, or price note. That count is not a price.`,
+      },
+      {
+        q: 'Is heated RV storage listed separately?',
+        a: `This directory has no heated field. ${heatedCount} listings use the word heated, and listings that say not heated are left out. That count is not a price.`,
       },
       {
         q: 'Are these national averages?',
-        a: `No. Each row is the lowest, the median, and the highest monthly amount among the ${guide.sampledFacilities} facilities in this directory that printed one for that type. A facility with no monthly price is not in the count.`,
+        a: `No. Each row is the lowest, the median, and the highest monthly amount among the ${guide.sampledFacilities} facilities in this directory that printed one for that type. A facility with no monthly price is not in the count. Prices were checked through ${formatDate(guide.lastmod)}.`,
       },
     ];
 const schema = pageGraph([
@@ -79,7 +106,7 @@ function evenMedian(band: PriceBand): boolean {
       {
         isCity
           ? `How much does RV storage cost in ${guide.city.city}, ${guide.city.state_code}?`
-          : 'Covered vs uncovered vs indoor RV storage'
+          : 'Covered vs indoor vs outdoor RV storage'
       }
     </h1>
     {
@@ -93,9 +120,10 @@ function evenMedian(band: PriceBand): boolean {
         </p>
       ) : (
         <p>
-          These rows use monthly amounts from {guide.sampledFacilities} facilities in this directory.
-          Uncovered is open storage, covered is a roof or canopy, and indoor is enclosed storage. A
-          facility is in a row only when a monthly amount was tied to that type.
+          These rows use monthly amounts from {guide.sampledFacilities} facilities in this directory,
+          checked through {formatDate(guide.lastmod)}. Outdoor RV storage is the open tag, covered RV
+          storage is a roof or canopy, and indoor RV storage is the enclosed tag. A facility is in a
+          row only when a monthly amount was tied to that type.
         </p>
       )
     }
@@ -167,6 +195,13 @@ function evenMedian(band: PriceBand): boolean {
         <p>
           <a href={href('/guides/')}>City cost guides</a> use the same monthly amounts, one city at a time.
         </p>
+        <h2>Covered RV storage near me</h2>
+        <p>These city pages have the most listings. Use the covered, enclosed, or open filter on the city page.</p>
+        <ul>
+          {topCityLinks().map((city) => (
+            <li><a href={href(city.href)}>{city.label}</a></li>
+          ))}
+        </ul>
       )
     }
     <section class="faq">

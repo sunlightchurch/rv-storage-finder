@@ -108,9 +108,9 @@ const featuredCities = featuredCityIds.flatMap((id) => {
     boat: city.listings.some((listing) => listing.vehicles.includes('boat')),
   }];
 });
-const title = 'RV and boat storage by city | RV Storage Prices';
+const title = 'RV & Boat Storage Near Me: Real Prices by City | RV Storage Prices';
 const description =
-  'Search sourced RV and boat storage by city or ZIP. Cover type, power, and monthly prices appear only when a facility publishes them.';
+  'Find RV and boat storage near you and compare posted monthly prices by city. Covered options and prices appear only when a facility publishes them.';
 const path = '/';
 const cityNames = states
   .map((state) => `${state.name}: ${state.cities.map((city) => city.city).join(', ')}.`)
@@ -224,7 +224,7 @@ const schema = pageGraph([
   <section class="band band-sand band-search">
     <div class="wrap">
     <form class="search-card home-search" role="search" action={href('/near/')} method="get">
-      <h1>Find RV &amp; boat storage near you</h1>
+      <h1>RV &amp; boat storage near me</h1>
       <label class="sr-only" for="home-q">Search by city, state, or ZIP</label>
       <input
         id="home-q"
@@ -276,7 +276,7 @@ const schema = pageGraph([
       <ul id="home-q-results" class="search-results" role="listbox" hidden></ul>
     </form>
     <p class="find-trust">
-      {stats.facilities.toLocaleString('en-US')} facilities · {stats.states} states · prices from facility pages
+      RV storage prices and boat storage near you, from {stats.facilities.toLocaleString('en-US')} facilities in {stats.states} states. A monthly price appears only when the facility posted one.
     </p>
     <section class="how">
       <h2>How it works</h2>
@@ -444,7 +444,7 @@ const schema = pageGraph([
         .
       </p>
       <p>
-        <a href={href('/guides/covered-vs-uncovered-vs-indoor/')}>Covered, uncovered, and indoor compared</a>
+        <a href={href('/guides/covered-vs-uncovered-vs-indoor/')}>Covered vs indoor vs outdoor RV storage</a>
       </p>
     </section>
     </div>
@@ -502,7 +502,13 @@ const schema = pageGraph([
     <p class="legend">
       Photos show the city or state, not a storage lot. <a href={href('/credits/')}>Photo credits</a>.
     </p>
-    <p><a href={href('/guide/')}>How to choose storage and what it costs</a></p>
+    <p class="cross">
+      <a href={href('/guide/')}>How much does RV storage cost per month?</a>
+      <a href={href('/guides/boat-storage-costs/')}>Boat storage cost</a>
+      <a href={href('/guides/covered-vs-uncovered-vs-indoor/')}>Covered RV storage, indoor, and outdoor</a>
+      <a href={href('/costs/')}>Cheapest RV storage from posted prices</a>
+      <a href={href('/guides/trailer-storage-prices/')}>Trailer storage prices</a>
+    </p>
     </div>
   </section>
   <section class="band band-mist">
