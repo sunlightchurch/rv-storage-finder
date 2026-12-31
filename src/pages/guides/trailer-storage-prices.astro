@@ -18,6 +18,8 @@ const amounts = priced.map((row) => row.amount);
 const median = amounts.length ? medianOf(amounts) : null;
 const latest = trailers.map((row) => row.listing.last_verified).sort().at(-1) ?? directoryStats().latest;
 const trailerOnlyPrice = trailers.filter((row) => /\btrailers?\b/i.test(row.listing.price_notes ?? '') && lowestPosted(row.listing) != null);
+const boatTrailers = trailers.filter((row) => row.listing.vehicles.includes('boat'));
+const coveredTrailers = trailers.filter((row) => row.listing.storage_types.includes('covered'));
 
 const title = 'Trailer storage prices from posted monthly rates | RV Storage Prices';
 const description =
@@ -62,6 +64,14 @@ const schema = pageGraph([
           : ` The median of those lowest monthly prices is ${formatMoney(median)}, and the lowest is ${formatMoney(Math.min(...amounts))}.`
       }
       {trailerOnlyPrice.length} of the priced listings name a trailer in the price note itself.
+    </p>
+    <h2>Boat and trailer storage near me</h2>
+    <p>
+      {boatTrailers.length} of the trailer listings also say they store a boat. A posted monthly price on those listings is the facility’s posted rate, not a separate trailer-only rate unless the price note says trailer.
+    </p>
+    <h2>Covered trailer storage near me</h2>
+    <p>
+      {coveredTrailers.length} of the trailer listings are marked covered. Covered means the facility page says the space has a roof or canopy.
     </p>
     <p>
       A posted monthly price on a listing that also stores an RV or a boat is that facility’s posted

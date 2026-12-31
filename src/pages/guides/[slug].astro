@@ -29,10 +29,10 @@ const { guide } = Astro.props;
 const isCity = guide.kind === 'city';
 const title = isCity
   ? `How much does RV storage cost in ${guide.city.city}, ${guide.city.state_code}? | RV Storage Prices`
-  : 'Covered vs indoor vs outdoor RV storage | RV Storage Prices';
+  : 'Covered RV storage: covered vs indoor vs outdoor prices';
 const description = isCity
   ? `Published monthly RV storage in ${guide.city.city}, ${guide.city.state_code} runs ${formatBand(guide.overall.min)} to ${formatBand(guide.overall.max)} across ${guide.sampled.length} facilities. Not a guess for lots that printed no price.`
-  : `Covered, indoor, and outdoor RV storage prices from ${guide.sampledFacilities} facilities that printed a monthly amount. Each row is the low, median, and high of those amounts.`;
+  : `Covered RV storage prices, plus indoor and outdoor rates, from ${guide.sampledFacilities} facilities that printed a monthly amount. Each row is the low, median, and high.`;
 const path = guide.path;
 const crumbs = [
   { label: 'Home', path: '/' },
@@ -47,6 +47,17 @@ const climateCount = isCity
 const heatedCount = isCity
   ? 0
   : directoryListings().filter((row) => /\bheated\b/i.test(noteText(row.listing)) && !/\bnot heated\b/i.test(noteText(row.listing))).length;
+const compareRows = isCity ? [] : directoryListings();
+const coveredCount = compareRows.filter((row) => row.listing.storage_types.includes('covered')).length;
+const coveredBoatCount = compareRows.filter(
+  (row) => row.listing.storage_types.includes('covered') && row.listing.vehicles.includes('rv') && row.listing.vehicles.includes('boat'),
+).length;
+const coveredPowerCount = compareRows.filter(
+  (row) => row.listing.storage_types.includes('covered') && row.listing.power_hookups === true,
+).length;
+const indoorBoatCount = compareRows.filter(
+  (row) => row.listing.storage_types.includes('enclosed') && row.listing.vehicles.includes('rv') && row.listing.vehicles.includes('boat'),
+).length;
 const faqs = isCity
   ? [
       {
@@ -106,7 +117,7 @@ function evenMedian(band: PriceBand): boolean {
       {
         isCity
           ? `How much does RV storage cost in ${guide.city.city}, ${guide.city.state_code}?`
-          : 'Covered vs indoor vs outdoor RV storage'
+          : 'Covered RV storage: covered vs indoor vs outdoor prices'
       }
     </h1>
     {
@@ -121,9 +132,11 @@ function evenMedian(band: PriceBand): boolean {
       ) : (
         <p>
           These rows use monthly amounts from {guide.sampledFacilities} facilities in this directory,
-          checked through {formatDate(guide.lastmod)}. Outdoor RV storage is the open tag, covered RV
-          storage is a roof or canopy, and indoor RV storage is the enclosed tag. A facility is in a
+          checked through {formatDate(guide.lastmod)}. Covered RV storage is a roof or canopy.
+          {coveredCount} listings are marked covered, and {coveredBoatCount} of those list both RV and boat storage.
+          Outdoor RV storage is the open tag, and indoor RV storage is the enclosed tag. A facility is in a
           row only when a monthly amount was tied to that type.
+          {coveredPowerCount} covered listings say power hookups are available.
         </p>
       )
     }
@@ -196,6 +209,16 @@ function evenMedian(band: PriceBand): boolean {
           <a href={href('/guides/')}>City cost guides</a> use the same monthly amounts, one city at a time.
         </p>
         <h2>Covered RV storage near me</h2>
+        <p>
+          Covered RV boat storage is a covered space on a listing that stores both an RV and a boat.
+          {coveredBoatCount} listings match that. Covered RV storage with electricity is counted only when the listing’s power field is Yes.
+          {coveredPowerCount} covered listings have that Yes.
+        </p>
+        <h2>Indoor RV boat storage</h2>
+        <p>
+          Indoor RV boat storage is the enclosed tag on a listing that stores both an RV and a boat.
+          {indoorBoatCount} listings match that. A monthly indoor price is in the table only when the amount was tied to enclosed storage.
+        </p>
         <p>These city pages have the most listings. Use the covered, enclosed, or open filter on the city page.</p>
         <ul>
           {topCityLinks().map((city) => (
