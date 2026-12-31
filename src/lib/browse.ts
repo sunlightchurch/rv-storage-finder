@@ -28,7 +28,7 @@ const typeGroups: { label: string; ids: string[] }[] = [
 
 export const storageAlso = [
   { href: '/boat-storage/', label: 'Boat storage by state' },
-  { href: '/guides/covered-vs-uncovered-vs-indoor/', label: 'Covered vs indoor vs outdoor' },
+  { href: '/guides/covered-vs-uncovered-vs-indoor/', label: 'Covered RV storage prices' },
   { href: '/costs/', label: 'Cheapest posted RV storage prices' },
 ] as const;
 

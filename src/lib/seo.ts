@@ -237,8 +237,22 @@ function priceIntro(place: string, listings: Listing[], kind: 'city' | 'state'):
   return sentences.join(' ');
 }
 
+function coveredPriceSentence(listings: Listing[]): string {
+  const covered = listings.filter((listing) => listing.storage_types.includes('covered'));
+  const amounts = covered.flatMap((listing) =>
+    priceLines(listing)
+      .filter((line) => line.unit === 'mo' && line.cover === 'covered')
+      .map((line) => line.amount),
+  );
+  const count = covered.length === 1 ? '1 listing is covered RV storage' : `${covered.length} listings are covered RV storage`;
+  if (!amounts.length) return `${count}. No covered monthly price is posted.`;
+  return `${count}. The lowest posted covered monthly price is ${formatMoney(Math.min(...amounts))}.`;
+}
+
 export function cityPriceIntro(city: Pick<City, 'id' | 'city' | 'listings'>): string {
-  return priceIntro(city.city, city.listings, 'city');
+  const intro = priceIntro(city.city, city.listings, 'city');
+  if (city.id !== 'phoenix-az' && city.id !== 'tucson-az') return intro;
+  return `${intro} ${coveredPriceSentence(city.listings)}`;
 }
 
 export function statePriceIntro(name: string, listings: Listing[]): string {

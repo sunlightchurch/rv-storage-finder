@@ -110,7 +110,7 @@ const featuredCities = featuredCityIds.flatMap((id) => {
 });
 const title = 'RV & Boat Storage Near Me: Real Prices by City | RV Storage Prices';
 const description =
-  'Find RV and boat storage near you and compare posted monthly prices by city. Covered options and prices appear only when a facility publishes them.';
+  'Find boat and RV storage near you and compare posted monthly prices by city. Covered options and prices appear only when a facility publishes them.';
 const path = '/';
 const cityNames = states
   .map((state) => `${state.name}: ${state.cities.map((city) => city.city).join(', ')}.`)
@@ -224,7 +224,7 @@ const schema = pageGraph([
   <section class="band band-sand band-search">
     <div class="wrap">
     <form class="search-card home-search" role="search" action={href('/near/')} method="get">
-      <h1>RV &amp; boat storage near me</h1>
+      <h1>Boat and RV storage near me</h1>
       <label class="sr-only" for="home-q">Search by city, state, or ZIP</label>
       <input
         id="home-q"
