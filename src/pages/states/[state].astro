@@ -9,7 +9,7 @@ import Photo from '../../components/Photo.astro';
 import ResultMap from '../../components/ResultMap.astro';
 import { absolute, countiesInState, countyPath, getState, getStates, href, type Listing } from '../../lib/data';
 import { facilityPhoto } from '../../lib/facility-photos';
-import { placeDescription } from '../../lib/seo';
+import { statePageDescription, statePriceIntro, stateTitle } from '../../lib/seo';
 import { getPhoto, statePhoto } from '../../lib/photos';
 import { parsePriceNote } from '../../lib/prices';
 import { breadcrumbNode, faqNode, pageGraph, webPageNode } from '../../lib/schema';
@@ -64,8 +64,9 @@ const stateListings = [
 ];
 const photoPool = stateListings.filter((listing) => facilityPhoto(listing.slug));
 const stateHasBoat = stateListings.some((listing) => listing.vehicles.includes('boat'));
-const title = stateHasBoat ? `RV & Boat Storage in ${state.name}` : `RV Storage in ${state.name}`;
-const description = placeDescription(state.name, stateListings);
+const title = stateTitle(state.name, stateListings);
+const description = statePageDescription(state.name, stateListings);
+const priceIntro = statePriceIntro(state.name, stateListings);
 const crumbs = [
   { label: 'Home', path: '/' },
   { label: 'States', path: '/states/' },
@@ -173,15 +174,21 @@ const schema = pageGraph([
 <Base title={title} description={description} path={path} schema={schema}>
   <div class="wrap">
     <Breadcrumbs items={crumbs} />
-    <h1>RV and boat storage in {state.name}</h1>
+    <h1>{stateHasBoat ? `RV and boat storage in ${state.name}` : `RV storage in ${state.name}`}</h1>
     <FeaturedFacility listings={photoPool} stateName={state.name} />
+    <p class="summary">{priceIntro}</p>
     <p class="summary">
-      {total + hubTotal} facilities
       {state.cities.length > 0
-        ? ` across ${state.cities.length === 1 ? 'one metro' : `${state.cities.length} metros`}`
-        : ' on county pages'}.
+        ? `Listings sit in ${state.cities.length === 1 ? 'one metro' : `${state.cities.length} metros`}.`
+        : 'Listings sit on county pages.'}
       {state.cities.length > 0 && hubTotal > 0 ? ` ${hubTotal} more are on county pages for towns outside those metros.` : ''}
       A pin price is the lowest monthly amount a facility in that place published.
+    </p>
+    <p class="cross">
+      <a href={href('/guide/')}>How much RV storage costs per month</a>
+      <a href={href('/guides/boat-storage-costs/')}>Boat storage cost</a>
+      <a href={href('/guides/covered-vs-uncovered-vs-indoor/')}>Covered vs indoor vs outdoor RV storage</a>
+      <a href={href('/costs/')}>Cheapest RV storage prices</a>
     </p>
     <form class="state-search home-search" role="search" action={href('/near/')} method="get">
       <label class="sr-only" for={`${state.slug}-q`}>City, ZIP or state</label>

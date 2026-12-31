@@ -55,14 +55,14 @@ const schema = pageGraph([
           <ul class="guide-cards">
             <li>
               <a class="guide-card" href={href(compare.path)}>
-                <strong>Covered vs uncovered vs indoor</strong>
+                <strong>Covered vs indoor vs outdoor RV storage</strong>
                 <span>{compare.sampledFacilities} facilities with a monthly price</span>
               </a>
             </li>
             <li>
               <a class="guide-card" href={href('/guide/')}>
-                <strong>What storage costs</strong>
-                <span>How to choose a space and read a printed rate.</span>
+                <strong>How much does RV storage cost per month?</strong>
+                <span>Posted monthly prices for open, covered, and enclosed storage.</span>
               </a>
             </li>
             <li>
@@ -73,14 +73,20 @@ const schema = pageGraph([
             </li>
             <li>
               <a class="guide-card" href={href('/guides/boat-storage-costs/')}>
-                <strong>Boat storage costs and types</strong>
+                <strong>Boat storage cost</strong>
                 <span>Published boat storage prices where a facility printed one.</span>
               </a>
             </li>
             <li>
+              <a class="guide-card" href={href('/guides/trailer-storage-prices/')}>
+                <strong>Trailer storage prices</strong>
+                <span>Listings that mention a trailer, with a monthly price only when one was posted.</span>
+              </a>
+            </li>
+            <li>
               <a class="guide-card" href={href('/costs/')}>
-                <strong>Published prices</strong>
-                <span>Facilities that printed a rate, listed by place.</span>
+                <strong>Cheapest RV storage</strong>
+                <span>Lowest posted monthly prices, listed by state and city.</span>
               </a>
             </li>
           </ul>

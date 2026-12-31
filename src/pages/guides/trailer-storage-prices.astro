@@ -1,0 +1,82 @@
+---
+import FaqList from '../../components/FaqList.astro';
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { directoryStats, href } from '../../lib/data';
+import { formatDate } from '../../lib/format';
+import { directoryListings, lowestPosted, medianOf, topCityLinks } from '../../lib/guides';
+import { formatMoney } from '../../lib/prices';
+import { vehicleFlags } from '../../lib/vehicles.mjs';
+import { breadcrumbNode, faqNode, pageGraph, webPageNode } from '../../lib/schema';
+
+const trailers = directoryListings().filter((row) => vehicleFlags(row.listing).trailer);
+const priced = trailers.flatMap((row) => {
+  const amount = lowestPosted(row.listing);
+  return amount == null ? [] : [{ ...row, amount }];
+});
+const amounts = priced.map((row) => row.amount);
+const median = amounts.length ? medianOf(amounts) : null;
+const latest = trailers.map((row) => row.listing.last_verified).sort().at(-1) ?? directoryStats().latest;
+const trailerOnlyPrice = trailers.filter((row) => /\btrailers?\b/i.test(row.listing.price_notes ?? '') && lowestPosted(row.listing) != null);
+
+const title = 'Trailer storage prices from posted monthly rates | RV Storage Prices';
+const description =
+  'Trailer storage prices from listings that mention a trailer. A monthly rate is shown only when that facility posted one. Trailer-only rates stay labeled.';
+const path = '/guides/trailer-storage-prices/';
+const crumbs = [
+  { label: 'Home', path: '/' },
+  { label: 'Guides', path: '/guides/' },
+  { label: 'Trailer storage prices', path },
+];
+const faqs = [
+  {
+    q: 'How much do trailer storage units near me cost?',
+    a:
+      median == null
+        ? `${trailers.length} listings mention a trailer, and none of them posted a monthly price.`
+        : `${trailers.length} listings mention a trailer. ${priced.length} of them posted a monthly price. The median of those lowest monthly prices is ${formatMoney(median)}, checked through ${formatDate(latest)}. That amount is the facility’s posted rate, and it is a trailer-only rate only when the price note says trailer.`,
+  },
+  {
+    q: 'Where can I find trailer storage near me prices?',
+    a: 'Open a city page and look for a listing whose notes mention a trailer. If the card says Price not posted, the facility did not print a monthly rate.',
+  },
+];
+const schema = pageGraph([
+  webPageNode({ title, description, path, dateModified: latest }),
+  breadcrumbNode(crumbs),
+  faqNode(faqs),
+]);
+---
+
+<Base title={title} description={description} path={path} schema={schema}>
+  <article class="wrap prose">
+    <Breadcrumbs items={crumbs} />
+    <h1>Trailer storage prices</h1>
+    <p>
+      This directory does not have a separate trailer price field. A listing is counted here when the
+      facility name, notes, or price note mentions a trailer. {trailers.length} listings do that.
+      {priced.length} of them posted a monthly price, checked through {formatDate(latest)}.
+      {
+        median == null
+          ? ' No monthly price is posted on those listings.'
+          : ` The median of those lowest monthly prices is ${formatMoney(median)}, and the lowest is ${formatMoney(Math.min(...amounts))}.`
+      }
+      {trailerOnlyPrice.length} of the priced listings name a trailer in the price note itself.
+    </p>
+    <p>
+      A posted monthly price on a listing that also stores an RV or a boat is that facility’s posted
+      rate. It is not treated as a trailer-only price unless the price note says so.
+    </p>
+    <h2>Trailer storage near me</h2>
+    <p>These city pages have the most listings. Use the trailer filter on the city page.</p>
+    <ul>
+      {topCityLinks().map((city) => (
+        <li><a href={href(city.href)}>{city.label}</a></li>
+      ))}
+    </ul>
+    <section class="faq">
+      <h2>Questions</h2>
+      <FaqList items={faqs} />
+    </section>
+  </article>
+</Base>

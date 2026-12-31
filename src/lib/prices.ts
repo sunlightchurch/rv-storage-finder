@@ -64,11 +64,13 @@ export function taggedAmounts(note: string | null): TaggedAmount[] {
     const sentence = note.slice(previousBreak(note, index) + 1, nextBreak(note, index + match[0].length));
     let kind = classify(after);
     const ownYear = /\b(?:per|a)\s+year\b|\bannually\b/i.test(after);
+    const ownDayOrWeek = /\b(?:per|a)\s+(?:day|week)\b|\b(?:daily|weekly)\b|\/\s*(?:day|week)\b/i.test(after);
+    const startingAt = /\b(?:starts?|starting)\s+at\b/i.test(before) || /^\s*\+/.test(after);
     const sentenceMonthly = /\b(?:per|a)\s+month\b|\/\s*(?:month|mo)\b|\bmonthly\b/i.test(sentence);
     const sentencePerFoot = /\b(?:per|a)\s+(?:linear\s+)?foot\b|\/\s*ft\b/i.test(sentence);
     const addon = isAddOn(before, after);
-    if (kind === 'other' && sentenceMonthly && !ownYear && !sentencePerFoot) kind = 'month';
-    if (kind === 'month' && addon) kind = 'other';
+    if (kind === 'other' && sentenceMonthly && !ownYear && !ownDayOrWeek && !sentencePerFoot) kind = 'month';
+    if (kind === 'month' && (addon || startingAt || ownDayOrWeek)) kind = 'other';
     found.push({
       value,
       kind,

@@ -4,6 +4,7 @@ import Base from '../layouts/Base.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import FindMore from '../components/FindMore.astro';
 import { absolute, directoryStats, getCities, getStates, href, site } from '../lib/data';
+import { formatDate } from '../lib/format';
 import { formatSpan, monthlyByCover, monthlySpan, type CoverKind, type MonthlySpan } from '../lib/prices';
 import { guidePhoto } from '../lib/photos';
 import Photo from '../components/Photo.astro';
@@ -44,9 +45,9 @@ const directorySpans = {
   enclosed: monthlySpan(directoryBuckets.enclosed),
 } satisfies Record<CoverKind, MonthlySpan>;
 
-const title = 'How to choose RV storage and what it costs per month';
+const title = 'How much does RV storage cost per month? | RV Storage Prices';
 const description =
-  'How to compare covered, enclosed, and outdoor RV storage, what length and height to measure, and how to read a monthly price when a facility publishes one.';
+  'How much RV storage costs per month, using posted monthly prices in this directory. Open, covered, and enclosed ranges are the low and high of those prices.';
 const path = '/guide/';
 const crumbs = [
   { label: 'Home', path: '/' },
@@ -55,7 +56,15 @@ const crumbs = [
 const faqs = [
   {
     q: 'How much does RV storage cost per month?',
-    a: `Published monthly figures in this directory run ${formatSpan(directorySpans.open)} for open storage, ${formatSpan(directorySpans.covered)} for covered storage, and ${formatSpan(directorySpans.enclosed)} for enclosed storage. Those are the lowest and highest amounts tied to that type, not an average. SelfStorage.com, read on November 18, 2026, lists separate national averages of $75 to $150 outdoor, $125 to $200 covered, and $150 to $400 indoor.`,
+    a: `Posted monthly prices in this directory run ${formatSpan(directorySpans.open)} for open storage, ${formatSpan(directorySpans.covered)} for covered storage, and ${formatSpan(directorySpans.enclosed)} for enclosed storage. Those are the lowest and highest amounts tied to that type, not a national average. A facility with no monthly price is left out.`,
+  },
+  {
+    q: 'What is the average RV storage cost?',
+    a: `This directory does not publish an average. The tables on this page use posted monthly prices only. The open range is ${formatSpan(directorySpans.open)}, the covered range is ${formatSpan(directorySpans.covered)}, and the enclosed range is ${formatSpan(directorySpans.enclosed)}.`,
+  },
+  {
+    q: 'How much does it cost to store an RV?',
+    a: `It depends on the lot and the space. Among facilities that posted a monthly price, open storage runs ${formatSpan(directorySpans.open)}, covered storage runs ${formatSpan(directorySpans.covered)}, and enclosed storage runs ${formatSpan(directorySpans.enclosed)}. Call the facility to confirm the rate for your length.`,
   },
   {
     q: 'What is the difference between covered and enclosed RV storage?',
@@ -89,11 +98,17 @@ const schema = pageGraph([
 <Base title={title} description={description} path={path} schema={schema}>
   <article class="wrap prose">
     <Breadcrumbs items={crumbs} />
-    <h1>How to choose RV storage and what it costs</h1>
+    <h1>How much does RV storage cost per month?</h1>
     <p>
-      A useful quote names the space, the length, and the total due. The city pages in this directory
-      keep a price only when the facility prints one. This guide is how to read those cards and what to
-      ask before you pay.
+      RV storage cost per month depends on the lot, the length, and whether the space is open, covered,
+      or enclosed. The figures below are posted monthly prices from facilities in this directory, checked
+      through {formatDate(directoryStats().latest)}. A facility that posted no monthly price is not in the range.
+      Open storage runs {formatSpan(directorySpans.open)}, covered storage runs {formatSpan(directorySpans.covered)},
+      and enclosed storage runs {formatSpan(directorySpans.enclosed)}.
+    </p>
+    <p>
+      A useful quote names the space, the length, and the total due. The city pages keep a price only
+      when the facility prints one. This guide is how to read those cards and what to ask before you pay.
     </p>
     <Photo class="guide-hero" photo={guidePhoto()} sizes="(min-width: 800px) 680px, 100vw" eager />
 
@@ -201,37 +216,10 @@ const schema = pageGraph([
     </p>
 
     <h2>What a month of storage costs</h2>
-    <div class="table-wrap">
-      <table>
-        <caption>National monthly ranges published by SelfStorage.com</caption>
-        <thead>
-          <tr>
-            <th scope="col">Type they name</th>
-            <th scope="col">Average monthly cost they list</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th scope="row">Outdoor</th>
-            <td>$75 to $150</td>
-          </tr>
-          <tr>
-            <th scope="row">Covered</th>
-            <td>$125 to $200</td>
-          </tr>
-          <tr>
-            <th scope="row">Indoor</th>
-            <td>$150 to $400</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="fine">
-      Source:
-      <a href="https://www.selfstorage.com/storage-types/rv-self-storage" rel="noopener noreferrer">SelfStorage.com RV storage guide</a>,
-      read November 18, 2026. These are that site’s national comparison ranges. A rural lot can be lower
-      and a coastal enclosed building can be higher. They are not a bid for Tampa, Orlando, Phoenix,
-      Houston, or Dallas-Fort Worth.
+    <p>
+      The ranges in the table above are the posted monthly prices in this directory, not an outside
+      average. RV storage cost per month near you is the rate on the city page for that lot. If the card
+      says Price not posted, the facility did not print a monthly rate.
     </p>
     <p>
       On a city page, each published amount is a short line, such as a monthly rate with its cover type

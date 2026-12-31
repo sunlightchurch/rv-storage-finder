@@ -1,0 +1,20 @@
+---
+import Base from '../../layouts/Base.astro';
+import { href } from '../../lib/data';
+
+const path = '/guides/boise-id/';
+const target = href('/cities/boise-id/');
+const title = 'Boise RV storage prices moved | RV Storage Prices';
+const description =
+  'The Boise cost guide now continues on the Boise city page, which lists each posted monthly price.';
+---
+
+<Base title={title} description={description} path={path} noindex>
+  <link slot="head" rel="canonical" href={target} />
+  <meta slot="head" http-equiv="refresh" content={`0;url=${target}`} />
+  <div class="wrap">
+    <h1>Boise storage prices</h1>
+    <p>This cost guide is no longer a separate page because fewer than three Boise facilities post a monthly price.</p>
+    <p><a href={target}>Open RV and boat storage in Boise, ID</a></p>
+  </div>
+</Base>

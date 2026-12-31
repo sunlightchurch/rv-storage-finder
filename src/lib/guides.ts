@@ -1,4 +1,4 @@
-import { getCities, type City, type Listing } from './data';
+import { countyPath, getCities, getCounties, type City, type Listing } from './data';
 import { formatMoney, priceLines, type CoverKind } from './prices';
 
 const MIN_PRICED_FACILITIES = 3;
@@ -139,4 +139,52 @@ export function getCostGuides(): CostGuide[] {
 
 export function formatBand(value: number): string {
   return `${formatMoney(value)}/mo`;
+}
+
+export interface DirectoryListing {
+  listing: Listing;
+  place: string;
+  path: string;
+  state: string;
+  stateCode: string;
+}
+
+export function directoryListings(): DirectoryListing[] {
+  const rows: DirectoryListing[] = [];
+  for (const city of getCities()) {
+    for (const listing of city.listings) {
+      rows.push({
+        listing,
+        place: `${city.city}, ${city.state_code}`,
+        path: `/cities/${city.id}/`,
+        state: city.state,
+        stateCode: city.state_code,
+      });
+    }
+  }
+  for (const county of getCounties()) {
+    for (const listing of county.listings) {
+      rows.push({
+        listing,
+        place: `${county.name}, ${county.state_code}`,
+        path: countyPath(county),
+        state: county.state,
+        stateCode: county.state_code,
+      });
+    }
+  }
+  return rows;
+}
+
+export function lowestPosted(listing: Listing): number | null {
+  const monthly = priceLines(listing).filter((line) => line.unit === 'mo').map((line) => line.amount);
+  return monthly.length ? Math.min(...monthly) : null;
+}
+
+export function topCityLinks(limit = 8): { href: string; label: string }[] {
+  return getCities()
+    .filter((city) => city.listings.length >= 3)
+    .sort((a, b) => b.listings.length - a.listings.length || a.city.localeCompare(b.city))
+    .slice(0, limit)
+    .map((city) => ({ href: `/cities/${city.id}/`, label: `${city.city}, ${city.state_code}` }));
 }

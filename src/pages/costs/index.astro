@@ -1,10 +1,12 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
-import { getStates, href } from '../../lib/data';
-import { medianOf } from '../../lib/guides';
+import FaqList from '../../components/FaqList.astro';
+import { directoryStats, getStates, href } from '../../lib/data';
+import { formatDate } from '../../lib/format';
+import { directoryListings, lowestPosted, medianOf, topCityLinks } from '../../lib/guides';
 import { formatMoney, formatMonthlyRange, monthlySpan, parsePriceNote } from '../../lib/prices';
-import { breadcrumbNode, pageGraph, webPageNode } from '../../lib/schema';
+import { breadcrumbNode, faqNode, pageGraph, webPageNode } from '../../lib/schema';
 
 function lowestMonthly(listings: { price_notes: string | null }[]): number[] {
   const amounts: number[] = [];
@@ -35,29 +37,92 @@ const cityRows = states.flatMap(({ state }) =>
     };
   }),
 );
-const title = 'Monthly RV storage prices by city | RV Storage Prices';
+const posted = directoryListings().flatMap((row) => {
+  const amount = lowestPosted(row.listing);
+  return amount == null ? [] : [{ ...row, amount }];
+});
+const cheapestByState = [...new Map(posted.map((row) => [row.state, row.state])).keys()]
+  .map((state) => {
+    const rows = posted.filter((row) => row.state === state).sort((a, b) => a.amount - b.amount || a.listing.name.localeCompare(b.listing.name));
+    return { state, row: rows[0], priced: rows.length };
+  })
+  .sort((a, b) => a.row.amount - b.row.amount || a.state.localeCompare(b.state));
+const latest = posted.map((row) => row.listing.last_verified).sort().at(-1) ?? directoryStats().latest;
+const title = 'Cheapest RV storage: lowest posted monthly prices | RV Storage Prices';
 const description =
-  'Monthly dollar amounts copied from facility pages, grouped by state and city. Per-foot rates stay separate. Nothing on this page is an average.';
+  'Cheapest RV storage from posted monthly prices in this directory, listed by state and city. A facility with no monthly price is not ranked.';
 const path = '/costs/';
 const crumbs = [
   { label: 'Home', path: '/' },
   { label: 'Prices', path },
 ];
+const faqs = [
+  {
+    q: 'Where is the cheapest RV storage near me?',
+    a: cheapestByState.length
+      ? `The lowest posted monthly price in this directory is ${formatMoney(cheapestByState[0].row.amount)} at ${cheapestByState[0].row.listing.name} in ${cheapestByState[0].row.place}. That is a posted rate, not a promise of an open space. ${posted.length} listings posted a monthly price, checked through ${formatDate(latest)}.`
+      : 'No listing in this directory posted a monthly price.',
+  },
+  {
+    q: 'Where can I find cheap RV storage near me?',
+    a: 'Use the lowest posted monthly price for your state on this page, then open the city page and call the facility. A cheap posted rate can be a shorter space, an open lot, or a rate that leaves out tax and fees.',
+  },
+  {
+    q: 'Are these prices averages?',
+    a: 'No. The city table uses the median of each facility’s lowest posted monthly price. The cheapest list uses the single lowest posted monthly price in that state.',
+  },
+];
 const schema = pageGraph([
-  webPageNode({ title, description, path, dateModified: states.flatMap((item) => item.state.cities.flatMap((city) => city.listings.map((listing) => listing.last_verified))).sort().at(-1) }),
+  webPageNode({ title, description, path, dateModified: latest }),
   breadcrumbNode(crumbs),
+  faqNode(faqs),
 ]);
 ---
 
 <Base title={title} description={description} path={path} schema={schema}>
   <div class="wrap">
     <Breadcrumbs items={crumbs} />
-    <h1>Published monthly prices</h1>
+    <h1>Cheapest RV storage from posted prices</h1>
     <p class="summary">
-      A figure appears here only when the facility page ties a dollar amount to a month. A per-foot rate
+      Affordable RV storage on this page means the lowest monthly price a facility posted.
+      {posted.length} listings posted a monthly price, checked through {formatDate(latest)}.
+      A figure appears only when the facility page ties a dollar amount to a month. A per-foot rate
       stays on the city price page and is not converted into a month. These pages do not average the
       numbers. The median is the middle of each facility’s lowest published monthly amount. Cities with
       no monthly amount sort last.
+    </p>
+    <h2>Lowest posted monthly price by state</h2>
+    <div class="table-wrap">
+      <table>
+        <caption>Lowest posted monthly RV or boat storage price in each state</caption>
+        <thead>
+          <tr>
+            <th>State</th>
+            <th>Lowest posted price</th>
+            <th>Facility</th>
+            <th>Listings with a monthly price</th>
+          </tr>
+        </thead>
+        <tbody>
+          {cheapestByState.map((item) => (
+            <tr>
+              <td>{item.state}</td>
+              <td>{formatMoney(item.row.amount)}/mo</td>
+              <td><a href={href(`${item.row.path}#${item.row.listing.slug}`)}>{item.row.listing.name}</a>, {item.row.place}</td>
+              <td>{item.priced}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p>
+      City pages with the most listings:
+      {topCityLinks().map((city, index) => (
+        <>
+          {index > 0 ? ', ' : ' '}
+          <a href={href(city.href)}>{city.label}</a>
+        </>
+      ))}.
     </p>
     <div class="chips">
       <label class="sort-label">
@@ -138,5 +203,9 @@ const schema = pageGraph([
         </section>
       ))
     }
+    <section class="faq">
+      <h2>Questions</h2>
+      <FaqList items={faqs} />
+    </section>
   </div>
 </Base>

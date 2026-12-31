@@ -28,8 +28,8 @@ const typeGroups: { label: string; ids: string[] }[] = [
 
 export const storageAlso = [
   { href: '/boat-storage/', label: 'Boat storage by state' },
-  { href: '/guides/covered-vs-uncovered-vs-indoor/', label: 'Covered, enclosed, and indoor' },
-  { href: '/costs/', label: 'Published prices' },
+  { href: '/guides/covered-vs-uncovered-vs-indoor/', label: 'Covered vs indoor vs outdoor' },
+  { href: '/costs/', label: 'Cheapest posted RV storage prices' },
 ] as const;
 
 export function storageTypeNodes(): StorageTypeNode[] {

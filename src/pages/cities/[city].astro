@@ -9,7 +9,7 @@ import ListingCard from '../../components/ListingCard.astro';
 import Photo from '../../components/Photo.astro';
 import ResultMap from '../../components/ResultMap.astro';
 import { correctionMailto, getCities, getCity, getFilterPages, href, siblingCities, stateSlug } from '../../lib/data';
-import { cityPageIsIndexable, parsePriceNote } from '../../lib/prices';
+import { cityPageIsIndexable, formatMoney, parsePriceNote } from '../../lib/prices';
 import { cityPageDescription, cityPriceIntro, cityTitle } from '../../lib/seo';
 import { formatBool, formatDate, formatFeet, formatTypes, formatVehicles } from '../../lib/format';
 import { formatPriceBlock } from '../../lib/prices';
@@ -39,7 +39,9 @@ const crumbs = [
   { label: city.state, path: `/states/${stateSlug(city.state)}/` },
   { label: `${city.city}, ${city.state_code}`, path },
 ];
-const priced = city.listings.filter((listing) => listing.price_notes).length;
+const priced = city.listings.filter((listing) => parsePriceNote(listing.price_notes).monthly.length).length;
+const monthly = city.listings.flatMap((listing) => parsePriceNote(listing.price_notes).monthly);
+const lowestMonthly = monthly.length ? Math.min(...monthly) : null;
 const faqs = [
   {
     q: `How many RV and boat storage facilities are listed in ${city.city}?`,
@@ -48,9 +50,9 @@ const faqs = [
   {
     q: `Do the ${city.city} listings publish monthly prices?`,
     a:
-      priced > 0
-        ? `${priced} of ${city.listings.length} facilities print a price on the source we checked. Those notes are copied onto the card and are not averaged. The rest say not listed.`
-        : `None of the ${city.listings.length} sources we checked printed a price, so every price says not listed.`,
+      priced > 0 && lowestMonthly != null
+        ? `${priced} of ${city.listings.length} facilities post a monthly price. The lowest posted monthly price is ${formatMoney(lowestMonthly)}. The rest say Price not posted.`
+        : `None of the ${city.listings.length} sources we checked posted a monthly price, so every price says Price not posted.`,
   },
 ];
 const latest = city.listings.map((listing) => listing.last_verified).sort().at(-1);
@@ -150,7 +152,11 @@ const snowbirdGuide =
     <Breadcrumbs items={crumbs} />
     <div class="results-head">
       <div class="results-title-row">
-        <h1>RV &amp; boat storage in {city.city}, {city.state_code}</h1>
+        <h1>
+          {city.listings.some((listing) => listing.vehicles.includes('boat'))
+            ? `RV and boat storage in ${city.city}, ${city.state_code}`
+            : `RV storage in ${city.city}, ${city.state_code}`}
+        </h1>
         <form class="results-search home-search" role="search" action={href('/near/')} method="get">
           <label class="sr-only" for={`${city.id}-q`}>City, ZIP or state</label>
           <input
@@ -168,7 +174,7 @@ const snowbirdGuide =
           <ul id={`${city.id}-q-results`} class="search-results" role="listbox" hidden></ul>
         </form>
       </div>
-      {priceIntro && <p class="lede city-intro">{priceIntro}</p>}
+      <p class="lede city-intro">{priceIntro}</p>
       <FilterChips city={city} />
     </div>
     <form class="distance-panel" data-distance-form data-distance-panel hidden>
@@ -296,7 +302,11 @@ const snowbirdGuide =
     <p class="cross">
       <a href={href(`/states/${stateSlug(city.state)}/`)}>All {city.state} cities</a>
       <a href={href(`/costs/${city.id}/`)}>Monthly prices in {city.city}, {city.state_code}</a>
-      <a href={href('/guide/')}>What RV storage costs</a>
+      <a href={href('/guide/')}>How much RV storage costs per month</a>
+      <a href={href('/guides/boat-storage-costs/')}>Boat storage cost</a>
+      <a href={href('/guides/covered-vs-uncovered-vs-indoor/')}>Covered vs indoor vs outdoor RV storage</a>
+      <a href={href('/costs/')}>Cheapest RV storage prices</a>
+      <a href={href('/guides/trailer-storage-prices/')}>Trailer storage prices</a>
       {siblings.map((sibling) => <a href={href(`/cities/${sibling.id}/`)}>{sibling.city}, {sibling.state_code}</a>)}
     </p>
   </div>
