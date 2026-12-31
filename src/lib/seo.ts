@@ -209,8 +209,13 @@ function priceIntro(place: string, listings: Listing[], kind: 'city' | 'state'):
     );
     if (marinaSkewsMedian(facts)) {
       sentences.push(marinaSentence(facts));
-      const rvLots = rvLotSentence(facts);
-      if (rvLots) sentences.push(rvLots);
+      if (kind === 'city' && facts.rvLots.length <= 8) {
+        const rvLots = rvLotSentence(facts);
+        if (rvLots) sentences.push(rvLots);
+      } else if (facts.rvLots.length) {
+        const rvCount = facts.rvLots.length === 1 ? '1 listing that stores an RV posts' : `${facts.rvLots.length} listings that store an RV post`;
+        sentences.push(`${rvCount} a monthly price. Open the city or county page for those rates.`);
+      }
     } else {
       const uniform = uniformPricedCover(listings);
       if (uniform) sentences.push(uniform);
