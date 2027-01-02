@@ -94,7 +94,12 @@ const icons = [
     <RatingLine slug={listing.slug} />
     <p class="card-address">{addressLine}</p>
     {
-      priceLabel ? (
+      listing.price_range ? (
+        <p class="starting-price">
+          <span>Published range</span>
+          <strong>{listing.price_range}</strong>
+        </p>
+      ) : priceLabel ? (
         <p class="starting-price">
           <span>{headline ? 'Lowest published' : 'Published rate'}</span>
           <strong>{priceLabel}</strong>

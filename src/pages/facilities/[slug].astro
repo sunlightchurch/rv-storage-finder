@@ -192,6 +192,7 @@ const schema = pageGraph([
         <section class="unit-board">
           <h2>Storage units</h2>
           <p class="fine">Sizes and prices are copied from the source. Nothing here is estimated.</p>
+          {listing.price_range && <p class="starting-price"><span>Published range</span> <strong>{listing.price_range}</strong></p>}
           {
             lines.length ? (
               <ul class="unit-list">

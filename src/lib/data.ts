@@ -86,6 +86,7 @@ const listingSchema = z
     access_24h: nullBool,
     access_hours: nullString.optional().transform((value) => value ?? null),
     price_notes: nullString,
+    price_range: nullString.optional().transform((value) => value ?? null),
     waitlist: nullString,
     featured: z.boolean().optional().default(false),
     billing_term: z
